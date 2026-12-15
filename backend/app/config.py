@@ -1,0 +1,53 @@
+from pathlib import Path
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
+    database_url: str = "postgresql+psycopg://postgres:postgres@db:5432/annotated_reading"
+    data_dir: Path = Path("./data")
+    static_dir: Path = Path("/app/static")
+    samples_dir: Path = Path("/app/samples")
+
+    # LLM settings
+    llm_provider: str = "mock"  # mock | gemini | openai | anthropic
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-4-hydrogen"
+
+    openai_api_key: str = ""
+    openai_base_url: str = "https://api.openai.com/v1"
+    openai_model: str = "gpt-4o-mini"
+
+    anthropic_api_key: str = ""
+    anthropic_model: str = "claude-3-5-sonnet-latest"
+
+    # TTS settings
+    tts_default_engine: str = "edge"  # edge | gemini | openai | mock
+    edge_tts_voice: str = "en-US-AvaMultilingualNeural"
+    gemini_tts_model: str = "gemini-3.8-flash-lite-tts"
+    gemini_tts_voice: str = "Kore"
+
+    openai_tts_base_url: str = ""
+    openai_tts_api_key: str = ""
+    openai_tts_model: str = "kokoro"
+    openai_tts_voice: str = "af_bella"
+
+    # Ingestion settings
+    pdf_engine: str = "pymupdf4llm"  # pymupdf4llm | docling
+    default_generation_mode: str = "article"  # article | novel
+
+    @property
+    def epubs_dir(self) -> Path:
+        return self.data_dir / "epubs"
+
+    @property
+    def tts_dir(self) -> Path:
+        return self.data_dir / "tts"
+
+
+settings = Settings()

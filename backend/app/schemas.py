@@ -1,0 +1,270 @@
+from datetime import datetime
+from typing import Any, Literal
+from uuid import UUID
+
+from pydantic import BaseModel, ConfigDict, Field
+
+
+ThemeId = Literal["warm-paper", "forest-mist", "ocean-calm", "midnight-ocean"]
+ReadingMode = Literal["immersive", "intensive"]
+LinkMode = Literal["always-faint", "focus-only"]
+GenerationMode = Literal["novel", "article"]
+LegendStyle = Literal[
+    "highlight",
+    "underline",
+    "dashed-underline",
+    "double-underline",
+    "dotted-underline",
+    "squiggly",
+    "box",
+]
+
+
+class BookOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    title: str
+    author: str
+    source_type: str
+    generation_mode: str
+    content_fingerprint: str
+    reading_progress: dict[str, Any]
+    preferences: dict[str, Any]
+    status: str
+    created_at: datetime
+    annotation_count: int = 0
+    link_count: int = 0
+    starred_count: int = 0
+
+
+class BookPatch(BaseModel):
+    title: str | None = None
+    author: str | None = None
+    generation_mode: GenerationMode | None = None
+    reading_progress: dict[str, Any] | None = None
+    preferences: dict[str, Any] | None = None
+
+
+class FromUrlRequest(BaseModel):
+    url: str
+    title: str | None = None
+    generation_mode: GenerationMode = "article"
+    auto_generate: bool = True
+    llm_provider: str | None = None
+
+
+class GenerateRequest(BaseModel):
+    generation_mode: GenerationMode | None = None
+    llm_provider: str | None = None
+
+
+class LegendCategoryOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    book_id: UUID | None
+    category_key: str
+    label: str
+    description: str
+    color: str
+    style: str
+    show_in_immersive: bool
+    show_in_intensive: bool
+    visible: bool
+    sort_order: int
+
+
+class LegendCategoryPatch(BaseModel):
+    label: str | None = None
+    description: str | None = None
+    color: str | None = None
+    style: LegendStyle | None = None
+    show_in_immersive: bool | None = None
+    show_in_intensive: bool | None = None
+    visible: bool | None = None
+
+
+class AnnotationOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    book_id: UUID
+    category_key: str
+    style: str | None
+    chapter_index: int
+    paragraph_id: str
+    exact: str
+    prefix: str
+    suffix: str
+    cfi: str | None
+    short_gloss: str
+    note: str
+    sentence_zh: str
+    starred: bool
+    origin: str
+    state: str
+    updated_at: datetime
+
+
+class AnnotationCreate(BaseModel):
+    category_key: str = "vocab"
+    style: str | None = None
+    chapter_index: int = 0
+    paragraph_id: str = ""
+    exact: str
+    prefix: str = ""
+    suffix: str = ""
+    cfi: str | None = None
+    short_gloss: str = ""
+    note: str = ""
+    sentence_zh: str = ""
+    starred: bool = False
+
+
+class AnnotationPatch(BaseModel):
+    category_key: str | None = None
+    style: str | None = None
+    short_gloss: str | None = None
+    note: str | None = None
+    sentence_zh: str | None = None
+    starred: bool | None = None
+    cfi: str | None = None
+
+
+class BatchCfiItem(BaseModel):
+    id: UUID
+    cfi: str
+
+
+class BatchLinkCfiItem(BaseModel):
+    id: UUID
+    from_cfi: str | None = None
+    to_cfi: str | None = None
+
+
+class LinkOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    book_id: UUID
+    link_type: str
+    label: str
+    color: str
+    line_style: str
+    from_chapter: int
+    from_pid: str
+    from_exact: str
+    from_prefix: str
+    from_suffix: str
+    from_cfi: str | None
+    to_chapter: int
+    to_pid: str
+    to_exact: str
+    to_prefix: str
+    to_suffix: str
+    to_cfi: str | None
+    note: str
+    origin: str
+    state: str
+    updated_at: datetime
+
+
+class LinkCreate(BaseModel):
+    link_type: str = "coreference"
+    label: str = ""
+    color: str = "#5C7C99"
+    line_style: Literal["solid", "dashed"] = "solid"
+    from_chapter: int = 0
+    from_pid: str = ""
+    from_exact: str
+    from_prefix: str = ""
+    from_suffix: str = ""
+    from_cfi: str | None = None
+    to_chapter: int = 0
+    to_pid: str = ""
+    to_exact: str
+    to_prefix: str = ""
+    to_suffix: str = ""
+    to_cfi: str | None = None
+    note: str = ""
+
+
+class LinkPatch(BaseModel):
+    link_type: str | None = None
+    label: str | None = None
+    color: str | None = None
+    line_style: Literal["solid", "dashed"] | None = None
+    note: str | None = None
+    from_cfi: str | None = None
+    to_cfi: str | None = None
+
+
+class EntityOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    book_id: UUID
+    name: str
+    entity_type: str
+    summary: str
+    first_paragraph_id: str
+
+
+class StudyPackOut(BaseModel):
+    book: BookOut
+    legend_categories: list[LegendCategoryOut]
+    annotations: list[AnnotationOut]
+    links: list[LinkOut]
+    entities: list[EntityOut]
+
+
+class MergeStatsOut(BaseModel):
+    inserted_annotations: int = 0
+    updated_annotations: int = 0
+    preserved_annotations: int = 0
+    inserted_links: int = 0
+    updated_links: int = 0
+    preserved_links: int = 0
+    inserted_entities: int = 0
+    verification: dict[str, Any] = Field(default_factory=dict)
+
+
+class AnnImportPayload(BaseModel):
+    format: str = "english-annotated-reading.ann.v2"
+    book_meta: dict[str, Any] = Field(default_factory=dict)
+    legend_categories: list[dict[str, Any]] = Field(default_factory=list)
+    annotations: list[dict[str, Any]] = Field(default_factory=list)
+    links: list[dict[str, Any]] = Field(default_factory=list)
+    entities: list[dict[str, Any]] = Field(default_factory=list)
+
+
+class SearchHitOut(BaseModel):
+    annotation_id: UUID
+    book_id: UUID
+    book_title: str
+    category_key: str
+    chapter_index: int
+    paragraph_id: str
+    exact: str
+    short_gloss: str
+    note: str
+    starred: bool
+
+
+class TTSSynthesizeRequest(BaseModel):
+    text: str
+    engine: str | None = None  # edge | gemini | openai | mock
+    voice: str | None = None
+    style: str = "natural, clear American English narration"
+
+
+class TTSSynthesizeResponse(BaseModel):
+    cache_key: str
+    engine: str
+    voice: str
+    audio_url: str
+    mime_type: str
+    duration_ms: int
+    word_timings: list[dict[str, Any]]
+    cached: bool

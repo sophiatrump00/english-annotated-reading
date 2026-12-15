@@ -1,0 +1,17 @@
+{
+  "name": "英语沉浸与精读阅读器",
+  "short_name": "英语精读",
+  "description": "面向非英语母语者的极简护眼英文阅读与精读系统",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#5C7C99",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

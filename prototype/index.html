@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="warm-paper" data-mode="intensive" data-link-mode="always-faint">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>英语沉浸与精读阅读器 · Phase 0 视觉与交互原型</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 极简顶栏：严格克制到 4 个微控件，向下滚动自动淡隐 -->
+  <header id="topbar" class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="topbar-brand" title="当前样本">
+        <span class="brand-dot"></span>
+        <span id="doc-badge" class="doc-badge">小说模式</span>
+      </div>
+
+      <nav class="topbar-controls" aria-label="阅读器核心控制">
+        <!-- 1. 沉浸 ↔ 精读 -->
+        <button id="btn-mode" class="micro-pill" type="button" title="切换沉浸模式与精读模式">
+          <span class="pill-dot"></span>
+          <span id="label-mode">精读</span>
+        </button>
+
+        <!-- 2. 连线常驻淡化 ↔ 聚焦显示 -->
+        <button id="btn-link-mode" class="micro-pill" type="button" title="切换连线显示方式：常驻淡化 / 聚焦显示">
+          <svg class="icon-svg" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2.5 11.5C5 4.5 11 4.5 13.5 11.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="2.5" cy="11.5" r="1.4" fill="currentColor"/>
+            <circle cx="13.5" cy="11.5" r="1.4" fill="currentColor"/>
+          </svg>
+          <span id="label-link-mode">连线淡显</span>
+        </button>
+
+        <!-- 3. 美音朗读 + 独立记忆双语速胶囊 -->
+        <div class="tts-capsule" role="group" aria-label="美音朗读与双语速控制">
+          <button id="btn-tts-play" class="micro-pill micro-pill-left" type="button" title="全文连读 / 暂停 (en-US)">
+            <span id="icon-tts-play">▶</span>
+            <span>朗读</span>
+          </button>
+          <button id="btn-speed" class="micro-pill micro-pill-right" type="button" title="点击循环切换语速，长按或右键精细调节 0.5x–2.0x">
+            <span id="label-speed">1.0x</span>
+          </button>
+        </div>
+
+        <!-- 4. 图例 & 主题 -->
+        <button id="btn-drawer-menu" class="micro-pill" type="button" aria-expanded="false" aria-controls="legend-popover" title="主题切换、样本切换、图例过滤与回顾清单">
+          <span>图例 &amp; 主题</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- 语速长按/右键精细滑块浮层 -->
+    <div id="speed-popover" class="floating-popover speed-popover hidden" role="dialog" aria-label="语速调节">
+      <div class="popover-row">
+        <span class="popover-title" id="speed-scope-label">全文连读语速</span>
+        <span class="speed-readout" id="speed-slider-val">1.00x</span>
+      </div>
+      <input id="speed-slider" type="range" min="0.5" max="2.0" step="0.05" value="1.0" />
+      <div class="speed-hints">
+        <span>点读词句与全文连读语速分别记忆</span>
+      </div>
+    </div>
+
+    <!-- 图例 & 主题 & 回顾清单 & X-Ray 浮层 -->
+    <div id="legend-popover" class="floating-popover legend-popover hidden" role="dialog" aria-label="图例与主题设置">
+      <div class="popover-section">
+        <div class="popover-section-head">
+          <span>样本切换（双体裁对比）</span>
+        </div>
+        <div class="segmented-grid">
+          <button class="seg-btn active" data-sample="novel" type="button">📖 原版小说 · Saltwind Point</button>
+          <button class="seg-btn" data-sample="article" type="button">📰 外刊精读 · Courtyard Cities</button>
+        </div>
+      </div>
+
+      <div class="popover-section">
+        <div class="popover-section-head">
+          <span>自然护眼主题</span>
+        </div>
+        <div class="theme-grid">
+          <button class="theme-chip active" data-theme-choice="warm-paper" type="button">
+            <span class="swatch" style="background:#FAF8F3;border-color:#D8D0C0"></span>
+            <span>暖纸 Warm Paper</span>
+          </button>
+          <button class="theme-chip" data-theme-choice="forest-mist" type="button">
+            <span class="swatch" style="background:#F1F6F2;border-color:#C2D9C7"></span>
+            <span>林间晨雾 Forest Mist</span>
+          </button>
+          <button class="theme-chip" data-theme-choice="ocean-calm" type="button">
+            <span class="swatch" style="background:#F0F6FA;border-color:#BDD2E2"></span>
+            <span>静谧海岸 Ocean Calm</span>
+          </button>
+          <button class="theme-chip" data-theme-choice="midnight-ocean" type="button">
+            <span class="swatch" style="background:#0F1B26;border-color:#2D4A63"></span>
+            <span>深海暗夜 Midnight</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="popover-section">
+        <div class="popover-section-head">
+          <span>标注图例（点击显隐过滤）</span>
+        </div>
+        <div id="legend-list" class="legend-list"></div>
+      </div>
+
+      <div class="popover-section popover-tabs-bar">
+        <button id="btn-open-review" class="action-link-btn" type="button">
+          ☆ 一分钟回顾清单 (<span id="review-count">0</span>)
+        </button>
+        <button id="btn-open-xray" class="action-link-btn" type="button">
+          ✦ 实体 / 人物卡 (<span id="entity-count">0</span>)
+        </button>
+        <button id="btn-reset-demo" class="action-link-btn subtle" type="button" title="清空 localStorage 并恢复初始样例">
+          ↺ 重置样例数据
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 划词浮动菜单 & 连线创建提示 -->
+  <div id="selection-menu" class="selection-menu hidden" role="toolbar" aria-label="划词操作">
+    <button id="sel-speak" type="button">🔊 朗读</button>
+    <button id="sel-annotate" type="button">＋ 添加注释</button>
+    <button id="sel-link" type="button">↗ 设为连线起点</button>
+  </div>
+
+  <div id="link-banner" class="link-banner hidden">
+    <span>正在连线：起点 <strong id="link-start-preview"></strong> — 请在正文中拖选终点短语</span>
+    <button id="btn-cancel-link" type="button">取消</button>
+  </div>
+
+  <!-- 主阅读工作区：左/中宽松正文 + 右侧桌面旁注栏 / 手机底部抽屉 -->
+  <main class="workspace">
+    <article id="reader-stage" class="reader-stage">
+      <div class="reader-paper" id="reader-paper">
+        <!-- SVG 连线图层：覆盖在文章容器内，避让正文绘制曲线与箭头 -->
+        <svg id="link-svg" class="link-svg" aria-hidden="true"></svg>
+        <div id="cross-page-capsules" class="cross-page-capsules"></div>
+
+        <header class="article-header">
+          <div class="article-kicker" id="article-kicker"></div>
+          <h1 class="article-title" id="article-title"></h1>
+          <div class="article-byline" id="article-byline"></div>
+        </header>
+
+        <div id="article-body" class="article-body"></div>
+
+        <footer class="article-footer">
+          <div class="hint-line">提示：点击任意下划线或连线可实时编辑 / 删除；拖选任意英文词句可新建注释或手动连线；所有修改自动保存至本地。</div>
+        </footer>
+      </div>
+    </article>
+
+    <!-- 桌面端常驻旁注侧栏 / 移动端底部抽屉 -->
+    <aside id="inspector" class="inspector" aria-label="精读讲解与编辑面板">
+      <div class="drawer-handle-bar" id="drawer-handle">
+        <span class="drawer-handle"></span>
+      </div>
+      <div class="inspector-inner" id="inspector-content">
+        <div class="inspector-empty">
+          <p class="empty-title">点击任意标注或连线</p>
+          <p class="empty-desc">在此查看词义、长难句拆解、参考整句译文（默认模糊保护心流），或随时增删改与星标收藏。</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ☆ 一分钟回顾清单 / X-Ray 弹窗 -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title">☆ 本篇一分钟回顾清单</h2>
+        <button id="btn-close-modal" class="close-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

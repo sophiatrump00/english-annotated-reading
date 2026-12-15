@@ -1,0 +1,41 @@
+[project]
+name = "english-annotated-reading-backend"
+version = "0.2.0"
+description = "FastAPI backend, EPUB3 ingestion pipeline, LLM annotation generator, and unified US-English TTS cache"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "sqlalchemy>=2.0.36",
+  "alembic>=1.14.0",
+  "psycopg[binary]>=3.2.3",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.6.0",
+  "python-multipart>=0.0.17",
+  "httpx>=0.28.0",
+  "ebooklib>=0.18",
+  "beautifulsoup4>=4.12.3",
+  "lxml>=5.3.0",
+  "charset-normalizer>=3.4.0",
+  "trafilatura>=2.0.0",
+  "pymupdf>=1.24.10,<1.27",
+  "pymupdf4llm>=0.0.17,<0.1",
+  "edge-tts>=7.0.0",
+  "google-genai>=3.8.0",
+]
+
+[project.optional-dependencies]
+docling = [
+  "docling>=2.14.0",
+]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.24.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
