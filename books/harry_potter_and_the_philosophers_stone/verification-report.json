@@ -1,0 +1,230 @@
+{
+  "verified_on": "2026-12-17",
+  "book_id": "8647b871-213a-40c2-bd51-e5fc8c459ab4",
+  "content_fingerprint": "159057c6a4642007fb0d4b9e491b33b4a630a7532a240ac891fe5192056ad566",
+  "completed_chapters": [
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "delta_file": "harry_potter_and_the_philosophers_stone.ch02-17.ann.json",
+  "full_file": "harry_potter_and_the_philosophers_stone.full.ann.json",
+  "imported_delta": {
+    "annotations": 2579,
+    "links": 71,
+    "entities": 92,
+    "book_notes": 16
+  },
+  "post_import_totals": {
+    "annotations": 2756,
+    "links": 77,
+    "entities": 107,
+    "book_notes": 17
+  },
+  "anchor_verification": {
+    "total_raw": 2833,
+    "verified_count": 2833,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "0": 177,
+      "1": 125,
+      "2": 138,
+      "3": 135,
+      "4": 228,
+      "5": 214,
+      "6": 157,
+      "7": 113,
+      "8": 172,
+      "9": 152,
+      "10": 119,
+      "11": 186,
+      "12": 117,
+      "13": 126,
+      "14": 177,
+      "15": 223,
+      "16": 197
+    }
+  },
+  "chapter_details": {
+    "1": {
+      "title": "Chapter 1 – The Boy Who Lived",
+      "words": 4659,
+      "annotations": 177,
+      "rhetoric": 10,
+      "syntax_plus_clause_box": 9,
+      "key_point": 5
+    },
+    "2": {
+      "title": "Chapter 2 – The Vanishing Glass",
+      "words": 3465,
+      "annotations": 125,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "3": {
+      "title": "Chapter 3 – The Letters from No One",
+      "words": 3870,
+      "annotations": 138,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "4": {
+      "title": "Chapter 4 – The Keeper of the Keys",
+      "words": 3771,
+      "annotations": 135,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "5": {
+      "title": "Chapter 5 – Diagon Alley",
+      "words": 6666,
+      "annotations": 228,
+      "rhetoric": 8,
+      "syntax_plus_clause_box": 8,
+      "key_point": 5
+    },
+    "6": {
+      "title": "Chapter 6 – The Journey from Platform Nine and Three-Quarters",
+      "words": 6346,
+      "annotations": 214,
+      "rhetoric": 8,
+      "syntax_plus_clause_box": 8,
+      "key_point": 4
+    },
+    "7": {
+      "title": "Chapter 7 – The Sorting Hat",
+      "words": 4481,
+      "annotations": 157,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "8": {
+      "title": "Chapter 8 – The Potions Master",
+      "words": 3057,
+      "annotations": 113,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "9": {
+      "title": "Chapter 9 – The Midnight Duel",
+      "words": 4979,
+      "annotations": 172,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "10": {
+      "title": "Chapter 10 – Hallowe’en",
+      "words": 4307,
+      "annotations": 152,
+      "rhetoric": 7,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "11": {
+      "title": "Chapter 11 – Quidditch",
+      "words": 3381,
+      "annotations": 119,
+      "rhetoric": 6,
+      "syntax_plus_clause_box": 6,
+      "key_point": 4
+    },
+    "12": {
+      "title": "Chapter 12 – The Mirror of Erised",
+      "words": 5551,
+      "annotations": 186,
+      "rhetoric": 8,
+      "syntax_plus_clause_box": 8,
+      "key_point": 4
+    },
+    "13": {
+      "title": "Chapter 13 – Nicolas Flamel",
+      "words": 3219,
+      "annotations": 117,
+      "rhetoric": 6,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "14": {
+      "title": "Chapter 14 – Norbert the Norwegian Ridgeback",
+      "words": 3516,
+      "annotations": 126,
+      "rhetoric": 6,
+      "syntax_plus_clause_box": 7,
+      "key_point": 4
+    },
+    "15": {
+      "title": "Chapter 15 – The Forbidden Forest",
+      "words": 5150,
+      "annotations": 177,
+      "rhetoric": 8,
+      "syntax_plus_clause_box": 8,
+      "key_point": 5
+    },
+    "16": {
+      "title": "Chapter 16 – Through the Trapdoor",
+      "words": 6547,
+      "annotations": 223,
+      "rhetoric": 8,
+      "syntax_plus_clause_box": 9,
+      "key_point": 5
+    },
+    "17": {
+      "title": "Chapter 17 – The Man with Two Faces",
+      "words": 5592,
+      "annotations": 197,
+      "rhetoric": 9,
+      "syntax_plus_clause_box": 10,
+      "key_point": 5
+    }
+  },
+  "preexisting_data_preserved": {
+    "annotations": {
+      "before": 177,
+      "retained": 177,
+      "missing": 0
+    },
+    "links": {
+      "before": 6,
+      "retained": 6,
+      "missing": 0
+    },
+    "entities": {
+      "before": 15,
+      "retained": 15,
+      "missing": 0
+    },
+    "book_notes": {
+      "before": 1,
+      "retained": 1,
+      "missing": 0
+    }
+  },
+  "reader_smoke_test": {
+    "chapter": "Chapter 2 – The Vanishing Glass",
+    "appreciation_card": true,
+    "semantic_link": true,
+    "entity_cards": true
+  }
+}
