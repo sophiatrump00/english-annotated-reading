@@ -1,0 +1,789 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p001",
+      "exact": "pervaded",
+      "short_gloss": "v. 弥漫，渗透笼罩",
+      "note": "比 spread 更强调无孔不入的浸染感，写出那种说不清缘由的不安已渗入斯嘉丽生活的每个角落。",
+      "sentence_zh": "",
+      "prefix": "ghtening wrongness that ",
+      "suffix": " everything like a dark ",
+      "context_sentence": "Something was wrong with the world, a somber, frightening wrongness that pervaded everything like a dark impenetrable mist, stealthily closing around Scarlett."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p001",
+      "exact": "anguish",
+      "short_gloss": "n. 极度剧痛，悲恸",
+      "note": "考研高频词，指身心遭受撕裂般的极度苦痛，此处形容失去邦妮初期那种令人窒息的丧女之痛。",
+      "sentence_zh": "",
+      "prefix": "ow the first unbearable ",
+      "suffix": " was fading into resigne",
+      "context_sentence": "This wrongness went even deeper than Bonnie's death, for now the first unbearable anguish was fading into resigned acceptance of her loss."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p001",
+      "exact": "Yet this eerie sense of disaster to come persisted, as though something black and hooded stood just at her shoulder, as though the ground beneath her feet might turn to quicksand as she trod upon it.",
+      "short_gloss": "修辞点睛：双明喻具象化无形恐惧",
+      "note": "连用两个 as though 引导的比喻，把抽象的不祥预感化作“肩后披着黑兜帽的死神”与“随时陷落的流沙”，从视觉和触觉双重施压。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "双重明喻",
+        "心理具象化"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "平行状语从句",
+            "哥特式意象"
+          ],
+          "plain_rewrite": "Yet she still felt an uncanny sense of impending disaster, as if an unseen danger were lurking behind her and she had no safe place to stand.",
+          "why_it_works": "先用 black and hooded（黑衣兜帽的鬼魅感）制造身后被尾随的寒意，再用脚下变作 quicksand（流沙）抽空一切立足根基，精准捕捉人陷入未知恐慌时“上下无依”的失重感。",
+          "takeaway": "写抽象的焦虑或恐惧时，可以连用两组“仿佛身后有什么……、仿佛脚下有什么……”的身体空间比喻。"
+        }
+      },
+      "prefix": "acceptance of her loss. ",
+      "suffix": "",
+      "context_sentence": "Yet this eerie sense of disaster to come persisted, as though something black and hooded stood just at her shoulder, as though the ground beneath her feet might turn to quicksand as she trod upon it."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p002",
+      "exact": "constraint",
+      "short_gloss": "n. 拘谨，生分，隔阂",
+      "note": "熟词僻义：常见义为“限制、约束”，此处指人与人之间因心照不宣的尴尬而产生的拘束与生分（自梅兰妮那场生日惊喜派对后，斯嘉丽与阿什利之间便是如此）。",
+      "sentence_zh": "",
+      "prefix": "im these days. Even the ",
+      "suffix": " which had been between ",
+      "context_sentence": "Even the constraint which had been between them since the day of Melanie's ill-starred surprise party did not worry her, for she knew it would pass."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p002",
+      "exact": "ill-starred",
+      "short_gloss": "adj. 倒霉的，祸星高照的",
+      "note": "源自古代占星观念，意为“生在凶星照耀下”，此处指那场彻底暴露斯嘉丽与阿什利拥抱丑闻、令她千夫所指的派对。",
+      "sentence_zh": "",
+      "prefix": "ce the day of Melanie's ",
+      "suffix": " surprise party did not ",
+      "context_sentence": "Even the constraint which had been between them since the day of Melanie's ill-starred surprise party did not worry her, for she knew it would pass."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p002",
+      "exact": "blighting",
+      "short_gloss": "adj. 摧折生机的，毁灭性的",
+      "note": "blight 原指使农作物枯萎的病害，作形容词修饰 fear，形容这种恐惧像霜害或瘟疫般悄悄剥夺人的生命力。",
+      "sentence_zh": "",
+      "prefix": "ongness was doing--this ",
+      "suffix": " fear that was oddly lik",
+      "context_sentence": "Those fears had never weighed her down as this feeling of wrongness was doing--this blighting fear that was oddly like that which she knew in her old nightmare, a thick, swimming mist through which she ran with bursting heart, a lost child seeking a haven that was hidden from her."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p002",
+      "exact": "Those fears had never weighed her down as this feeling of wrongness was doing--this blighting fear that was oddly like that which she knew in her old nightmare, a thick, swimming mist through which she ran with bursting heart, a lost child seeking a haven that was hidden from her.",
+      "short_gloss": "破折号复指+多层定语从句",
+      "note": "主句比较后以破折号引出同位语 this blighting fear，内嵌 that was oddly like that（指代 fear）及 which she knew 定从，再通过同位语 a thick, swimming mist + 介词前置定从 through which she ran 延展出全书反复出现的“浓雾噩梦”母题。",
+      "sentence_zh": "",
+      "prefix": "hunger or loss of love. ",
+      "suffix": "",
+      "context_sentence": "Those fears had never weighed her down as this feeling of wrongness was doing--this blighting fear that was oddly like that which she knew in her old nightmare, a thick, swimming mist through which she ran with bursting heart, a lost child seeking a haven that was hidden from her."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p003",
+      "exact": "laugh her out of",
+      "short_gloss": "用笑声打消她的（恐惧）",
+      "note": "地道动词结构 laugh sb. out of sth.，意为“用轻松玩笑或朗笑帮某人走出某种情绪/念头”，凸显往日白瑞德在斯嘉丽心中的定海神针作用。",
+      "sentence_zh": "",
+      "prefix": "had always been able to ",
+      "suffix": " her fears. She remember",
+      "context_sentence": "She remembered how Rhett had always been able to laugh her out of her fears."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p004",
+      "exact": "patter",
+      "short_gloss": "n. 轻快细碎的脚步声",
+      "note": "拟声词，常形容雨点或孩童奔跑时“啪嗒啪嗒”的脆响，瞬间唤起邦妮生前在家中跑来跑去的鲜活记忆。",
+      "sentence_zh": "",
+      "prefix": "ering the swift running ",
+      "suffix": " of Bonnie's feet and he",
+      "context_sentence": "She had been too busy remembering the swift running patter of Bonnie's feet and her bubbling laugh to think that he, too, might be remembering and with pain even greater than her own."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p004",
+      "exact": "Throughout these weeks they had met and spoken as courteously as strangers meeting in the impersonal walls of a hotel, sharing the same roof, the same table, but never sharing the thoughts of each other.",
+      "short_gloss": "修辞点睛：旅馆比喻与共享反讽",
+      "note": "用“无人情味的旅馆四壁间萍水相逢的陌生人”比喻合法夫妻的日常相处，并以三次重复的 sharing 制造极冷的落差。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "空间隐喻",
+        "对比排比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反讽排比",
+            "陌生化隐喻"
+          ],
+          "plain_rewrite": "During these weeks they spoke politely like strangers staying at the same hotel, living together without sharing their real feelings.",
+          "why_it_works": "impersonal walls of a hotel（毫无私人温度的旅馆墙垣）将原本代表温暖的家降格为临时客栈；后半句先铺垫 sharing the same roof, the same table 两重物理亲密，再用 but never sharing the thoughts 急转折断，冷峭刺骨。",
+          "takeaway": "写亲密关系的疏离，可以先连举几项“同处一室”的日常共享，再用一个转折彻底抽空精神连接。"
+        }
+      },
+      "prefix": "n greater than her own. ",
+      "suffix": "",
+      "context_sentence": "Throughout these weeks they had met and spoken as courteously as strangers meeting in the impersonal walls of a hotel, sharing the same roof, the same table, but never sharing the thoughts of each other."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p005",
+      "exact": "holding her at arm's length",
+      "short_gloss": "与她保持一臂之距/疏远防备",
+      "note": "常见习语 keep/hold someone at arm's length，字面为“伸直手臂挡在外面”，喻指刻意拒绝亲近、划清情绪界线。",
+      "sentence_zh": "",
+      "prefix": "t she found that he was ",
+      "suffix": ", as though he wished to",
+      "context_sentence": "Now that she was frightened and lonely, she would have broken through this barrier if she could, but she found that he was holding her at arm's length, as though he wished to have no words with her that went beneath the surface."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p005",
+      "exact": "wheedlings",
+      "short_gloss": "n. 撒娇哄劝，软磨硬泡",
+      "note": "源自 wheedle（用甜言蜜语哄人），此处用复数形式写出小邦妮花样百出的娇憨纠缠，反衬父母二人宠溺女儿的悔恨。",
+      "sentence_zh": "",
+      "prefix": "overly indulgent to her ",
+      "suffix": ". Now she would willingl",
+      "context_sentence": "She wanted to cry in his arms and say that she, too, had been overly proud of the child's horsemanship, overly indulgent to her wheedlings."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p005",
+      "exact": "opportune",
+      "short_gloss": "adj. 恰逢其时的，合适的",
+      "note": "指时机成熟、顺理成章；正因白瑞德眼神空洞冷漠，令斯嘉丽始终等不到一个开口道歉的“合适契机”。",
+      "sentence_zh": "",
+      "prefix": "t there never seemed an ",
+      "suffix": " moment. He looked at he",
+      "context_sentence": "But there never seemed an opportune moment."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p006",
+      "exact": "begotten",
+      "short_gloss": "v. 生育，怀上（古雅/圣经体）",
+      "note": "beget 的过去分词，古典书面语，常用于父系“生养”；与后面的 borne（母亲怀胎分娩）对举，强调夫妻共育骨血的神圣纽带。",
+      "sentence_zh": "",
+      "prefix": "ve shared the same bed, ",
+      "suffix": " and borne a loved child",
+      "context_sentence": "Rhett was her husband and between them there was the unbreakable bond of two people who have shared the same bed, begotten and borne a loved child and seen that child, too soon, laid away in the dark."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p006",
+      "exact": "would as soon",
+      "short_gloss": "宁愿……（倒不如）",
+      "note": "固定表达 would (just) as soon do A (as do B)，表示在两者之间觉得做A同样勉强甚至宁可做A，突出斯嘉丽向丈夫求慰藉时的尴尬陌生感。",
+      "sentence_zh": "",
+      "prefix": "stood between them, she ",
+      "suffix": " go to the arms of a com",
+      "context_sentence": "But, now, as matters stood between them, she would as soon go to the arms of a complete stranger."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p006",
+      "exact": "Only in the arms of the father of that child could she find comfort, in the exchange of memories and grief that might hurt at first but would help to heal.",
+      "short_gloss": "Only状语前置倒装+同位补充",
+      "note": "Only 修饰的介词短语 in the arms of... 置于句首，触发主句部分倒装 could she find；逗号后的 in the exchange... 进一步具体化“怀抱”何以成为唯一慰藉。",
+      "sentence_zh": "",
+      "prefix": " laid away in the dark. ",
+      "suffix": " But, now, as matters st",
+      "context_sentence": "Only in the arms of the father of that child could she find comfort, in the exchange of memories and grief that might hurt at first but would help to heal. But, now, as matters stood between them, she would as soon go to the arms of a complete stranger."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p007",
+      "exact": "morosely",
+      "short_gloss": "adv. 阴郁寡言地，沉郁地",
+      "note": "源自 morose（郁郁寡欢、脾气乖戾的），与从前酒后“风趣刻薄”的白瑞德形成鲜明反差。",
+      "sentence_zh": "",
+      "prefix": "f. Now he was silently, ",
+      "suffix": " drunk and, as the eveni",
+      "context_sentence": "Now he was silently, morosely drunk and, as the evenings progressed, soddenly drunk."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p007",
+      "exact": "soddenly",
+      "short_gloss": "adv. 烂醉麻木地，昏沉地",
+      "note": "sodden 原指“浸透水的、湿漉漉发沉的”，常用于形容酗酒后神志混沌、肢体沉重的状态。",
+      "sentence_zh": "",
+      "prefix": "he evenings progressed, ",
+      "suffix": " drunk. Sometimes, in th",
+      "context_sentence": "Now he was silently, morosely drunk and, as the evenings progressed, soddenly drunk."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p007",
+      "exact": "drunk others under the table",
+      "short_gloss": "把别人全喝趴在桌下",
+      "note": "极具酒桌画面感的习语 drink someone under the table，形容酒量惊人，总能把同桌酒友喝倒而自己依然清醒。",
+      "sentence_zh": "",
+      "prefix": "d! Rhett who had always ",
+      "suffix": " without turning a hair ",
+      "context_sentence": "Rhett who had always drunk others under the table without turning a hair and then put them to bed."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p008",
+      "exact": "linen",
+      "short_gloss": "n. 贴身亚麻衬衫及领口",
+      "note": "19世纪西方绅士着装文化中，change one's linen 特指晚宴前更换干净的白亚麻衬衫与硬领，是体面仪容的最低底线。",
+      "sentence_zh": "",
+      "prefix": " to make him change his ",
+      "suffix": " before supper. Whisky w",
+      "context_sentence": "He was untidy now, where once he had been well groomed, and it took all Pork's scandalized arguing even to make him change his linen before supper."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p008",
+      "exact": "bloat",
+      "short_gloss": "n. 浮肿，虚胖",
+      "note": "名词用法，指长期酗酒导致的面部虚浮肿胀，吞噬掉白瑞德昔日如刀削般的刚毅下颌线。",
+      "sentence_zh": "",
+      "prefix": "ured under an unhealthy ",
+      "suffix": " and puffs rising under ",
+      "context_sentence": "Whisky was showing in his face and the hard line of his long jaw was being obscured under an unhealthy bloat and puffs rising under his bloodshot eyes."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p009",
+      "exact": "overblown",
+      "short_gloss": "adj. 过熟凋残的，半老徐娘的",
+      "note": "原指花朵开过头而显得松垮凋零，此处形容风尘女子贝尔美貌逝去后略显俗艳臃肿的体态。",
+      "sentence_zh": "",
+      "prefix": "le in a store, a coarse ",
+      "suffix": " woman now, with most of",
+      "context_sentence": "Once she had seen Belle in a store, a coarse overblown woman now, with most of her good looks gone."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p009",
+      "exact": "buxom",
+      "short_gloss": "adj. 丰满圆润的",
+      "note": "文学描写常用词，多形容女性身材丰腴健康、富于母性气息，与前文的 flashy clothes（花哨衣裙）形成奇妙的温柔反差。",
+      "sentence_zh": "",
+      "prefix": "flashy clothes, she was ",
+      "suffix": " and almost motherly loo",
+      "context_sentence": "But, for all her paint and flashy clothes, she was buxom and almost motherly looking."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p009",
+      "exact": "light women",
+      "short_gloss": "n. 轻浮女子，风尘女（婉辞）",
+      "note": "19世纪南方上流社会委婉语，指操持皮肉生意或道德“轻贱”的女人，在此与紧随其后的 ladies（名门淑女）形成森严的阶级礼教对照。",
+      "sentence_zh": "",
+      "prefix": "defiantly, as did other ",
+      "suffix": " when confronted by ladi",
+      "context_sentence": "Instead of dropping her eyes or glaring defiantly, as did other light women when confronted by ladies, Belle gave her stare for stare, searching her face with an intent, almost pitying look that brought a flush to Scarlett's cheek."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p009",
+      "exact": "Instead of dropping her eyes or glaring defiantly, as did other light women when confronted by ladies, Belle gave her stare for stare, searching her face with an intent, almost pitying look that brought a flush to Scarlett's cheek.",
+      "short_gloss": "修辞点睛：眼神对峙逆转尊卑",
+      "note": "先以倒装比较从句交代风尘女子面对贵妇的常规反应，再让贝尔以“几乎带着怜悯的审视”迫使名门太太脸红，彻底颠覆两人的心理地位。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "视线博弈",
+        "身份逆转"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反常规细节",
+            "心理压制"
+          ],
+          "plain_rewrite": "Unlike other prostitutes who either looked away or stared angrily, Belle looked straight back at Scarlett with an almost pitying gaze that made Scarlett blush.",
+          "why_it_works": "常规选项只有卑怯躲闪（dropping her eyes）或虚张声势（glaring defiantly），贝尔却给出了第三种反应——stare for stare 之后的 pitying look（怜悯）。在那个时代，娼妓居然在怜悯正妻，直接击穿了斯嘉丽的体面防线。",
+          "takeaway": "描写两人交锋时，可以通过“打破常规反应预期 + 反客为主的细微神态”在无声处分出胜负。"
+        }
+      },
+      "prefix": "lmost motherly looking. ",
+      "suffix": "",
+      "context_sentence": "Instead of dropping her eyes or glaring defiantly, as did other light women when confronted by ladies, Belle gave her stare for stare, searching her face with an intent, almost pitying look that brought a flush to Scarlett's cheek."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p010",
+      "exact": "apathy",
+      "short_gloss": "n. 麻木，无力感，冷漠",
+      "note": "考研高频词，由 a-（无）+ pathy（情感/感受）构成，写出斯嘉丽既无法发怒也无法道歉的深度情绪瘫痪。",
+      "sentence_zh": "",
+      "prefix": "lutched by a bewildered ",
+      "suffix": ", an unhappiness that sh",
+      "context_sentence": "She was clutched by a bewildered apathy, an unhappiness that she could not understand, an unhappiness that went deeper than anything she had ever known."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p010",
+      "exact": "For now, even Mammy, her mainstay, had gone back to Tara. Gone permanently.",
+      "short_gloss": "关键剧情：保姆永久离开回塔拉",
+      "note": "老保姆曾是维系艾伦家训、礼仪与亲情温暖的最后支柱；她的永久离去宣告这栋亚特兰大豪宅再无“家”的根基，斯嘉丽正式陷入孤立无援。",
+      "sentence_zh": "",
+      "prefix": " no one except Melanie. ",
+      "suffix": "",
+      "context_sentence": "For now, even Mammy, her mainstay, had gone back to Tara. Gone permanently."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p011",
+      "exact": "Look ter me lak",
+      "short_gloss": "方言：在我看来好像是……",
+      "note": "19世纪美国南方非裔黑人英语音变拼写，对应标准英语 (It) looks to me like，后面的 Yo' wuk done finish（你的活计干完了）与 Ah's gwine home（我要回家了）同样带有浓重的南方口音苍凉感。",
+      "sentence_zh": "",
+      "prefix": ", Mammy only answered: \"",
+      "suffix": " Miss Ellen say ter me: ",
+      "context_sentence": "To Scarlett's tears and pleading that she stay, Mammy only answered: \"Look ter me lak Miss Ellen say ter me: 'Mammy, come home."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p016",
+      "exact": "drinking like a fish",
+      "short_gloss": "豪饮不止，像鱼一样狂灌",
+      "note": "生动俗语，形容人像鱼离不开水那样昼夜不停地狂饮烈酒，米德医生一针见血点出白瑞德是在借酒自毁。",
+      "sentence_zh": "",
+      "prefix": "d the doctor, \"but he's ",
+      "suffix": " and will kill himself i",
+      "context_sentence": "\"No,\" said the doctor, \"but he's drinking like a fish and will kill himself if he keeps it up."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p017",
+      "exact": "giddy-brained",
+      "short_gloss": "adj. 轻浮糊涂的，没头脑的",
+      "note": "giddy 指眩晕轻飘的，复合形容词 giddy-brained 刻薄地贴在二女儿艾拉身上，赤裸展现斯嘉丽在丧女刺激下极度偏心而冷酷的内心独白。",
+      "sentence_zh": "",
+      "prefix": " laughter, not like the ",
+      "suffix": " Ella. Why, oh, why coul",
+      "context_sentence": "Oh, for another girl, pretty and gay and willful and full of laughter, not like the giddy-brained Ella."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p017",
+      "exact": "ajar",
+      "short_gloss": "adj. 微开着的，半掩的",
+      "note": "作表语或后置定语，形容门虚掩留缝；这扇不再上锁却始终没人推开的门，无声道尽斯嘉丽的落寞期待。",
+      "sentence_zh": "",
+      "prefix": " and usually invitingly ",
+      "suffix": ". He did not seem to car",
+      "context_sentence": "At least he never came to her bedroom though now the door was never locked and usually invitingly ajar."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p017",
+      "exact": "blowzy",
+      "short_gloss": "adj. 俗艳邋遢的，蓬头红脸的",
+      "note": "带有强烈鄙夷色彩的形容词，斯嘉丽连姓名都不屑提及，只用 blowzy red-haired woman 宣泄对贝尔·沃特林的嫉恨。",
+      "sentence_zh": "",
+      "prefix": " except whisky and that ",
+      "suffix": " red-haired woman.",
+      "context_sentence": "He did not seem to care for anything now except whisky and that blowzy red-haired woman."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p018",
+      "exact": "jeering",
+      "short_gloss": "adj. 讥嘲戏谑的",
+      "note": "与后文的 brutal（冷酷暴戾）对照：往日白瑞德的讽刺尚存三分玩笑与体面，如今只剩赤裸的伤害。",
+      "sentence_zh": "",
+      "prefix": " he had been pleasantly ",
+      "suffix": ", brutal where his thrus",
+      "context_sentence": "He was bitter now, where he had been pleasantly jeering, brutal where his thrusts had once been tempered with humor."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p018",
+      "exact": "tempered",
+      "short_gloss": "v. 缓和，调和，使有分寸",
+      "note": "熟词僻义：temper 原指冶金“回火淬炼”，引申为用温和之物冲淡尖锐锋芒（此处指以幽默中和讽刺的尖刻）。",
+      "sentence_zh": "",
+      "prefix": "s thrusts had once been ",
+      "suffix": " with humor. After Bonni",
+      "context_sentence": "He was bitter now, where he had been pleasantly jeering, brutal where his thrusts had once been tempered with humor."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p019",
+      "exact": "scowling",
+      "short_gloss": "v. 阴沉皱眉，怒目而视",
+      "note": "形容不悦或恼怒时双眉紧锁的凶相；即便白瑞德这般冷脸待人，街坊太太们依然百般宽容。",
+      "sentence_zh": "",
+      "prefix": " to stay in the saddle, ",
+      "suffix": " at those who spoke to h",
+      "context_sentence": "When he rode home in the twilight almost too drunk to stay in the saddle, scowling at those who spoke to him, the ladies said \"Poor thing!\""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p020",
+      "exact": "Rhett had the town's tenderest sympathy and he neither knew nor cared. Scarlett had the town's dislike and, for once, she would have welcomed the sympathy of old friends.",
+      "short_gloss": "修辞点睛：对称反讽错位人心",
+      "note": "两句结构严整对称，却将全城最深的善意与最深的敌意错配到毫不在乎与暗暗渴望的两个当事人身上，讽刺力拉满。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对称结构",
+        "命运反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "句法对偶",
+            "冷峻反讽"
+          ],
+          "plain_rewrite": "The town felt deeply sorry for Rhett, who didn't care, while they disliked Scarlett, who actually wished for her old friends' sympathy.",
+          "why_it_works": "以 [人名] had the town's [情感] 构成完全平行的主谓宾骨架，再用 neither knew nor cared 与 for once, she would have welcomed 形成错位闭环，把白瑞德苦心经营父女口碑后反噬妻子的荒诞感写透。",
+          "takeaway": "展示人际错位与得失反讽时，可用高度对称的平行句式把两个人的“拥有”与“在意”交叉对照。"
+        }
+      },
+      "prefix": " that seeming recovery. ",
+      "suffix": "",
+      "context_sentence": "Rhett had the town's tenderest sympathy and he neither knew nor cared. Scarlett had the town's dislike and, for once, she would have welcomed the sympathy of old friends."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p021",
+      "exact": "divert",
+      "short_gloss": "v. 为……解闷，逗……散心",
+      "note": "古雅社交词义：并非单纯“转移注意力”，而是19世纪上流社会访客用趣闻闲话为丧亲主人排遣苦闷的礼节。",
+      "sentence_zh": "",
+      "prefix": "heir sympathy, eager to ",
+      "suffix": " her with gossip about o",
+      "context_sentence": "Only the new friends came calling in their shining carriages, anxious to tell her of their sympathy, eager to divert her with gossip about other new friends in whom she was not at all interested."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p021",
+      "exact": "victorias",
+      "short_gloss": "n. 维多利亚式四轮敞篷马车",
+      "note": "19世纪中后期流行于欧美新贵间的双人豪华敞篷马车（以英国维多利亚女王命名），配有折叠顶篷与高位车夫座，专供招摇过市炫耀阔绰。",
+      "sentence_zh": "",
+      "prefix": "ined stiff brocades and ",
+      "suffix": " with fine teams of hors",
+      "context_sentence": "They didn't care to talk about what their lives had been before they attained stiff brocades and victorias with fine teams of horses."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p021",
+      "exact": "privations",
+      "short_gloss": "n. 匮乏，衣食困苦",
+      "note": "指基本生活物资极度短缺的苦日子，常作复数；正是那些战乱饥寒交迫的过往，赋予了眼前富贵真实的重量。",
+      "sentence_zh": "",
+      "prefix": "w of her struggles, her ",
+      "suffix": ", all the things that ma",
+      "context_sentence": "They didn't know of her struggles, her privations, all the things that made this great house and pretty clothes and silver and receptions worth having."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p021",
+      "exact": "They didn't care, these people from God-knows-where who seemed to live always on the surface of things, who had no common memories of war and hunger and fighting, who had no common roots going down into the same red earth.",
+      "short_gloss": "右置同位语+三重who定语从句",
+      "note": "主句 They didn't care 简短收束，随后用同位语 these people from God-knows-where 复指 They，并连挂三个平行 who 定语从句，从“活在浮面”递进到“没有共同战火记忆”，最终落回全书核心意象“扎入同一片红土的根”。",
+      "sentence_zh": "",
+      "prefix": "ving. They didn't know. ",
+      "suffix": "",
+      "context_sentence": "They didn't care, these people from God-knows-where who seemed to live always on the surface of things, who had no common memories of war and hunger and fighting, who had no common roots going down into the same red earth."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p022",
+      "exact": "redoubtable",
+      "short_gloss": "adj. 令人敬畏的，威风凛凛的",
+      "note": "考研高阶文学词，常带一丝敬畏交织的幽默感；老太太梅里韦瑟在全书里一向嗓门洪亮、说一不二，宛如沙场老将。",
+      "sentence_zh": "",
+      "prefix": "s. Whiting or even that ",
+      "suffix": " old warrior, Mrs. Merri",
+      "context_sentence": "Whiting or even that redoubtable old warrior, Mrs."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p022",
+      "exact": "the wolf at the door",
+      "short_gloss": "穷困潦倒，断炊绝粮之危",
+      "note": "经典英语习语 keep the wolf from the door / live with the wolf at the door，以“饿狼蹲守门外”喻指迫在眉睫的饥荒与破产威胁。",
+      "sentence_zh": "",
+      "prefix": " ragged, had lived with ",
+      "suffix": ". And they had rebuilt f",
+      "context_sentence": "They had known war and terror and fire, had seen dear ones dead before their time; they had hungered and been ragged, had lived with the wolf at the door."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p023",
+      "exact": "martial law",
+      "short_gloss": "n. 军事管制法（重建期军管）",
+      "note": "历史专指：美国内战结束后北方联邦政府对南方诸州实施军事占领与军法管制（Reconstruction），斯嘉丽的第二任丈夫弗兰克便是死在军管期的一次夜袭风波中。",
+      "sentence_zh": "",
+      "prefix": "ds in the black days of ",
+      "suffix": ". It would be grim fun t",
+      "context_sentence": "There would be solace in Fanny's presence, knowing that she and Fanny both had lost husbands in the black days of martial law."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p023",
+      "exact": "commissary",
+      "short_gloss": "n. 军需粮秣补给站",
+      "note": "南北战争术语，指军队掌管粮食物资的仓库；亚特兰大陷落日邦联撤军焚城前，绝望的市民曾蜂拥抢救其中的补给口粮。",
+      "sentence_zh": "",
+      "prefix": "fell, her loot from the ",
+      "suffix": " jouncing from her carri",
+      "context_sentence": "Elsing, recalling the old lady's face as she flogged her horse through Five Points the day Atlanta fell, her loot from the commissary jouncing from her carriage."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p023",
+      "exact": "jouncing",
+      "short_gloss": "v. 颠簸晃动，上下弹跳",
+      "note": "美式口语与文学动词，指马车压过坑洼路面时东西跟着“咣当”乱颠，极具当时仓皇逃难的狼狈喜剧感。",
+      "sentence_zh": "",
+      "prefix": "oot from the commissary ",
+      "suffix": " from her carriage. It w",
+      "context_sentence": "Elsing, recalling the old lady's face as she flogged her horse through Five Points the day Atlanta fell, her loot from the commissary jouncing from her carriage."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p023",
+      "exact": "proceeds",
+      "short_gloss": "n. 营收进项，所得收益",
+      "note": "熟词僻义：作动词指“继续前行”，但复数名词 proceeds 专指买卖、演出或拍卖所得的纯收益（如烘焙铺的进项）。",
+      "sentence_zh": "",
+      "prefix": "ther, now secure on the ",
+      "suffix": " of her bakery, pleasant",
+      "context_sentence": "Merriwether, now secure on the proceeds of her bakery, pleasant to say: \"Do you remember how bad things were right after the surrender?"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p024",
+      "exact": "relish",
+      "short_gloss": "n. 兴致勃勃，津津乐道",
+      "note": "本义为佐餐开胃小菜或风味，作抽象名词指“满怀兴味、乐在其中”，精准概括南方老兵重述战史时的复杂自豪。",
+      "sentence_zh": "",
+      "prefix": "of the war with so much ",
+      "suffix": ", with pride, with nosta",
+      "context_sentence": "Now she understood why when two ex- Confederates met, they talked of the war with so much relish, with pride, with nostalgia."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p024",
+      "exact": "cronies",
+      "short_gloss": "n. 老相识，患难密友",
+      "note": "复数名词（单数 crony），在此不带贬义，专指一同经历过枪林弹雨、无需多言便能心照不宣的“老战友”。",
+      "sentence_zh": "",
+      "prefix": "ran too, but she had no ",
+      "suffix": " with whom she could ref",
+      "context_sentence": "She was a veteran too, but she had no cronies with whom she could refight old battles."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p024",
+      "exact": "She was a veteran too, but she had no cronies with whom she could refight old battles.",
+      "short_gloss": "人物觉醒：迟到的身份认同",
+      "note": "斯嘉丽曾经最烦退伍老兵喋喋不休谈当年，直到失去一切被投机新贵包围，她才终于意识到自己也是那场血火洗礼的“老兵”，却已亲手疏远了所有战友。",
+      "sentence_zh": "",
+      "prefix": "em. They were veterans. ",
+      "suffix": " Oh, to be with her own ",
+      "context_sentence": "She was a veteran too, but she had no cronies with whom she could refight old battles. Oh, to be with her own kind of people again, those people who had been through the same things and knew how they hurt--and yet how great a part of you they were!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p025",
+      "exact": "swarthy",
+      "short_gloss": "adj. 肤色黝黑的",
+      "note": "常用来形容日晒风吹后的深古铜肤色；往日极具魅力的“黝黑船长”，在酒精浸泡下只余令人陌生的阴暗沉郁。",
+      "sentence_zh": "",
+      "prefix": " shining dinner table a ",
+      "suffix": " sodden stranger disinte",
+      "context_sentence": "She had never cared until now--now that Bonnie was dead and she was lonely and afraid and she saw across her shining dinner table a swarthy sodden stranger disintegrating under her eyes."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 59,
+      "paragraph_id": "c60-p025",
+      "exact": "now that Bonnie was dead and she was lonely and afraid and she saw across her shining dinner table a swarthy sodden stranger disintegrating under her eyes.",
+      "short_gloss": "修辞点睛：锃亮餐桌对峙当面崩坏",
+      "note": "以“亮闪闪的体面餐桌”与“当面一点点瓦解朽坏的黝黑醉汉陌生人”构成刺眼对峙，将全章的繁华空洞与婚姻死局凝成最后一帧冷峻特写。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷峻特写",
+        "物人反差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视听留白",
+            "反差收束"
+          ],
+          "plain_rewrite": "Now that Bonnie had died, she felt lonely and scared, watching Rhett across the dinner table as he drank himself to ruin like a stranger.",
+          "why_it_works": "shining dinner table 象征斯嘉丽半生拼搏换来的顶级物质外壳，而对面的男人却连用三个压抑头韵的词——swarthy sodden stranger（黝黑、醉沉、陌生人）——连同进行时态的 disintegrating（正在当面崩解）写活了不可挽回的毁灭过程。",
+          "takeaway": "章节结尾收束时，不必大段抒情，只需把人物放在一个“物质体面与精神崩坏并置”的静态画面里定格。"
+        }
+      },
+      "prefix": " never cared until now--",
+      "suffix": "",
+      "context_sentence": "She had never cared until now--now that Bonnie was dead and she was lonely and afraid and she saw across her shining dinner table a swarthy sodden stranger disintegrating under her eyes."
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "黑雾预警与餐桌陌路",
+      "line_style": "solid",
+      "from_chapter": 59,
+      "from_pid": "c60-p001",
+      "from_exact": "a dark impenetrable mist, stealthily closing around Scarlett.",
+      "to_chapter": 59,
+      "to_pid": "c60-p025",
+      "to_exact": "a swarthy sodden stranger disintegrating under her eyes.",
+      "note": "开篇笼罩斯嘉丽的无名黑雾与大难临头感，绕过全章的孤独回溯，最终在结尾收束于自家餐桌对面那个正在当面崩坏的丈夫——一切秩序崩塌的具象源头。",
+      "from_prefix": "ervaded everything like ",
+      "from_suffix": " This wrongness went eve",
+      "to_prefix": "er shining dinner table ",
+      "to_suffix": ""
+    },
+    {
+      "link_type": "coreference",
+      "label": "拒绝直呼其名的妒恨指代",
+      "line_style": "solid",
+      "from_chapter": 59,
+      "from_pid": "c60-p009",
+      "from_exact": "Belle Watling's house",
+      "to_chapter": 59,
+      "to_pid": "c60-p017",
+      "to_exact": "that blowzy red-haired woman",
+      "note": "第 17 段中斯嘉丽刻意不用姓名而改用极具贬义的“那个俗艳邋遢的红发女人”，正是回指第 9 段里白瑞德夜宿不归的贝尔·沃特林，折射出她被街头那道“怜悯眼神”刺伤后的羞恼与妒意。",
+      "from_prefix": "believed that he was at ",
+      "from_suffix": " on these occasions. Onc",
+      "to_prefix": "g now except whisky and ",
+      "to_suffix": "."
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 59,
+      "paragraph_id": "c60-p001",
+      "summary_zh": "开篇定调：丧女剧痛渐钝，无名黑雾却步步合围",
+      "note": "作者在开篇便精准区分了两种恐惧：邦妮之死带来的直白悲痛已逐步化为无奈接受，真正让务实的斯嘉丽感到灭顶之灾的，是四周彻底失去抓手的不确定感。浓雾、兜帽黑影与流沙三重意象为全章定下压抑的灾难前奏。",
+      "tags": [
+        "氛围定调",
+        "核心母题"
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "paragraph_id": "c60-p010",
+      "summary_zh": "孤岛成型：内有冷战夫婿，外失终身护持保姆",
+      "note": "从第 4 段到第 10 段，斯嘉丽逐一排查自己仅存的情感退路：阿什利日益疏离，白瑞德彻底闭锁心门、日夜酗酒，连全宅最后的情感与礼法支柱老保姆也在此时执意返乡。失去“庇护网”的斯嘉丽第一次体验到何为彻底的孤独。",
+      "tags": [
+        "人物孤立",
+        "家庭瓦解"
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "paragraph_id": "c60-p025",
+      "summary_zh": "全章收束：迟到的战友认同与餐桌边的坍塌",
+      "note": "尾声把斯嘉丽当下的孤寂与亚特兰大新贵/旧邻的对照推到顶点：她终于看穿新贵们的浮浅，怀念起共患难的旧邻，却不得不承认是自己亲手挥霍了这份情谊。最后一眼回望餐桌对面的白瑞德，奢华外壳下的婚姻废墟一览无余。",
+      "tags": [
+        "主题升华",
+        "冷峻收尾"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 59,
+      "title": "第 60 章导读：浓雾合围，众叛亲离的孤城",
+      "note_type": "summary",
+      "content": "### 本章脉络\n邦妮夭折后的最初一阵剧痛逐渐平息，取而代之的却是一股说不清来处的不祥阴霾，仿佛黑雾与流沙正悄然吞没斯嘉丽。\n\n向来天不怕地不怕的斯嘉丽第一次想要向白瑞德寻求怀抱，甚至想低头道歉，却惊觉那个总是笑着哄她的男人早已变成整日烂醉、眼神空洞、仪容邋遢的陌生人。面对全城太太们对白瑞德的加倍怜惜、对自己冷血态度的厌恶，以及老保姆以“艾伦太太在召唤”为由永久回返塔拉的打击，斯嘉丽瞬间跌入前所未有的孤立；直到被肤浅的战后新贵们围坐在豪宅里闲谈解闷，她才痛苦地怀念起梅里韦瑟太太等一同熬过战火饥荒的老街坊——可惜人去楼空，她终究要独自面对餐桌对面日渐崩坏的丈夫。\n\n### 核心看点\n- **失衡的婚姻与口碑反转**：白瑞德昔日凭宠爱邦妮在街坊太太间攒下的好感，在女儿死后全部化作对他的同情与对斯嘉丽的排斥；两人在同屋同桌间过得如同旅馆陌生人，道歉卡在喉咙里，越拖越死。\n- **保姆归乡的象征意义**：保姆说“我的活计干完了”，白瑞德一句“如今谁还想留在这栋房子里”，冷酷点破这座桃树街豪宅已彻底失去家的灵魂。\n- **谁才是真正的“自己人”**：斯嘉丽曾在战后一门心思抛开旧人、迎合新贵；直到陷入绝境她才明白，只有共同熬过围城、军管与饥饿的“老兵”之间才存在着血肉相连的根。"
+    }
+  ],
+  "verification": {
+    "total_raw": 53,
+    "verified_count": 53,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "59": 51
+    }
+  }
+}

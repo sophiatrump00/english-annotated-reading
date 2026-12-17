@@ -176,6 +176,7 @@ class MockLLMProvider(BaseLLMProvider):
                             "short_gloss": gloss,
                             "note": note,
                             "sentence_zh": f"【参考译文】{sent}（语境核心：{gloss}）",
+                            "context_sentence": sent,
                         }
                     )
 
@@ -196,6 +197,7 @@ class MockLLMProvider(BaseLLMProvider):
                                 "short_gloss": "长难句拆解：注意主句主干与从句/状语修饰层次",
                                 "note": f"该句共 {len(words)} 词，建议先剥离逗号插入语或定语从句，抓准核心主谓宾逻辑。",
                                 "sentence_zh": f"【整句参考译文】{sent}",
+                                "context_sentence": sent,
                             }
                         )
                     break
@@ -216,6 +218,7 @@ class MockLLMProvider(BaseLLMProvider):
                             "short_gloss": f"高阶词汇 {picked}：结合本段语境把握词义",
                             "note": f"词条 `{picked}` 在该段承担关键语义推进，可点击发音并结合前后搭配记忆。",
                             "sentence_zh": f"【参考译文】{sent}",
+                            "context_sentence": sent,
                         }
                     )
 

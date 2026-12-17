@@ -1,5 +1,14 @@
 import { useRef, useState } from "react";
-import { BookOpen, Pause, Play, SlidersHorizontal, Sparkles } from "lucide-react";
+import {
+  ArrowLeft,
+  ChevronDown,
+  PanelLeft,
+  PanelRight,
+  Pause,
+  Play,
+  SlidersHorizontal,
+  Sparkles,
+} from "lucide-react";
 
 import { useReaderStore } from "../store/readerStore";
 
@@ -19,13 +28,20 @@ export function TopBar({
   onBackToLibrary,
 }: TopBarProps) {
   const activeBook = useReaderStore((s) => s.activeBook);
+  const currentChapterLabel = useReaderStore((s) => s.currentChapterLabel);
   const mode = useReaderStore((s) => s.mode);
-  const linkMode = useReaderStore((s) => s.linkMode);
   const wordSpeed = useReaderStore((s) => s.wordSpeed);
   const articleSpeed = useReaderStore((s) => s.articleSpeed);
   const ttsPlaying = useReaderStore((s) => s.ttsPlaying);
   const ttsScope = useReaderStore((s) => s.ttsScope);
+  const leftDrawerOpen = useReaderStore((s) => s.leftDrawerOpen);
+  const rightDrawerOpen = useReaderStore((s) => s.rightDrawerOpen);
+  const shadowingBarOpen = useReaderStore((s) => s.shadowingBarOpen);
+
   const updatePreferences = useReaderStore((s) => s.updatePreferences);
+  const setLeftDrawer = useReaderStore((s) => s.setLeftDrawer);
+  const setRightDrawerOpen = useReaderStore((s) => s.setRightDrawerOpen);
+  const setTtsState = useReaderStore((s) => s.setTtsState);
 
   const [showSlider, setShowSlider] = useState(false);
   const pressTimerRef = useRef<number | null>(null);
@@ -41,58 +57,63 @@ export function TopBar({
 
   return (
     <header className={`reader-topbar ${faded ? "faded" : ""}`}>
-      <div className="topbar-title-area">
-        <BookOpen size={14} />
-        <span
-          className="topbar-book-title"
+      <div className="topbar-left">
+        <button
+          type="button"
+          className="icon-btn"
           onClick={onBackToLibrary}
           title="返回书架"
+          aria-label="返回书架"
         >
-          {activeBook?.title || "阅读器"}
-        </span>
+          <ArrowLeft size={16} />
+        </button>
+
+        <button
+          type="button"
+          className={`icon-btn ${leftDrawerOpen ? "active" : ""}`}
+          onClick={() => setLeftDrawer(!leftDrawerOpen)}
+          title="切换左侧抽屉：目录 / 搜索 / 人物 / 笔记 ([)"
+          aria-label="左侧栏"
+        >
+          <PanelLeft size={16} />
+        </button>
+
+        <div className="topbar-breadcrumb">
+          <span className="topbar-book-title" title={activeBook?.title}>
+            {activeBook?.title || "阅读器"}
+          </span>
+          {currentChapterLabel && (
+            <span className="topbar-chapter-label">/ {currentChapterLabel}</span>
+          )}
+        </div>
       </div>
 
-      {/* 严格克制到 4 个微控件 */}
-      <nav className="topbar-4-controls" aria-label="极简阅读控制栏">
-        {/* 1. 沉浸 ↔ 精读 */}
+      <nav className="topbar-controls" aria-label="阅读控制栏">
         <button
           type="button"
           className={`micro-pill ${mode === "intensive" ? "active" : ""}`}
-          onClick={() => updatePreferences({ mode: mode === "immersive" ? "intensive" : "immersive" })}
-          title="切换沉浸模式与精读模式"
+          onClick={() =>
+            updatePreferences({ mode: mode === "immersive" ? "intensive" : "immersive" })
+          }
+          title="切换沉浸与精读模式 (I)"
         >
           <Sparkles size={13} />
           <span>{mode === "immersive" ? "沉浸" : "精读"}</span>
         </button>
 
-        {/* 2. 连线常驻淡化 ↔ 聚焦显示 */}
-        <button
-          type="button"
-          className={`micro-pill ${linkMode === "always-faint" ? "active" : ""}`}
-          onClick={() =>
-            updatePreferences({
-              linkMode: linkMode === "always-faint" ? "focus-only" : "always-faint",
-            })
-          }
-          title="切换连线：常驻淡化 / 聚焦显示"
-        >
-          <span>{linkMode === "always-faint" ? "连线淡显" : "连线聚焦"}</span>
-        </button>
-
-        {/* 3. 美音朗读 + 独立记忆双语速胶囊 */}
         <div className="tts-capsule">
           <button
             type="button"
             className={`micro-pill micro-pill-left ${ttsPlaying ? "active" : ""}`}
             onClick={onTogglePlayArticle}
-            title="全文美音连读 / 暂停"
+            title="美音连读 / 暂停 (Space)"
           >
             {ttsPlaying ? <Pause size={13} /> : <Play size={13} />}
             <span>朗读</span>
           </button>
           <button
             type="button"
-            className="micro-pill micro-pill-right"
+            className="micro-pill micro-pill-mid"
             onPointerDown={() => {
               pressTimerRef.current = window.setTimeout(() => {
                 pressTimerRef.current = null;
@@ -110,29 +131,49 @@ export function TopBar({
               e.preventDefault();
               setShowSlider((v) => !v);
             }}
-            title="点击切换预设倍速，长按或右键精细调节 0.5x–2.0x"
+            title="点击切换倍速，长按或右键精细调节"
           >
             {activeSpeed.toFixed(2).replace(/\.00$/, ".0").replace(/(\.\d)0$/, "$1")}x
           </button>
+          <button
+            type="button"
+            className={`micro-pill micro-pill-right ${shadowingBarOpen ? "active" : ""}`}
+            onClick={() => setTtsState({ shadowingBarOpen: !shadowingBarOpen })}
+            title="展开/收起精听跟读工具条"
+            aria-label="精听跟读控制"
+          >
+            <ChevronDown size={13} />
+          </button>
         </div>
 
-        {/* 4. 图例 & 主题 */}
         <button
           type="button"
           className="micro-pill"
           onClick={onToggleMenu}
-          title="四套主题、图例过滤、回顾清单与导出"
+          title="外观、双语、生词淡显、图例与导出"
         >
           <SlidersHorizontal size={13} />
-          <span>图例 &amp; 主题</span>
+          <span>外观</span>
+        </button>
+
+        <button
+          type="button"
+          className={`icon-btn ${rightDrawerOpen ? "active" : ""}`}
+          onClick={() => setRightDrawerOpen(!rightDrawerOpen)}
+          title="切换右侧精读工作台 (])"
+          aria-label="右侧精读栏"
+        >
+          <PanelRight size={16} />
         </button>
       </nav>
 
       {showSlider && (
         <div className="floating-popover speed-popover">
-          <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12.5, marginBottom: 8 }}>
-            <span>{ttsScope === "word" ? "词句点读语速（独立记忆）" : "全文连读语速（独立记忆）"}</span>
-            <strong style={{ color: "var(--accent)" }}>{activeSpeed.toFixed(2)}x</strong>
+          <div className="inspector-section-header">
+            <span className="muted-text">
+              {ttsScope === "word" ? "词句点读语速" : "全文连读语速"}
+            </span>
+            <strong>{activeSpeed.toFixed(2)}x</strong>
           </div>
           <input
             type="range"
@@ -140,23 +181,17 @@ export function TopBar({
             max="2.0"
             step="0.05"
             value={activeSpeed}
-            style={{ width: "100%", accentColor: "var(--accent)" }}
             onChange={(e) => {
               const v = parseFloat(e.target.value);
               if (ttsScope === "word") updatePreferences({ wordSpeed: v });
               else updatePreferences({ articleSpeed: v });
             }}
           />
-          <div style={{ display: "flex", justifyContent: "space-between", marginTop: 8, fontSize: 11.5, color: "var(--ink-muted)" }}>
-            <span>0.5x</span>
-            <button
-              type="button"
-              style={{ border: "none", background: "transparent", color: "var(--accent)", cursor: "pointer", fontSize: 11.5 }}
-              onClick={() => setShowSlider(false)}
-            >
+          <div className="inspector-section-header">
+            <span className="muted-text">0.5x – 2.0x</span>
+            <button type="button" className="pill-btn sm" onClick={() => setShowSlider(false)}>
               完成
             </button>
-            <span>2.0x</span>
           </div>
         </div>
       )}

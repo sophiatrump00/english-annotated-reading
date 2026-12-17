@@ -8,7 +8,7 @@ from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models import Annotation, Book, Entity, LegendCategory, Link
+from app.models import Annotation, Book, BookNote, Entity, LegendCategory, Link, ParagraphNote
 from app.routers.books import _book_to_out
 from app.schemas import (
     AnnImportPayload,
@@ -17,6 +17,9 @@ from app.schemas import (
     AnnotationPatch,
     BatchCfiItem,
     BatchLinkCfiItem,
+    BookNoteCreate,
+    BookNoteOut,
+    BookNotePatch,
     EntityOut,
     LegendCategoryOut,
     LegendCategoryPatch,
@@ -24,14 +27,20 @@ from app.schemas import (
     LinkOut,
     LinkPatch,
     MergeStatsOut,
+    ParagraphNoteCreate,
+    ParagraphNoteOut,
+    ParagraphNotePatch,
     SearchHitOut,
     StudyPackOut,
 )
 from app.services.merge_service import (
+    build_book_calibration_report,
+    build_personal_lexicon,
     export_book_study_pack,
     export_review_markdown,
     get_effective_legend_categories,
     smart_merge_study_pack,
+    verify_and_merge_study_pack,
 )
 
 router = APIRouter(tags=["study_pack"])
@@ -61,12 +70,28 @@ def get_study_pack(book_id: UUID, db: Session = Depends(get_db)):
     entities = list(
         db.scalars(select(Entity).where(Entity.book_id == book_id)).all()
     )
+    paragraph_notes = list(
+        db.scalars(
+            select(ParagraphNote)
+            .where(ParagraphNote.book_id == book_id, ParagraphNote.state != "deleted")
+            .order_by(ParagraphNote.chapter_index, ParagraphNote.paragraph_id)
+        ).all()
+    )
+    book_notes = list(
+        db.scalars(
+            select(BookNote)
+            .where(BookNote.book_id == book_id)
+            .order_by(BookNote.scope, BookNote.chapter_index, BookNote.updated_at.desc())
+        ).all()
+    )
     return StudyPackOut(
         book=_book_to_out(db, book),
         legend_categories=[LegendCategoryOut.model_validate(c) for c in legends],
         annotations=[AnnotationOut.model_validate(a) for a in anns],
         links=[LinkOut.model_validate(l) for l in links],
         entities=[EntityOut.model_validate(e) for e in entities],
+        paragraph_notes=[ParagraphNoteOut.model_validate(p) for p in paragraph_notes],
+        book_notes=[BookNoteOut.model_validate(b) for b in book_notes],
     )
 
 
@@ -87,6 +112,9 @@ def create_annotation(book_id: UUID, req: AnnotationCreate, db: Session = Depend
         short_gloss=req.short_gloss,
         note=req.note,
         sentence_zh=req.sentence_zh,
+        context_sentence=req.context_sentence,
+        tags=req.tags,
+        extra_data=req.extra_data,
         starred=req.starred,
         origin="user",
         state="active",
@@ -104,7 +132,18 @@ def patch_annotation(ann_id: UUID, req: AnnotationPatch, db: Session = Depends(g
         raise HTTPException(status_code=404, detail="Annotation not found")
 
     content_changed = False
-    for field in ("category_key", "style", "short_gloss", "note", "sentence_zh", "starred"):
+    for field in (
+        "category_key",
+        "style",
+        "short_gloss",
+        "note",
+        "sentence_zh",
+        "context_sentence",
+        "tags",
+        "extra_data",
+        "mastery_level",
+        "starred",
+    ):
         val = getattr(req, field)
         if val is not None:
             setattr(ann, field, val)
@@ -243,6 +282,124 @@ def delete_link(link_id: UUID, db: Session = Depends(get_db)):
     return {"deleted": True, "id": str(link_id)}
 
 
+@router.post("/api/books/{book_id}/paragraph-notes", response_model=ParagraphNoteOut)
+def upsert_paragraph_note(book_id: UUID, req: ParagraphNoteCreate, db: Session = Depends(get_db)):
+    if not db.get(Book, book_id):
+        raise HTTPException(status_code=404, detail="Book not found")
+    existing = db.scalar(
+        select(ParagraphNote).where(
+            ParagraphNote.book_id == book_id,
+            ParagraphNote.chapter_index == req.chapter_index,
+            ParagraphNote.paragraph_id == req.paragraph_id,
+        )
+    )
+    if existing is not None:
+        existing.summary_zh = req.summary_zh
+        existing.note = req.note
+        existing.tags = req.tags
+        existing.state = "active" if existing.origin == "user" else "edited"
+        db.commit()
+        db.refresh(existing)
+        return ParagraphNoteOut.model_validate(existing)
+
+    pn = ParagraphNote(
+        book_id=book_id,
+        chapter_index=req.chapter_index,
+        paragraph_id=req.paragraph_id,
+        summary_zh=req.summary_zh,
+        note=req.note,
+        tags=req.tags,
+        origin="user",
+        state="active",
+    )
+    db.add(pn)
+    db.commit()
+    db.refresh(pn)
+    return ParagraphNoteOut.model_validate(pn)
+
+
+@router.patch("/api/paragraph-notes/{note_id}", response_model=ParagraphNoteOut)
+def patch_paragraph_note(note_id: UUID, req: ParagraphNotePatch, db: Session = Depends(get_db)):
+    pn = db.get(ParagraphNote, note_id)
+    if not pn or pn.state == "deleted":
+        raise HTTPException(status_code=404, detail="Paragraph note not found")
+    for field in ("summary_zh", "note", "tags"):
+        val = getattr(req, field)
+        if val is not None:
+            setattr(pn, field, val)
+    if pn.origin == "external":
+        pn.state = "edited"
+    db.commit()
+    db.refresh(pn)
+    return ParagraphNoteOut.model_validate(pn)
+
+
+@router.delete("/api/paragraph-notes/{note_id}")
+def delete_paragraph_note(note_id: UUID, db: Session = Depends(get_db)):
+    pn = db.get(ParagraphNote, note_id)
+    if not pn:
+        raise HTTPException(status_code=404, detail="Paragraph note not found")
+    pn.state = "deleted"
+    db.commit()
+    return {"deleted": True, "id": str(note_id)}
+
+
+@router.get("/api/books/{book_id}/notes", response_model=list[BookNoteOut])
+def list_book_notes(book_id: UUID, db: Session = Depends(get_db)):
+    if not db.get(Book, book_id):
+        raise HTTPException(status_code=404, detail="Book not found")
+    rows = list(
+        db.scalars(
+            select(BookNote)
+            .where(BookNote.book_id == book_id)
+            .order_by(BookNote.scope, BookNote.chapter_index, BookNote.updated_at.desc())
+        ).all()
+    )
+    return [BookNoteOut.model_validate(r) for r in rows]
+
+
+@router.post("/api/books/{book_id}/notes", response_model=BookNoteOut)
+def create_book_note(book_id: UUID, req: BookNoteCreate, db: Session = Depends(get_db)):
+    if not db.get(Book, book_id):
+        raise HTTPException(status_code=404, detail="Book not found")
+    bn = BookNote(
+        book_id=book_id,
+        scope=req.scope,
+        chapter_index=req.chapter_index,
+        title=req.title,
+        content=req.content,
+        note_type=req.note_type,
+    )
+    db.add(bn)
+    db.commit()
+    db.refresh(bn)
+    return BookNoteOut.model_validate(bn)
+
+
+@router.patch("/api/book-notes/{note_id}", response_model=BookNoteOut)
+def patch_book_note(note_id: UUID, req: BookNotePatch, db: Session = Depends(get_db)):
+    bn = db.get(BookNote, note_id)
+    if not bn:
+        raise HTTPException(status_code=404, detail="Book note not found")
+    for field in ("title", "content", "note_type", "chapter_index"):
+        val = getattr(req, field)
+        if val is not None:
+            setattr(bn, field, val)
+    db.commit()
+    db.refresh(bn)
+    return BookNoteOut.model_validate(bn)
+
+
+@router.delete("/api/book-notes/{note_id}")
+def delete_book_note(note_id: UUID, db: Session = Depends(get_db)):
+    bn = db.get(BookNote, note_id)
+    if not bn:
+        raise HTTPException(status_code=404, detail="Book note not found")
+    db.delete(bn)
+    db.commit()
+    return {"deleted": True, "id": str(note_id)}
+
+
 @router.patch("/api/books/{book_id}/legend/{category_key}", response_model=LegendCategoryOut)
 def patch_book_legend_category(
     book_id: UUID,
@@ -299,17 +456,40 @@ def export_book_ann_json(book_id: UUID, db: Session = Depends(get_db)):
 
 
 @router.post("/api/books/{book_id}/import.ann.json", response_model=MergeStatsOut)
-def import_book_ann_json(book_id: UUID, payload: AnnImportPayload, db: Session = Depends(get_db)):
+def import_book_ann_json(
+    book_id: UUID,
+    payload: AnnImportPayload,
+    verify_anchors: bool = Query(default=True),
+    db: Session = Depends(get_db),
+):
     book = db.get(Book, book_id)
     if not book:
         raise HTTPException(status_code=404, detail="Book not found")
-    stats = smart_merge_study_pack(
+    stats = verify_and_merge_study_pack(
         db=db,
-        book_id=book.id,
+        book=book,
         payload=payload.model_dump(),
+        verify_anchors=verify_anchors,
         origin_for_new="external",
     )
     return MergeStatsOut(**stats)
+
+
+@router.get("/api/books/{book_id}/calibration-report")
+def get_book_calibration_report(
+    book_id: UUID,
+    chapter_index: int | None = Query(default=None),
+    db: Session = Depends(get_db),
+):
+    book = db.get(Book, book_id)
+    if not book:
+        raise HTTPException(status_code=404, detail="Book not found")
+    return build_book_calibration_report(db, book, chapter_index=chapter_index)
+
+
+@router.get("/api/profile/lexicon")
+def get_personal_lexicon(db: Session = Depends(get_db)):
+    return build_personal_lexicon(db)
 
 
 @router.get("/api/export/all.ann.json")
@@ -344,6 +524,7 @@ def search_annotations(
                 Annotation.short_gloss.ilike(pattern),
                 Annotation.note.ilike(pattern),
                 Annotation.sentence_zh.ilike(pattern),
+                Annotation.context_sentence.ilike(pattern),
             ),
         )
         .order_by(Annotation.updated_at.desc())

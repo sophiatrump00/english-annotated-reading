@@ -1,0 +1,1027 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p001",
+      "exact": "deviated",
+      "short_gloss": "v. 偏离，背离",
+      "note": "此处指瑞特即使在夫妻最亲密时也从不偏离他那套圆滑自持的举止，暗示他始终保持心理防线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p001",
+      "exact": "imperturbable",
+      "short_gloss": "adj. 沉着冷静，泰然自若",
+      "note": "前缀 im-（不）+ perturb（扰乱）+ -able，形容瑞特无论发生什么都面不改色、令人捉摸不透。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p001",
+      "exact": "covertly",
+      "short_gloss": "adv. 暗地里，偷偷地",
+      "note": "与明目张胆（overtly）相对，写出瑞特不动声色地暗中窥察斯嘉丽的一举一动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p001",
+      "exact": "speculative",
+      "short_gloss": "adj. 若有所思，暗自揣度",
+      "note": "常见义为“投机的”，此处回归词根 spec-（看），指审度、思量、等待变化的目光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p001",
+      "exact": "knew that if she turned her head suddenly she would surprise in his eyes that speculative, waiting look, that look of almost terrible patience that she did not understand.",
+      "short_gloss": "修辞点睛：层递复沓写尽暗涌耐心",
+      "note": "以“that... look, that look of...”的同位复沓拉近镜头，将瑞特深沉到近乎骇人的等待具象为随时可能被撞见的眼神。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "复沓层递",
+        "眼神特写"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同位复沓递进",
+            "心理悬念"
+          ],
+          "plain_rewrite": "she knew that if she looked quickly, she would see him watching her patiently in a way she could not understand.",
+          "why_it_works": "动词 surprise 在此取“突然撞见”之义，配合两次重复的 that... look 从“思量等待”推进到“almost terrible patience”，只用眼神就交代了婚姻表面风平浪静下的暗流。",
+          "takeaway": "描写难以言喻的神态时，可先给一个具体形容词，再用同位重复把抽象分量一层层加重。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "palm off",
+      "short_gloss": "phr. 蒙混强塞，拿假充真",
+      "note": "源自魔术师把硬币藏进掌心（palm）行骗，这里指谁也别想在瑞特面前用虚情假意蒙混过关。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "bombast",
+      "short_gloss": "n. 夸夸其谈，浮夸言辞",
+      "note": "原指填塞衣服的棉絮，转喻虚张声势、空洞浮夸的大话——正是瑞特最痛恨的旧派做作腔调。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "regaled",
+      "short_gloss": "v. 用……逗乐，以……款待",
+      "note": "regale sb. with... 常用以指端出美酒佳肴或奇闻趣事款待某人，此处反衬瑞特用粗俗笑话陪她解闷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "forthright",
+      "short_gloss": "adj. 直爽坦率的",
+      "note": "意为直截了当、毫不遮掩；只要斯嘉丽直说想要什么，瑞特就爽快答应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "feminine angling",
+      "short_gloss": "n. 女子迂回试探的手段",
+      "note": "angle 本义是“垂钓”，这里活灵活现地讽刺传统淑女靠欲拒还迎、拐弯暗示来“钓”男人让步的套路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "disconcerting",
+      "short_gloss": "adj. 令人发窘，使不安的",
+      "note": "形容瑞特总能一眼看穿她的算计并放声嘲笑，令习惯把男人玩弄于股掌的斯嘉丽十分难堪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p002",
+      "exact": "She found that he would give her anything she desired, answer any question she asked as long as she was forthright, and refuse her anything she attempted to gain by indirection, hints and feminine angling.",
+      "short_gloss": "句法：三项并列不定式 + 零关系定从",
+      "note": "would 后统领 give / answer / and refuse 三组并列动作，每组宾语均带省略 that 的定语从句（she desired / she asked / she attempted to gain），鲜明对照瑞特“有求必应”与“严词拒绝”的界线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p003",
+      "exact": "Contemplating",
+      "short_gloss": "v. 凝神思考，细细琢磨",
+      "note": "现在分词置于句首作时间/伴随状语，描写斯嘉丽打量瑞特那种若即若离的态度时心生疑惑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p003",
+      "exact": "suave",
+      "short_gloss": "adj. 圆滑老练的，温文淡漠",
+      "note": "常指社交场上礼数周全却毫无真情流露的风度，与 indifference 搭配更显疏离。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p003",
+      "exact": "coquet",
+      "short_gloss": "v. 卖弄风情，调情试探",
+      "note": "老派文学动词，指故意抛媚眼、装娇嗔来试探男人心意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p004",
+      "exact": "barefaced",
+      "short_gloss": "adj. 厚颜无耻的，赤裸裸",
+      "note": "字面义为“光着脸不遮掩”，形容瑞特把娶她比作买下贝尔·沃特琳那样赤裸露骨的侮辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p004",
+      "exact": "shrugged it off",
+      "short_gloss": "phr. 耸肩一笑置之",
+      "note": "形象表现斯嘉丽对令自己不快的真相一贯采取“不往心里去”的麻木逃避策略。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p005",
+      "exact": "digestive upset",
+      "short_gloss": "n. 肠胃不适（委婉指孕吐）",
+      "note": "十九世纪体面阶层忌讳公开谈论怀孕，连去医生处看诊也常以“消化不良”作为含蓄代称。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p006",
+      "exact": "lounging",
+      "short_gloss": "v. 慵懒地斜倚，闲散靠坐",
+      "note": "与下一句隐藏的 tenseness 形成反差——瑞特表面松弛抽烟，其实神经紧绷地等她表态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p006",
+      "exact": "lost on her",
+      "short_gloss": "phr. 未被她察觉，白费了",
+      "note": "be lost on sb. 表示某种暗示、苦心或反讽对某人完全不起作用、没被领会。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p006",
+      "exact": "to the exclusion of",
+      "short_gloss": "phr. 排斥……，将……排除在外",
+      "note": "正式书面短语，说明愤怒与绝望占满了斯嘉丽的脑海，使她完全顾不上观察瑞特的微妙反应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p009",
+      "exact": "misguided",
+      "short_gloss": "adj. 糊涂的，想入非非的",
+      "note": "瑞特嘴上反讽梅兰妮“居然糊涂到还想再要个孩子”，实则在刺探并压抑斯嘉丽拒生带来的失望。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p011",
+      "exact": "Pray",
+      "short_gloss": "adv. 请问，请（带冷嘲）",
+      "note": "旧式书面语中的客套副词，相当于 please，但瑞特此刻用来却带着居高临下的冷嘲与压迫感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p013",
+      "exact": "driving fear",
+      "short_gloss": "n. 迫切惊惧，逼人失态的恐慌",
+      "note": "driving 表示像鞭子般驱使人行动的强烈力量，点出瑞特生怕斯嘉丽私自堕胎送命的真切恐惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p018",
+      "exact": "madam",
+      "short_gloss": "n. 妓院老鸨，女鸨母",
+      "note": "在特定语境中（与 whore house 连用），madam 不再是对贵妇的尊称，而专指风月场所女老板。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p019",
+      "exact": "Turn me loose",
+      "short_gloss": "phr. 放开我，松手",
+      "note": "美国南部常见口语表达，等同于 Let go of me，语气急躁抗拒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p024",
+      "exact": "black with rage",
+      "short_gloss": "phr. 气得脸色铁青，怒不可遏",
+      "note": "英语常以 black 形容盛怒之下脸色阴沉发黑的神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p025",
+      "exact": "\"Listen, my baby, I won't have you take your life in your hands. Do you hear? Good God, I don't want children any more than you do, but I can support them. I don't want to hear any more foolishness out of you, and if you dare try to--Scarlett, I saw a girl die that way once. She was only a--well, but she was a pretty sort at that. It's not an easy way to die. I--\"",
+      "short_gloss": "关键转折：瑞特失态阻拦堕胎",
+      "note": "向来玩世不恭的瑞特第一次在恐惧中撕下伪装，严厉喝止斯嘉丽拿命去冒险，直接保住了即将降生的女儿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p025",
+      "exact": "take your life in your hands",
+      "short_gloss": "phr. 拿自己的性命去冒险",
+      "note": "字面义为“把性命攥在手心赌一把”，形容十九世纪地下堕胎极高的致命风险。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p027",
+      "exact": "impressionable",
+      "short_gloss": "adj. 易受感动的，容易动情",
+      "note": "形容年少时心思敏锐、容易被打动或留下深刻创伤，难得流露瑞特过往柔软的一面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p028",
+      "exact": "bland",
+      "short_gloss": "adj. 平淡无波，不动声色的",
+      "note": "原指口味清淡、平庸无味，用来形容人脸时，指故意抹去一切情绪波澜的冷漠假面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p028",
+      "exact": "Under her gaze it was suddenly smooth and bland as though wiped clear by magic. His eyebrows were up and the corner of his mouth was down.",
+      "short_gloss": "修辞点睛：一抹一挑瞬间戴回假面",
+      "note": "用“魔术般擦净”的比喻写情绪骤收，再用眉毛上挑、嘴角下撇两笔几何线条，定格瑞特标志性的讥诮防御姿态。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "微表情刻画"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "魔术擦拭明喻",
+            "几何线条速写"
+          ],
+          "plain_rewrite": "When she looked at him, his face quickly became calm and mocking again.",
+          "why_it_works": "刚在前一段柔情毕现的男人，在妻子直视的瞬间像黑板被魔法擦掉一样恢复平滑（smooth and bland），紧接着“眉挑嘴撇”两个反方向微表情把他的戒心和自嘲画得像漫画般精准。",
+          "takeaway": "写人物迅速掩饰真实情绪时，可用“物理擦除”比喻搭配一两个方向相反的面部线条。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p029",
+      "exact": "dropping her eyelids",
+      "short_gloss": "phr. 垂下眼睑（假装娇羞）",
+      "note": "斯嘉丽听出瑞特口气温柔后立刻重启调情模式，垂眸试探自己在他心中的分量。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p030",
+      "exact": "coquetry",
+      "short_gloss": "n. 卖弄风情，作态调情",
+      "note": "名词形式，指故意装出的娇羞媚态；瑞特一眼看出她并非真感动，只是又在耍手段。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p030",
+      "exact": "demeanor",
+      "short_gloss": "n. 举止，神态",
+      "note": "正式书面词，指外在表现出的神情风度；瑞特读懂了她低眉敛目背后的算盘，于是用冷笑话把真心又缩了回去。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p035",
+      "exact": "pinkening",
+      "short_gloss": "v. 泛起红晕，脸颊羞红",
+      "note": "动词后缀 -en（使……）加在 pink 上，细腻写出保守的梅兰妮窥见产房私密一幕时的羞怯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p036",
+      "exact": "forward",
+      "short_gloss": "adj. 轻率唐突的，不知分寸",
+      "note": "熟词僻义：十九世纪淑女礼教最忌讳女子显得 forward（冒失、主动越矩），连主动建议准爸爸喝口酒压惊都被梅兰妮视作失礼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p037",
+      "exact": "coveting",
+      "short_gloss": "v. 贪恋，垂涎觊觎",
+      "note": "在《圣经》十诫中意为“不可贪恋邻舍之物”，虔诚的梅兰妮因无比渴望有自己的女儿而自责“犯罪”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p037",
+      "exact": "If only she had had Ashley with her that dreadful day Beau came she would not have suffered half so much.",
+      "short_gloss": "句法：过去反事实虚拟条件句",
+      "note": "If only 引导虚拟语气，从句用过去完成时 had had，主句用 would not have suffered；中间嵌入省略关系副词 when 的时间状语 that dreadful day Beau came，倾诉博儿战乱中降生时的苦痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p040",
+      "exact": "self-willed",
+      "short_gloss": "adj. 刚愎自用的，任性执拗",
+      "note": "指极有主见且不容违逆，梅兰妮误以为像瑞特这样骄傲强势的男人头胎得女一定会勃然大怒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p040",
+      "exact": "a reflection upon",
+      "short_gloss": "phr. 对……的污损，让……蒙羞",
+      "note": "此处 reflection 不指“倒影”或“反思”，而指负面影响、抹黑——旧派观念认为头胎没生儿子有损男子气概。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p040",
+      "exact": "She knew that, had she been the wife of the fearsome Captain Butler, she would have thankfully died in childbirth rather than present him with a daughter as his firstborn.",
+      "short_gloss": "句法：省略 if 的虚拟倒装 + rather than",
+      "note": "宾语从句内嵌倒装虚拟条件从句 had she been...（即 if she had been...），主句搭配 would have... rather than + 动词原形 present，凸显梅兰妮对瑞特的敬畏与自谦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p041",
+      "exact": "waddling",
+      "short_gloss": "v. 摇摇摆摆地走（像鸭步）",
+      "note": "传神勾勒出黑妈妈胖硕敦实的体态，与她满脸掩不住的得意笑容相映成趣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p041",
+      "exact": "set her mind at ease",
+      "short_gloss": "phr. 使她放下心来，消除疑虑",
+      "note": "常用习语，指听到好消息后悬着的心终于落地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p042",
+      "exact": "passel",
+      "short_gloss": "n. 一大堆，一群（美南口语）",
+      "note": "由 parcel 音变而来的美国南部方言，瑞特借黑妈妈的口吻戏称“男孩子净是一堆麻烦”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p042",
+      "exact": "a baker's dozen",
+      "short_gloss": "phr. 十三个（面包师的一打）",
+      "note": "旧时面包师为防缺斤短两受罚，卖十二个总会多送一个作添头，故称“十三个”；瑞特借此夸女儿十三个儿子都不换。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p042",
+      "exact": "buck nekked",
+      "short_gloss": "adj. 一丝不挂的（美南黑人方言）",
+      "note": "即标准英语的 buck naked（光溜溜），还原黑妈妈口语中热热闹闹的市井生命力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p042",
+      "exact": "bide mah time",
+      "short_gloss": "phr. 静候时机（方言）",
+      "note": "即 bide my time（耐心等待时机），黑妈妈嘴硬地赌咒以后生了儿子看瑞特怎么乐疯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p042",
+      "exact": "redeeming",
+      "short_gloss": "v. 挽回声誉，将功折罪",
+      "note": "意为洗刷过往恶名、重获认可；瑞特对女婴的满心欢喜大大扭转了他在黑妈妈心目中的恶劣印象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p044",
+      "exact": "idled",
+      "short_gloss": "v. 无所事事地晃荡",
+      "note": "形容无人理睬的七岁小韦德在餐厅里独自打转、无所适从的凄清模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p044",
+      "exact": "in a state",
+      "short_gloss": "phr. 心神不宁，大惊小怪",
+      "note": "英美旧口语中 be in a state 常指情绪激动、六神无主，这里精准对应皮蒂帕特姑妈一听动静就卧床装晕的习惯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p044",
+      "exact": "scant",
+      "short_gloss": "adj. 少得可怜的，不够吃的",
+      "note": "指因家里乱成一团，彼得大叔随便给孩子们凑合了一顿分量寒酸的早饭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p044",
+      "exact": "concocted",
+      "short_gloss": "v. 凑合做出，东拼西凑配制",
+      "note": "常带“临时胡乱拼凑”的意味，写出彼得在慌乱中赶出来的早餐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p044",
+      "exact": "hearses",
+      "short_gloss": "n. 灵车",
+      "note": "战后亚特兰大丧事频繁，年幼的韦德见过黑色马拉灵车从别家门前驶过，于是把母亲“生病”和死亡联系在了一起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p044",
+      "exact": "Wade loved his mother very much, almost as much as he feared her, and the thought of her being carried away in a black hearse behind black horses with plumes on their bridles made his small chest ache so that he could hardly breathe.",
+      "short_gloss": "修辞点睛：爱惧交织的丧母恐惧",
+      "note": "用“几乎像惧怕她一样深爱着她”道破母子畸形亲情，再以黑灵车、黑马、丧礼羽饰的细节堆叠，压得小男孩几乎窒息。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理反差",
+        "视觉意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "爱惧并置悖论",
+            "儿童视角具象细节"
+          ],
+          "plain_rewrite": "Wade loved his mother deeply even though he was afraid of her, and imagining her funeral made him feel very sad.",
+          "why_it_works": "先用 almost as much as he feared her 冷静点出斯嘉丽平时对长子的严厉疏离，再用两个 black（black hearse, black horses）和羽饰（plumes）定格孩子记忆中最骇人的丧礼意象，结尾收在 small chest ache 的生理痛感上，催人泪下。",
+          "takeaway": "书写儿童的恐惧或悲伤时，避开空泛情绪词，专注描绘他们眼里记住的物体颜色与局部细节，结尾落在身体细微痛感上。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p045",
+      "exact": "curt",
+      "short_gloss": "adj. 简短生硬，冷淡仓促",
+      "note": "描述楼上每次开门时飘下来的米德医生急促生硬的叮嘱声，更添恐怖气氛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p045",
+      "exact": "made overtures to",
+      "short_gloss": "phr. 向……示好，主动套近乎",
+      "note": "overture 原指外交“初步提议”或音乐“序曲”，此处用在老猫身上颇具幽默与心酸：孤立无援的小男孩只能向猫讨安慰，却被猫拒绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p046",
+      "exact": "awry",
+      "short_gloss": "adj. 歪斜的，走样的",
+      "note": "形容忙了一上午的黑妈妈连头上包头巾都歪了，可见产房里刚刚经历了一场怎样紧张的忙碌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p046",
+      "exact": "mainstay",
+      "short_gloss": "n. 支柱，主心骨",
+      "note": "航海中指支撑主桅杆的大支索，引申为韦德在缺乏母爱的童年里唯一赖以依靠的精神支柱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p050",
+      "exact": "thunderstruck",
+      "short_gloss": "adj. 大吃一惊，吓呆的",
+      "note": "字面义为“被雷劈中”，形容梅兰妮掀开帷幔突然看见韦德那张惨兮兮的小脸时的错愕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p050",
+      "exact": "woebegone",
+      "short_gloss": "adj. 愁眉苦脸，悲苦凄惨的",
+      "note": "文学色彩浓厚的形容词（woe 悲痛 + begone），精准传达小孩躲在阴影里泫然欲泣的可怜相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p054",
+      "exact": "alcove",
+      "short_gloss": "n. 凹室，墙角壁龛",
+      "note": "指房间内凹进墙体的小空间，常设窗座，成为小韦德独自躲避大人冷落的避风港。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p054",
+      "exact": "elephant's ear",
+      "short_gloss": "n. 象耳芋（辛辣观赏植物）",
+      "note": "美国南方室内外常见的大叶观赏植物（Alocasia/Colocasia），含有草酸钙针晶，生啃会刺痛口腔甚至催泪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p055",
+      "exact": "decanter",
+      "short_gloss": "n. 玻璃醒酒瓶，长颈酒瓶",
+      "note": "贵族餐厅餐边柜必备的水晶玻璃瓶，用来盛放白兰地或红葡萄酒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p066",
+      "exact": "face fall",
+      "short_gloss": "phr. 脸色垮下，流露失望",
+      "note": "习惯搭配 one's face falls，直观描写小韦德听到瑞特“宁要女儿不要儿子”时瞬间失落的神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p073",
+      "exact": "digested",
+      "short_gloss": "v. 琢磨领会，消化理解",
+      "note": "从“消化食物”引申为儿童认真把大人的道理在脑子里琢磨吸收、觉得合情合理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p081",
+      "exact": "claret",
+      "short_gloss": "n. 波尔多红葡萄酒",
+      "note": "十九世纪英美对法国波尔多干红的传统称呼，酒精度远低于烈酒，适合稀释后给孩子尝“成人礼”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p083",
+      "exact": "spirits",
+      "short_gloss": "n. 蒸馏烈酒（别于葡萄酒）",
+      "note": "熟词僻义：并非“精神”，而在酒类语境中专指威士忌、白兰地、朗姆酒等高浓度蒸馏烈酒；瑞特借此巧妙帮孩子绕开对梅兰妮的戒酒誓言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p084",
+      "exact": "diluted",
+      "short_gloss": "v. 稀释，兑淡",
+      "note": "写出瑞特虽逗孩子喝酒，实则细心拿水兑得几乎只剩淡淡粉红的周到与分寸感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p084",
+      "exact": "carafe",
+      "short_gloss": "n. 细颈玻璃水瓶",
+      "note": "法语借词，指餐桌上不带瓶塞的敞口玻璃水壶或酒壶，与带塞的 decanter 形成区分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p084",
+      "exact": "As she waddled, she switched herself and from her skirts came the whisper and rustle of silk. The worried look had gone from her face and her almost toothless gums showed in a wide smile.",
+      "short_gloss": "修辞点睛：沙沙丝响衬托天真得意",
+      "note": "让臃肿摇摆的体态、几近无牙的笑脸与娇贵的丝绸“低语沙响”同框，以强烈反差写出黑妈妈像孩子炫耀新衣般的纯真快乐。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟声拟人",
+        "反差幽默"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉拟人（whisper of silk）",
+            "粗朴与娇贵反差"
+          ],
+          "plain_rewrite": "She walked proudly so her silk petticoat made a soft sound, and she smiled happily.",
+          "why_it_works": "先用 waddled（鸭步）和 switched herself（刻意扭腰摆臀）写出黑妈妈得意洋洋的身段，再用拟人词 whisper 与拟声词 rustle 让看不见的红丝衬裙先声夺人，最后定格在几乎掉光牙齿的宽大笑脸上，喜剧感与温情瞬间拉满。",
+          "takeaway": "刻画人物暗自得意或炫耀时，可写衣服/饰物的轻微声响配合夸张的步态，远胜直白说“她很高兴”。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p086",
+      "exact": "sidling",
+      "short_gloss": "v. 羞怯/讨好地侧身凑近",
+      "note": "由 side 派生，指斜着身子羞答答走近，活画出平时端着长辈架子的黑妈妈此刻有点不好意思又满心欢喜的神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p086",
+      "exact": "topsy-turvy",
+      "short_gloss": "adj. 颠倒错乱，翻天覆地的",
+      "note": "源自小韦德的童真惊叹：先是自己莫名获准跟继父碰杯喝酒，接着连最恨继父的黑妈妈都笑眯眯叫起“瑞特少爷”，世界仿佛倒了个个儿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p086",
+      "exact": "He had never heard her call him anything except \"Cap'n Butler,\" and her conduct toward him had been dignified but cold. And here she was beaming and sidling and calling him \"Mist' Rhett!\" What a topsy-turvy day!",
+      "short_gloss": "关键转折：黑妈妈与瑞特正式和解",
+      "note": "从冷冰冰的“巴特勒上尉”改口为带着家里亲昵尊称的“瑞特少爷”，并穿上他送的红丝衬裙——新生女婴彻底融化了黑妈妈长久以来的敌意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p087",
+      "exact": "cellaret",
+      "short_gloss": "n. 带锁酒柜",
+      "note": "十九世纪大户人家餐边柜旁专门存放烈酒的木质小酒柜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p095",
+      "exact": "taffeta",
+      "short_gloss": "n. 塔夫绸（挺括响亮的丝绸）",
+      "note": "一种织造紧密、走动时会发出清脆沙沙声的高级丝绸，正是此前瑞特暗中送给黑妈妈、她却一直赌气没穿的那条红衬裙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p100",
+      "exact": "holin' dat again'",
+      "short_gloss": "phr. 拿旧事记恨（方言）",
+      "note": "南部黑人方言，即 holding that against（拿那件事怪罪……），呼应前文黑妈妈曾讽刺瑞特是“套着马具的骡子”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p103",
+      "exact": "loath",
+      "short_gloss": "adj. 不情愿的，勉强的",
+      "note": "注意区分动词 loathe（痛恨）与形容词 loath（不甘愿），此处指全城人和斯嘉丽都不愿推翻自己对瑞特的固有成见。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p103",
+      "exact": "From the moment his daughter was born, Rhett's conduct was puzzling to all observers and he upset many settled notions about himself, notions which both the town and Scarlett were loath to surrender.",
+      "short_gloss": "句法：时间短语 + 同位语复指从句",
+      "note": "句首 From the moment [when]... 交代转变起点，后半句在 settled notions 后以同位语从句载体 notions which... 收束，突出众人旧观念之根深蒂固。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p104",
+      "exact": "wear off",
+      "short_gloss": "phr. 逐渐消退，淡化",
+      "note": "通常男人们初为人父的新鲜劲儿很快就会退去，瑞特却丝毫未减。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p104",
+      "exact": "buttonholed",
+      "short_gloss": "v. 拉住攀谈，缠住不放",
+      "note": "源于扯住对方西装纽扣孔（buttonhole）不让人走开的动作，极生动地写出瑞特变成“炫女狂魔”逢人便聊的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p104",
+      "exact": "He buttonholed people on the street and related details of his child's miraculous progress without even prefacing his remarks with the hypocritical but polite: \"I know everyone thinks their own child is smart but--\"",
+      "short_gloss": "修辞点睛：直接引语讽刺虚伪客套",
+      "note": "刻意把全天下父母嘴上客套实则暗爽的开场白原封不动摆出来，反衬瑞特毫不在乎世俗虚伪、理直气壮狂夸女儿的天真傲气。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "社交反讽",
+        "夸张幽默"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "典型客套话具象化",
+            "反差喜剧"
+          ],
+          "plain_rewrite": "He stopped people on the street to brag about his baby without even pretending to be modest.",
+          "why_it_works": "先用 buttonholed 制造街角被死死拉住的窘迫现场感，再用 miraculous progress 夸张渲染婴儿吃喝拉撒，最后贴出那句人人都说过、人人都知道假谦虚的台词，把一向最恨假正经的瑞特写得可爱至极。",
+          "takeaway": "讽刺或幽默描写某一类人“绝不客套”时，不妨把大众常用的虚伪套话全文引出作为对照。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p104",
+      "exact": "colic",
+      "short_gloss": "n. 婴儿肠绞痛",
+      "note": "新生儿因喂食不当引发的剧烈腹痛痉挛，吓得毫无育儿经验的瑞特一口气请来三位大夫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p104",
+      "exact": "crop",
+      "short_gloss": "n. 骑马短鞭（熟词僻义）",
+      "note": "此处不是“庄稼”，而是 riding crop（带皮环的骑马短鞭），写出瑞特得知婴儿被喂肥肉后暴怒到差点当场动粗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p105",
+      "exact": "drudgery",
+      "short_gloss": "n. 枯燥繁重的苦差事",
+      "note": "指换尿布、跑腿等琐碎累人的杂活；瑞特巧妙用“给你配两个打下手的”保全了老迈黑妈妈的体面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p105",
+      "exact": "free issue niggers",
+      "short_gloss": "n. 战前已获自由的黑人",
+      "note": "美国南方旧式种植园“家奴”内部的等级偏见：自视体面的老黑佣常瞧不起战前就无主漂泊或战后才流入城里的自由黑人，只认知根知底的“本家旧仆”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p106",
+      "exact": "nettled",
+      "short_gloss": "adj. 恼火的，有点不痛快的",
+      "note": "源自荨麻（nettle）刺痛皮肤的刺痒感，贴切形容斯嘉丽看到瑞特当众大秀父爱时浑身不自在的轻微恼怒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p108",
+      "exact": "\"No? Well, you wouldn't. The reason is that she's the first person who's ever belonged utterly to me.\"",
+      "short_gloss": "关键转折：女儿成唯一精神归属",
+      "note": "瑞特半真半假地道出痴迷女儿的深层原因——这辈子从未有谁真正全心属于他，字里行间暗刺斯嘉丽的心从未归属过自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p114",
+      "exact": "unwittingly",
+      "short_gloss": "adv. 不知不觉地，无意中",
+      "note": "形容梅兰妮本意只是维护婴儿眼睛的蓝，却在无意之中替孩子取下了伴随一生的昵称。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p114",
+      "exact": "bestowed",
+      "short_gloss": "v. 赐予，赋予",
+      "note": "庄重书面动词，常用于封爵或赐名；此处用在“起小名”上带着淡淡的宿命感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p114",
+      "exact": "blotted out",
+      "short_gloss": "phr. 抹去，彻底掩盖",
+      "note": "原指墨水污渍涂抹掉字迹，这里指“皮蒂帕特”这个外号彻底抹掉了姑妈的洗礼正名“萨拉·简”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 49,
+      "paragraph_id": "c50-p114",
+      "exact": "The name agreed upon for the child was Eugenie Victoria, but that afternoon Melanie unwittingly bestowed a name that clung, even as \"Pittypat\" had blotted out all memory of Sarah Jane.",
+      "short_gloss": "修辞点睛：双名对照与宿命呼应",
+      "note": "拿欧仁妮皇后与维多利亚女王的皇家尊号对照后来叫响的乡土昵称，又借皮蒂帕特姑妈的先例点出民间绰号碾压正式头衔的幽默宿命。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "历史典故对比",
+        "命运对照"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "皇家正名与俗名反差",
+            "家族前例类比"
+          ],
+          "plain_rewrite": "They had planned to call her Eugenie Victoria, but Melanie accidentally gave her a nickname that stuck forever, just like Aunt Pittypat's.",
+          "why_it_works": "动词 clung（紧紧黏附甩不掉）和 blotted out（彻底涂抹）极富画面感；斯嘉丽和瑞特原本企图用欧洲两位女皇的姓名抬高身价，偏偏被最质朴的梅兰妮一句南方民谣词永远改写了标签。",
+          "takeaway": "叙事中交代人物外号或绰号由来时，可顺手拉一个家族前辈的同款例子作类比，立刻生出家族传续的纵深感。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "假面掩饰真心 vs “你属于我吗？”",
+      "line_style": "solid",
+      "from_chapter": 49,
+      "from_pid": "c50-p028",
+      "from_exact": "Under her gaze it was suddenly smooth and bland as though wiped clear by magic.",
+      "to_chapter": 49,
+      "to_pid": "c50-p113",
+      "to_exact": "\"Do you, my dear?\"",
+      "note": "只要察觉斯嘉丽在试探或敷衍，瑞特就会立刻戴回冷静讥诮的面具；前文他拿“投资”掩饰心疼，章末面对斯嘉丽轻飘飘的“我属于你”，他只以一句反问与古怪微笑作答——夫妻间的情感隔阂从未真正消除，他全部的深情注定转投到女儿身上。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "皇家正名 vs 《邦尼蓝旗》昵称",
+      "line_style": "dashed",
+      "from_chapter": 49,
+      "from_pid": "c50-p114",
+      "from_exact": "The name agreed upon for the child was Eugenie Victoria",
+      "to_chapter": 49,
+      "to_pid": "c50-p117",
+      "to_exact": "\"Bonnie Blue Butler,\" laughed Rhett",
+      "note": "同指瑞特与斯嘉丽的女儿：父母原本依照法、英两位女王商定了高贵典雅的正名“欧仁妮·维多利亚”，却因梅兰妮随口拿她湛蓝的眼眸比作南方军歌《邦尼蓝旗》，让“邦尼·布鲁·巴特勒”从此盖过了一切皇家头衔。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "存在句主语跨插叙接定语从句",
+      "line_style": "solid",
+      "from_chapter": 49,
+      "from_pid": "c50-p006",
+      "from_exact": "there was a tenseness about his pose",
+      "to_chapter": 49,
+      "to_pid": "c50-p006",
+      "to_exact": "that was lost on her",
+      "note": "there be 句型的真正主语 a tenseness 与修饰它的定语从句 that was lost on her 被中间的介词短语和状语从句（about his pose, as he waited for her next words,）隔开，阅读时需把 that 准确回指到 tenseness。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Lou",
+      "entity_type": "Character",
+      "summary": "彼得大叔的侄孙女，原属于皮蒂帕特姑妈的伯尔家亲戚；因黑妈妈拒绝让外来的自由黑人进婴儿房，瑞特请她与普丽西一起来照看刚出生的女儿。",
+      "first_paragraph_id": "c50-p105"
+    },
+    {
+      "name": "Bonnie Blue Butler",
+      "entity_type": "Character",
+      "summary": "瑞特与斯嘉丽刚出生的女儿，原定名欧仁妮·维多利亚（Eugenie Victoria），因梅兰妮赞叹她的蓝眼睛像《邦尼蓝旗》而得昵称“邦尼·布鲁”；一降生便成了瑞特倾注全部温柔与骄傲的掌上明珠。",
+      "first_paragraph_id": "c50-p117"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 49,
+      "paragraph_id": "c50-p025",
+      "summary_zh": "瑞特在恐惧中撕去玩世不恭的假面，强行护住胎儿与妻子性命。",
+      "note": "全章第一场高潮。听说斯嘉丽竟找妓院老鸨打听堕胎偏方，一向讥讽放纵的瑞特骤然失态，抱紧她讲起新奥尔良旧事中死于非命的女子；可当斯嘉丽转而以媚眼试探“我在你心里这么重要吗”，他又在 p028–p031 迅速缩回“我只是怕亏了本钱”的冷嘲外壳，令人扼腕。",
+      "tags": [
+        "夫妻错位",
+        "情感爆发"
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "paragraph_id": "c50-p054",
+      "summary_zh": "被满屋大人遗忘的小韦德躲进壁龛嚼象耳芋落泪，映出童年的孤寂。",
+      "note": "从紧张欣喜的产房陡然切入七岁长子的视角：他以为妈妈快死了，问谁都被斥责赶走，连老猫都冲他哈气；小男孩嚼着辛辣的观赏植物流泪一幕极为心酸，也为后文瑞特一把抱起他并递上一杯稀释红酒认作“儿子”的温情时刻做足铺垫。",
+      "tags": [
+        "儿童视角",
+        "冷暖对照"
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "paragraph_id": "c50-p104",
+      "summary_zh": "冷面船长化身晒娃狂魔，连请三医看肠绞痛引得全城哄笑。",
+      "note": "此前无论城镇旧派还是斯嘉丽都笃定瑞特冷血无情、必然重男轻女，谁料女儿出世后他彻底沦为逢人便夸的慈父。表面写他在街上拉人炫耀、差点用马鞭抽打保姆的喜剧闹剧，实则透出他半生无所寄托的深情终于找到了安放之处。",
+      "tags": [
+        "人物反差",
+        "喜剧笔法"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 49,
+      "title": "第 50 章导读：新生命与意外的温情",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1. **孕事风波与假面交锋（第 1–32 段）**：婚后表面相安无事，实则瑞特始终暗中揣度斯嘉丽的心意。斯嘉丽发现自己意外有孕后恼羞成怒，甚至声称要按梅米·巴特的法子去打胎，吓得瑞特罕见失态拦阻，却又在妻子以娇态试探时迅速收回真心，假称只是“舍不得赔本”。\n2. **女婴降生与梅兰妮的隐痛（第 33–43 段）**：女儿平安降生。梅兰妮既真心替姐妹欢喜，又因自己身体不允许再生女儿而暗自愧疚羡慕；她本替斯嘉丽担心“狠心男人头胎得女必发雷霆”，却听黑妈妈眉飞色舞转述瑞特如何夸赞“十三个小子都不换这个闺女”。\n3. **被遗忘的小韦德与“男人的酒”（第 44–84 段）**：七岁的小韦德整日害怕妈妈会像别家母亲一样躺进黑灵车死去，四处讨安慰却处处碰壁，独自躲在角落咬象耳芋流泪。唯有瑞特看穿他的不安，抱起他认真宣告“你就是我的儿子”，还兑淡波尔多红酒带他一起为妹妹干杯。\n4. **红丝衬裙与黑妈妈的归顺（第 85–102 段）**：一向对瑞特冷眼相对的黑妈妈忽然换上他早先暗赠的红塔夫绸衬裙，笑吟吟改口叫他“瑞特少爷”，接过朗姆酒共庆新生。一桩由女儿促成的家庭大和解悄然落地。\n5. **晒娃狂魔与“邦尼·布鲁”（第 103–117 段）**：瑞特对女儿的痴迷颠覆了所有人的成见，甚至聘来普丽西和彼得大叔的侄孙女露共同照料。当斯嘉丽嫌他失态、瑞特淡淡道出“她是我第一个真正完全拥有的人”时，两人婚姻的裂隙依旧悬而未决；随后梅兰妮一句像极了《邦尼蓝旗》的赞叹，让小女孩永远得了“邦尼·布鲁·巴特勒”之名。\n\n### 阅读焦点\n- **温情与隔膜的并存**：本章是全书少见的温情篇章——瑞特对黑妈妈、对韦德、对新生女婴展现出惊人的细腻与体贴，唯独面对心爱的斯嘉丽时，二人仍在试探与防备中彼此错过。\n- **方言与时代细节**：留意黑妈妈口中保留的南部黑人英语（如 `buck nekked`、`bide mah time`、`holin' dat again'`）及老奴仆对“自由黑人”与“本家旧仆”的等级区分。"
+    }
+  ]
+}

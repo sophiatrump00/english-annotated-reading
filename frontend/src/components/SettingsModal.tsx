@@ -1,9 +1,19 @@
 import { useEffect, useState } from "react";
-import { CheckCircle2, RotateCcw, Sparkles, Volume2, Wrench, XCircle } from "lucide-react";
+import {
+  CheckCircle2,
+  FileCode2,
+  RotateCcw,
+  Sparkles,
+  Volume2,
+  Wrench,
+  X,
+  XCircle,
+} from "lucide-react";
 
 import { api } from "../api/client";
 import { useReaderStore } from "../store/readerStore";
 import type { AppSettingsData, GenerationMode } from "../types/api";
+import { DEFAULT_GEMINI_PROMPT_TEMPLATE } from "../utils/geminiPrompt";
 
 interface SettingsModalProps {
   open: boolean;
@@ -13,13 +23,15 @@ interface SettingsModalProps {
 
 export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) {
   const setTtsState = useReaderStore((s) => s.setTtsState);
+  const setGeminiPromptTemplate = useReaderStore((s) => s.setGeminiPromptTemplate);
 
-  const [tab, setTab] = useState<"llm" | "tts" | "system">("llm");
+  const [tab, setTab] = useState<"gemini_prompt" | "tts" | "llm" | "system">("gemini_prompt");
   const [data, setData] = useState<AppSettingsData | null>(null);
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
 
-  // Editable form state
+  const [promptTemplate, setPromptTemplate] = useState(DEFAULT_GEMINI_PROMPT_TEMPLATE);
+
   const [llmProvider, setLlmProvider] = useState<"mock" | "gemini" | "openai" | "anthropic">("mock");
   const [geminiModel, setGeminiModel] = useState("gemini-4-hydrogen");
   const [geminiKeyInput, setGeminiKeyInput] = useState("");
@@ -46,6 +58,8 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
   const hydrate = (s: AppSettingsData) => {
     setData(s);
+    setPromptTemplate(s.gemini_prompt_template || DEFAULT_GEMINI_PROMPT_TEMPLATE);
+    setGeminiPromptTemplate(s.gemini_prompt_template || DEFAULT_GEMINI_PROMPT_TEMPLATE);
     setLlmProvider(s.llm_provider);
     setGeminiModel(s.gemini_model);
     setGeminiKeyInput("");
@@ -76,6 +90,7 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
       .then(hydrate)
       .catch((err) => setNotice(err instanceof Error ? err.message : "读取设置失败"))
       .finally(() => setLoading(false));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open]);
 
   if (!open) return null;
@@ -85,6 +100,7 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
     setNotice("");
     try {
       const payload: Record<string, unknown> = {
+        gemini_prompt_template: promptTemplate,
         llm_provider: llmProvider,
         gemini_model: geminiModel,
         openai_base_url: openaiBaseUrl,
@@ -107,11 +123,16 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
       const saved = await api.patchSettings(payload);
       hydrate(saved);
-      if (saved.tts_default_engine === "edge" || saved.tts_default_engine === "gemini" || saved.tts_default_engine === "openai" || saved.tts_default_engine === "browser") {
+      if (
+        saved.tts_default_engine === "edge" ||
+        saved.tts_default_engine === "gemini" ||
+        saved.tts_default_engine === "openai" ||
+        saved.tts_default_engine === "browser"
+      ) {
         setTtsState({ ttsEngine: saved.tts_default_engine });
       }
       onApplied?.(saved);
-      setNotice("设置已保存至 PostgreSQL 并立即生效（无需重启容器）。");
+      setNotice("设置已保存至 PostgreSQL 并立即生效。");
     } catch (err) {
       setNotice(err instanceof Error ? err.message : "保存失败");
     } finally {
@@ -151,68 +172,94 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
     hydrate(resetData);
     onApplied?.(resetData);
     setDiagResult(null);
-    setNotice("已恢复为 .env 默认配置。");
+    setNotice("已恢复为默认配置。");
   };
 
   return (
-    <div className="settings-backdrop" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="settings-modal" role="dialog" aria-modal="true" aria-label="系统设置中心">
-        <div className="settings-header">
-          <div style={{ display: "flex", alignItems: "center", gap: 8, fontWeight: 600, fontSize: 15 }}>
+    <div className="modal-backdrop" onClick={(e) => e.target === e.currentTarget && onClose()}>
+      <div className="modal-dialog" role="dialog" aria-modal="true" aria-label="系统设置中心">
+        <div className="modal-header">
+          <div className="modal-title">
             <Wrench size={16} />
-            <span>系统配置中心（免改 .env · 实时保存生效）</span>
+            <span>系统配置中心</span>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            style={{ border: "none", background: "transparent", color: "var(--ink-muted)", fontSize: 16, cursor: "pointer" }}
-          >
-            ✕
+          <button type="button" className="icon-btn" onClick={onClose} aria-label="关闭">
+            <X size={16} />
           </button>
         </div>
 
-        <div className="settings-tabs">
+        <div className="modal-tabs">
           <button
             type="button"
-            className={`pill-btn ${tab === "llm" ? "primary" : ""}`}
-            style={{ height: 29, fontSize: 12 }}
-            onClick={() => { setTab("llm"); setDiagResult(null); }}
+            className={`pill-btn sm ${tab === "gemini_prompt" ? "primary" : ""}`}
+            onClick={() => { setTab("gemini_prompt"); setDiagResult(null); }}
           >
-            <Sparkles size={13} /> AI 注释引擎
+            <FileCode2 size={12} /> Gemini 精读模板
           </button>
           <button
             type="button"
-            className={`pill-btn ${tab === "tts" ? "primary" : ""}`}
-            style={{ height: 29, fontSize: 12 }}
+            className={`pill-btn sm ${tab === "tts" ? "primary" : ""}`}
             onClick={() => { setTab("tts"); setDiagResult(null); }}
           >
-            <Volume2 size={13} /> 美式朗读 (TTS)
+            <Volume2 size={12} /> 美式朗读 (TTS)
           </button>
           <button
             type="button"
-            className={`pill-btn ${tab === "system" ? "primary" : ""}`}
-            style={{ height: 29, fontSize: 12 }}
+            className={`pill-btn sm ${tab === "llm" ? "primary" : ""}`}
+            onClick={() => { setTab("llm"); setDiagResult(null); }}
+          >
+            <Sparkles size={12} /> 导入预标注引擎
+          </button>
+          <button
+            type="button"
+            className={`pill-btn sm ${tab === "system" ? "primary" : ""}`}
             onClick={() => { setTab("system"); setDiagResult(null); }}
           >
             文档与系统状态
           </button>
         </div>
 
-        <div className="settings-body">
+        <div className="modal-body">
           {loading ? (
-            <p style={{ color: "var(--ink-muted)", fontSize: 13 }}>正在读取配置…</p>
+            <p className="muted-text">正在读取配置…</p>
+          ) : tab === "gemini_prompt" ? (
+            <>
+              <div className="field-group">
+                <label className="field-label">
+                  「一键复制给 Gemini 网页版精读」Prompt 模板（不消耗 API 额度）
+                </label>
+                <textarea
+                  className="textarea-ctrl"
+                  rows={9}
+                  value={promptTemplate}
+                  onChange={(e) => setPromptTemplate(e.target.value)}
+                />
+              </div>
+              <div className="field-inline">
+                <span className="muted-text">支持变量：</span>
+                <code className="kbd-chip">{"{book_title}"}</code>
+                <code className="kbd-chip">{"{selection}"}</code>
+                <code className="kbd-chip">{"{context}"}</code>
+                <button
+                  type="button"
+                  className="pill-btn sm"
+                  onClick={() => setPromptTemplate(DEFAULT_GEMINI_PROMPT_TEMPLATE)}
+                >
+                  <RotateCcw size={11} /> 恢复默认模板
+                </button>
+              </div>
+            </>
           ) : tab === "llm" ? (
             <>
-              <div className="settings-field">
-                <label>预生成模型提供商</label>
+              <div className="field-group">
+                <label className="field-label">导入时预生成模型提供商（可选）</label>
                 <select
                   className="select-ctrl"
-                  style={{ width: "100%" }}
                   value={llmProvider}
                   onChange={(e) => setLlmProvider(e.target.value as typeof llmProvider)}
                 >
                   <option value="mock">内置 Mock 样例引擎（免费免 Key · 开箱即用）</option>
-                  <option value="gemini">Google Gemini（Interactions API · 默认 gemini-4-hydrogen）</option>
+                  <option value="gemini">Google Gemini（Interactions API）</option>
                   <option value="openai">OpenAI 兼容接口（OpenAI / DeepSeek / Ollama / vLLM）</option>
                   <option value="anthropic">Anthropic Claude</option>
                 </select>
@@ -220,15 +267,15 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
               {llmProvider === "gemini" && (
                 <>
-                  <div className="settings-field">
-                    <label>
+                  <div className="field-group">
+                    <label className="field-label">
                       Gemini API Key{" "}
-                      {data?.has_gemini_api_key ? `（已配置：${data.gemini_api_key_masked}，留空保持不变）` : "（未配置）"}
+                      {data?.has_gemini_api_key ? `（已配置：${data.gemini_api_key_masked}）` : "（未配置）"}
                     </label>
-                    <div style={{ display: "flex", gap: 6 }}>
+                    <div className="field-inline">
                       <input
                         type="password"
-                        className="input-ctrl grow"
+                        className="input-ctrl"
                         placeholder={data?.has_gemini_api_key ? "已保存，输入新 Key 可覆盖" : "AIza..."}
                         value={geminiKeyInput}
                         onChange={(e) => setGeminiKeyInput(e.target.value)}
@@ -236,7 +283,7 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                       {data?.has_gemini_api_key && (
                         <button
                           type="button"
-                          className="pill-btn"
+                          className="pill-btn sm"
                           onClick={async () => {
                             const updated = await api.patchSettings({ clear_gemini_api_key: true });
                             hydrate(updated);
@@ -247,11 +294,10 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                       )}
                     </div>
                   </div>
-                  <div className="settings-field">
-                    <label>Gemini 模型</label>
+                  <div className="field-group">
+                    <label className="field-label">Gemini 模型</label>
                     <input
                       className="input-ctrl"
-                      style={{ width: "100%" }}
                       value={geminiModel}
                       onChange={(e) => setGeminiModel(e.target.value)}
                     />
@@ -261,68 +307,63 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
               {llmProvider === "openai" && (
                 <>
-                  <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+                  <div className="field-inline">
                     <button
                       type="button"
-                      className="pill-btn"
-                      style={{ height: 26, fontSize: 11.5 }}
+                      className="pill-btn sm"
                       onClick={() => {
                         setOpenaiBaseUrl("https://api.openai.com/v1");
                         setOpenaiModel("gpt-4o-mini");
                       }}
                     >
-                      预设：OpenAI
+                      OpenAI
                     </button>
                     <button
                       type="button"
-                      className="pill-btn"
-                      style={{ height: 26, fontSize: 11.5 }}
+                      className="pill-btn sm"
                       onClick={() => {
                         setOpenaiBaseUrl("https://api.deepseek.com/v1");
                         setOpenaiModel("deepseek-chat");
                       }}
                     >
-                      预设：DeepSeek
+                      DeepSeek
                     </button>
                     <button
                       type="button"
-                      className="pill-btn"
-                      style={{ height: 26, fontSize: 11.5 }}
+                      className="pill-btn sm"
                       onClick={() => {
                         setOpenaiBaseUrl("http://host.docker.internal:11434/v1");
                         setOpenaiModel("qwen2.5:14b");
                       }}
                     >
-                      预设：本地 Ollama
+                      本地 Ollama
                     </button>
                   </div>
-                  <div className="settings-field">
-                    <label>API Base URL</label>
+                  <div className="field-group">
+                    <label className="field-label">API Base URL</label>
                     <input
                       className="input-ctrl"
-                      style={{ width: "100%" }}
                       value={openaiBaseUrl}
                       onChange={(e) => setOpenaiBaseUrl(e.target.value)}
                     />
                   </div>
-                  <div className="settings-field">
-                    <label>模型名称</label>
+                  <div className="field-group">
+                    <label className="field-label">模型名称</label>
                     <input
                       className="input-ctrl"
-                      style={{ width: "100%" }}
                       value={openaiModel}
                       onChange={(e) => setOpenaiModel(e.target.value)}
                     />
                   </div>
-                  <div className="settings-field">
-                    <label>
+                  <div className="field-group">
+                    <label className="field-label">
                       API Key{" "}
-                      {data?.has_openai_api_key ? `（已配置：${data.openai_api_key_masked}，留空保持不变）` : "（本地 Ollama 可留空）"}
+                      {data?.has_openai_api_key ? `（已配置：${data.openai_api_key_masked}）` : "（本地 Ollama 可留空）"}
                     </label>
-                    <div style={{ display: "flex", gap: 6 }}>
+                    <div className="field-inline">
                       <input
                         type="password"
-                        className="input-ctrl grow"
+                        className="input-ctrl"
                         placeholder={data?.has_openai_api_key ? "已保存，输入新 Key 可覆盖" : "sk-..."}
                         value={openaiKeyInput}
                         onChange={(e) => setOpenaiKeyInput(e.target.value)}
@@ -330,7 +371,7 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                       {data?.has_openai_api_key && (
                         <button
                           type="button"
-                          className="pill-btn"
+                          className="pill-btn sm"
                           onClick={async () => {
                             const updated = await api.patchSettings({ clear_openai_api_key: true });
                             hydrate(updated);
@@ -346,25 +387,23 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
               {llmProvider === "anthropic" && (
                 <>
-                  <div className="settings-field">
-                    <label>
+                  <div className="field-group">
+                    <label className="field-label">
                       Anthropic API Key{" "}
                       {data?.has_anthropic_api_key ? `（已配置：${data.anthropic_api_key_masked}）` : "（未配置）"}
                     </label>
                     <input
                       type="password"
                       className="input-ctrl"
-                      style={{ width: "100%" }}
                       placeholder="sk-ant-..."
                       value={anthropicKeyInput}
                       onChange={(e) => setAnthropicKeyInput(e.target.value)}
                     />
                   </div>
-                  <div className="settings-field">
-                    <label>Claude 模型</label>
+                  <div className="field-group">
+                    <label className="field-label">Claude 模型</label>
                     <input
                       className="input-ctrl"
-                      style={{ width: "100%" }}
                       value={anthropicModel}
                       onChange={(e) => setAnthropicModel(e.target.value)}
                     />
@@ -372,19 +411,18 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                 </>
               )}
 
-              <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                <button type="button" className="pill-btn" onClick={handleTestLlm}>
+              <div>
+                <button type="button" className="pill-btn sm" onClick={handleTestLlm}>
                   测试连接
                 </button>
               </div>
             </>
           ) : tab === "tts" ? (
             <>
-              <div className="settings-field">
-                <label>默认美式朗读引擎（所有端共享后端缓存）</label>
+              <div className="field-group">
+                <label className="field-label">默认美式朗读引擎（共享服务端缓存）</label>
                 <select
                   className="select-ctrl"
-                  style={{ width: "100%" }}
                   value={ttsEngine}
                   onChange={(e) => setTtsEngine(e.target.value as typeof ttsEngine)}
                 >
@@ -396,11 +434,10 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
               </div>
 
               {ttsEngine === "edge" && (
-                <div className="settings-field">
-                  <label>Edge-TTS 美式音色</label>
+                <div className="field-group">
+                  <label className="field-label">Edge-TTS 美式音色</label>
                   <select
                     className="select-ctrl"
-                    style={{ width: "100%" }}
                     value={edgeVoice}
                     onChange={(e) => setEdgeVoice(e.target.value)}
                   >
@@ -413,12 +450,11 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
               )}
 
               {ttsEngine === "gemini" && (
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-                  <div className="settings-field">
-                    <label>Gemini TTS 模型</label>
+                <div className="field-row-2">
+                  <div className="field-group">
+                    <label className="field-label">Gemini TTS 模型</label>
                     <select
                       className="select-ctrl"
-                      style={{ width: "100%" }}
                       value={geminiTtsModel}
                       onChange={(e) => setGeminiTtsModel(e.target.value)}
                     >
@@ -426,11 +462,10 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                       <option value="gemini-3.8-flash-tts">gemini-3.8-flash-tts</option>
                     </select>
                   </div>
-                  <div className="settings-field">
-                    <label>音色 (Voice)</label>
+                  <div className="field-group">
+                    <label className="field-label">音色</label>
                     <select
                       className="select-ctrl"
-                      style={{ width: "100%" }}
                       value={geminiTtsVoice}
                       onChange={(e) => setGeminiTtsVoice(e.target.value)}
                     >
@@ -445,30 +480,27 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
               {ttsEngine === "openai" && (
                 <>
-                  <div className="settings-field">
-                    <label>TTS Base URL（例如 http://host.docker.internal:8880/v1）</label>
+                  <div className="field-group">
+                    <label className="field-label">TTS Base URL</label>
                     <input
                       className="input-ctrl"
-                      style={{ width: "100%" }}
                       value={openaiTtsBaseUrl}
                       onChange={(e) => setOpenaiTtsBaseUrl(e.target.value)}
                     />
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-                    <div className="settings-field">
-                      <label>模型</label>
+                  <div className="field-row-2">
+                    <div className="field-group">
+                      <label className="field-label">模型</label>
                       <input
                         className="input-ctrl"
-                        style={{ width: "100%" }}
                         value={openaiTtsModel}
                         onChange={(e) => setOpenaiTtsModel(e.target.value)}
                       />
                     </div>
-                    <div className="settings-field">
-                      <label>音色</label>
+                    <div className="field-group">
+                      <label className="field-label">音色</label>
                       <input
                         className="input-ctrl"
-                        style={{ width: "100%" }}
                         value={openaiTtsVoice}
                         onChange={(e) => setOpenaiTtsVoice(e.target.value)}
                       />
@@ -478,19 +510,18 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
               )}
 
               <div>
-                <button type="button" className="pill-btn" onClick={handleTestTts}>
-                  <Volume2 size={14} /> 试听美式发音
+                <button type="button" className="pill-btn sm" onClick={handleTestTts}>
+                  <Volume2 size={13} /> 试听美式发音
                 </button>
               </div>
             </>
           ) : (
             <>
-              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-                <div className="settings-field">
-                  <label>默认上传体裁模式</label>
+              <div className="field-row-2">
+                <div className="field-group">
+                  <label className="field-label">默认导入体裁</label>
                   <select
                     className="select-ctrl"
-                    style={{ width: "100%" }}
                     value={defaultMode}
                     onChange={(e) => setDefaultMode(e.target.value as GenerationMode)}
                   >
@@ -498,78 +529,62 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                     <option value="novel">小说沉浸模式</option>
                   </select>
                 </div>
-                <div className="settings-field">
-                  <label>默认 PDF 解析引擎</label>
+                <div className="field-group">
+                  <label className="field-label">默认 PDF 解析引擎</label>
                   <select
                     className="select-ctrl"
-                    style={{ width: "100%" }}
                     value={pdfEngine}
                     onChange={(e) => setPdfEngine(e.target.value as typeof pdfEngine)}
                   >
-                    <option value="pymupdf4llm">pymupdf4llm（默认极速）</option>
-                    <option value="docling">docling（可选深度版面）</option>
+                    <option value="pymupdf4llm">pymupdf4llm（极速）</option>
+                    <option value="docling">docling（深度版面）</option>
                   </select>
                 </div>
               </div>
 
               {data && (
-                <div className="panel-card" style={{ fontSize: 12.5, lineHeight: 1.7 }}>
-                  <div>
-                    <strong>PostgreSQL：</strong>
-                    <span style={{ color: "var(--ink-muted)" }}>{data.system.database_masked}</span>
-                  </div>
-                  <div>
-                    <strong>持久化目录：</strong>
-                    <span style={{ color: "var(--ink-muted)" }}>{data.system.data_dir}</span>
-                  </div>
-                  <div>
-                    <strong>当前统计：</strong>
-                    <span>
-                      书目 {data.system.books_count} 本 · 美音缓存 {data.system.tts_cache_count} 条 · UI 覆盖项{" "}
-                      {data.system.overrides_count} 个
-                    </span>
+                <div className="panel-card">
+                  <div className="field-group">
+                    <div>
+                      <strong>PostgreSQL：</strong>
+                      <span className="muted-text">{data.system.database_masked}</span>
+                    </div>
+                    <div>
+                      <strong>持久化目录：</strong>
+                      <span className="muted-text">{data.system.data_dir}</span>
+                    </div>
+                    <div>
+                      <strong>统计：</strong>
+                      <span className="muted-text">
+                        书目 {data.system.books_count} 本 · 美音缓存 {data.system.tts_cache_count} 条 · 配置项{" "}
+                        {data.system.overrides_count} 个
+                      </span>
+                    </div>
                   </div>
                 </div>
               )}
 
               <div>
-                <button type="button" className="pill-btn" onClick={handleReset}>
-                  <RotateCcw size={13} /> 恢复 .env 默认配置
+                <button type="button" className="pill-btn sm" onClick={handleReset}>
+                  <RotateCcw size={12} /> 恢复默认配置
                 </button>
               </div>
             </>
           )}
 
           {diagResult && (
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: 8,
-                padding: "8px 11px",
-                borderRadius: 8,
-                fontSize: 12.5,
-                background: "var(--surface)",
-                border: `1px solid ${diagResult.ok ? "var(--accent-2)" : "var(--danger)"}`,
-              }}
-            >
-              {diagResult.ok ? (
-                <CheckCircle2 size={15} color="var(--accent-2)" />
-              ) : (
-                <XCircle size={15} color="var(--danger)" />
-              )}
+            <div className={`diag-box ${diagResult.ok ? "ok" : "err"}`}>
+              {diagResult.ok ? <CheckCircle2 size={15} /> : <XCircle size={15} />}
               <span>{diagResult.msg}</span>
             </div>
           )}
 
-          {notice && <div style={{ fontSize: 12.5, color: "var(--accent)" }}>{notice}</div>}
+          {notice && <div className="notice-text">{notice}</div>}
         </div>
 
-        <div className="settings-footer">
-          <span style={{ fontSize: 11.5, color: "var(--ink-muted)" }}>
-            API Key 仅加密/脱敏存储于服务端 PostgreSQL
-          </span>
-          <div style={{ display: "flex", gap: 8 }}>
+        <div className="modal-footer">
+          <span className="muted-text">配置持久化存储于服务端数据库</span>
+          <div className="field-inline">
             <button type="button" className="pill-btn" onClick={onClose}>
               关闭
             </button>

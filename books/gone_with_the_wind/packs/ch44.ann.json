@@ -1,0 +1,1227 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p001",
+      "exact": "lap robe",
+      "short_gloss": "n. 乘马车时的护膝毛毯",
+      "note": "19世纪乘坐敞篷轻便马车过冬时，乘车人盖在膝盖和大腿上的厚毛毯或皮毯；斯嘉丽冷得把它一路拉到了腋下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p001",
+      "exact": "stout",
+      "short_gloss": "adj. 强硬的，坚决的",
+      "note": "熟词僻义：此处不指“胖壮”，而是形容佐治亚州议会拒绝批准修正案时那种毫不妥协的强硬立场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p001",
+      "exact": "martial law",
+      "short_gloss": "n. 军事管制，戒严令",
+      "note": "1867年联邦《重建法案》撤除原南方州政府后实施的军管制度，由联邦将军取代民政司法直接统辖地方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p002",
+      "exact": "stringent",
+      "short_gloss": "adj. 严苛的，严厉的",
+      "note": "常用来修饰法规、管束或条件极为苛刻；去年看似严厉的军管条例与波普将军新颁的禁令相比简直算得上宽仁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p002",
+      "exact": "writhed",
+      "short_gloss": "v. 痛苦翻滚，煎熬挣扎",
+      "note": "writhe 原指躯体因剧痛而扭动翻滚，此处以拟人手法写出全州在军事高压与受辱前景下无力挣脱的苦痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p002",
+      "exact": "went to their heads",
+      "short_gloss": "冲昏头脑，得意忘形",
+      "note": "惯用习语 go to one's head，像烈酒上头一样形容新得到的权势或吹捧让人丧失分寸、肆无忌惮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p002",
+      "exact": "Confronted with the prospect of negro rule, the future seemed dark and hopeless, and the embittered state smarted and writhed helplessly.",
+      "short_gloss": "修辞点睛：全州如伤躯般煎熬",
+      "note": "将“佐治亚州”化作一具满心怨愤、伤口火辣作痛却只能无力扭动的躯体，极具触觉痛感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人痛感",
+        "动词炼字"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "政治拟人化",
+            "生理痛感动词",
+            "绝望氛围"
+          ],
+          "plain_rewrite": "Facing the possibility of black rule, the angry people of Georgia felt hopeless and suffered in silence.",
+          "why_it_works": "不说“民众很愤怒、很无助”，而用 smarted（伤口刺痛）与 writhed（痛苦扭动）两个高度具象的身体动词赋予“state”生命痛感，使抽象的政治屈辱瞬间变成可感的皮肉煎熬。",
+          "takeaway": "描写群体性情绪或历史困局时，将集体名词直接当作“受伤的人体”来配用痛感动词，往往格外有力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p003",
+      "exact": "upholstery",
+      "short_gloss": "n. 车座软垫包面",
+      "note": "指马车座椅或家具的织物/皮革面料及填充内衬；斯嘉丽把弗兰克的手枪藏在车座衬垫夹层里防身。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p003",
+      "exact": "gallant",
+      "short_gloss": "adj. 豪迈有风度的",
+      "note": "南方传统极推崇“体面而英勇的姿态”，务实的斯嘉丽却在心里暗骂这种毫无实利的骨气只招来更大灾祸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p004",
+      "exact": "creek bottom",
+      "short_gloss": "n. 溪谷低洼地带",
+      "note": "美国南方地理用语，bottom 指溪流两岸地势低平潮湿的冲积洼地，往往贫瘠泥泞，是城市边缘最廉价的聚居区。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p004",
+      "exact": "clucked",
+      "short_gloss": "v. 发出啧啧声催马",
+      "note": "赶车人用舌头轻弹上腭发出清脆“哒哒”声以催促马匹加快小跑，声音画面感十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p004",
+      "exact": "sordid",
+      "short_gloss": "adj. 肮脏卑劣的",
+      "note": "兼指居住环境的污秽破败与生活秩序的道德沦丧，一词精准定调棚户区的恶劣声名。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p004",
+      "exact": "still",
+      "short_gloss": "n. 私酿酒作坊，蒸馏锅",
+      "note": "熟词僻义：作名词指隐藏在林间非法蒸馏廉价玉米威士忌的简易蒸馏装置或黑酒坊。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p005",
+      "exact": "slatterns",
+      "short_gloss": "n. 邋遢泼妇，粗俗女人",
+      "note": "贬义名词，指衣冠不整、举止粗鄙放荡的女子，贴合路边醉醺醺叫骂路人的棚户区妇人形象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p005",
+      "exact": "hurling",
+      "short_gloss": "v. 猛力抛掷，大声甩出",
+      "note": "hurl 原指用尽全力投掷石块或标枪，搭配 insults 让粗话仿佛带着物理冲击力般迎面砸来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p006",
+      "exact": "As long as she had Archie beside her, Scarlett had not given Shantytown a thought, because not even the most impudent negro woman dared laugh in her presence.",
+      "short_gloss": "条件+否定习惯+情态 dare",
+      "note": "As long as 引导时间条件从句，主句使用固定搭配 not give ... a thought（压根不放在心上）；because 从句内以 not even + 最高级主语强化威慑力，其中 dared 直接接不带 to 的动词原形 laugh。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p006",
+      "exact": "impudent",
+      "short_gloss": "adj. 厚颜放肆的",
+      "note": "形容毫无敬畏、敢当面挑衅顶撞的嚣张神态；有阿奇压阵时，再放肆的女人也不敢在斯嘉丽面前嬉笑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p006",
+      "exact": "try themselves",
+      "short_gloss": "故意捣乱，变本加厉找茬",
+      "note": "美国南方口语习惯表达，意为“故意拿出最坏的劲头试探底线、拼命惹事生非”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p007",
+      "exact": "privies",
+      "short_gloss": "n. 户外简陋茅厕",
+      "note": "privy 在19世纪专指屋外的木板旱厕；无人清理的茅厕臭气与柴烟、煎猪肉味交织出棚户区的真实质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p007",
+      "exact": "smartly",
+      "short_gloss": "adv. 利落响亮地",
+      "note": "熟词僻义：此处不指“聪明地”，而是形容手腕发力干脆利落，鞭绳抽在马背上发出清脆一响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p007",
+      "exact": "As she passed the trail leading down to the settlement she looked with distaste at the group of shacks squatting in the hollow in the dreary slant of the afternoon sun.",
+      "short_gloss": "修辞点睛：棚屋“蹲踞”洼地",
+      "note": "一个 squatting 将破败窝棚写活成伏于低谷的龌龊蛰伏之物，与斜照寒阳共同渲染出阴郁的不祥感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动词拟物",
+        "氛围烘托"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟态动词",
+            "光影渲染",
+            "贬义画面"
+          ],
+          "plain_rewrite": "As she drove past the path to the settlement, she felt disgusted looking at the ugly shacks standing in the valley in the dim late-afternoon light.",
+          "why_it_works": "常规写法只会说 standing 或 lying，而作者选用了带压抑、邋遢姿势感的 squatting（蹲踞），再配合 dreary slant（凄冷的斜光），既拍出棚户区的地形低矮，又把斯嘉丽的嫌恶直接融进景物姿态里。",
+          "takeaway": "写低矮破旧的建筑群时，用 squat、huddle 等含身体姿势的动词，比单纯加 ugly、old 更能传递压迫感。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p008",
+      "exact": "lose her wits",
+      "short_gloss": "慌了手脚，失去镇定",
+      "note": "wits 指清醒的头脑与应变力；心虽吓到嗓子眼，斯嘉丽却没有乱了方寸，瞬间勒停马车抓起手枪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p009",
+      "exact": "muster",
+      "short_gloss": "v. 鼓起，竭力聚拢",
+      "note": "常与 courage、strength 等抽象名词连用，写她在惊魂未定中强行挤出全部严厉腔调来壮胆震慑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p013",
+      "exact": "clad",
+      "short_gloss": "adj. 穿着……衣物的",
+      "note": "clothe 的文学化过去分词，常用于书面描绘人物外貌衣着（be clad in...）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p013",
+      "exact": "breeches",
+      "short_gloss": "n. 齐膝短裤，粗布工装裤",
+      "note": "19世纪男子常穿的粗斜纹棉布（denim）裤装，大萨姆一身褪色短裤配不合身的北军蓝色旧军装，显得滑稽又落魄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p015",
+      "exact": "gambolings",
+      "short_gloss": "n. 欢蹦乱跳，撒欢打闹",
+      "note": "gambol（雀跃欢跳）的动名词复数，常专写动物或幼兽兴奋地打转蹦跳，突出笨拙却纯真的喜悦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p015",
+      "exact": "mastiff",
+      "short_gloss": "n. 獒犬，大型看家犬",
+      "note": "体型威猛却对旧主极其温顺忠心的大型犬种；作者用它来比拟大萨姆兼具吓人块头与单纯忠诚的反差感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p015",
+      "exact": "His watermelon-pink tongue lapped out, his whole body wiggled and his joyful contortions were as ludicrous as the gambolings of a mastiff.",
+      "short_gloss": "修辞点睛：忠犬撒欢般的重逢",
+      "note": "鲜艳的“西瓜红”与“大型獒犬撒欢”的比喻，生动立住大萨姆的憨厚忠诚，也折射出旧主叙事的复杂底色。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动物喻体",
+        "感官白描"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "色彩意象",
+            "三连动作",
+            "反差比喻"
+          ],
+          "plain_rewrite": "He smiled broadly, moved his body excitedly, and looked funny because he was so big yet acted so happy.",
+          "why_it_works": "先以 watermelon-pink tongue 抓出极鲜亮的视觉特写，再用 lapped out、wiggled 等一连串动态，最后落到“巨獒撒欢”的明喻上——既有久别重逢的真挚温情，也无意中流露出斯嘉丽把大萨姆视作“庞大忠犬”的南方主仆心态。",
+          "takeaway": "把高大人物的笨拙狂喜比作大型猛犬的幼态撒欢，能同时写出体积压迫感与赤子般的亲昵。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p016",
+      "exact": "scrunching",
+      "short_gloss": "v. 咯吱挤捏，用力攥紧",
+      "note": "拟声词色彩浓厚的动词，写出大萨姆那双火腿般的大手把斯嘉丽的手指捏得骨节几乎嘎吱作响的巨大力道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p016",
+      "exact": "totin'",
+      "short_gloss": "v. 随身带着，扛着（方言）",
+      "note": "tote（携带、提背）的口语略读形式，是美国南方白人和黑人极高频使用的地道口语词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p018",
+      "exact": "fer a spell",
+      "short_gloss": "一小阵子，暂住一阵（方言）",
+      "note": "for a spell 的方言读音拼写；spell 在口语中指“一段不长的时间”，大萨姆急忙撇清自己只是在此临时落脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p018",
+      "exact": "aimin'",
+      "short_gloss": "v. 打算，准备（方言）",
+      "note": "aim to do 在美国南方及乡村方言里不指“瞄准”，而是极为常见的“打算、盘算去做某事”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p021",
+      "exact": "Scarlett remembered the hot day before the siege began when she and Rhett had sat in the carriage and the gang of negroes with Big Sam at their head had marched down the dusty street toward the entrenchments singing \"Go Down, Moses.\"",
+      "short_gloss": "长定语从句套并列+伴随分词",
+      "note": "主干 Scarlett remembered the hot day 后先接 before 修饰时间，再由 when 引导长定语从句，内部包含两组过去完成时并列分句（had sat... and ... had marched...），其间嵌有 with 独立结构（with Big Sam at their head）与句尾现在分词伴随状语 singing \"Go Down, Moses\"，如电影长镜头般重现围城旧景。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p022",
+      "exact": "bresswuks",
+      "short_gloss": "n. 胸墙掩体（黑人方言）",
+      "note": "军事名词 breastworks（齐胸高的土石防御胸墙）在旧南方黑人口语中的音变拼写。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p022",
+      "exact": "patterollers",
+      "short_gloss": "n. 抓奴巡逻队（方言）",
+      "note": "patrollers 的南方方言读法；南北战争时期南方专门在乡道盘查通行证（pass）、抓捕擅离种植园黑奴的巡查队。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p022",
+      "exact": "tek a shine ter",
+      "short_gloss": "看中，对……产生好感（方言）",
+      "note": "地道美式习语 take a shine to 的方言拼写，指北军上校一眼看中忠厚强壮的大萨姆并留他照看马匹靴子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p023",
+      "exact": "bigitty",
+      "short_gloss": "adj. 神气活现的",
+      "note": "美国南方及黑人方言词，带有几分憨直的自嘲意味，形容小人物骤然得势时觉得自己格外了不起的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p023",
+      "exact": "body serbant",
+      "short_gloss": "n. 贴身男仆（方言）",
+      "note": "body servant 的黑人方言拼写；在旧种植园等级中，照料主人衣食起居的贴身男仆（如波克）远比田间苦力体面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p025",
+      "exact": "honin' ter",
+      "short_gloss": "v. 渴望，一心想（方言）",
+      "note": "honing to 的方言缩读（本义磨刀霍霍，南方口语引申为“心痒难耐地渴望”），写黑人战后普遍想尝尝“自由”滋味的念头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p025",
+      "exact": "dan you kin shake a stick at",
+      "short_gloss": "多得数不过来（方言夸张语）",
+      "note": "美国民间熟语 more ... than you can shake a stick at 的方言拼写，形容纽约和波士顿街头马车多到数不胜数。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p028",
+      "exact": "lak ter drap in mah tracks",
+      "short_gloss": "惊得差点当场瘫倒（方言）",
+      "note": "like to drop in my tracks 的方言形式，形容受宠若惊到双腿发软、差点原地倒下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p028",
+      "exact": "'spensive",
+      "short_gloss": "adj. 昂贵的（方言）",
+      "note": "expensive 省略首音节的方言拼写；大萨姆习惯性地把自己的身价等同于战前高价奴隶，反证杰拉尔德当年绝不会让人鞭打他。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p029",
+      "exact": "lit out",
+      "short_gloss": "拔腿开溜，悄悄动身离开",
+      "note": "美国经典口语短语 light out 的过去式，指不辞而别、连夜动身赶往南方老家。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p029",
+      "exact": "vittles",
+      "short_gloss": "n. 饭菜吃食（方言）",
+      "note": "书面词 victuals 的常见美式方言拼写（读音相同），专指管饱实在的家常伙食。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p032",
+      "exact": "convent",
+      "short_gloss": "n. 天主教女修道院",
+      "note": "卡琳遁入查尔斯顿的修道院修行，但斯嘉丽懒得也无法向大萨姆解释清楚修女院是怎么回事，只含糊说她住在查尔斯顿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p035",
+      "exact": "tan de hides of",
+      "short_gloss": "狠狠收拾一顿，痛打（方言）",
+      "note": "tan the hide of 原意是把兽皮硝制鞣熟，美国口语用来夸张地形容把捣乱的人狠揍一顿、剥下一层皮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p038",
+      "exact": "furtive",
+      "short_gloss": "adj. 鬼鬼祟祟的",
+      "note": "精确勾勒出大萨姆心怀重罪、低头用光脚趾在土里画圈却不敢抬眼的紧张心虚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p041",
+      "exact": "Miss Scarlett, Ah got ter git outer 'Lanta. Ah got ter git ter Tara whar dey woan fine me. Ah--Ah done kilt a man.",
+      "short_gloss": "关键揭秘：大萨姆误杀北军士兵",
+      "note": "大萨姆不敢留下来当车夫的真相揭晓——他因失手掐死了一名醉酒挑衅的北军白人士兵而遭全城搜捕。斯嘉丽听后毫无道德震动，只想着如何保住“塔拉最好的工头”免上绞架。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p049",
+      "exact": "a piece",
+      "short_gloss": "往前一段路，一小程（方言）",
+      "note": "美国南方口语高频用法，a piece 跟在表移动的动词后指“一段不算太远的距离”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p054",
+      "exact": "slab-sided",
+      "short_gloss": "adj. 粗切毛边木板搭成的",
+      "note": "slab 指原木开锯时带树皮的最外层下脚料薄板；用这种廉价粗板钉出的宿舍四面透风，足见加拉赫极力压榨囚工成本。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p054",
+      "exact": "apportioned",
+      "short_gloss": "v. 分配，划拨",
+      "note": "apportion 常用于按份额分配物资或人手，斯嘉丽把五个租借囚犯“划拨”给分厂，字里行间尽显对人命的物化视点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p054",
+      "exact": "shackles",
+      "short_gloss": "n. 脚镣，铁镣铐",
+      "note": "锁住囚工双踝的沉重铁镣；行走时铁链哐当作响，直接引出后文脚踝被生生磨烂的惨象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p054",
+      "exact": "apathy",
+      "short_gloss": "n. 麻木不仁，死气沉沉",
+      "note": "词根 pathy（情感）加否定前缀 a-，形容囚犯在饥饿与鞭打长期折磨下彻底熄灭了眼神与反抗念头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p054",
+      "exact": "Their convict uniforms were dirty and foul with sweat, shackles clanked between their ankles when they moved tiredly, and there was an air of apathy and despair about them.",
+      "short_gloss": "修辞点睛：多感官白描囚工惨状",
+      "note": "视觉污垢、汗臭嗅觉与铁镣听觉并举，再由实入虚收束在“麻木与绝望”，如一幅极冷峻的写实速写。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "多感官描写",
+        "由实入虚"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视听嗅联动",
+            "三段式递进",
+            "现实主义白描"
+          ],
+          "plain_rewrite": "The prisoners wore dirty clothes, had chains on their feet, and looked very sad and hopeless.",
+          "why_it_works": "全句不做任何情绪化谴责，而是按“视觉/嗅觉（dirty and foul with sweat）→ 听觉（clanked）→ 整体气场（apathy and despair）”推进，让读者自己听见铁链声、闻见酸臭味，从而感受到比直呼“可怜”深重得多的窒息感。",
+          "takeaway": "刻画悲惨境遇时，用“衣服气味+器物声响+神态气场”的递进白描，远胜于堆砌形容词抒情。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p056",
+      "exact": "laconically",
+      "short_gloss": "adv. 言简意赅地",
+      "note": "源自以惜字如金闻名的古希腊斯巴达（Laconia）地区，生动写出加拉赫面对女东家盘问时有恃无恐的冷硬敷衍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p057",
+      "exact": "ails",
+      "short_gloss": "v. 使不适，得什么毛病",
+      "note": "略带古风与口语感的及物动词，“What ails him?”即“他到底哪里不舒服 / 犯了什么病？”",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p060",
+      "exact": "nekkid",
+      "short_gloss": "adj. 光着身子的（方言）",
+      "note": "naked 的美国南方方言音变拼写，加拉赫故意用“里面那人没穿衣服”作挡箭牌，拦住斯嘉丽不让她进工棚验伤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p064",
+      "exact": "a goose walking across her grave",
+      "short_gloss": "突生不祥预感，背脊发凉",
+      "note": "源自西方民间俗谚“someone walking over your grave”，指毫无征兆地浑身打了个冷战、顿觉事态阴森不妙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p065",
+      "exact": "sinister",
+      "short_gloss": "adj. 阴森不祥的",
+      "note": "形容表面平静下藏着残忍或危险的气息；与休·埃尔辛掌管时期相比，如今的伐木营地令斯嘉丽不寒而栗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p065",
+      "exact": "These convicts were so far away from everything, so completely at the mercy of Johnnie Gallegher, and if he chose to whip them or otherwise mistreat them, she would probably never know about it.",
+      "short_gloss": "双 so 平行表语+条件盲区从句",
+      "note": "前半句用两个平行的 so... 表语结构强化空间与权力双重孤立（at the mercy of 意为“任人宰割”），后半句以 and 引出 if 条件从句（otherwise 作副词表“以其他方式”），点明外包监工制无法监管的制度黑洞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p067",
+      "exact": "mulatto",
+      "short_gloss": "n. 黑白混血儿（旧称）",
+      "note": "19世纪美国常用词汇（现代英语中多已弃用或视为冒犯），指具有黑人与白人混血血统的人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p067",
+      "exact": "curtsy",
+      "short_gloss": "n. 屈膝礼",
+      "note": "女性向地位高于自己的对象行礼时微屈双膝的礼节；此处“dropped a half curtsy”写出丽贝卡既心虚害怕又敷衍了事的神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p067",
+      "exact": "corn pone",
+      "short_gloss": "n. 粗玉米面硬饼",
+      "note": "美国南方传统穷人主食，只用玉米粉、水和盐烤成，不放猪油和鸡蛋时干硬寡淡、难以下咽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p070",
+      "exact": "side meat",
+      "short_gloss": "n. 猪腹咸肉，带膘咸猪肉",
+      "note": "美国南方厨房常见食材，即猪胁腹部肥瘦相间的腌肉；煮黑眼豆不放咸猪肉提油水，根本扛不住重体力活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p075",
+      "exact": "pantry",
+      "short_gloss": "n. 食品储藏室，食材壁橱",
+      "note": "专门存放面粉桶、火腿、糖和咖啡等耐储食品的小隔间；斯嘉丽一把拉开橱门，立刻拆穿了克扣口粮的骗局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p075",
+      "exact": "sorghum",
+      "short_gloss": "n. 甜高粱糖浆",
+      "note": "内战及重建期南方因蔗糖紧缺而普遍熬制的平价糖浆，是劳力和贫苦家庭补充热量的重要甜味剂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p076",
+      "exact": "bushels",
+      "short_gloss": "n. 蒲式耳（容积单位）",
+      "note": "英美传统干货农产品计量单位（1蒲式耳约合35.2升），常用于计量红薯、土豆或谷物。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p076",
+      "exact": "yams",
+      "short_gloss": "n. 红薯，甘薯",
+      "note": "在美国南方日常用语中，yams 往往指橙肉香甜的软心红薯，与后文指白皮土豆的 Irish potatoes 相区分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p079",
+      "exact": "chafing",
+      "short_gloss": "n./v. 摩擦擦伤",
+      "note": "chafe 指粗糙硬物反复刮擦皮肤导致红肿溃烂，写尽沉重铁镣对裸露脚踝日复一日的折磨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p083",
+      "exact": "abject",
+      "short_gloss": "adj. 卑微绝望的",
+      "note": "高级书面贬义词，描绘长期遭受暴力高压后连开口诉苦都不敢、彻底失去尊严的畏缩模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p083",
+      "exact": "imploringly",
+      "short_gloss": "adv. 哀求地，乞怜地",
+      "note": "implore（苦苦哀求）的副词；那名囚工怕遭事后报复不敢出声，只敢飞快抬头向斯嘉丽投去求救的眼神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p087",
+      "exact": "voraciously",
+      "short_gloss": "adv. 狼吞虎咽地",
+      "note": "voracious（极度贪吃/贪婪的）的副词形式，生动勾勒出饿极的囚工生怕食物转眼被夺走、拼命往嘴里塞火腿的惨相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p088",
+      "exact": "scoundrel",
+      "short_gloss": "n. 无赖，卑鄙恶棍",
+      "note": "19世纪常见厉声斥责词，斯嘉丽当面怒骂加拉赫盗卖自己寄来的军粮口粮、良心坏透。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p088",
+      "exact": "lowering",
+      "short_gloss": "adj. 阴沉怒目逼人的",
+      "note": "熟词僻义（注意此处读 /ˈlaʊərɪŋ/ 而非“降低”的 /ˈloʊərɪŋ/），专指眉头压低、面孔如暴雨前乌云般阴鸷凶狠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p091",
+      "exact": "good riddance",
+      "short_gloss": "走得好！总算甩掉祸害",
+      "note": "口语感叹语（常省自 good riddance to bad rubbish），表示巴不得讨厌的人赶紧滚蛋，但精明的斯嘉丽忍住没脱口而出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p091",
+      "exact": "For a moment it was on Scarlett's hot tongue to cry: \"Go and good riddance!\" but the cool hand of caution stopped her.",
+      "short_gloss": "修辞点睛：滚烫冲动与冰冷算计",
+      "note": "“滚烫的舌尖”与“冷静谨慎的手”构成触觉冷热对撞，一秒之间就把斯嘉丽克制怒火、盘算利益的内心拉锯写活了。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷热对比",
+        "心理具象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "触觉隐喻",
+            "冷暖对立",
+            "动作化心理"
+          ],
+          "plain_rewrite": "For a second Scarlett almost angrily told him to leave, but then she thought carefully and stopped herself.",
+          "why_it_works": "作者将情绪直接具象为身体器官的温差碰撞：冲动是 hot tongue（发烫的舌头），理智是 cool hand（凉爽稳健的手按住她），无需繁琐心理分析就写尽她在暴怒中瞬间算清利弊的商人本能。",
+          "takeaway": "表现人物“怒到嘴边又硬生生咽回去”的瞬间，不妨用冷与热两种身体触觉来正面交锋。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p092",
+      "exact": "fallen down on",
+      "short_gloss": "失职，没能兑现（约定）",
+      "note": "美式口语短语 fall down on a bargain/job，意为“没把答应的事办成、掉链子”，加拉赫以此理直气壮反咬一口。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p092",
+      "exact": "lick",
+      "short_gloss": "n. 鞭打，抽打一记",
+      "note": "熟词僻义：19世纪美国南部及乡村口语中，a lick 可指皮鞭或棍棒抽打一下；加拉赫轻描淡写把暴打说成“偶尔挨一两下”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p092",
+      "exact": "scum",
+      "short_gloss": "n. 渣滓，社会人渣",
+      "note": "原指液体沸腾时浮面的污沫，引申指最卑劣无用之人；加拉赫以此称呼囚犯，暴露他对这批劳力彻底非人化的残酷态度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p093",
+      "exact": "flintier",
+      "short_gloss": "adj. 更如铁石般冷硬的",
+      "note": "flint（坚硬的燧石、打火石）的形容词比较级，生动形容加拉赫脸部线条和心肠硬如石头，毫无转圜余地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p093",
+      "exact": "quandary",
+      "short_gloss": "n. 进退两难窘境",
+      "note": "高阶抽象名词，指陷入两难不知如何决断的困境——既想辞退这个偷窃暴徒，又怕当晚无人替她看管囚犯、耽误木材大单。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p095",
+      "exact": "call it square",
+      "short_gloss": "一笔勾销，算两清了",
+      "note": "square 在口语中表“账目结清、互不相欠”；加拉赫看准斯嘉丽舍不得放走他，顺水推舟提出扣十美元薪水了事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p096",
+      "exact": "gnawing",
+      "short_gloss": "v. 费力啃咬，啮啃",
+      "note": "gnaw 常指动物用牙齿一下下啃噬骨肉，此处写饥肠辘辘的囚工低头死死啃着火腿块，惨不忍睹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p096",
+      "exact": "She ought to get rid of Johnnie Gallegher. He was a thief and a brutal man. There was no telling what he did to the convicts when she wasn't there. But, on the other hand, he was smart and, God knows, she needed a smart man. Well, she couldn't part with him now. He was making money for her.",
+      "short_gloss": "关键转折：斯嘉丽为逐利纵容暴行",
+      "note": "斯嘉丽明知加拉赫既偷盗又施暴，却只因他能赚大钱而决定姑息留用。这一刻标志着她在残酷经商中正式突破了起码的人道底线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p097",
+      "exact": "shortly",
+      "short_gloss": "adv. 生硬简短地",
+      "note": "熟词僻义：此处并非时间副词“不久”，而是描写她心里憋屈却无计可施，只得硬邦邦甩出一句扣二十美元了结。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p099",
+      "exact": "salved",
+      "short_gloss": "v. 宽慰，敷药安抚（良心）",
+      "note": "salve 本义是涂在伤口上的药膏，比喻斯嘉丽拿“他们犯了法才活该坐牢”这套歪理来给刺痛的良心抹药止疼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p099",
+      "exact": "If he should cause the death of one of them she would be as guilty as he was, for she had kept him in charge after learning of his brutalities.",
+      "short_gloss": "should 虚拟条件+因果道义剖析",
+      "note": "主从句采用 If... should... / would be... 的虚拟语气，对未来万一闹出人命作出冷静预判；as guilty as 作同级比较，随后由 for 引导长原因分句，并用过去完成时 had kept 强调“知情后仍留用”的共谋责任。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p100",
+      "exact": "lumber room",
+      "short_gloss": "n. 堆放杂物的储藏间",
+      "note": "旧式大宅里用来塞进笨重破旧家具、眼不见为净的杂物间；“放进头脑的杂物间关上门”成了斯嘉丽逃避道德痛苦的标志性动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p100",
+      "exact": "\"Oh, I'll think of them later,\" she decided, and pushed the thought into the lumber room of her mind and shut the door upon it.",
+      "short_gloss": "修辞点睛：心智杂物间关门术",
+      "note": "全书最著名的斯嘉丽式心理意象：将良心愧疚视作碍事旧物，硬塞进“脑海杂物间”顺手锁门，传神无比。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "空间暗喻",
+        "人物核心"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空间化暗喻",
+            "行动收束",
+            "性格点睛"
+          ],
+          "plain_rewrite": "\"Oh, I'll worry about them later,\" she told herself, and forced herself to forget the problem.",
+          "why_it_works": "把大脑喻为一间屋子里的 lumber room（杂物间），再用 pushed（塞进去）和 shut the door（关上门）两个干脆利落的物理动作来写心理逃避——既体现她面对高压时近乎残忍的专注力，也揭露她不断封存良知的自欺本能。",
+          "takeaway": "写人刻意压抑某种念头或悔意时，将其比作“把东西塞进抽屉或杂物间上锁”，能立刻带来强烈的画面与性格辨识度。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p101",
+      "exact": "boughs",
+      "short_gloss": "n. 粗壮树枝，大树桠",
+      "note": "较 branch 更偏文学色彩、多指主干分出的粗大树枝；寒风穿过暮色森林，吹得光秃大枝咔咔作响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p101",
+      "exact": "With the disappearance of the sun, a bitter chill had fallen on the twilight world and a cold wind blew through the dark woods, making the bare boughs crack and the dead leaves rustle.",
+      "short_gloss": "修辞点睛：暮林寒声预示危机",
+      "note": "落日退场、刺骨寒意降临，黑林间枯枝折裂与残叶沙沙声交织，为紧随其后的劫道惊魂铺满惊悚前奏。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "环境伏笔",
+        "视听通感"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "氛围转场",
+            "拟声动词",
+            "危机铺垫"
+          ],
+          "plain_rewrite": "After the sun went down, it got very cold and windy in the dark woods around the road.",
+          "why_it_works": "句子先以 With the disappearance of the sun 切暗光线，再用 bitter chill 落下体感，最后借现在分词短语 making... crack and... rustle 放大细碎诡异的林间声响，让读者跟随斯嘉丽一起绷紧神经等待黑暗里的脚步声。",
+          "takeaway": "动作戏爆发前的转场，可通过“光线骤暗+气温骤降+细微脆响”三步营造紧绷的悬疑张力。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p102",
+      "exact": "drew rein",
+      "short_gloss": "勒住马缰停步",
+      "note": "驾车或骑马固定习语（rein 不加冠词），指拉紧缰绳让马放慢或停下等候。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p102",
+      "exact": "dress Sam down",
+      "short_gloss": "狠狠训斥一顿",
+      "note": "源自军旅或日常的生动习语 dress someone down，意为“毫不留情地痛骂、训斥某人一顿”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p104",
+      "exact": "shied",
+      "short_gloss": "v. （马）受惊猛然闪避",
+      "note": "shy 作动词的熟词僻义：专指马匹因突遇人影或异响惊吓而猛地向旁闪跳或受阻停顿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p106",
+      "exact": "Giddap",
+      "short_gloss": "int. 驾！快跑！",
+      "note": "get up 的赶马连读方言音变，驾车人轻呼此词并抖动缰绳催马疾驰脱身。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p107",
+      "exact": "bridle",
+      "short_gloss": "n. 马笼头，马勒",
+      "note": "套在马头部控制方向与速度的皮带嚼子装置；白人歹徒一把拽住马勒，瞬间截死了整辆马车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "leering",
+      "short_gloss": "adj. 淫邪贼笑的",
+      "note": "leer 指流露色欲或凶狠恶意的斜视奸笑，将迎面扑来的黑人壮汉刻画得令人毛骨悚然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "point-blank",
+      "short_gloss": "adv. 抵近贴脸地",
+      "note": "原为火炮术语，指距离近到无需抬高仰角便可平射命中；此处形容斯嘉丽几乎抵近面门开枪射击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "wrenched",
+      "short_gloss": "v. 猛力拧夺，强行扭抢",
+      "note": "wrench 强调伴随剧痛的暴力拧扭动作，写出手枪被人硬生生从手中夺走时手腕几乎折断的力道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "rank",
+      "short_gloss": "adj. 腥臊恶臭的",
+      "note": "熟词僻义：作形容词不指“等级”，而是专指极其浓烈、令人作呕的体臭或腐臭味，使近身搏斗的窒息感扑面而来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "basque",
+      "short_gloss": "n. 贴身女式短上衣",
+      "note": "19世纪欧美女性日常穿的修身短上衣，从领口直到腰线紧扣着一排纽扣，如今被黑人一把从上到下硬生生撕开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "revulsion",
+      "short_gloss": "n. 极度嫌恶反感",
+      "note": "比 disgust 更猛烈的高阶名词，表达身心同时遭遇侵犯时排山倒海般的排斥与作呕感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "exact": "Then the black hand fumbled between her breasts, and terror and revulsion such as she had never known came over her and she screamed like an insane woman.",
+      "short_gloss": "高潮危机：棚户区弯道遇袭",
+      "note": "长期独自驾车的侥幸心理终于破灭，斯嘉丽在暮色林道遭流民与黑人壮汉暴力劫持、撕破衣襟。这一惊天暴行将彻底引爆亚特兰大的种族与治安风暴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p110",
+      "exact": "savagely",
+      "short_gloss": "adv. 凶狠拼命地",
+      "note": "写她被死死捂住嘴时丧失了淑女仪态，像濒死困兽一样一口狠狠咬住对方的手掌挣扎求生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p111",
+      "exact": "grappling",
+      "short_gloss": "v. 抱摔搏斗，贴身扭打",
+      "note": "grapple with 形容两人近身死死缠斗撕打在一起的画面；大萨姆孤身拖住暴徒，为斯嘉丽抢出驾车逃生的时间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p112",
+      "exact": "gait",
+      "short_gloss": "n. 步态，奔跑步伐",
+      "note": "常指马匹疾驰或人行走时的步法节奏；“struck a gait”写出马匹被抽疯了似地鞭打后爆发出失控狂奔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p114",
+      "exact": "Without slacking",
+      "short_gloss": "毫不减速，未松缰绳",
+      "note": "slacken/slack 在驾车中指放松速度；惊魂未定的斯嘉丽根本不敢勒马停下，只敢一路飞驰着回头偷看。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p114",
+      "exact": "pistons",
+      "short_gloss": "n. 蒸汽机活塞",
+      "note": "将工业时代的机械活塞喻指大萨姆狂奔时双腿高速有力的往复迈动，极具节奏感与力量感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p114",
+      "exact": "Without slacking, she looked trembling over her shoulder and saw Big Sam racing down the road behind her, his long legs working like hard-driven pistons.",
+      "short_gloss": "伴随分词+感官宾补+独立主格",
+      "note": "句首介词短语作条件/方式状语，主句中 trembling 作伴随状语修饰 looked；感官动词 saw 后接现在分词宾补 racing，句尾用“名词 + 现在分词”（his long legs working...）构成独立主格结构，画面动感极强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p116",
+      "exact": "corset cover",
+      "short_gloss": "n. 束胸外衬小衣",
+      "note": "19世纪女性穿在紧身胸衣外层、连衣裙或短上衣里面的贴身棉质罩衫，属于绝不能在外人面前显露的私密内衣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 43,
+      "paragraph_id": "c44-p117",
+      "exact": "mek tracks",
+      "short_gloss": "撒腿狂奔，拼命飞跑（方言）",
+      "note": "地道美式习语 make tracks 的黑人方言发音拼写，字面意为在路上踩出急促脚印，表示火速狂奔逃离险地。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "独自驾车的险兆应验：棚户区弯道遇袭",
+      "line_style": "dashed",
+      "from_chapter": 43,
+      "from_pid": "c44-p006",
+      "from_exact": "since she had been forced to drive alone, there had been any number of annoying, maddening incidents.",
+      "to_chapter": 43,
+      "to_pid": "c44-p109",
+      "to_exact": "the black hand fumbled between her breasts, and terror and revulsion such as she had never known came over her",
+      "note": "开篇第6段点出失去阿奇贴身护送后，斯嘉丽每次经过棚户区都屡遭骚扰却固执不肯停驶；日落归途的同一处弯道，她终于为这份侥幸付出了生死攸关的代价。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "从“尝鲜自由”到“受够自由”：大萨姆的北方幻灭",
+      "line_style": "solid",
+      "from_chapter": 43,
+      "from_pid": "c44-p025",
+      "from_exact": "Ah wuz honin' ter try disyere freedom fo' Ah went home",
+      "to_chapter": 43,
+      "to_pid": "c44-p029",
+      "to_exact": "An done had nuff freedom.",
+      "note": "大萨姆在纽约与波士顿亲历北方白人“嘴上喊先生、心底却疏离害怕黑人”的冷漠现实后，从当初满怀好奇想尝尝自由滋味，彻底转变为“自由已经受够了”，甘愿扒货车重回塔拉。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "“这里不安全”的警语化作舍命相救",
+      "line_style": "solid",
+      "from_chapter": 43,
+      "from_pid": "c44-p035",
+      "from_exact": "It ain' safe fer you.",
+      "to_chapter": 43,
+      "to_pid": "c44-p111",
+      "to_exact": "\"Run, Miss Scarlett!\" yelled Sam, grappling with the negro;",
+      "note": "大萨姆白天才刚刚告诫斯嘉丽棚户区一带极度危险、替她赶跑挑衅的黑人女子；黄昏他因在路旁等她送回塔拉，竟真在千钧一发之际冲出黑暗扑倒暴徒，救回旧主一命。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Military District Number Three",
+      "entity_type": "Location",
+      "summary": "第三军事管区。1867年美国联邦政府因佐治亚州议会拒批宪法修正案而废除其州政府建制，将其与佛罗里达、亚拉巴马合并划归联邦将军直接统辖的军事管区。",
+      "first_paragraph_id": "c44-p001"
+    },
+    {
+      "name": "General Pope",
+      "entity_type": "Character",
+      "summary": "联邦少将约翰·波普，新任第三军事管区司令官，他颁布的军事管制条例比此前更为严苛，使佐治亚州陷入对黑人掌权与治安失控的深重恐慌。",
+      "first_paragraph_id": "c44-p002"
+    },
+    {
+      "name": "Rebecca",
+      "entity_type": "Character",
+      "summary": "约翰尼·加拉赫锯木厂囚工营的混血女厨子兼加拉赫的同居伴侣。平时只奉命给囚工煮无油水的黑眼豆与玉米饼，被斯嘉丽当场逼着拿出私藏火腿与咖啡救济囚工。",
+      "first_paragraph_id": "c44-p084"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 43,
+      "paragraph_id": "c44-p028",
+      "summary_zh": "南北反差：北方“口头尊重、心底惧嫌”的虚伪礼貌",
+      "note": "玛格丽特·米切尔借大萨姆质朴而直白的观察，呈现了小说中鲜明的南方立场视角：北方白人一口一个“奥哈拉先生”请他同席，心里却既厌恶黑人又害怕他，也不肯照料他生病；反衬大萨姆对塔拉旧主“严格管教却肯生病守夜”的深切依恋。",
+      "tags": [
+        "南北对比",
+        "人物视角"
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "paragraph_id": "c44-p099",
+      "summary_zh": "利欲压倒良知：面对囚工惨状的自我麻醉",
+      "note": "斯嘉丽清清楚楚知道加拉赫继续掌管分厂随时可能折磨死囚工、自己也将同罪，却仍迅速以“坐牢是他们自找的”说服自己，再将那一张张枯瘦麻木的脸塞进脑海“杂物间”。这一刻与上章瑞特“抛弃美德终将发生海变”的寓言形成冰冷呼应。",
+      "tags": [
+        "道德滑坡",
+        "心理刻画"
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "paragraph_id": "c44-p109",
+      "summary_zh": "近身搏杀与极度恐慌：全章惊险高潮",
+      "note": "作者用密集而极具感官冲击的短促动作写透危局：开枪无效、手枪被夺、扑鼻体臭、撕裂的上衣与慌乱的尖叫。向来强硬果决的斯嘉丽在暴力凌辱面前瞬间崩溃，为后续整座城市掀起的风暴埋下火种。",
+      "tags": [
+        "高潮冲突",
+        "感官张力"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 43,
+      "title": "第 44 章导读：黑夜伏击与良知的杂物间",
+      "note_type": "summary",
+      "content": "### 本章脉络\n随着联邦宣布废除佐治亚州政府建制、将其划入**第三军事管区（Military District Number Three）**并由**波普将军（General Pope）**实施更严厉的军管，亚特兰大与迪凯特之间的治安彻底恶化。阿奇离开后坚持独自驾车往返锯木厂的斯嘉丽，在三月的寒风里度过了惊心动魄的一天：\n\n1. **林边重逢与杀人隐情**：行经声名狼藉的棚户区弯道时，斯嘉丽意外撞见久别的大萨姆。大萨姆倾诉自己战后跟随北军上校前往纽约、波士顿“尝鲜自由”的幻灭经历——受够了北方人“嘴上叫先生、心里却惧嫌”的冷漠，只想回塔拉求一口踏实照顾；得知埃伦与杰拉尔德已逝后，他痛哭失声，又惊恐坦白自己因失手掐死一名挑衅的北军士兵正被追捕。斯嘉丽当即决定当晚掩护这位“自家人”逃回塔拉。\n2. **囚工营黑幕与良知妥协**：傍晚抵达约翰尼·加拉赫掌管的偏僻锯木厂后，斯嘉丽震惊发现几名租借囚工瘦骨嶙峋、脚踝被铁镣磨得鲜血淋漓。她闯进厨房逼迫女厨**丽贝卡（Rebecca）**拿出私藏火腿与咖啡，拆穿了加拉赫克扣口粮倒卖牟利的勾当。然而在加拉赫以“今晚就撂挑子”相要挟时，惦记着加急木材大单的斯嘉丽再次选择向利益低头，仅扣二十美元薪水便草草收场，并将不安的良心硬塞进头脑“杂物间”锁门了事。\n3. **暮色遇袭与舍命营救**：天黑归途中，斯嘉丽在棚户区弯道遭到一名白人流民与一名黑人壮汉联合劫杀。枪响未能退敌，手枪被夺、衣襟被撕裂之际，守在路边等候她送行的大萨姆纵身冲出黑暗击倒歹徒，护着惊魂未定、衣衫不整的斯嘉丽驾车狂奔脱险。\n\n### 核心看点\n- **道德底线的再度失守**：斯嘉丽在囚工营并非看不见暴虐，而是清醒计算后主动纵容——“他能帮我赚钱”压倒了“我可能间接害死人命”的负罪感，她日益硬化的商人铁石心肠在此暴露无遗。\n- **南北秩序下的大萨姆**：大萨姆对“自由”的失望与对塔拉的依恋，鲜明体现了原著浓郁的旧南方视角，也与他在危机时刻爆发出的忠勇护主形成呼应。\n- **风暴前夜的引线**：斯嘉丽冒着失贞与丧命的危险独自夜行遇袭，这桩轰动事件必将在已然剑拔弩张的亚特兰大引燃更大的波澜。"
+    }
+  ]
+}

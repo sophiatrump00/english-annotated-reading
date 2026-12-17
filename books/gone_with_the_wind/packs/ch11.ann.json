@@ -1,0 +1,760 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p001",
+      "exact": "indignant",
+      "short_gloss": "adj. 愤懑不平的",
+      "note": "指因遭不公对待或受人训斥而满心恼火，此处写斯嘉丽在伤兵医院被梅里韦瑟太太当众训斥后的委屈怨气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p001",
+      "exact": "bonneted",
+      "short_gloss": "v. 戴好阔边女帽（盛装）",
+      "note": "由名词 bonnet（系带软女帽）转化而来的动词分词；19世纪南方贵妇外出串门必戴体面礼帽，体现庄园礼俗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p001",
+      "exact": "round of calls",
+      "short_gloss": "例行串门拜访",
+      "note": "19世纪上流社会女性的社交常规，每周固定乘马车挨家登门致意（pay calls），斯嘉丽借故推辞正好腾出偷看信件的空档。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p002",
+      "exact": "prim",
+      "short_gloss": "adj. 拘谨端庄的",
+      "note": "形容空间或仪态一丝不苟、透着清冷的规矩感，与后文的 virginal（处女般纯洁）呼应，烘托梅兰妮卧房的素净气息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p002",
+      "exact": "rag rugs",
+      "short_gloss": "n. 碎布拼织地毯",
+      "note": "将旧布条裁剪编织而成的朴素小地毯，常见于美国十九世纪简朴卧室，反衬梅兰妮房间不尚奢华的风格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p002",
+      "exact": "shrine",
+      "short_gloss": "n. 圣龛，纪念祭坛",
+      "note": "原指供奉圣物的小殿，此处比喻梅兰妮把墙角布置成缅怀亡夫查尔斯的肃穆祭坛，暗含她把丈夫与事业神圣化的痴诚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p002",
+      "exact": "It was a prim, virginal little room and it lay still and warm in the slanting rays of the four-o'clock sun.",
+      "short_gloss": "修辞点睛：斜阳静室映人品",
+      "note": "用“拘谨素净的小屋”和“下午四点的斜阳”勾勒出静谧温暖的宗教般氛围，与斯嘉丽反锁房门准备偷窥的贼心形成讽刺对照。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "环境映衬",
+        "感官画面"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空间拟格",
+            "光影烘托"
+          ],
+          "plain_rewrite": "Melanie's small bedroom was neat, plain, quiet, and warmed by the late afternoon sunlight.",
+          "why_it_works": "prim 与 virginal 把房间写得仿佛修女斗室，lay still and warm 赋予空间呼吸般的静谧，再以 four-o'clock sun 的精确光影定格时刻，既塑造梅兰妮的纯洁，也反衬来者不善的侵犯感。",
+          "takeaway": "写人物性格不必直白评价，可以先用房间陈设与特定时刻的光线色温来为他代言。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p003",
+      "exact": "gold-hilted saber",
+      "short_gloss": "n. 金柄军刀（马刀）",
+      "note": "saber 为带微弧刃的骑兵佩刀，gold-hilted 指镀金护手刀柄；梅兰妮之父曾佩此刀参加美墨战争（1846–1848），象征家族荣耀传承。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p003",
+      "exact": "sash",
+      "short_gloss": "n. 军官佩带（斜肩饰带）",
+      "note": "十九世纪南北战争军官礼服上斜挎腰肩的丝质绶带，用来标识军阶与指挥身份。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p003",
+      "exact": "daguerreotype",
+      "short_gloss": "n. 达盖尔银版相片",
+      "note": "1839年问世的早期摄影技术，影像呈现在镀银铜板上，金属光泽会随视角闪烁，需长时间端坐摆拍，故查尔斯显得 stiff and proud。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p005",
+      "exact": "stricken of conscience",
+      "short_gloss": "受良心谴责，内心愧疚",
+      "note": "文雅书面表达（strike 的过去分词 stricken 表“遭受打击”），写斯嘉丽起初偷拆他人信件时吓得手抖的羞愧感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p005",
+      "exact": "adept",
+      "short_gloss": "adj. 熟练的，老练的",
+      "note": "常与 at 搭配（adept at doing），此处略带反讽地写斯嘉丽在“把烦心事抛诸脑后”这门心理逃避术上已然炉火纯青。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p005",
+      "exact": "attenuated",
+      "short_gloss": "adj. 被冲淡减弱的",
+      "note": "原指流体变稀或信号衰减，此处形容愧疚感经过一晚拖延后变得稀薄微弱，再也折磨不到她。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p005",
+      "exact": "I won't think of this or that bothersome thought now. I'll think about it tomorrow.",
+      "short_gloss": "关键性格线：“明天再想”哲学",
+      "note": "全书最著名的斯嘉丽式心理防御金句首次正式亮相：靠不断推迟直面道德与情感困境，她得以在无所顾忌中维持行动力，却也埋下迟钝自私的根源。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p006",
+      "exact": "endearments",
+      "short_gloss": "n. 亲昵爱称，柔情蜜语",
+      "note": "多用复数，指恋人或夫妻间的甜言蜜语与亲热称呼（如后文的 Darling 或 Sweetheart）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p008",
+      "exact": "leaped up at her",
+      "short_gloss": "扑面而来，跃入眼帘",
+      "note": "形象刻画目光刚落到信纸上，第一行称呼就仿佛主动跳进眼眶，呼应她急切验证阿什利是否动情的紧张心情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p009",
+      "exact": "lest",
+      "short_gloss": "conj. 唯恐，生怕",
+      "note": "书面连词，引导目的或担忧从句，后常接动词原形（虚拟语气），如 lest I be concealing（生怕我是在向你隐瞒）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p012",
+      "exact": "aught",
+      "short_gloss": "pron. 任何事（古雅用语）",
+      "note": "古典书面代词，相当于 anything；阿什利行文常用古雅词句，体现他深受古典文学熏陶的儒雅气质。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p012",
+      "exact": "turmoil",
+      "short_gloss": "n. 内心煎熬，精神动荡",
+      "note": "与前文的 physical safety（人身安危）构成对照：阿什利在前线真正在意的不是皮肉之苦，而是精神信念的撕裂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p014",
+      "exact": "seek the bubble reputation",
+      "short_gloss": "在炮口追逐泡沫虚名（典故）",
+      "note": "化用莎士比亚《皆大欢喜》第二幕第七场“七龄诗”名句（Seeking the bubble reputation / Even in the cannon's mouth），讽刺军人在炮火中搏取脆弱浮名，凸显阿什利的书卷气与反战清醒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p014",
+      "exact": "studious",
+      "short_gloss": "adj. 笃志读书的，书卷气的",
+      "note": "形容沉潜书斋、好学深思的性情，与“天生军人”针锋相对，点明阿什利误入战场的错位感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p014",
+      "exact": "entice",
+      "short_gloss": "v. 鼓动诱引，挑动脚步",
+      "note": "此处拟人化军鼓之声“诱引双足迈向战场”，搭配 bugles stir my blood 形成对称，表明战争煽动对阿什利毫无魔力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p014",
+      "exact": "States' Rights",
+      "short_gloss": "n. 州权主义（南北战争口号）",
+      "note": "美国南方各州反对联邦政府干涉蓄奴及内政的宪法主张，与 King Cotton（棉花为王）、Slavery（奴隶制）并列为煽动开战的三大政治口号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p014",
+      "exact": "For, Melanie, bugles do not stir my blood nor drums entice my feet and I see too clearly that we have been betrayed, betrayed by our arrogant Southern selves, believing that one of us could whip a dozen Yankees, believing that King Cotton could rule the world.",
+      "short_gloss": "修辞点睛：双对仗+复沓痛陈",
+      "note": "先以“军号不动心、战鼓不诱足”对仗立意，再以 betrayed, betrayed 与 believing..., believing... 两次复沓痛剖南方自欺欺人的傲慢。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对仗复沓",
+        "反战独白"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "否定对仗",
+            "复沓递进",
+            "分词平行"
+          ],
+          "plain_rewrite": "Military music does not excite me, and I realize we misled ourselves through Southern pride into thinking we could easily defeat the North and control the world with cotton.",
+          "why_it_works": "先用 bugles/blood 与 drums/feet 构成视听与身体的双层拒绝；接着 betrayed 重复顿挫，像一声声叹息，紧跟两个 believing 分词短语把狂热口号摊开在冷峻理智面前，抒情与反思浑然一体。",
+          "takeaway": "写内心痛彻的觉醒时，可用“动词重复 + 两个平行的现在分词从句”制造由近及远的节奏撞击。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "darkies",
+      "short_gloss": "n. 黑奴（十九世纪南方旧称）",
+      "note": "南北战争前后南方白人常用的口语称呼（今属冒犯性历史词汇），在此处折射出阿什利温和却仍根植于种植园等级秩序的视角。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "magnolias",
+      "short_gloss": "n. 广玉兰，南方木兰花",
+      "note": "美国南方种植园的标志性植物，白色硕大花朵常在月夜下泛出幽微清辉，是老南方优雅梦境的经典图腾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "windlass",
+      "short_gloss": "n. 井口绞盘，辘轳",
+      "note": "农庄水井上用来摇绳升降木桶的手动卷筒装置，摇动时发出的咯吱声是最具乡土安宁感的日常白噪音。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "bottom lands",
+      "short_gloss": "n. 河畔冲积低地（肥沃洼地）",
+      "note": "指紧邻河道、土壤肥沃且傍晚易起薄雾的沿岸平地（如弗林特河畔滩涂），美式乡村地理常用词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "no matter how the die may fall",
+      "short_gloss": "无论胜负命运如何落定",
+      "note": "源自掷骰子（die 是 dice 的单数）决定生死命运的比喻，意指不管战局最终朝哪一面翻盘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "Instead, I see Twelve Oaks and remember how the moonlight slants across the white columns, and the unearthly way the magnolias look, opening under the moon, and how the climbing roses make the side porch shady even at the hottest noon.",
+      "short_gloss": "修辞点睛：月光与庭院的感官诗",
+      "note": "连用三个记忆画面——斜照白柱的月光、月下初绽如仙境的木兰、正午遮荫的爬藤玫瑰——把抽象的家国情怀落到触手可及的庭院光阴。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "连词叠用",
+        "视觉光影"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "多连词叠用(Polysyndeton)",
+            "意象具象化"
+          ],
+          "plain_rewrite": "Instead, I picture Twelve Oaks with moonlight on its columns, magnolias blooming at night, and roses shading the porch at noon.",
+          "why_it_works": "反复以 and 连接三个由 how 引导的记忆片段，模仿思绪在夜色里缓慢流淌的呼吸感；昼夜双景（moonlight 与 hottest noon）并置，让“十二橡树”成为超越时间的伊甸园。",
+          "takeaway": "把抽象的“怀乡/爱国”化为三件极具体的光影、植物与温度细节，远比宏大口号更动人。"
+        }
+      }
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "exact": "And that is why I'm here who have no love of death or misery or glory and no hatred for anyone.",
+      "short_gloss": "隔位先行词定语从句",
+      "note": "who 引导的非限制性定语从句并不修饰紧邻的 here，而是跨越表语从句远距离修饰主语 I（故从句谓语随 I 用复数形式 have 而非 has），构成极具书卷古典韵味的倒插句法。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p016",
+      "exact": "acquisitiveness",
+      "short_gloss": "n. 贪敛聚财，唯利是图",
+      "note": "由 acquire（获取）衍生出的抽象名词，指一心攫取财富的贪婪劲儿，是南方农业贵族最鄙视的北方工商业习气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p016",
+      "exact": "sneer",
+      "short_gloss": "v. 嗤之以鼻，冷笑嘲讽",
+      "note": "既指嘴角带刺的冷笑表情，也指言语间的轻蔑讥讽；搭配 at 使用（at whose... we now sneer）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p018",
+      "exact": "Cause",
+      "short_gloss": "n. 崇高大义（邦联常用大写）",
+      "note": "在南方文献中首字母大写的 Cause（全称常作 Lost Cause，“失落的事业”）特指邦联军民自认为捍卫传统生活方式的圣战，阿什利却已清醒看出它从第一枪响起便已注定败亡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p019",
+      "exact": "uneventful",
+      "short_gloss": "adj. 平静无波的，波澜不惊的",
+      "note": "由 un- + event + -ful 构成，在阿什利眼中，“没有大事发生、只管读书听乐做梦”才是人生最理想的岁月。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "arsenals",
+      "short_gloss": "n. 兵工厂，军械库",
+      "note": "指制造和储存枪炮弹药的军事工业设施，点出农业为主的南方在重工业实力上与北方的致命差距。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "bottle us up",
+      "short_gloss": "将我方严密封锁围困",
+      "note": "口语形象喻指像塞住瓶口一样截断海岸线，令南方棉花运不出去、军需药品运不进来（即林肯政府实施的“蟒蛇计划”海上封锁）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "muskets",
+      "short_gloss": "n. 老式滑膛火枪（独立战争旧械）",
+      "note": "与北军装备膛线的新式步枪（new rifles）形成悬殊对比，说明南军在武器代差面前只能靠血肉硬扛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "paid heed to",
+      "short_gloss": "听取，留心采纳",
+      "note": "书面搭配 pay heed to（注意听进某人的劝告），此处用虚拟口气 should have paid heed to 表事后痛悔当初未听进白瑞德的忠告。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "cynics",
+      "short_gloss": "n. 冷眼清醒者，犬儒之徒",
+      "note": "指不吃浪漫宣传那一套、看穿现实算计的冷静旁观者，阿什利在此反过来肯定“犬儒如巴特勒”比只会煽情的政客更懂现实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "Do you remember at the barbecue, the day our engagement was announced, that a man named Butler, a Charlestonian by his accent, nearly caused a fight by his remarks about the ignorance of Southerners?",
+      "short_gloss": "长距宾语从句+双层同位语",
+      "note": "主句动词 remember 后先插入时间地点状语 at the barbecue, the day our engagement was announced，再由 that 正式引出长宾语从句；从句主语 a man named Butler 后又嵌入同位语 a Charlestonian by his accent，主谓间隔清晰有序。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p020",
+      "exact": "We should have paid heed to cynics like Butler who knew, instead of statesmen who felt--and talked.",
+      "short_gloss": "关键转折：阿什利印证巴特勒预言",
+      "note": "当年十二橡树烧烤宴上白瑞德因揭穿南方工业短板险些遭围殴，如今阿什利在战壕里亲笔写下“早该听巴特勒这种懂行者的忠告”，借敌手/情敌之口确立了白瑞德的先见之明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p022",
+      "exact": "discursive",
+      "short_gloss": "adj. 漫谈散漫的，东拉西扯的",
+      "note": "形容信件像随笔一样天马行空、旁逸斜出地聊书本与往事，恰恰证明信里没有热恋情人的聚焦与炽烈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p022",
+      "exact": "ardent",
+      "short_gloss": "adj. 炽热的，热烈的",
+      "note": "考研高频文学词，常修饰爱意、追求或情书（ardent love letters），反衬阿什利家书的平淡克制。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p022",
+      "exact": "smug",
+      "short_gloss": "adj. 沾沾自喜的，自鸣得意的",
+      "note": "带有明显贬义的“自我感觉良好”，精准刻画斯嘉丽偷窥后自以为看穿梅兰妮婚姻真相的暗爽心态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p023",
+      "exact": "twaddle-twaddle",
+      "short_gloss": "n. 废话连篇，无聊酸文",
+      "note": "twaddle 指琐碎空洞的胡扯，重叠为 twaddle-twaddle 更添斯嘉丽嘴里的轻蔑不耐烦，体现她对阿什利哲思毫无共鸣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p024",
+      "exact": "bivouacs",
+      "short_gloss": "n. 野外露营（军事宿营）",
+      "note": "源自法语军事术语，指军队在无永久营房时于露天或简易帐篷过夜，与冲锋（charges）同属前线家书中最让后方太太小姐兴奋的刺激题材。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p024",
+      "exact": "old-maid",
+      "short_gloss": "adj. 老处女的，终生未嫁的",
+      "note": "作前置定语修饰 sisters；在十九世纪南方社会，未嫁的“老姑娘”只能依附兄弟家族生活，且常以兄弟的战功为社交资本。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p025",
+      "exact": "wistful",
+      "short_gloss": "adj. 怅惘思念的，眷恋难舍的",
+      "note": "指带着淡淡哀愁与渴望的怀念（a wistful yearning），写出阿什利明知旧日不再却仍反复回望的温柔悲凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p025",
+      "exact": "Grand Tour",
+      "short_gloss": "n. 欧洲大陆壮游（贵族游学）",
+      "note": "十八至十九世纪英美富裕阶层青年成年礼式的欧洲文化漫游（以巴黎、罗马、威尼斯为核心），印证威尔克斯家迥异于粗豪庄园主的欧陆文化教养。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p025",
+      "exact": "fish fries",
+      "short_gloss": "n. 露天炸鱼野餐会（南方风俗）",
+      "note": "美国南方传统的户外聚餐形式，众人聚在河畔林间现炸鲶鱼、玉米饼谈笑联欢，与 barbecues 并称庄园经典社交盛事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p025",
+      "exact": "It was as though when writing Melanie, Ashley tried to ignore the war altogether, and sought to draw about the two of them a magic circle of timelessness, shutting out everything that had happened since Fort Sumter was the news of the day.",
+      "short_gloss": "修辞点睛：魔法永恒圈避战火",
+      "note": "以“画出魔法般的无时间之圈”作隐喻，精妙概括阿什利借家书为梅兰妮筑起隔绝萨姆特堡炮火的精神结界。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "结界隐喻",
+        "时间对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空间结界隐喻",
+            "历史坐标锚定"
+          ],
+          "plain_rewrite": "When Ashley wrote to Melanie, he seemed to pretend the war did not exist and wanted to keep them both in the peaceful past before Fort Sumter.",
+          "why_it_works": "a magic circle of timelessness 把通信写成古老法术般的保护圈，把无形的逃避化作可感的环形空间；结尾又用具体历史事件（Fort Sumter）作时间分界点，让“圈内永恒”与“圈外战乱”的张力瞬间拉满。",
+          "takeaway": "写人逃避现实时，可以用“画出一个排除某件大事的魔法圆圈”来具象化心理防线。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p026",
+      "exact": "Unanalytical",
+      "short_gloss": "adj. 不善剖析的，直觉型的",
+      "note": "由 un- + analytical 构成，一词点出斯嘉丽与阿什利的核心思维鸿沟——她只看行动与胜负，无法拆解他内心的存在主义恐惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p027",
+      "exact": "mentioned in dispatches",
+      "short_gloss": "在战报中获点名嘉奖",
+      "note": "军事固定表达（亦作 mentioned in despatches），指前线指挥官在呈报上级的正式战报中专门褒扬某人的英勇表现。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p029",
+      "exact": "intimacies",
+      "short_gloss": "n. 夫妻亲昵，床笫温存",
+      "note": "复数形式常委婉指代夫妻房事或亲密接触，搭配 embarrassed 写尽新婚夜查尔斯的局促生涩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p029",
+      "exact": "ripened",
+      "short_gloss": "v. 催熟，使成熟蜕变",
+      "note": "果实“成熟”之义用于情感唤醒，暗示短暂婚姻完全没能令斯嘉丽从任性少女成长为真正懂得情爱的女人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p029",
+      "exact": "Had Charles with his fumbling awkwardness and his embarrassed intimacies tapped any of the deep vein of passionate feeling within her, her dreams of Ashley would not be ending with a kiss.",
+      "short_gloss": "省If虚拟倒装+混合时间虚拟",
+      "note": "从句省略 if 并把助动词 Had 提前构成虚拟倒装（相当于 If Charles had... tapped...），与过去事实相反；主句则用 would not be ending 指向当下的延续状态，形成精确的“过去假设—现在结果”混合虚拟语气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p030",
+      "exact": "servitude",
+      "short_gloss": "n. 屈从奴役，被迫顺从",
+      "note": "把夫妻同房体验视为向“莫名其妙的男性狂热”低头服役，鲜明反映十九世纪南方淑女教育对女性身体体验的压抑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p030",
+      "exact": "fortitude",
+      "short_gloss": "n. 坚忍，刚毅忍耐",
+      "note": "指面对痛苦厄运时不动声色的刚毅忍受力，艾伦曾以此教导女儿把婚姻当成必须体面咬牙承受的妇道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p031",
+      "exact": "stealthily",
+      "short_gloss": "adv. 悄然暗中地，潜滋暗长地",
+      "note": "形容不声不响、偷偷摸摸地蔓延滋长，暗示这份单恋虽被斯嘉丽当成“神圣爱情”，本质上却见不得光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p031",
+      "exact": "oft-thumbed",
+      "short_gloss": "adj. 反复摩挲重温的",
+      "note": "复合形容词（oft 古雅副词“时常” + thumbed“被拇指翻旧翻烂的”），把回忆比作一本被翻到起毛边的旧书。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p031",
+      "exact": "an emotion that grew stealthily through the long days of her enforced silence, feeding on oft-thumbed memories and hopes.",
+      "short_gloss": "修辞点睛：以回忆喂养的暗恋",
+      "note": "将执念暗恋拟人化为在沉默中悄然潜行、靠反复翻阅的旧忆与幻想供养长大的隐秘生灵，质感浓烈。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "暗喻拟物",
+        "复合修饰"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "生物暗喻",
+            "触觉化复合词"
+          ],
+          "plain_rewrite": "a feeling that quietly grew stronger during her long silence because she kept thinking about old memories and hopes.",
+          "why_it_works": "stealthily 与 feeding on 把抽象情感写成在暗处悄悄进食生长的生物；oft-thumbed（常被拇指翻摩的）更将虚无的记忆赋予了旧书页般的触觉磨损感，写出斯嘉丽沉溺幻想的固执。",
+          "takeaway": "描写经年累月却未说出口的执念，可将其拟为“暗中靠某种养料喂养长大的存在”。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p032",
+      "exact": "eluded",
+      "short_gloss": "v. 逃避，令……百思不解",
+      "note": "常用搭配 elude someone's understanding/grasp，指事物像泥鳅一样从理解中溜走，呼应前文 she could not understand。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p032",
+      "exact": "lap secretary",
+      "short_gloss": "n. 膝上便携写字匣（书信盒）",
+      "note": "十九世纪流行的小巧木制书写盒（即前文 c11-p004 所指的 rosewood writing box），可置于膝上斜铺写信并内藏信纸信封。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p032",
+      "exact": "scamp",
+      "short_gloss": "n. 轻浮无赖，讨厌鬼",
+      "note": "带有娇嗔或轻蔑意味的口语词，指不守规矩的坏小子或混蛋，斯嘉丽一边承认白瑞德舞跳得绝佳，一边仍给他贴上“坏坯”标签。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 10,
+      "paragraph_id": "c11-p033",
+      "exact": "pang",
+      "short_gloss": "n. 阵痛，内心一刺",
+      "note": "常构成搭配 a pang of conscience/remorse（良心一阵刺痛）；此处否定句写斯嘉丽对镜自赏后，连一丝一毫的愧疚刺痛都消失殆尽。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "狂傲迷梦与冷酷预言互证",
+      "line_style": "solid",
+      "from_chapter": 10,
+      "from_pid": "c11-p014",
+      "from_exact": "believing that one of us could whip a dozen Yankees, believing that King Cotton could rule the world",
+      "to_chapter": 10,
+      "to_pid": "c11-p020",
+      "to_exact": "the South had nothing with which to wage war but cotton and arrogance",
+      "note": "阿什利在同一封信中先痛陈南方“棉花为王、以一敌十”的盲目自信，随即又印证了巴特勒当年“南方唯有棉花与傲慢”的毒辣断言完全言中。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "巴特勒远见与斯嘉丽盲视",
+      "line_style": "solid",
+      "from_chapter": 10,
+      "from_pid": "c11-p020",
+      "from_exact": "We should have paid heed to cynics like Butler who knew",
+      "to_chapter": 10,
+      "to_pid": "c11-p032",
+      "to_exact": "How strange that Ashley should be impressed by something that scamp had said a year ago.",
+      "note": "前线吃尽苦头的阿什利已经服膺白瑞德的清醒判断，而身处后方的斯嘉丽仍把白瑞德看作“会跳舞的轻浮无赖”，二人认知落差预示了她日后在现实中漫长的醒悟之旅。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Colonel Sloan",
+      "entity_type": "Character",
+      "summary": "阿什利在前线所属部队的上校指挥官，曾亲笔致信梅兰妮盛赞阿什利带队冲锋时的英勇表现。",
+      "first_paragraph_id": "c11-p027"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 10,
+      "paragraph_id": "c11-p005",
+      "summary_zh": "道德钝化与“明天再想”防御机制初现",
+      "note": "斯嘉丽刚偷看信件时还会因惧怕母亲艾伦责备而手抖，如今惯性麻木加上“明天再想”的心理延时术，使她的羞愧迅速稀释。这一生活信条既是她的生存护甲，也是她道德盲区的起点。",
+      "tags": [
+        "人物心理",
+        "核心母题"
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "paragraph_id": "c11-p015",
+      "summary_zh": "阿什利书信高光：剔除政治口号后的真实家园",
+      "note": "在星空下反复自问“为何而战”的阿什利，逐一否定州权、奴隶与棉花利益，最终把爱国归结为十二橡树的月光、木兰、玫瑰、母亲缝纫的身影与黄昏水井声。这是全书对老南方精神挽歌最动人的一笔。",
+      "tags": [
+        "时代挽歌",
+        "人物独白"
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "paragraph_id": "c11-p029",
+      "summary_zh": "名义寡妇与实质少女：情欲与心智的停滞",
+      "note": "尽管已经历过新婚并成为母亲，查尔斯的笨拙温存却从未唤醒斯嘉丽的情欲与成熟。她对阿什利的爱仍停留在十四岁仰望“完美骑士”的纯情幻想阶段，只求一个吻与一句承认。",
+      "tags": [
+        "情感剖析",
+        "人物成长"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 10,
+      "title": "第 11 章导读：暗室偷信窥心迹，战火前线的幻灭与后方的痴梦",
+      "note_type": "summary",
+      "content": "### 本章脉络\n趁皮蒂帕特姑妈与梅兰妮出门拜客，刚在医院挨了训斥、满心烦躁的斯嘉丽反锁进梅兰妮卧室，娴熟地打开玫瑰木写字匣，偷看阿什利寄给妻子的最新家书。\n\n信中字句沉重而坦诚：阿什利在战壕星空下剖析自己并非为了荣誉或政治口号而战，只为守护“十二橡树”所代表的旧日生活——哪怕他已痛切预感到无论胜败，旧时代都已一去不返，甚至在信末罕见地承认“巴特勒当年关于南方毫无工业底气的预言完全正确”。然而斯嘉丽对这些前线忧思兴味索然，只因信里没有“亲爱的”“心肝”之类炽热称呼，她便心满意足地合上信纸，笃定阿什利依旧深爱自己，继而对镜整理仪容，哼着歌轻快走下楼梯。\n\n### 核心看点\n- **双重错位的书信阅读**：同一封信，阿什利写给精神知己的是对文明毁灭的悲叹，斯嘉丽从中榨取的却只是“他对妻子无激情”的狭隘安慰，把二人深层精神鸿沟展露无遗。\n- **阿什利与白瑞德的隔空共鸣**：身陷战火的贵族绅士竟亲口认可昔日遭全郡排斥的“犬儒”白瑞德，冷峻点明“南方只有棉花与傲慢”，为全书战争现实主义奠定基调。\n- **两个斯嘉丽式密码**：其一是“明天再想”（`I'll think about it tomorrow`）的心理脱敏术首次清晰表述；其二是她虽为人妇、人母，情爱观念却仍停留在十四岁的少女骑士梦中。"
+    }
+  ]
+}

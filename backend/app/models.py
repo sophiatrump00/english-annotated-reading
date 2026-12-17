@@ -6,6 +6,7 @@ from sqlalchemy import (
     JSON,
     Boolean,
     DateTime,
+    Float,
     ForeignKey,
     Index,
     Integer,
@@ -83,11 +84,11 @@ DEFAULT_LEGEND_CATEGORIES: list[dict[str, Any]] = [
     },
     {
         "category_key": "rhetoric",
-        "label": "修辞与文化典故",
-        "description": "暗喻、拟人、典故及作者写作手法",
+        "label": "佳句赏析 / 修辞笔法",
+        "description": "文笔妙处、平替对比、画面感、反讽与写作手法",
         "color": "#7C6D91",
         "style": "squiggly",
-        "show_in_immersive": False,
+        "show_in_immersive": True,
         "show_in_intensive": True,
         "visible": True,
         "sort_order": 5,
@@ -113,6 +114,28 @@ DEFAULT_LEGEND_CATEGORIES: list[dict[str, Any]] = [
         "show_in_intensive": True,
         "visible": True,
         "sort_order": 7,
+    },
+    {
+        "category_key": "question",
+        "label": "存疑 / 待查",
+        "description": "临时标记未理解透彻处（可自选线型）",
+        "color": "#A96873",
+        "style": "dotted-underline",
+        "show_in_immersive": True,
+        "show_in_intensive": True,
+        "visible": True,
+        "sort_order": 8,
+    },
+    {
+        "category_key": "free_mark",
+        "label": "自由标记",
+        "description": "个人定制重点或临时摘录（可自选线型）",
+        "color": "#5E8068",
+        "style": "highlight",
+        "show_in_immersive": True,
+        "show_in_intensive": True,
+        "visible": True,
+        "sort_order": 9,
     },
 ]
 
@@ -143,6 +166,12 @@ class Book(Base):
         back_populates="book", cascade="all, delete-orphan"
     )
     entities: Mapped[list["Entity"]] = relationship(
+        back_populates="book", cascade="all, delete-orphan"
+    )
+    paragraph_notes: Mapped[list["ParagraphNote"]] = relationship(
+        back_populates="book", cascade="all, delete-orphan"
+    )
+    book_notes: Mapped[list["BookNote"]] = relationship(
         back_populates="book", cascade="all, delete-orphan"
     )
     legend_categories: Mapped[list["LegendCategory"]] = relationship(
@@ -196,6 +225,14 @@ class Annotation(Base):
     short_gloss: Mapped[str] = mapped_column(Text, default="", nullable=False)
     note: Mapped[str] = mapped_column(Text, default="", nullable=False)
     sentence_zh: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    context_sentence: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    tags: Mapped[list[str]] = mapped_column(JSONB_COMPAT, default=list, nullable=False)
+    extra_data: Mapped[dict[str, Any]] = mapped_column(JSONB_COMPAT, default=dict, nullable=False)
+    mastery_level: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    ease_factor: Mapped[float] = mapped_column(Float, default=2.5, nullable=False)
+    interval_days: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    review_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    next_review_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     starred: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     origin: Mapped[str] = mapped_column(String(16), default="external", nullable=False)  # external|user
     state: Mapped[str] = mapped_column(String(16), default="active", nullable=False)  # active|edited|deleted
@@ -209,6 +246,7 @@ class Annotation(Base):
         Index("ix_annotations_book_chapter", "book_id", "chapter_index"),
         Index("ix_annotations_book_state", "book_id", "state"),
         Index("ix_annotations_book_starred", "book_id", "starred"),
+        Index("ix_annotations_next_review", "book_id", "next_review_at"),
     )
 
 
@@ -270,6 +308,58 @@ class Entity(Base):
 
     __table_args__ = (
         Index("ix_entities_book_name", "book_id", "name"),
+    )
+
+
+class ParagraphNote(Base):
+    __tablename__ = "paragraph_notes"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    book_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("books.id", ondelete="CASCADE"),
+        nullable=False,
+    )
+    chapter_index: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    paragraph_id: Mapped[str] = mapped_column(String(64), default="", nullable=False)
+    summary_zh: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    note: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    tags: Mapped[list[str]] = mapped_column(JSONB_COMPAT, default=list, nullable=False)
+    origin: Mapped[str] = mapped_column(String(16), default="user", nullable=False)
+    state: Mapped[str] = mapped_column(String(16), default="active", nullable=False)
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False
+    )
+
+    book: Mapped[Book] = relationship(back_populates="paragraph_notes")
+
+    __table_args__ = (
+        Index("ix_paragraph_notes_book_loc", "book_id", "chapter_index", "paragraph_id"),
+    )
+
+
+class BookNote(Base):
+    __tablename__ = "book_notes"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    book_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("books.id", ondelete="CASCADE"),
+        nullable=False,
+    )
+    scope: Mapped[str] = mapped_column(String(16), default="chapter", nullable=False)  # chapter|book
+    chapter_index: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    title: Mapped[str] = mapped_column(String(255), default="", nullable=False)
+    content: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    note_type: Mapped[str] = mapped_column(String(32), default="summary", nullable=False)  # summary|retelling|reflection
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False
+    )
+
+    book: Mapped[Book] = relationship(back_populates="book_notes")
+
+    __table_args__ = (
+        Index("ix_book_notes_book_scope", "book_id", "scope", "chapter_index"),
     )
 
 

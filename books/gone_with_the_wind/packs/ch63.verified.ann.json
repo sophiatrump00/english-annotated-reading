@@ -1,0 +1,1693 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p001",
+      "exact": "ajar",
+      "short_gloss": "adj. 微掩的；半开着的",
+      "note": "门只虚掩着留出一道缝，与斯嘉丽此刻风风火火、满怀热望冲进家门的心境形成微妙的悬念。",
+      "sentence_zh": "",
+      "prefix": "front door was slightly ",
+      "suffix": " and she trotted, breath",
+      "context_sentence": "The front door was slightly ajar and she trotted, breathless, into the hall and paused for a moment under the rainbow prisms of the chandelier."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p001",
+      "exact": "chandelier",
+      "short_gloss": "n. 枝形大吊灯",
+      "note": "门厅里水晶吊灯折射出的七彩光影（rainbow prisms），衬托着这座豪宅表面华丽却人去楼空的孤寂。",
+      "sentence_zh": "",
+      "prefix": "e rainbow prisms of the ",
+      "suffix": ". For all its brightness",
+      "context_sentence": "The front door was slightly ajar and she trotted, breathless, into the hall and paused for a moment under the rainbow prisms of the chandelier."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p001",
+      "exact": "serene",
+      "short_gloss": "adj. 安详的；宁静的",
+      "note": "与后文 watchful, tired silence 构成反衬：屋里的静不是熟睡的安恬，而是暴风雨前的警觉与倦怠。",
+      "sentence_zh": "",
+      "prefix": "ery still, not with the ",
+      "suffix": " stillness of sleep but ",
+      "context_sentence": "For all its brightness the house was very still, not with the serene stillness of sleep but with a watchful, tired silence that was faintly ominous."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p001",
+      "exact": "ominous",
+      "short_gloss": "adj. 不祥的；有凶兆的",
+      "note": "在开头第一段就为全章的决裂定下寒意基调，暗示斯嘉丽一厢情愿的浪漫幻想即将碰壁。",
+      "sentence_zh": "",
+      "prefix": "ilence that was faintly ",
+      "suffix": ". She saw at a glance th",
+      "context_sentence": "For all its brightness the house was very still, not with the serene stillness of sleep but with a watchful, tired silence that was faintly ominous."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p001",
+      "exact": "bargained on",
+      "short_gloss": "指望；料想到",
+      "note": "常用在否定句中表示“没料到会出现这种局面”，写出斯嘉丽一路狂奔回家却可能扑空的慌乱。",
+      "sentence_zh": "",
+      "prefix": "pper table? She had not ",
+      "suffix": " this.",
+      "context_sentence": "She had not bargained on this."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p002",
+      "exact": "contracted",
+      "short_gloss": "v. 揪紧；收缩",
+      "note": "熟词僻义：此处指心脏因愧疚和心疼猛地缩紧，斯嘉丽终于想起这整个夏天瑞德独自在餐厅喝闷酒的背影。",
+      "sentence_zh": "",
+      "prefix": "m was closed. Her heart ",
+      "suffix": " a little with shame at ",
+      "context_sentence": "Her heart contracted a little with shame at the sight of that closed door, remembering the many nights of this last summer when Rhett had sat there alone, drinking until he was sodden and Pork came to urge him to bed."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p003",
+      "exact": "slumped",
+      "short_gloss": "v. 瘫坐；颓然倒下",
+      "note": "描绘瑞德整个人失了脊梁般塌陷在椅子里的姿态，与他昔日挺拔傲慢、游刃有余的形象截然相反。",
+      "sentence_zh": "",
+      "prefix": "eated before the table, ",
+      "suffix": " in his chair, and a ful",
+      "context_sentence": "He was seated before the table, slumped in his chair, and a full decanter stood before him with the stopper in place, the glass unused."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p003",
+      "exact": "decanter",
+      "short_gloss": "n. 玻璃醒酒瓶；长颈酒瓶",
+      "note": "摆在面前的酒瓶塞着瓶塞、酒杯未动，说明瑞德今晚滴酒未沾，接下来的每句话都将是完全清醒的裁决。",
+      "sentence_zh": "",
+      "prefix": "n his chair, and a full ",
+      "suffix": " stood before him with t",
+      "context_sentence": "He was seated before the table, slumped in his chair, and a full decanter stood before him with the stopper in place, the glass unused."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p004",
+      "exact": "coarsening",
+      "short_gloss": "n. 变粗糙；粗俗化",
+      "note": "形容长期放纵和心力交瘁在瑞德曾经俊朗凌厉的脸庞上留下的钝化痕迹。",
+      "sentence_zh": "",
+      "prefix": " of a fine body and the ",
+      "suffix": " of a strong face. Drink",
+      "context_sentence": "He was sunken in his chair, his suit wrinkling untidily against his thickening waist, every line of him proclaiming the ruin of a fine body and the coarsening of a strong face."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p004",
+      "exact": "dissipation",
+      "short_gloss": "n. 放荡生活；花天酒地",
+      "note": "正式书面语，指沉溺酒色与无节制的挥霍，精炼概括邦妮死后瑞德自暴自弃的数月光阴。",
+      "sentence_zh": "",
+      "prefix": " strong face. Drink and ",
+      "suffix": " had done their work on ",
+      "context_sentence": "Drink and dissipation had done their work on the coin-clean profile and now it was no longer the head of a young pagan prince on new-minted gold but a decadent, tired Caesar on copper debased by long usage."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p004",
+      "exact": "coin-clean",
+      "short_gloss": "adj. 如新铸金币般轮廓分明的",
+      "note": "作者自造复合词，紧扣后文铸币肖像的比喻，追忆瑞德年轻时如同硬币浮雕般锐利干净的侧颜。",
+      "sentence_zh": "",
+      "prefix": " done their work on the ",
+      "suffix": " profile and now it was ",
+      "context_sentence": "Drink and dissipation had done their work on the coin-clean profile and now it was no longer the head of a young pagan prince on new-minted gold but a decadent, tired Caesar on copper debased by long usage."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p004",
+      "exact": "decadent",
+      "short_gloss": "adj. 颓废的；日暮途穷的",
+      "note": "与前文朝气蓬勃的“年轻王子”对照，点出瑞德此刻如帝国暮年君主般倦怠荒芜的神态。",
+      "sentence_zh": "",
+      "prefix": "n new-minted gold but a ",
+      "suffix": ", tired Caesar on copper",
+      "context_sentence": "Drink and dissipation had done their work on the coin-clean profile and now it was no longer the head of a young pagan prince on new-minted gold but a decadent, tired Caesar on copper debased by long usage."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p004",
+      "exact": "debased",
+      "short_gloss": "adj. 贬低成色的；磨损失色的",
+      "note": "原指金属货币降低含金银成色或流通磨损，这里借铜币贬值精准隐喻中年瑞德棱角磨平、锐气尽散。",
+      "sentence_zh": "",
+      "prefix": " tired Caesar on copper ",
+      "suffix": " by long usage. He looke",
+      "context_sentence": "Drink and dissipation had done their work on the coin-clean profile and now it was no longer the head of a young pagan prince on new-minted gold but a decadent, tired Caesar on copper debased by long usage."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p004",
+      "exact": "Drink and dissipation had done their work on the coin-clean profile and now it was no longer the head of a young pagan prince on new-minted gold but a decadent, tired Caesar on copper debased by long usage.",
+      "short_gloss": "修辞点睛：铸币喻岁月侵蚀",
+      "note": "以“新铸金币”与“久经磨损的劣质铜币”对举，只用一笔便将瑞德半生沧桑与此刻的心如死灰刻入读者眼底。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "意象对比",
+        "人物素描"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "铸币肖像隐喻",
+            "古今意象对照"
+          ],
+          "plain_rewrite": "Heavy drinking and reckless living had ruined his once-sharp handsome face, making him look worn out and much older than before.",
+          "why_it_works": "普通写法只会说“酒色让他变得沧桑”，原句却延续前文的 coin-clean，把容颜流逝写成“金币上的异教王子”褪变为“流通过久、成色低劣的铜币凯撒”。材质从金降为铜，身份从轻狂王子变为疲惫帝王，既写出尊严仍在，又写出不可逆的消耗。",
+          "takeaway": "刻画人物容貌变化时，可延续同一个喻体系统（如金属或货币成色）做“前后对比”，比堆砌衰老形容词更有质感。"
+        }
+      },
+      "prefix": "ening of a strong face. ",
+      "suffix": " He looked up at her as ",
+      "context_sentence": "Drink and dissipation had done their work on the coin-clean profile and now it was no longer the head of a young pagan prince on new-minted gold but a decadent, tired Caesar on copper debased by long usage. He looked up at her as she stood there, hand on heart, looked quietly, almost in a kindly way, that frightened her."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p006",
+      "exact": "hardly cold",
+      "short_gloss": "尸骨未寒；刚咽气不久",
+      "note": "西方习惯用身体尚未凉透形容人刚辞世不久；斯嘉丽突然觉得在梅兰妮刚过世的当夜急着表白有些羞愧。",
+      "sentence_zh": "",
+      "prefix": "f love when Melanie was ",
+      "suffix": ".",
+      "context_sentence": "But there was something in his face that stopped her and she was suddenly ashamed to speak of love when Melanie was hardly cold."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p010",
+      "exact": "somber",
+      "short_gloss": "adj. 阴郁的；沉重冷峻的",
+      "note": "常见于文学描写神情、色调或气氛的深沉黯淡，烘托瑞德超越私人恩怨的肃穆缅怀。",
+      "sentence_zh": "",
+      "prefix": "His ",
+      "suffix": " gaze went past her and ",
+      "context_sentence": "His somber gaze went past her and in his eyes was the same look she had seen in the light of the flames the night Atlanta fell, when he told her he was going off with the retreating army--the surprise of a man who knows himself utterly, yet discovers in himself unexpected loyalties and emotions and feels a faint self-ridicule at the discovery."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p011",
+      "exact": "speculative",
+      "short_gloss": "adj. 若有所思的；审视探究的",
+      "note": "平时常指“投机性的”，这里表示瑞德仿佛在旁观自己的灵魂，带着几分惊奇打量内心残存的敬意。",
+      "sentence_zh": "",
+      "prefix": "sorrow, no pain, only a ",
+      "suffix": " wonder at himself, only",
+      "context_sentence": "In the look of farewell on his face there was no sorrow, no pain, only a speculative wonder at himself, only a poignant stirring of emotions dead since boyhood, as he said again: \"A very great lady.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p011",
+      "exact": "poignant",
+      "short_gloss": "adj. 酸楚动人的；直击心扉的",
+      "note": "形容情绪微苦却深挚，恰如其分地写出这个玩世不恭的浪子自少年时代以来罕见的动容。",
+      "sentence_zh": "",
+      "prefix": "nder at himself, only a ",
+      "suffix": " stirring of emotions de",
+      "context_sentence": "In the look of farewell on his face there was no sorrow, no pain, only a speculative wonder at himself, only a poignant stirring of emotions dead since boyhood, as he said again: \"A very great lady.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "exact": "winged feet",
+      "short_gloss": "n. 生风的双脚；雀跃急切的步伐",
+      "note": "化用希腊神话信使赫耳墨斯的飞翼凉鞋典故，回溯斯嘉丽上一章奔回家时的满腔狂喜，与眼下骤冷形成跌宕。",
+      "sentence_zh": "",
+      "prefix": "ch had sent her home on ",
+      "suffix": ". She half-grasped what ",
+      "context_sentence": "Scarlett shivered and the glow went from her heart, the fine warmth, the splendor which had sent her home on winged feet."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "exact": "desolate",
+      "short_gloss": "adj. 荒凉孤寂的；失落无依的",
+      "note": "不仅指私人的难过，更是一种整个时代随着梅兰妮一同落幕的苍茫空落感。",
+      "sentence_zh": "",
+      "prefix": "e respected and she was ",
+      "suffix": " again with a terrible s",
+      "context_sentence": "She half-grasped what was in Rhett's mind as he said farewell to the only person in the world he respected and she was desolate again with a terrible sense of loss that was no longer personal."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "exact": "self-effacing",
+      "short_gloss": "adj. 谦逊隐忍的；不居功的",
+      "note": "字面意思是“抹去自我存在感”，精准勾勒梅兰妮一辈子温柔退让、却在危难时绝不退缩的品格。",
+      "sentence_zh": "",
+      "prefix": "f a legend--the gentle, ",
+      "suffix": " but steel-spined women ",
+      "context_sentence": "She was seeing through Rhett's eyes the passing, not of a woman but of a legend--the gentle, self-effacing but steel-spined women on whom the South had builded its house in war and to whose proud and loving arms it had returned in defeat."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "exact": "steel-spined",
+      "short_gloss": "adj. 脊梁如钢般刚毅的",
+      "note": "柔和的外表（gentle）与钢铁般的脊骨（steel-spined）并置，是全书对南方女性精神最凝练的礼赞。",
+      "sentence_zh": "",
+      "prefix": "ntle, self-effacing but ",
+      "suffix": " women on whom the South",
+      "context_sentence": "She was seeing through Rhett's eyes the passing, not of a woman but of a legend--the gentle, self-effacing but steel-spined women on whom the South had builded its house in war and to whose proud and loving arms it had returned in defeat."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "exact": "She could not wholly understand or analyze what he was feeling, but it seemed almost as if she too had been brushed by whispering skirts, touching her softly in a last caress.",
+      "short_gloss": "修辞点睛：衣裙轻拂的通感告别",
+      "note": "把无形的追悼与时代余韵化作“飒飒作响的裙裾轻轻掠过”，幽微温柔又极具临场画面感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感意象",
+        "惜别余韵"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉触觉交融",
+            "以具象动作写无形灵魂"
+          ],
+          "plain_rewrite": "She could not fully explain his feelings, yet she sensed Melanie's gentle spirit leaving the room for the last time.",
+          "why_it_works": "不写俗套的“幽灵”或“灵魂离去”，而是借前一段瑞德望向门边的眼神，用 whispering skirts（低语般的裙摆声）和 touching her softly in a last caress（温柔地做最后一次轻抚）完成告别，把梅兰妮一贯优雅温柔的女性气质留在了空气里。",
+          "takeaway": "表现逝者留下的精神余韵时，可抓取其生前最具代表性的细节物品（如裙摆微声与轻触），比直写“怀念她”更动人。"
+        }
+      },
+      "prefix": "was no longer personal. ",
+      "suffix": " She was seeing through ",
+      "context_sentence": "She could not wholly understand or analyze what he was feeling, but it seemed almost as if she too had been brushed by whispering skirts, touching her softly in a last caress. She was seeing through Rhett's eyes the passing, not of a woman but of a legend--the gentle, self-effacing but steel-spined women on whom the South had builded its house in war and to whose proud and loving arms it had returned in defeat."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "exact": "She was seeing through Rhett's eyes the passing, not of a woman but of a legend--the gentle, self-effacing but steel-spined women on whom the South had builded its house in war and to whose proud and loving arms it had returned in defeat.",
+      "short_gloss": "not A but B 与双并列定语从句",
+      "note": "主句宾语 `the passing` 后以 `not of... but of...` 引出核心隐喻 `a legend`，破折号后同位语 `women` 由 `on whom...` 与 `to whose...` 两个介词前置定语从句共同修饰，句势雄浑庄严。",
+      "sentence_zh": "",
+      "prefix": "oftly in a last caress. ",
+      "suffix": "",
+      "context_sentence": "She was seeing through Rhett's eyes the passing, not of a woman but of a legend--the gentle, self-effacing but steel-spined women on whom the South had builded its house in war and to whose proud and loving arms it had returned in defeat."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p016",
+      "exact": "white trash",
+      "short_gloss": "n. 穷白人（南方鄙称）",
+      "note": "19世纪美国南部种植园阶层对贫困、粗俗白人的蔑称，瑞德借此冷嘲斯嘉丽平时只爱与暴发户和北佬周旋。",
+      "sentence_zh": "",
+      "prefix": "dering your passion for ",
+      "suffix": ", that you could appreci",
+      "context_sentence": "Most unexpected and it's to your credit, considering your passion for white trash, that you could appreciate her at last.\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p024",
+      "exact": "lead up to",
+      "short_gloss": "逐步铺垫引出（话题）",
+      "note": "斯嘉丽原本盘算好一套循序渐进示爱的开场白，结果却被瑞德紧攥手腕逼着先交待了遗言。",
+      "sentence_zh": "",
+      "prefix": "way she had intended to ",
+      "suffix": " the subject of her love",
+      "context_sentence": "She did not want to tell, this was not the way she had intended to lead up to the subject of her love but his hand was urgent."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p032",
+      "exact": "none-tooamusing",
+      "short_gloss": "adj. 实在算不上有趣的",
+      "note": "由 none too amusing 紧缩连写而成，用冷漠看戏的比喻说明瑞德早已不再因为斯嘉丽而痛苦或嫉妒。",
+      "sentence_zh": "",
+      "prefix": "ching the last act of a ",
+      "suffix": " comedy.",
+      "context_sentence": "Nor was there any more interest in it than in the face of a man watching the last act of a none-tooamusing comedy."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p034",
+      "exact": "Incoherent",
+      "short_gloss": "adj. 语无伦次的；颠三倒四的",
+      "note": "作前置表语形容词修饰主语 she，写出斯嘉丽听见“离婚”二字时瞬间慌了神、急得说不出完整话的状态。",
+      "sentence_zh": "",
+      "prefix": "?\" she cried. \"No! No!\" ",
+      "suffix": " for a moment she leaped",
+      "context_sentence": "Incoherent for a moment she leaped to her feet and running to him caught his arm."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p035",
+      "exact": "marshal",
+      "short_gloss": "v. 调遣；理清组织（言辞）",
+      "note": "熟词僻义：作动词常指“整队集合军队或证据”，此处指斯嘉丽在慌乱中搜肠刮肚却拼凑不出一句完整表白。",
+      "sentence_zh": "",
+      "prefix": "to speak. But she could ",
+      "suffix": " no words because she wa",
+      "context_sentence": "But she could marshal no words because she was trying to find in his face some answering emotions, some leaping light of hope, of joy."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p035",
+      "exact": "baffled",
+      "short_gloss": "v. 使困惑；让……捉摸不透",
+      "note": "描写瑞德那张如面具般毫无波澜的黝黑面孔，多年如一日地把斯嘉丽的揣测挡在门外。",
+      "sentence_zh": "",
+      "prefix": "ark blankness which had ",
+      "suffix": " her so often was all th",
+      "context_sentence": "But the smooth dark blankness which had baffled her so often was all that her frantic, searching eyes could find."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p035",
+      "exact": "sprawled",
+      "short_gloss": "v. 四肢舒展懒散地坐着",
+      "note": "与前文 slumped 呼应，写出瑞德浑身力气抽空、再也懒得与她针锋相对的颓然松弛感。",
+      "sentence_zh": "",
+      "prefix": "d back to his chair and ",
+      "suffix": " tiredly again, his chin",
+      "context_sentence": "He dropped her chin and, turning, walked back to his chair and sprawled tiredly again, his chin on his breast, his eyes looking up at her from under black brows in an impersonal speculative way."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p042",
+      "exact": "Dead Sea fruit",
+      "short_gloss": "n. 死海果（虚幻之物）",
+      "note": "典出传说生长于死海沿岸的果子（又名索多玛苹果），外表诱人，一咬却化为苦涩灰烬；瑞德用它毒舌比喻阿什利。",
+      "sentence_zh": "",
+      "prefix": "too large a mouthful of ",
+      "suffix": " for even you to chew. A",
+      "context_sentence": "Wilkes is too large a mouthful of Dead Sea fruit for even you to chew."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p042",
+      "exact": "Something, someone has made you realize that the unfortunate Mr. Wilkes is too large a mouthful of Dead Sea fruit for even you to chew.",
+      "short_gloss": "修辞点睛：一语刺穿虚幻执念",
+      "note": "用“连你都嚼不动的满满一口死海果”讽喻斯嘉丽十年单恋的破灭，毒舌辛辣却又字字见血。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "典故反讽",
+        "对话锋芒"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "文化典故借代",
+            "too...for even you 程度强化"
+          ],
+          "plain_rewrite": "Something has finally made you see that Ashley Wilkes is an empty illusion that even you cannot put up with anymore.",
+          "why_it_works": "死海果本就象征“看似甜美实则满口灰烬”，瑞德还加上 too large a mouthful（太大一口）和 for even you to chew（连你都咬不动），既讽刺阿什利全无用处，又顺手调侃了斯嘉丽平日胃口极大、不撞南墙不回头的蛮劲。",
+          "takeaway": "人物毒舌嘲讽时，把抽象的“幻想破灭”换成“吞咽不下的一口假果”，既生动又带有强烈的感官厌腻感。"
+        }
+      },
+      "prefix": "n plainly on your face. ",
+      "suffix": " And that same something",
+      "context_sentence": "Something, someone has made you realize that the unfortunate Mr. Wilkes is too large a mouthful of Dead Sea fruit for even you to chew. And that same something has suddenly set my charms before you in a new and attractive light,\" he sighed slightly."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p043",
+      "exact": "Heretofore",
+      "short_gloss": "adv. 迄今为止；在这之前",
+      "note": "偏书面雅致的副词，强调斯嘉丽一贯讨厌被人看穿，唯有此刻破天荒地因被猜中心思而长舒一口气。",
+      "sentence_zh": "",
+      "prefix": "always read her easily. ",
+      "suffix": " she had resented it but",
+      "context_sentence": "Heretofore she had resented it but now, after the first shock at her own transparency, her heart rose with gladness and relief."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p043",
+      "exact": "turnabout",
+      "short_gloss": "n. 态度骤变；大逆转",
+      "note": "指斯嘉丽从多年冷淡一夜间变成炽热表白的剧烈转变，连她自己都理解瑞德为什么会怀疑。",
+      "sentence_zh": "",
+      "prefix": "strustful of her sudden ",
+      "suffix": ". She would have to woo ",
+      "context_sentence": "Of course he was bitter at her long neglect, of course he was mistrustful of her sudden turnabout."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p043",
+      "exact": "woo",
+      "short_gloss": "v. 求爱；殷勤挽回",
+      "note": "高雅古典词汇，原多用于男子向女子求爱，此处斯嘉丽满心欢喜地盘算着主动倒追自己的丈夫。",
+      "sentence_zh": "",
+      "prefix": "bout. She would have to ",
+      "suffix": " him with kindness, conv",
+      "context_sentence": "She would have to woo him with kindness, convince him with a rich outpouring of love, and what a pleasure it would be to do it!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p045",
+      "exact": "reticence",
+      "short_gloss": "n. 缄默；最后的克制体面",
+      "note": "瑞德不愿看一贯骄傲的斯嘉丽在自己面前低声下气，他想为这段婚姻保留最后一点隐忍的体面。",
+      "sentence_zh": "",
+      "prefix": "e us some dignity, some ",
+      "suffix": " to remember out of our ",
+      "context_sentence": "Leave us some dignity, some reticence to remember out of our marriage."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p048",
+      "exact": "pay her back in her own coin",
+      "short_gloss": "以其人之道还治其人之身",
+      "note": "日常极传神的习语，意为“用对方昔日对待自己的方式回敬过去”；斯嘉丽仍错把他的淡漠当成赌气报复。",
+      "sentence_zh": "",
+      "prefix": " times? To torment her, ",
+      "suffix": "?",
+      "context_sentence": "To torment her, pay her back in her own coin?"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p050",
+      "exact": "hung onto",
+      "short_gloss": "抓着不放；沿袭至今",
+      "note": "口语化的短语动词，把她对阿什利那份沉甸甸的十年旧梦贬低成一种从小舍不得扔的坏习惯。",
+      "sentence_zh": "",
+      "prefix": "well, a sort of habit I ",
+      "suffix": " from when I was a littl",
+      "context_sentence": "It was--well, a sort of habit I hung onto from when I was a little girl."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p050",
+      "exact": "poor-spirited",
+      "short_gloss": "adj. 窝囊软弱的；没骨气的",
+      "note": "斯嘉丽一旦彻底祛魅，对阿什利的评价立刻从云端跌进泥里，反衬出她爱恨只凭实利与强弱。",
+      "sentence_zh": "",
+      "prefix": ". He's such a helpless, ",
+      "suffix": " creature, for all his p",
+      "context_sentence": "He's such a helpless, poor-spirited creature, for all his prattle about truth and honor and--\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p050",
+      "exact": "prattle",
+      "short_gloss": "n. 唠叨空谈；天真废话",
+      "note": "常指小孩叽叽喳喳的无用之语，用来贬称阿什利嘴里的“真理与荣誉”，犀利又薄情。",
+      "sentence_zh": "",
+      "prefix": "d creature, for all his ",
+      "suffix": " about truth and honor a",
+      "context_sentence": "He's such a helpless, poor-spirited creature, for all his prattle about truth and honor and--\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p051",
+      "exact": "make a poor best of it",
+      "short_gloss": "勉强应付；笨拙地尽力撑着",
+      "note": "make the best of it 表示尽力把局面撑好，中间插入 poor 一词，道出老派绅士在新时代的无力感，竟是瑞德在替情敌辩护。",
+      "sentence_zh": "",
+      "prefix": "'t belong in, trying to ",
+      "suffix": " by the rules of the wor",
+      "context_sentence": "He's only a gentleman caught in a world he doesn't belong in, trying to make a poor best of it by the rules of the world that's gone.\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p053",
+      "exact": "broke off",
+      "short_gloss": "话说到一半突然打住",
+      "note": "与她刚才急切吐露爱意的连珠炮形成反差，在瑞德疲惫目光的注视下骤然卡壳。",
+      "sentence_zh": "",
+      "prefix": "ired eyes met hers, she ",
+      "suffix": " in embarrassment, shy a",
+      "context_sentence": "As his tired eyes met hers, she broke off in embarrassment, shy as a girl with her first beau."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p053",
+      "exact": "holding her off",
+      "short_gloss": "刻意疏远；把人推在门外",
+      "note": "斯嘉丽终于察觉，瑞德并不是在拿乔耍脾气故意晾着她，而是真的无动于衷了。",
+      "sentence_zh": "",
+      "prefix": "ealized that he was not ",
+      "suffix": " just to be mean. He loo",
+      "context_sentence": "But as she looked at him, she realized that he was not holding her off just to be mean."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p053",
+      "exact": "of any moment",
+      "short_gloss": "紧要的；有分量的",
+      "note": "熟词僻义：moment 在此不指“时刻”，而指“重要性”（如 of little moment），说她的话在他眼里已无轻重。",
+      "sentence_zh": "",
+      "prefix": "othing she had said was ",
+      "suffix": ".",
+      "context_sentence": "He looked drained and as though nothing she had said was of any moment."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p054",
+      "exact": "thanked God, fasting",
+      "short_gloss": "甘愿斋戒祈谢；感恩戴德",
+      "note": "古典文学化的虔诚表达，意指当年就算挨饿守斋也甘心谢天谢地求她一句话，反衬如今“已经无所谓了”。",
+      "sentence_zh": "",
+      "prefix": "aid. \"Once I would have ",
+      "suffix": ", to hear you say all th",
+      "context_sentence": "\"Once I would have thanked God, fasting, to hear you say all this."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p056",
+      "exact": "deathless",
+      "short_gloss": "adj. 永不磨灭的；不朽的",
+      "note": "带有几分诗意讽刺的用词，用来反问自以为“不管怎么伤害对方、爱都永远在原地”的斯嘉丽。",
+      "sentence_zh": "",
+      "prefix": " you that even the most ",
+      "suffix": " love could wear out?\"",
+      "context_sentence": "But, Scarlett, did it ever occur to you that even the most deathless love could wear out?\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p056",
+      "exact": "wear out",
+      "short_gloss": "磨损耗尽；消耗殆尽",
+      "note": "瑞德连用三次 wore out，把爱写成一件会被经年累月的挫败与冷漠磨穿的旧衣。",
+      "sentence_zh": "",
+      "prefix": "st deathless love could ",
+      "suffix": "?\"",
+      "context_sentence": "But, Scarlett, did it ever occur to you that even the most deathless love could wear out?\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p058",
+      "exact": "obstinacy",
+      "short_gloss": "n. 顽固；执拗到底",
+      "note": "形容像斗牛犬咬住猎物绝不松口（hold on like a bulldog）的死心眼，正是这种倔强把瑞德磨干了。",
+      "sentence_zh": "",
+      "prefix": " Wilkes and your insane ",
+      "suffix": " that makes you hold on ",
+      "context_sentence": "\"Mine wore out,\" he went on, \"against Ashley Wilkes and your insane obstinacy that makes you hold on like a bulldog to anything you think you want."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p062",
+      "exact": "upbraiding",
+      "short_gloss": "v. 痛斥；严厉指责",
+      "note": "比责备更激烈的高阶书面动词，瑞德连用三个同义词摆明自己既不是兴师问罪，也无意翻旧账。",
+      "sentence_zh": "",
+      "prefix": "ight. Scarlett, I'm not ",
+      "suffix": " you, accusing you, repr",
+      "context_sentence": "Scarlett, I'm not upbraiding you, accusing you, reproaching you."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p062",
+      "exact": "reproaching",
+      "short_gloss": "v. 埋怨；责怪",
+      "note": "与 upbraiding、accusing 构成递减式的排比否定，说明一切情绪纠葛早成过去式。",
+      "sentence_zh": "",
+      "prefix": "ding you, accusing you, ",
+      "suffix": " you. That time has pass",
+      "context_sentence": "Scarlett, I'm not upbraiding you, accusing you, reproaching you."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p063",
+      "exact": "bewildered",
+      "short_gloss": "adj. 迷惘失措的；发蒙的",
+      "note": "在刺眼的煤气灯光下，一向天不怕地不怕的斯嘉丽罕见地露出完全听不懂命运判词的茫然脸色。",
+      "sentence_zh": "",
+      "prefix": "ht falling on her white ",
+      "suffix": " face. She looked into t",
+      "context_sentence": "She sat down, the harsh gas light falling on her white bewildered face."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p063",
+      "exact": "flippancy",
+      "short_gloss": "n. 轻佻；油滑玩笑",
+      "note": "瑞德向来习惯用轻浮毒舌掩饰真心，此刻突然卸下一切戏谑和谜语，反而比以往任何尖刻都更让人心慌。",
+      "sentence_zh": "",
+      "prefix": " people talked, without ",
+      "suffix": ", mockery or riddles.",
+      "context_sentence": "This was the first time he had ever talked to her in this manner, as one human being to another, talked as other people talked, without flippancy, mockery or riddles."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p064",
+      "exact": "hold it over their heads",
+      "short_gloss": "拿某事当把柄/武器要挟",
+      "note": "原本指拿惩罚或秘密悬在别人头顶威慑；此处指斯嘉丽会把别人的爱意当鞭子一样反过来抽打对方。",
+      "sentence_zh": "",
+      "prefix": "You take their love and ",
+      "suffix": " like a whip.\"",
+      "context_sentence": "You take their love and hold it over their heads like a whip.\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p066",
+      "exact": "give you a free rein",
+      "short_gloss": "放开缰绳；百般纵容顺从",
+      "note": "马术隐喻（放松缰绳任马奔跑），瑞德曾想如溺爱女儿邦妮那样，无条件成全斯嘉丽所有的任性愿望。",
+      "sentence_zh": "",
+      "prefix": "you and protect you and ",
+      "suffix": " in anything that would ",
+      "context_sentence": "I wanted to marry you and protect you and give you a free rein in anything that would make you happy--just as I did Bonnie."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p066",
+      "exact": "bullheaded",
+      "short_gloss": "adj. 死倔的；牛脾气的",
+      "note": "美式口语色彩浓厚，既点出她遇事像蛮牛一样撞南墙的执拗，又带着一丝长辈看顽童般的无奈疼惜。",
+      "sentence_zh": "",
+      "prefix": "d, a brave, frightened, ",
+      "suffix": " child. I think you are ",
+      "context_sentence": "I wanted you to play, like a child--for you were a child, a brave, frightened, bullheaded child."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p066",
+      "exact": "headstrong",
+      "short_gloss": "adj. 任性固执的；一意孤行的",
+      "note": "与 bullheaded 呼应，在瑞德眼里，斯嘉丽哪怕历尽劫难，心智深处始终还是那个不知天高地厚的任性女孩。",
+      "sentence_zh": "",
+      "prefix": "but a child could be so ",
+      "suffix": " and so insensitive.\"",
+      "context_sentence": "No one but a child could be so headstrong and so insensitive.\""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p066",
+      "exact": "I wanted you to play, like a child--for you were a child, a brave, frightened, bullheaded child.",
+      "short_gloss": "修辞点睛：三词叠塑“孩子”",
+      "note": "在 brave（勇敢）、frightened（惊恐）与 bullheaded（死倔）的张力碰撞里，瑞德用最透彻的理解剖开了斯嘉丽一生的硬壳。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "顶真重复",
+        "人物底色"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同词复沓递进",
+            "矛盾修饰精准画像"
+          ],
+          "plain_rewrite": "I wanted to take care of you so you could act like the brave yet scared and stubborn child you really were.",
+          "why_it_works": "全句三次落脚在 child 一词：先是 like a child（像孩子一样），随即破折号揭破真相 for you were a child（你本就是个孩子），最后连用“勇敢、受惊、倔强”三个彼此撕扯的词修饰这个孩子——唯有真正懂她所有伤痕的人，才看得出她悍勇外壳下的惊慌。",
+          "takeaway": "剖析复杂人物时，可将“看似矛盾的性格底色”直接并列在同一个核心身份词之前（如 brave, frightened, bullheaded child），极具穿透力。"
+        }
+      },
+      "prefix": "d let me fight for you. ",
+      "suffix": " I think you are still a",
+      "context_sentence": "I wanted you to play, like a child--for you were a child, a brave, frightened, bullheaded child. I think you are still a child."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p067",
+      "exact": "flinching",
+      "short_gloss": "v. 退缩；畏怯闪避",
+      "note": "与前后两个 without 连用（没有情绪起伏、没有退缩、没有希望），构成冰冷彻底的三连否定。",
+      "sentence_zh": "",
+      "prefix": "ithout feeling, without ",
+      "suffix": ", without hope.",
+      "context_sentence": "The voice of a man facing himself and his world without feeling, without flinching, without hope."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p068",
+      "exact": "windswept",
+      "short_gloss": "adj. 寒风呼啸吹拂的",
+      "note": "唤回第一部结尾阿什利与斯嘉丽在塔拉冬日果园的那场对话，寒风意象成为全书宿命感的重要锚点。",
+      "sentence_zh": "",
+      "prefix": "n Ashley in the wintry, ",
+      "suffix": " orchard at Tara, talkin",
+      "context_sentence": "Why--why--it had been Ashley in the wintry, windswept orchard at Tara, talking of life and shadow shows with a tired calmness that had more finality in its timbre than any desperate bitterness could have revealed."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p068",
+      "exact": "timbre",
+      "short_gloss": "n. 音色；声调质感",
+      "note": "音乐术语移用至人声，指一种超越言辞内容的底色与质感——比激烈的怨恨更透出无可挽回的死寂。",
+      "sentence_zh": "",
+      "prefix": "ad more finality in its ",
+      "suffix": " than any desperate bitt",
+      "context_sentence": "Why--why--it had been Ashley in the wintry, windswept orchard at Tara, talking of life and shadow shows with a tired calmness that had more finality in its timbre than any desperate bitterness could have revealed."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p068",
+      "exact": "untimely",
+      "short_gloss": "adj. 不合时宜的；过早高兴的",
+      "note": "斯嘉丽终于意识到，自己几分钟前还因听见他表白旧爱而窃喜，是多么愚蠢且不合时宜。",
+      "sentence_zh": "",
+      "prefix": "ew moments ago had been ",
+      "suffix": ". Something was wrong, b",
+      "context_sentence": "His voice, his manner, more than the content of his words, disturbed her, made her realize that her pleasurable excitement of a few moments ago had been untimely."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p068",
+      "exact": "dissipate",
+      "short_gloss": "v. 驱散；消解",
+      "note": "与前文瑞德的放纵 dissipation 同源，此处是动词本义，写出她拼命指望听到几句能驱散心头寒意的话。",
+      "sentence_zh": "",
+      "prefix": "o hear words that would ",
+      "suffix": " her fears.",
+      "context_sentence": "What it was she did not know but she listened desperately, her eyes on his brown face, hoping to hear words that would dissipate her fears."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p068",
+      "exact": "Even as Ashley's voice then had turned her cold with dread of things she could not understand, so now Rhett's voice made her heart sink.",
+      "short_gloss": "Even as..., so now... 类比倒装结构",
+      "note": "关联连词 `Even as..., so now...` 在句法上建立跨越整部小说的时空镜像：当年阿什利的话曾令她不解而寒心，如今瑞德平静的声线以完全一致的质感令她心沉谷底。",
+      "sentence_zh": "",
+      "prefix": "ss could have revealed. ",
+      "suffix": " His voice, his manner, ",
+      "context_sentence": "Even as Ashley's voice then had turned her cold with dread of things she could not understand, so now Rhett's voice made her heart sink. His voice, his manner, more than the content of his words, disturbed her, made her realize that her pleasurable excitement of a few moments ago had been untimely."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p069",
+      "exact": "unscrupulous",
+      "short_gloss": "adj. 毫无顾忌的；不择手段的",
+      "note": "瑞德从不美化斯嘉丽，也正因为看透她跟自己一样自私冷硬、敢抢敢夺，才曾爱得死心塌地。",
+      "sentence_zh": "",
+      "prefix": "re--hard and greedy and ",
+      "suffix": ", like me. I loved you a",
+      "context_sentence": "So obvious that I was the only man of your acquaintance who could love you after knowing you as you really are--hard and greedy and unscrupulous, like me."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p069",
+      "exact": "swinish",
+      "short_gloss": "adj. 猪猡般的；粗鄙不堪的",
+      "note": "源自 swine（猪），瑞德毫不留情地自嘲去贝尔处寻欢不过是种低级庸俗、只为安抚虚荣心的慰藉。",
+      "sentence_zh": "",
+      "prefix": "lle. There is a certain ",
+      "suffix": " comfort in being with a",
+      "context_sentence": "There is a certain swinish comfort in being with a woman who loves you utterly and respects you for being a fine gentleman--even if she is an illiterate whore."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p069",
+      "exact": "If you had only let me, I could have loved you as gently and as tenderly as ever a man loved a woman.",
+      "short_gloss": "过去虚拟与隐性比较倒装",
+      "note": "`If you had only...` 构成与过去事实相反的虚拟条件句；比较从句 `as ever a man loved a woman` 采用书面语倒装并暗含最高级意味（“世间男子所能给予的最温柔的爱”），道尽绵长遗憾。",
+      "sentence_zh": "",
+      "prefix": "loved you so, Scarlett. ",
+      "suffix": " But I couldn't let you ",
+      "context_sentence": "If you had only let me, I could have loved you as gently and as tenderly as ever a man loved a woman. But I couldn't let you know, for I knew you'd think me weak and try to use my love against me."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p071",
+      "exact": "shaking in my boots",
+      "short_gloss": "吓得两腿发软；战战兢兢",
+      "note": "极为生动的口语习语，一向天不怕地不怕的投机商瑞德，当年面对可能被她嘲笑的恐惧竟也发抖。",
+      "sentence_zh": "",
+      "prefix": "when I came back, I was ",
+      "suffix": " and if you had come eve",
+      "context_sentence": "And when I came back, I was shaking in my boots and if you had come even halfway to meet me, had given me some sign, I think I'd have kissed your feet."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p071",
+      "exact": "come even halfway to meet me",
+      "short_gloss": "哪怕主动迈出半步迎向我",
+      "note": "指双方在冷战中哪怕有一丁点主动妥协与示好；遗憾的是她当年死撑着骄傲，把仅有的转机推走了。",
+      "sentence_zh": "",
+      "prefix": "my boots and if you had ",
+      "suffix": ", had given me some sign",
+      "context_sentence": "And when I came back, I was shaking in my boots and if you had come even halfway to meet me, had given me some sign, I think I'd have kissed your feet."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p073",
+      "exact": "at cross purposes",
+      "short_gloss": "阴差阳错；互相误解背道而驰",
+      "note": "精准总结这对爱人半生的悲剧：各自带着伤痕与防备互相试探，结果每次都精准错过彼此的真心。",
+      "sentence_zh": "",
+      "prefix": "d. \"It seems we've been ",
+      "suffix": ", doesn't it? But it doe",
+      "context_sentence": "\"It seems we've been at cross purposes, doesn't it?"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p074",
+      "exact": "brooding",
+      "short_gloss": "adj. 阴郁沉思的；心事重重的",
+      "note": "形容人沉浸在深沉痛苦或回忆里难以自拔的神色，瑞德此刻的目光再次飘回已逝的女儿身上。",
+      "sentence_zh": "",
+      "prefix": "stare speechless at his ",
+      "suffix": " face.",
+      "context_sentence": "And she could only stare speechless at his brooding face."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p075",
+      "exact": "willful",
+      "short_gloss": "adj. 任性倔强的；随心所欲的",
+      "note": "瑞德在女儿邦妮身上重塑了一个“小斯嘉丽”，同样的倔强明媚，却多了一样斯嘉丽从未给过他的东西——爱。",
+      "sentence_zh": "",
+      "prefix": "She was so like you, so ",
+      "suffix": ", so brave and gay and f",
+      "context_sentence": "She was so like you, so willful, so brave and gay and full of high spirits, and I could pet her and spoil her--just as I wanted to pet you."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p075",
+      "exact": "high spirits",
+      "short_gloss": "兴致勃勃；旺盛的生命力",
+      "note": "与前文勇敢、快乐并列，回忆起小邦妮生前鲜活灵动的模样，更让接下来的“带走了一切”显得刺骨。",
+      "sentence_zh": "",
+      "prefix": "ave and gay and full of ",
+      "suffix": ", and I could pet her an",
+      "context_sentence": "She was so like you, so willful, so brave and gay and full of high spirits, and I could pet her and spoil her--just as I wanted to pet you."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p075",
+      "exact": "It was a blessing that I could take the love you didn't want and give it to her. . . . When she went, she took everything.",
+      "short_gloss": "关键转折：爱意耗尽与邦妮之殇",
+      "note": "瑞德坦白斯嘉丽小产流逝后他本已死心，是邦妮承接了他全部被拒之门外的深情；因此邦妮一走，他留在这段婚姻里最后一点心火也彻底熄灭。",
+      "sentence_zh": "",
+      "prefix": "like you--she loved me. ",
+      "suffix": "\"",
+      "context_sentence": "It was a blessing that I could take the love you didn't want and give it to her. . . . When she went, she took everything.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p076",
+      "exact": "contemptuous",
+      "short_gloss": "adj. 轻蔑的；居高临下鄙夷的",
+      "note": "揭示斯嘉丽过往的傲慢本性：她一贯看不起弱者，从来边怜悯边轻视，唯独这一次发自肺腑地懂了瑞德的痛。",
+      "sentence_zh": "",
+      "prefix": " anyone without feeling ",
+      "suffix": " as well, because it was",
+      "context_sentence": "It was the first time in her life she had been sorry for anyone without feeling contemptuous as well, because it was the first time she had ever approached understanding any other human being."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p076",
+      "exact": "caginess",
+      "short_gloss": "n. 深藏不露的戒备；精明防备",
+      "note": "来自 cagey（小心防备不肯露底），因为两人性情何其相似，斯嘉丽终于听懂了他当年宁可逞强也不肯示弱的心理。",
+      "sentence_zh": "",
+      "prefix": "d understand his shrewd ",
+      "suffix": ", so like her own, his o",
+      "context_sentence": "And she could understand his shrewd caginess, so like her own, his obstinate pride that kept him from admitting his love for fear of a rebuff."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p076",
+      "exact": "rebuff",
+      "short_gloss": "n. 冷遇；迎头泼来的冷水",
+      "note": "指热忱或示好遭到生硬拒绝；这对强硬男女一辈子都在防着对方的拒绝，结果联手把真爱挡在了门外。",
+      "sentence_zh": "",
+      "prefix": " his love for fear of a ",
+      "suffix": ".",
+      "context_sentence": "And she could understand his shrewd caginess, so like her own, his obstinate pride that kept him from admitting his love for fear of a rebuff."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p080",
+      "exact": "obliterated",
+      "short_gloss": "v. 彻底抹除；不留痕迹",
+      "note": "程度极强的书面动词，瑞德冷笑“对不起”三个字抹不平经年的旧伤，也拔不掉渗进骨缝里的毒。",
+      "sentence_zh": "",
+      "prefix": "s past can be remedied, ",
+      "suffix": " from the mind, all the ",
+      "context_sentence": "You think that by saying, 'I'm sorry,' all the errors and hurts of years past can be remedied, obliterated from the mind, all the poison drawn from old wounds."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p084",
+      "exact": "gained the whole world and lost your own soul",
+      "short_gloss": "赚得全世界却赔上自己的灵魂",
+      "note": "化用《马太福音》16:26 圣经名句（What is a man profited, if he shall gain the whole world, and lose his own soul?），辛辣总结斯嘉丽半生奔忙的荒诞。",
+      "sentence_zh": "",
+      "prefix": "t's a young age to have ",
+      "suffix": ", isn't it? Don't look f",
+      "context_sentence": "It's a young age to have gained the whole world and lost your own soul, isn't it?"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p089",
+      "exact": "barbed",
+      "short_gloss": "adj. 带倒刺的；尖刻伤人的",
+      "note": "原指带倒钩的铁丝或箭簇，形容瑞德昔日那一张嘴就扎人的冷嘲热讽。",
+      "sentence_zh": "",
+      "prefix": "uising her body, or the ",
+      "suffix": " drawling words that she",
+      "context_sentence": "Even the cynical coolness of the war days, the drunken madness that drove him the night he carried her up the stairs, his hard fingers bruising her body, or the barbed drawling words that she now realized had covered a bitter love."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p089",
+      "exact": "drawling",
+      "short_gloss": "adj. 懒洋洋拉长腔调的",
+      "note": "既有美国南方口音的拖腔感，又带有瑞德刻意摆出来的玩世不恭与漫不经心。",
+      "sentence_zh": "",
+      "prefix": "her body, or the barbed ",
+      "suffix": " words that she now real",
+      "context_sentence": "Even the cynical coolness of the war days, the drunken madness that drove him the night he carried her up the stairs, his hard fingers bruising her body, or the barbed drawling words that she now realized had covered a bitter love."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p089",
+      "exact": "Anything would be preferable to that. Even the cynical coolness of the war days, the drunken madness that drove him the night he carried her up the stairs, his hard fingers bruising her body, or the barbed drawling words that she now realized had covered a bitter love.",
+      "short_gloss": "修辞点睛：宁受残酷，难忍慈悲",
+      "note": "接连罗列战争年代的冷漠、醉酒狂暴与尖刻嘲讽，却全数落脚在“宁愿忍受这些，也不愿看到他眼中毫无爱憎的怜悯”。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比铺陈",
+        "反向衬托"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "感官往事连缀",
+            "反向衬托杀伤力"
+          ],
+          "plain_rewrite": "She would rather have his past coldness, anger, or cruel jokes than this calm pity she saw on his face now.",
+          "why_it_works": "作者故意把昔日最令斯嘉丽屈辱、疼痛的记忆（冰冷的嘲讽、粗暴的手指、带刺的语言）一口气堆叠出来，甚至用 bruising her body（捏青她的身体）唤醒剧烈痛感——所有这些疼痛的背面好歹还藏着 bitter love（苦涩的爱），而眼下这张平和仁慈的脸，才意味着爱的彻底死亡。",
+          "takeaway": "想极力凸显一种抽象情感（如冷漠的怜悯）有多可怕，可以罗列一堆听起来更残酷的旧伤去“衬托它更令人绝望”。"
+        }
+      },
+      "prefix": "ontemptuous of her too? ",
+      "suffix": " Anything except this im",
+      "context_sentence": "Anything would be preferable to that. Even the cynical coolness of the war days, the drunken madness that drove him the night he carried her up the stairs, his hard fingers bruising her body, or the barbed drawling words that she now realized had covered a bitter love. Anything except this impersonal kindness that was written so plainly in his face."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p096",
+      "exact": "mock horror",
+      "short_gloss": "n. 假作惊骇；故作夸张的恐慌",
+      "note": "瑞德瞬间又戴回熟悉的戏谑面具，以夸张的“你吓坏我了”挡回斯嘉丽那副誓不罢休的强抢架势。",
+      "sentence_zh": "",
+      "prefix": "He flung up a hand in ",
+      "suffix": " and his black brows wen",
+      "context_sentence": "He flung up a hand in mock horror and his black brows went up in the old sardonic crescents."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p096",
+      "exact": "sardonic",
+      "short_gloss": "adj. 冷嘲热讽的；讥诮的",
+      "note": "经典文学用词，描绘嘴角或眉梢那种看透世情又带点轻佻恶作剧的冷笑意味。",
+      "sentence_zh": "",
+      "prefix": "rows went up in the old ",
+      "suffix": " crescents.",
+      "context_sentence": "He flung up a hand in mock horror and his black brows went up in the old sardonic crescents."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p096",
+      "exact": "crescents",
+      "short_gloss": "n. 新月形；弯拱状",
+      "note": "用弯弯的新月形容瑞德一挑眉时那双黑眉拱起的熟悉弧度，一笔写出他重披纨绔盔甲的神韵。",
+      "sentence_zh": "",
+      "prefix": " up in the old sardonic ",
+      "suffix": ".",
+      "context_sentence": "He flung up a hand in mock horror and his black brows went up in the old sardonic crescents."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p097",
+      "exact": "tempestuous",
+      "short_gloss": "adj. 狂风暴雨般的",
+      "note": "源自 tempest（暴风雨），瑞德戏谑地把斯嘉丽那股令人窒息的占有欲比作即将转头扑向自己的风暴。",
+      "sentence_zh": "",
+      "prefix": "ng the transfer of your ",
+      "suffix": " affections from Ashley ",
+      "context_sentence": "I see you are contemplating the transfer of your tempestuous affections from Ashley to me and I fear for my liberty and my peace of mind."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p097",
+      "exact": "luckless",
+      "short_gloss": "adj. 倒大霉的；遭殃的",
+      "note": "用略带幽默的同情口吻称呼被斯嘉丽缠了半辈子的阿什利，顺带宣告自己可不愿接这下一棒。",
+      "sentence_zh": "",
+      "prefix": "l not be pursued as the ",
+      "suffix": " Ashley was pursued. Bes",
+      "context_sentence": "No, Scarlett, I will not be pursued as the luckless Ashley was pursued."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p101",
+      "exact": "becoming",
+      "short_gloss": "adj. 得体的；相衬的",
+      "note": "熟词僻义：作形容词时不表“变成”，而指“符合身份、体面好看的”（如 unbecoming 失礼的），讽刺她装可怜戏码太拙劣。",
+      "sentence_zh": "",
+      "prefix": "carlett. The role isn't ",
+      "suffix": ". I take it, then, you d",
+      "context_sentence": "The role isn't becoming."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p101",
+      "exact": "keep gossip down",
+      "short_gloss": "压下流言蜚语；堵住悠悠众口",
+      "note": "瑞德出于多年护短的惯性，仍愿意偶尔露面维持表面夫妻名分，好替她保住好不容易挣来的体面。",
+      "sentence_zh": "",
+      "prefix": "me back often enough to ",
+      "suffix": ".\"",
+      "context_sentence": "Well, then, I'll come back often enough to keep gossip down.\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p103",
+      "exact": "drummed her heels",
+      "short_gloss": "双脚乱蹬（撒泼哭闹）",
+      "note": "如擂鼓般用脚后跟猛敲地板，逼真写出斯嘉丽差点崩溃成像任性幼童一样打滚撒泼的冲动。",
+      "sentence_zh": "",
+      "prefix": "cursed and screamed and ",
+      "suffix": ". But some remnant of pr",
+      "context_sentence": "She could have thrown herself on the floor, cursed and screamed and drummed her heels."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p103",
+      "exact": "bawl",
+      "short_gloss": "v. 号啕大哭；放声痛哭",
+      "note": "比 cry 粗野得多、毫无仪态的哭喊词；斯嘉丽咬牙忍住，深知一撒泼便会彻底沦为他的笑柄。",
+      "sentence_zh": "",
+      "prefix": "t look at me. I mustn't ",
+      "suffix": "; I mustn't beg. I mustn",
+      "context_sentence": "I mustn't bawl; I mustn't beg."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p109",
+      "exact": "clannishness",
+      "short_gloss": "n. 宗族凝聚力；家族抱团护短",
+      "note": "源自 clan（宗族），指南方老牌大家族世代相守、血脉相连的归属感——中年瑞德年轻时唾弃过它，如今却开始怀念。",
+      "sentence_zh": "",
+      "prefix": "o lightly in youth, the ",
+      "suffix": " of families, honor and ",
+      "context_sentence": "I'm forty-five--the age when a man begins to value some of the things he's thrown away so lightly in youth, the clannishness of families, honor and security, roots that go deep-- Oh, no!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p109",
+      "exact": "semblance",
+      "short_gloss": "n. 外表；表面格局",
+      "note": "瑞德极其清醒自持：他并不打算真的洗心革面变成圣人，只是贪恋老世界那种从容优雅的外在体面。",
+      "sentence_zh": "",
+      "prefix": "s. But I want the outer ",
+      "suffix": " of the things I used to",
+      "context_sentence": "But I want the outer semblance of the things I used to know, the utter boredom of respectability--other people's respectability, my pet, not my own--the calm dignity life can have when it's lived by gentle folks, the genial grace of days that are gone."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p109",
+      "exact": "genial",
+      "short_gloss": "adj. 温和从容的；亲切煦暖的",
+      "note": "与后文 slow charm（舒缓韵味）相扣，勾勒出消逝在战火中的南方旧日黄金时代的慢生活风度。",
+      "sentence_zh": "",
+      "prefix": "ed by gentle folks, the ",
+      "suffix": " grace of days that are ",
+      "context_sentence": "But I want the outer semblance of the things I used to know, the utter boredom of respectability--other people's respectability, my pet, not my own--the calm dignity life can have when it's lived by gentle folks, the genial grace of days that are gone."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p109",
+      "exact": "I'm forty-five--the age when a man begins to value some of the things he's thrown away so lightly in youth, the clannishness of families, honor and security, roots that go deep--",
+      "short_gloss": "同位语嵌套与三重核心意向展开",
+      "note": "破折号先引出 `forty-five` 的同位语 `the age`，内嵌 `when` 定语从句和省略 `that` 的定语从句 `he's thrown away...`；末尾不再用连接词，直接以三组名词短语同位具象化 `things`，节奏沉郁沧桑。",
+      "sentence_zh": "",
+      "prefix": "d of roaming, Scarlett. ",
+      "suffix": " Oh, no! I'm not recanti",
+      "context_sentence": "I'm forty-five--the age when a man begins to value some of the things he's thrown away so lightly in youth, the clannishness of families, honor and security, roots that go deep-- Oh, no!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p110",
+      "exact": "parrot-like",
+      "short_gloss": "adv. 鹦鹉学舌般地",
+      "note": "斯嘉丽这辈子其实从未真懂过老派文化的雅意，此时只是本能地把当年阿什利的话照搬背了出来。",
+      "sentence_zh": "",
+      "prefix": "k to her and she quoted ",
+      "suffix": ": \"A glamor to it--a per",
+      "context_sentence": "Fragments of words came back to her and she quoted parrot-like: \"A glamor to it--a perfection, a symmetry like Grecian art.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p115",
+      "exact": "gentry",
+      "short_gloss": "n. 乡绅阶层；名门望族",
+      "note": "前加 imitation（山寨仿冒的），辛辣讽刺战后亚特兰大那批一夜暴富、装腔作势的新贵社交圈。",
+      "sentence_zh": "",
+      "prefix": "l be tired of imitation ",
+      "suffix": " and shoddy manners and ",
+      "context_sentence": "\"Scarlett, when you are forty-five, perhaps you will know what I'm talking about and then perhaps you, too, will be tired of imitation gentry and shoddy manners and cheap emotions."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p115",
+      "exact": "shoddy",
+      "short_gloss": "adj. 粗制滥造的；庸俗虚伪的",
+      "note": "原指用废旧羊毛再造的劣质呢绒，后引申为“华而不实、品行低劣的”，直指斯嘉丽热衷的暴发户习气。",
+      "sentence_zh": "",
+      "prefix": "of imitation gentry and ",
+      "suffix": " manners and cheap emoti",
+      "context_sentence": "\"Scarlett, when you are forty-five, perhaps you will know what I'm talking about and then perhaps you, too, will be tired of imitation gentry and shoddy manners and cheap emotions."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p115",
+      "exact": "glister",
+      "short_gloss": "n. 浮华闪光（古雅词）",
+      "note": "化用莎士比亚《威尼斯商人》名言 All that glisters is not gold（闪光的不全是金子），瑞德借此点破她终究只爱浮夸排场。",
+      "sentence_zh": "",
+      "prefix": "ys be more attracted by ",
+      "suffix": " than by gold. Anyway, I",
+      "context_sentence": "I think you'll always be more attracted by glister than by gold."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p116",
+      "exact": "taken it in",
+      "short_gloss": "听进去；领会吸收",
+      "note": "斯嘉丽根本听不懂他在说什么慢时光与雅致文明，耳朵里只听见他不带爱意的冷酷声调。",
+      "sentence_zh": "",
+      "prefix": "tainly her mind had not ",
+      "suffix": ". But she knew she could",
+      "context_sentence": "Certainly her mind had not taken it in."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p116",
+      "exact": "fortitude",
+      "short_gloss": "n. 坚忍；强撑痛苦的毅力",
+      "note": "书面高阶词，斯嘉丽再坚强，也撑不住继续听心爱之人用没有爱意的声音谈论离开。",
+      "sentence_zh": "",
+      "prefix": " longer endure with any ",
+      "suffix": " the sound of his voice ",
+      "context_sentence": "But she knew she could no longer endure with any fortitude the sound of his voice when there was no love in it."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p122",
+      "exact": "clean slates",
+      "short_gloss": "一笔勾销；重新开始的清白机会",
+      "note": "源自可反复擦净再写的石板，瑞德直言自己已过了相信“既往不咎、从头再来”这种天真神话的年纪。",
+      "sentence_zh": "",
+      "prefix": "uch sentimentalities as ",
+      "suffix": " and starting all over. ",
+      "context_sentence": "\"But I'm too old to believe in such sentimentalities as clean slates and starting all over."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p122",
+      "exact": "disillusionment",
+      "short_gloss": "n. 幻灭；梦醒后的冷清清醒",
+      "note": "与前文 polite（客套礼貌的）搭配，精准形容那些貌合神离、在日常虚伪礼数里消耗彼此的夫妻生活。",
+      "sentence_zh": "",
+      "prefix": "o with living in polite ",
+      "suffix": ". I couldn't live with y",
+      "context_sentence": "I'm too old to shoulder the burden of constant lies that go with living in polite disillusionment."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p122",
+      "exact": "What is broken is broken--and I'd rather remember it as it was at its best than mend it and see the broken places as long as I lived.",
+      "short_gloss": "修辞点睛：碎玉难圆的清醒哲学",
+      "note": "以“碎了便是碎了”的冷峻同语反复起笔，借“珍存完好旧影”对比“粘补后日日面对裂痕”，拒绝在假面里苟且余生。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "意象譬喻",
+        "绝决收束"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同语反复定调",
+            "器物破损隐喻"
+          ],
+          "plain_rewrite": "Our marriage cannot be fixed, and I prefer keeping the good memories rather than staying together with constant reminders of the damage.",
+          "why_it_works": "先用 What is broken is broken（碎了就是碎了）斩断幻想，再通过 I'd rather... than... 在两种结局间划出死线：与其日后余生每看一眼都只见修补的裂纹（broken places），不如把记忆停在最美的巅峰（at its best）。这是理想主义者在彻底失望后的终极体面。",
+          "takeaway": "人物表达无法挽回的决裂时，比起大吵大闹，用“不想日后对着修补的裂纹过一辈子”来拒绝复合，更显冷峻深刻。"
+        }
+      },
+      "prefix": "ole was as good as new. ",
+      "suffix": " Perhaps, if I were youn",
+      "context_sentence": "What is broken is broken--and I'd rather remember it as it was at its best than mend it and see the broken places as long as I lived. Perhaps, if I were younger--\" he sighed."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p124",
+      "exact": "My dear, I don't give a damn.",
+      "short_gloss": "终章裁决：彻底诀别",
+      "note": "全书最著名的台词：没有暴怒甩门，只是轻描淡写一句“我一点也不在乎”，宣告他长达十余年的爱恋正式落幕。",
+      "sentence_zh": "",
+      "prefix": "\"",
+      "suffix": "\"",
+      "context_sentence": "\"My dear, I don't give a damn.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p126",
+      "exact": "implacable",
+      "short_gloss": "adj. 铁石心肠的；不可动摇的",
+      "note": "源自 placate（安抚），前缀 im- 表否定，意为“无论怎么哀求都绝不回心转意”；讽刺的是，斯嘉丽偏偏在他转身离开的一瞬，才在他身上看清自己一辈子苦寻的刚毅。",
+      "sentence_zh": "",
+      "prefix": "ing strong, unyielding, ",
+      "suffix": "--all the qualities she ",
+      "context_sentence": "She knew because she sensed in him something strong, unyielding, implacable--all the qualities she had looked for in Ashley and never found."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p127",
+      "exact": "fumbling",
+      "short_gloss": "adj. 笨拙摸索的；懵懂迟钝的",
+      "note": "本指黑暗中跌跌撞撞摸索，此处写斯嘉丽在巨大打击下磕磕绊绊刚摸到一点人生真相的边缘。",
+      "sentence_zh": "",
+      "prefix": "em both. Now, she had a ",
+      "suffix": " knowledge that, had she",
+      "context_sentence": "Now, she had a fumbling knowledge that, had she ever understood Ashley, she would never have loved him; had she ever understood Rhett, she would never have lost him."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p127",
+      "exact": "forlornly",
+      "short_gloss": "adv. 孤苦伶仃地；绝望凄凉地",
+      "note": "写尽她独自站在大厅里、突然发觉自己这辈子或许从来没有真正懂过任何人的彻骨孤独。",
+      "sentence_zh": "",
+      "prefix": " lost him. She wondered ",
+      "suffix": " if she had ever really ",
+      "context_sentence": "She wondered forlornly if she had ever really understood anyone in the world."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p127",
+      "exact": "insensibility",
+      "short_gloss": "n. 麻木；失去痛觉的瞬间",
+      "note": "医学感极强的词汇，比喻剧痛袭来前大脑短暂的休克与空白，正是心理创伤最真实的生理机制。",
+      "sentence_zh": "",
+      "prefix": "have a brief instant of ",
+      "suffix": " before their agony begi",
+      "context_sentence": "There was a merciful dullness in her mind now, a dullness that she knew from long experience would soon give way to sharp pain, even as severed tissues, shocked by the surgeon's knife, have a brief instant of insensibility before their agony begins."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p127",
+      "exact": "Now, she had a fumbling knowledge that, had she ever understood Ashley, she would never have loved him; had she ever understood Rhett, she would never have lost him.",
+      "short_gloss": "修辞点睛：双重倒装的命运悖论",
+      "note": "分号左右两组对称的过去虚拟倒装，把十年错爱与一生遗憾压缩进二十余字里，冷峻如墓志铭。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对仗倒装",
+        "宿命悖论"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "虚拟条件句倒装",
+            "分号对称反讽"
+          ],
+          "plain_rewrite": "She dimly realized that if she had truly known Ashley, she would not have loved him, and if she had truly known Rhett, she would not have lost him.",
+          "why_it_works": "省略 if 将 had 提前（had she ever understood...），让句式立刻带上古典箴言般的凝重节奏；两个主句只在末词上将 loved 与 lost 调换一字之差，一“错爱”一“错失”，便概括了斯嘉丽前半生全部的情感荒谬。",
+          "takeaway": "总结人物的双向悲剧时，可用结构完全对称的倒装虚拟句，仅在收尾处替换一对反义动词（如 loved / lost），张力瞬间拉满。"
+        }
+      },
+      "prefix": "she had lost them both. ",
+      "suffix": " She wondered forlornly ",
+      "context_sentence": "Now, she had a fumbling knowledge that, had she ever understood Ashley, she would never have loved him; had she ever understood Rhett, she would never have lost him. She wondered forlornly if she had ever really understood anyone in the world."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p127",
+      "exact": "There was a merciful dullness in her mind now, a dullness that she knew from long experience would soon give way to sharp pain, even as severed tissues, shocked by the surgeon's knife, have a brief instant of insensibility before their agony begins.",
+      "short_gloss": "多重修饰与外科类比长句",
+      "note": "句末 `a dullness` 为前文同位复指，后接嵌套了插入语 `she knew from long experience` 的定语从句；`even as` 引导长类比从句，其中过去分词短语 `shocked by...` 作原因定语修饰 `severed tissues`，层层逼近剧痛袭来的前夕。",
+      "sentence_zh": "",
+      "prefix": "od anyone in the world. ",
+      "suffix": "",
+      "context_sentence": "There was a merciful dullness in her mind now, a dullness that she knew from long experience would soon give way to sharp pain, even as severed tissues, shocked by the surgeon's knife, have a brief instant of insensibility before their agony begins."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p130",
+      "exact": "bulwark",
+      "short_gloss": "n. 堡垒；抵御苦痛的防线",
+      "note": "原指海堤或防御工事，斯嘉丽在痛苦洪峰涌来前本能地四处筑坝，于是立刻想起了塔拉。",
+      "sentence_zh": "",
+      "prefix": "nd, trying to find some ",
+      "suffix": " against the rising tide",
+      "context_sentence": "\"I won't think of it now,\" she said again, aloud, trying to push her misery to the back of her mind, trying to find some bulwark against the rising tide of pain."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p131",
+      "exact": "lick her wounds",
+      "short_gloss": "舔舐伤口；独处休养疗伤",
+      "note": "如同受伤的野兽躲回巢穴独自舔伤，极其贴合斯嘉丽那种原始、倔强、不肯在外人面前示弱的动物性生命力。",
+      "sentence_zh": "",
+      "prefix": " hurt, a quiet place to ",
+      "suffix": ", a haven in which to pl",
+      "context_sentence": "All she wanted was a breathing space in which to hurt, a quiet place to lick her wounds, a haven in which to plan her campaign."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p131",
+      "exact": "benediction",
+      "short_gloss": "n. 祝福；上天赐予的安宁",
+      "note": "宗教色彩浓厚的词（如弥撒结束时的降福祷告），把故乡塔拉的暮色写得圣洁、宽容而又自带神性安慰。",
+      "sentence_zh": "",
+      "prefix": "ng down over her like a ",
+      "suffix": ", feel the dews falling ",
+      "context_sentence": "She could see the white house gleaming welcome to her through the reddening autumn leaves, feel the quiet hush of the country twilight coming down over her like a benediction, feel the dews falling on the acres of green bushes starred with fleecy white, see the raw color of the red earth and the dismal dark beauty of the pines on the rolling hills."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p131",
+      "exact": "dismal",
+      "short_gloss": "adj. 幽暗沉郁的",
+      "note": "熟词僻义：平时多表“凄惨的、糟糕透顶的”，此处形容暮色下塔拉松林那种深沉幽暗却摄人心魄的荒凉之美。",
+      "sentence_zh": "",
+      "prefix": "f the red earth and the ",
+      "suffix": " dark beauty of the pine",
+      "context_sentence": "She could see the white house gleaming welcome to her through the reddening autumn leaves, feel the quiet hush of the country twilight coming down over her like a benediction, feel the dews falling on the acres of green bushes starred with fleecy white, see the raw color of the red earth and the dismal dark beauty of the pines on the rolling hills."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p131",
+      "exact": "She could see the white house gleaming welcome to her through the reddening autumn leaves, feel the quiet hush of the country twilight coming down over her like a benediction, feel the dews falling on the acres of green bushes starred with fleecy white, see the raw color of the red earth and the dismal dark beauty of the pines on the rolling hills.",
+      "short_gloss": "修辞点睛：塔拉秋暮的五感归乡曲",
+      "note": "以 see / feel / feel / see 交叠铺展，将白屋、红叶、暮霭、棉田露水与红土松林编织成母亲怀抱般的生命底色。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "意象排比",
+        "乡土抒情"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视觉触觉交替推进",
+            "红白绿暗色彩交响"
+          ],
+          "plain_rewrite": "She pictured the white house at Tara among autumn leaves, the peaceful twilight, the dewy cotton fields, the red soil, and the dark pine hills.",
+          "why_it_works": "在经历一整晚暗沉压抑的室内对峙后，镜头猛地拉回辽阔的佐治亚原野：白屋、红叶、点缀着雪白棉絮的绿丛、赤裸红土与幽暗松林，每样色彩都鲜明饱满；更妙的是四个感官动词形成呼吸般的起伏，让濒临崩溃的斯嘉丽重新接上了大地的脉搏。",
+          "takeaway": "写人物从绝望中重获力量，可让其想象空间从密闭室内突围至故土原野，用色彩对比与多感官动作唤醒生机。"
+        }
+      },
+      "prefix": "tealing over her heart. ",
+      "suffix": "",
+      "context_sentence": "She could see the white house gleaming welcome to her through the reddening autumn leaves, feel the quiet hush of the country twilight coming down over her like a benediction, feel the dews falling on the acres of green bushes starred with fleecy white, see the raw color of the red earth and the dismal dark beauty of the pines on the rolling hills."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p132",
+      "exact": "cape jessamine",
+      "short_gloss": "n. 栀子花（美国南方常见灌木）",
+      "note": "美国南部庄园庭院标志性的常绿香花植物（即 gardenia），曾是母亲艾伦和美好旧时光的嗅觉与视觉印记。",
+      "sentence_zh": "",
+      "prefix": "g to Tara, the banks of ",
+      "suffix": " bushes, vivid green aga",
+      "context_sentence": "She stood for a moment remembering small things, the avenue of dark cedars leading to Tara, the banks of cape jessamine bushes, vivid green against the white walls, the fluttering white curtains."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p132",
+      "exact": "gnarled",
+      "short_gloss": "adj. 粗糙多节的；饱经风霜的",
+      "note": "常用来描写老树盘根错节的树皮，这里形容奶妈布满劳作印记的黑手，承载着比血缘更厚重的抚慰。",
+      "sentence_zh": "",
+      "prefix": "ch to lay her head, the ",
+      "suffix": " black hand on her hair.",
+      "context_sentence": "Suddenly she wanted Mammy desperately, as she had wanted her when she was a little girl, wanted the broad bosom on which to lay her head, the gnarled black hand on her hair."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p133",
+      "exact": "stared them in the face",
+      "short_gloss": "近在眼前；迎面逼来",
+      "note": "形容失败或灾难明晃晃地怼在脸前都绝不认输，回扣南方先辈与斯嘉丽一脉相承的倔强血性。",
+      "sentence_zh": "",
+      "prefix": "ow defeat, even when it ",
+      "suffix": ", she raised her chin. S",
+      "context_sentence": "With the spirit of her people who would not know defeat, even when it stared them in the face, she raised her chin."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p133",
+      "exact": "set her mind upon",
+      "short_gloss": "铁了心认定；非得到不可",
+      "note": "那个战后连窗帘都能扯下来做衣裳、什么都敢抢回来的斯嘉丽，在最后一刻重新上线了。",
+      "sentence_zh": "",
+      "prefix": " couldn't get, once she ",
+      "suffix": " him.",
+      "context_sentence": "There had never been a man she couldn't get, once she set her mind upon him."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 62,
+      "paragraph_id": "c63-p134",
+      "exact": "\"I'll think of it all tomorrow, at Tara. I can stand it then. Tomorrow, I'll think of some way to get him back. After all, tomorrow is another day.\"",
+      "short_gloss": "全书终章定格：明日又是新的一天",
+      "note": "失去了半生所依的所有人之后，斯嘉丽仰赖故土塔拉与不屈的家族血脉重新站起。这句全书最经典的收尾既是她惯常的自我保护，也是一首献给生生不息的勇气之歌。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": "",
+      "context_sentence": "\"I'll think of it all tomorrow, at Tara. I can stand it then. Tomorrow, I'll think of some way to get him back. After all, tomorrow is another day.\""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "梅兰妮临终托付与瑞德的“死心”",
+      "line_style": "solid",
+      "from_chapter": 62,
+      "from_pid": "c63-p025",
+      "from_exact": "Be kind to Captain Butler. He loves you so much.",
+      "to_chapter": 62,
+      "to_pid": "c63-p056",
+      "to_exact": "Well, she was right, as far as she knew. But, Scarlett, did it ever occur to you that even the most deathless love could wear out?",
+      "note": "斯嘉丽一路狂奔回家，满心指望凭梅兰妮的遗言唤醒瑞德；可瑞德的一句“就她所知确实如此”与“最不朽的爱也会磨尽”，彻底击碎了她最后的侥幸。",
+      "from_prefix": "\"She said--she said-- '",
+      "from_suffix": "'\" He stared at her and ",
+      "to_prefix": "\"",
+      "to_suffix": "\""
+    },
+    {
+      "link_type": "coreference",
+      "label": "塔拉寒冬果园：两次宿命般的平静告别",
+      "line_style": "solid",
+      "from_chapter": 62,
+      "from_pid": "c63-p068",
+      "from_exact": "Ashley in the wintry, windswept orchard at Tara",
+      "to_chapter": 62,
+      "to_pid": "c63-p110",
+      "to_exact": "Again Scarlett was back in the windy orchard of Tara and there was the same look in Rhett's eyes that had been in Ashley's eyes that day.",
+      "note": "从声线的终局感到眼神里的向往，当年那个只懂得回忆旧日荣光的阿什利，竟与眼前四十五岁、渴望回归世俗根脉的瑞德神奇重叠；斯嘉丽脱口而出背出阿什利的旧句，更是一刀割断了她企图留住瑞德的可能。",
+      "from_prefix": "Why--why--it had been ",
+      "from_suffix": ", talking of life and sh",
+      "to_prefix": "",
+      "to_suffix": " Ashley's words were as "
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "从“明日再想”的逃避咒语到重整旗鼓的信念",
+      "line_style": "dashed",
+      "from_chapter": 62,
+      "from_pid": "c63-p128",
+      "from_exact": "I'll think of it tomorrow.",
+      "to_chapter": 62,
+      "to_pid": "c63-p134",
+      "to_exact": "Tomorrow, I'll think of some way to get him back. After all, tomorrow is another day.",
+      "note": "瑞德上楼后，这句熟悉的逃避咒语一度失效；直到她把思绪锚定在塔拉、栀子花和奶妈的怀抱里，“明天”才从止痛剂重新变成卷土重来的战鼓。",
+      "from_prefix": "k about losing him now. ",
+      "from_suffix": "\"",
+      "to_prefix": "a. I can stand it then. ",
+      "to_suffix": "\""
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 62,
+      "paragraph_id": "c63-p012",
+      "summary_zh": "敬重与诀别：瑞德眼中的“真正淑女”与南方女性脊梁",
+      "note": "全书唯一能让玩世不恭的瑞德褪下假面、肃然起敬的只有梅兰妮。他借梅兰妮的离去悼念一整代在战火与败局中撑起南方的坚毅女性，也让斯嘉丽感到一股超越私情的时代沧桑。",
+      "tags": [
+        "时代挽歌",
+        "人物敬意"
+      ]
+    },
+    {
+      "chapter_index": 62,
+      "paragraph_id": "c63-p076",
+      "summary_zh": "迟来的共情：生平第一次不带轻蔑地心疼他人",
+      "note": "斯嘉丽一向奉行强弱法则，可面对痛失爱女、死守骄傲不敢示弱的瑞德，她第一次看见了与自己如出一辙的脆弱与防备。这是她情感上最接近成人的一刻，却已错过了时机。",
+      "tags": [
+        "迟来觉醒",
+        "情感共鸣"
+      ]
+    },
+    {
+      "chapter_index": 62,
+      "paragraph_id": "c63-p127",
+      "summary_zh": "残酷的自我审判：双线情劫的终极复盘",
+      "note": "“若早懂阿什利，便不会爱他；若早懂瑞德，便不会失去他。”玛格丽特·米切尔用极其冷峻的手术刀意象，描摹了噩耗降临后大脑因震惊而获得的短暂麻木，随即指向漫长的余痛。",
+      "tags": [
+        "宿命悖论",
+        "心理创伤"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 62,
+      "title": "第 63 章导读：破镜不重圆，明日又一天",
+      "note_type": "summary",
+      "content": "### 本章脉络\n怀着“终于看清自己深爱瑞德”的炽热欣喜，斯嘉丽从梅兰妮的灵前一路奔回桃树街大宅，却在餐厅门后撞见一个清醒、倦怠、宛如风蚀铜像般的瑞德。梅兰妮“善待巴特勒船长”的遗言不仅没能重燃他的心火，反而引出他平静而彻底的坦白：多年来他如何深爱并提防着她的残忍，如何在塔拉般的漫长错位中步步心碎，又如何把全部无处安放的柔情倾注于小邦妮——女儿走后，他留在婚姻里最后一点期盼也随之死去。\n\n无论斯嘉丽怎样悔恨哀求，瑞德只剩下令她不寒而栗的“怜悯与善意”。他宣布将离开亚特兰大，去英国、巴黎或查尔斯顿寻找属于中年的尊严与旧日光影，并在楼梯口轻描淡写地留下那句决绝的告别：“亲爱的，我一点也不在乎。”面对人去楼空的死寂，斯嘉丽一度陷入前所未有的孤寒与自我拷问，但最终在塔拉的红土、松林与奶妈的记忆中重新挺直脊梁——她决定明天回家，想办法赢回他：“毕竟，明天又是新的一天。”\n\n### 核心看点\n- **“错位”的终极解剖**：瑞德与斯嘉丽都是精明强硬、最怕在人前暴露软肋的人，双方一次次用毒舌与傲慢伪装试探，硬生生将相爱的可能耗成“阴差阳错”。\n- **比恨更致命的“怜悯”**：昔日针锋相对、哪怕狂暴伤人，底色都还是炽热的爱；唯有当瑞德眼里只剩平静客气的同情时，斯嘉丽才真正尝到彻底失去的恐怖。\n- **塔拉与不死鸟般的生命力**：全书以塔拉的青翠原野始，也以回归塔拉的想望终。斯嘉丽或许从未真正懂得人世幽微，但那股拒绝向命运俯首的野性与韧劲，让她永远保有推倒重来的明天。"
+    }
+  ],
+  "verification": {
+    "total_raw": 124,
+    "verified_count": 124,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "62": 121
+    }
+  }
+}

@@ -1,0 +1,913 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p001",
+      "exact": "crowded closely on the heels of",
+      "short_gloss": "接踵而至，紧随其后",
+      "note": "字面义为“紧紧踩在脚后跟上挤过来”。此处将“守寡”拟人化，生动写出丧夫之变紧逼新婚而来，不给思嘉喘息余地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p001",
+      "exact": "dismay",
+      "short_gloss": "n. 惊愕，沮丧",
+      "note": "常指突如其来的打击带来的灰心与无措。别人眼中的“喜获麟儿”，对毫无准备的思嘉而言却只是“惊愕烦闷”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p002",
+      "exact": "telescoped",
+      "short_gloss": "v. 压缩叠缩（熟词僻义）",
+      "note": "由名词“望远镜（可一节节收拢叠合）”引申为动词，形容一段漫长或复杂的经历像套筒一样骤然压缩叠在一起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p002",
+      "exact": "wrung her hands",
+      "short_gloss": "焦急地绞着双手",
+      "note": "原型 wring one's hands，是英语文学中表现女性焦虑、无助或极度担忧的经典动作描写。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p002",
+      "exact": "turned a sullen face and a deaf ear",
+      "short_gloss": "冷着脸充耳不闻",
+      "note": "借用习语 turn a deaf ear to（充耳不闻），并用一语双关的动词 turned 同时搭配“沉下的脸色”与“不听劝的耳朵”，尽显思嘉赌气的倔强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p003",
+      "exact": "eloquence",
+      "short_gloss": "n. 口才，动人言辞",
+      "note": "平日羞涩结巴的查尔斯竟因战事催迫而“突然变得能说会道”，带着一丝微讽与宿命感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p003",
+      "exact": "topsy-turvy",
+      "short_gloss": "adj. 颠倒混乱的",
+      "note": "口语色彩鲜明的复合词，形容原本悠闲有序的南方种植园世界被战争彻底翻了个底朝天。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p003",
+      "exact": "availed nothing",
+      "short_gloss": "毫无用处，无济于事",
+      "note": "avail 作不及物或及物动词时意为“有用、有助于”，多用于否定结构（如 avail nothing / little），带有书面凝重感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p004",
+      "exact": "homespun",
+      "short_gloss": "n. 手织粗土布",
+      "note": "19世纪美国南部乡间或自耕农家庭手织的粗布衣料，与名门子弟穿的鲜亮民兵礼服形成阶层对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p004",
+      "exact": "coonskin caps",
+      "short_gloss": "n. 浣熊皮帽（边疆装束）",
+      "note": "带有拖尾的浣熊毛皮帽，是美国拓荒者与山野民兵的标志性装束，暗示这支部队成分驳杂、远非正规军。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p004",
+      "exact": "broadcloth",
+      "short_gloss": "n. 高级细毛呢",
+      "note": "当时绅士做礼服大衣用的平织精纺毛呢；来不及领军服的富家青年便直接穿着体面常服上阵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p004",
+      "exact": "Some detachments were gaily uniformed in the scarlets and light blues and greens of select social-militia companies; some small groups were in homespun and coonskin caps; others, ununiformed, were in broadcloth and fine linen; all were half-drilled, half-armed, wild with excitement and shouting as though en route to a picnic.",
+      "short_gloss": "修辞点睛：群像对照与反讽",
+      "note": "用三组分号排比勾勒出阶层与着装迥异的南方义勇军众生相，末尾以“去野餐”的明喻收束，把战前的天真盲动写得既绚丽又刺心。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "排比对比", "反讽明喻"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["分号排比对照", "细节白描", "反讽收束"],
+          "plain_rewrite": "The soldiers wore everything from fancy militia uniforms to rough rural clothes and fine suits, and although they had little training or equipment, they cheered happily as if going to a party.",
+          "why_it_works": "作者先用红、浅蓝、绿等鲜明色彩与粗土布、浣熊皮帽、细毛呢的材质对照铺开历史画卷，再用 all 统摄全句，将 half-drilled, half-armed 的军事现实与 en route to a picnic 的轻佻欢呼硬生生并置，战争的荒诞与悲剧预兆不言自明。",
+          "takeaway": "描写群体场面时，可用“Some...; some...; others...; all...”的分合句式先分化细节、再统一揭示共性。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p005",
+      "exact": "clad",
+      "short_gloss": "adj. 穿着……的（书面语）",
+      "note": "clothe 的古雅过去分词，常构成 be clad in 结构，在此烘托婚礼仪式感与梦幻般的疏离。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p005",
+      "exact": "flushed with",
+      "short_gloss": "因……而满面红光",
+      "note": "既写杰拉尔德饮下白兰地后的脸红，又写他因女儿高攀名门而洋洋得意的神气，一语双关。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p005",
+      "exact": "Afterward she remembered, as from a dream, the hundreds of candles flaring on the walls, her mother's face, loving, a little bewildered, her lips moving in a silent prayer for her daughter's happiness, Gerald flushed with brandy and pride that his daughter was marrying both money, a fine name and an old one--and Ashley, standing at the bottom of the steps with Melanie's arm through his.",
+      "short_gloss": "长句：多重并列宾语延宕",
+      "note": "主干为 she remembered A, B, C--and D。前三个长名词短语各带分词与同位语修饰，营造走马灯式的梦幻俯瞰；最后破折号一顿，引出刺痛心头的阿希礼与梅兰妮，节奏陡然凝固。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p007",
+      "exact": "swooning spell",
+      "short_gloss": "n. 昏厥发作（旧式淑女）",
+      "note": "维多利亚时代南方名门淑女盛行以“动辄晕倒”展现极度敏感与教养，皮蒂帕特姑妈正是最典型的代表。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p008",
+      "exact": "pallets",
+      "short_gloss": "n. 简陋草垫，临时地铺",
+      "note": "指客满时铺在地板上的薄褥或草垫，反映战时婚礼宾客塞满庄园的盛况。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p008",
+      "exact": "trance",
+      "short_gloss": "n. 恍惚状态，迷离出神",
+      "note": "指思嘉自宣布订婚以来靠麻木自我保护维持的“半催眠式出神状态”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p008",
+      "exact": "then the dreamlike trance shattered like crystal before reality.",
+      "short_gloss": "修辞点睛：碎晶式幻灭",
+      "note": "前数段铺陈的朦胧梦境在黎明骤然化为“水晶碎裂”，冷脆的视听冲击瞬间将思嘉劈回洞房现实。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "明喻", "节奏突变"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["明喻", "意象突变", "长短句反差"],
+          "plain_rewrite": "Then the unreal feeling suddenly ended when she faced the real situation.",
+          "why_it_works": "动词 shattered 配上脆硬的 crystal，把抽象的心理幻觉实体化为一触即碎的玻璃态美梦；紧接在长长的环境铺垫句之后，以短促主句陡然收住，完美模拟现实撞击神经的瞬间清脆感。",
+          "takeaway": "写幻想破灭时，用具体易碎物的动词（如 shatter）替代抽象的 end 或 disappear，能瞬间放大心理震荡。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p009",
+      "exact": "anguish",
+      "short_gloss": "n. 剧痛，极度悲痛",
+      "note": "与同句前面的 agony 形成近义叠用：agony 侧重后悔的“煎熬折磨”，anguish 侧重彻底失去阿希礼的“撕心裂肺”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p009",
+      "exact": "The thought of this strange boy whom she hadn't really wanted to marry getting into bed with her, when her heart was breaking with an agony of regret at her hasty action and the anguish of losing Ashley forever, was too much to be borne.",
+      "short_gloss": "长句：超长主语延宕压迫感",
+      "note": "核心主干只是 The thought ... was too much to be borne。主语后先嵌入定语从句与动名词复合结构（this strange boy ... getting into bed），再插入长长的 when 伴随状语，让读者在读到谓语前先体会到思嘉几乎窒息的心理重压。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p011",
+      "exact": "subsided",
+      "short_gloss": "v. 平息，消退",
+      "note": "常用于风暴、情绪、恐惧或疼痛的“慢慢平息”。查尔斯天真地以为新娘只是闺阁羞怯，等害怕退去就好。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p012",
+      "exact": "\"second-day\" dress",
+      "short_gloss": "n. 新婚次日礼服（婚俗）",
+      "note": "19世纪美国南部上流社会婚俗：婚礼后连续数日设宴巡礼，新娘每天须换穿不同盛装，依次称为“次日礼服”“三日礼服”等。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p012",
+      "exact": "jostled",
+      "short_gloss": "v. 推挤，撞挤",
+      "note": "形容在喧闹拥挤的人群中被来回碰撞，反衬出思嘉置身热闹却心如死灰的孤绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p012",
+      "exact": "throng",
+      "short_gloss": "n. 熙攘的人群",
+      "note": "比 crowd 更具文学色彩，强调人头攒动、密密麻麻涌在一起的场面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p012",
+      "exact": "and saw the plain little face of Melanie Hamilton glow into beauty as she became Melanie Wilkes.",
+      "short_gloss": "修辞点睛：微光成美之痛",
+      "note": "以“平凡小脸”与“焕发成美”的瞬间转化，再借姓氏更迭的刺痛对照，在思嘉眼中无声宣告阿希礼的彻底易主。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "动态隐喻", "人物对照"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["静态与动态反差", "情感视角折射", "命名象征"],
+          "plain_rewrite": "and saw plain Melanie look truly beautiful the moment she married Ashley.",
+          "why_it_works": "动词短语 glow into beauty 把幸福写成由内而外透出的光晕，连思嘉这个情敌都无法否认；而句尾由 Melanie Hamilton 变成 Melanie Wilkes 的姓氏切换，比直接写“他们结了婚”更具一剑封喉的心理杀伤力。",
+          "takeaway": "善用“性质动词 + into + 抽象名词”（如 glow into beauty），可把情绪瞬间的外貌变化写活。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p013",
+      "exact": "cutting off their noses to spite their faces",
+      "short_gloss": "赌气自损，损己泄愤",
+      "note": "经典英语谚语（cut off one's nose to spite one's face），意为因一时赌气报复别人而给自己招致无法挽回的伤害。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p013",
+      "exact": "heretofore",
+      "short_gloss": "adv. 迄今为止，此前",
+      "note": "较正式的书面副词，相当于 until now，放在反思语境中更显事后追悔的沉重。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p013",
+      "exact": "frenzied",
+      "short_gloss": "adj. 狂乱的，几近崩溃的",
+      "note": "由 frenzy 衍生，形容思嘉意识到婚事已成定局、却疯狂想逃回少女身份的焦灼心态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p014",
+      "exact": "in a daze",
+      "short_gloss": "神情恍惚，迷迷糊糊",
+      "note": "形容人受打击后意识游离、机械应付外界的浑噩状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p015",
+      "exact": "horsehair chair",
+      "short_gloss": "n. 马鬃蒙面椅（19世纪家具）",
+      "note": "19世纪中叶流行用马尾毛织布绷面的客厅扶手椅，耐磨却又硬又滑、容易扎人，睡在上面极为难受。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p016",
+      "exact": "Saratoga or White Sulphur",
+      "short_gloss": "萨拉托加或白硫磺泉（蜜月地）",
+      "note": "分指纽约州萨拉托加泉与弗吉尼亚州白硫磺泉，均是南北战争前南方种植园贵族最青睐的避暑蜜月胜地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p016",
+      "exact": "bereft",
+      "short_gloss": "adj. 失去亲友的，空虚寂寥的",
+      "note": "常用作表语，带有“被骤然夺走一切而空荡悲凉”的韵味；全郡青年离去后只余老弱妇孺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p016",
+      "exact": "If there had not been a war, there would have been a week of visiting about the County, with balls and barbecues in honor of the two newly married couples before they set off to Saratoga or White Sulphur for wedding trips. If there had not been a war, Scarlett would have had third-day and fourth-day and fifth-day dresses to wear to the Fontaine and Calvert and Tarleton parties in her honor.",
+      "short_gloss": "修辞点睛：虚拟复沓叹旧梦",
+      "note": "连续两句以 If there had not been a war 起首的虚拟条件句，铺陈本该拥有的舞会、蜜月与连日礼服，越繁华便越衬出战火骤降后的骤然清零。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "首语重复", "虚拟反衬"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["首语重复（Anaphora）", "虚拟语气反衬", "细节铺陈"],
+          "plain_rewrite": "Without the war, there would have been a full week of celebratory parties, fine dresses, and fancy honeymoons.",
+          "why_it_works": "重复句首的虚拟条件句像一声接一声的叹息；third-day and fourth-day and fifth-day dresses 用连词叠用拉长了想象中的欢愉时间，让后文冰冷的一句“But there were no parties now”落差倍增。",
+          "takeaway": "用相同的虚拟句式连续复沓未曾发生的盛景，再以极简转折否定，是写“好梦成空”的高效手法。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p017",
+      "exact": "matronly",
+      "short_gloss": "adj. 少妇般端庄老成的",
+      "note": "带有一点“过早老气、循规蹈矩”的微妙色彩，从思嘉视角看，新婚的梅兰妮瞬间端起了主妇架子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p018",
+      "exact": "drawn and taut",
+      "short_gloss": "adj. 憔悴紧绷的",
+      "note": "drawn 指因疲惫或痛苦而面容消瘦拉长，taut 指肌肉和神经绷紧如弦，精准刻画阿希礼临别时强忍的克制。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p018",
+      "exact": "smothered",
+      "short_gloss": "v. 闷住，用力抱得透不过气",
+      "note": "原指“窒息、闷死”，此处用夸张手法表现梅兰妮过于热情笨拙的拥抱令满心烦躁的思嘉喘不过气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p020",
+      "exact": "condolence",
+      "short_gloss": "n. 吊唁，哀悼",
+      "note": "常见搭配 letter of condolence（唁电/吊唁信），属于正式礼仪用词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p020",
+      "exact": "trifling",
+      "short_gloss": "adj. 微不足道的，小事一桩的",
+      "note": "源自 trifle（小事），形容查尔斯最初以为这场病不过是小毛病，结果却因延误而丧命，更添荒诞感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p020",
+      "exact": "ignominiously",
+      "short_gloss": "adv. 不体面地，憋屈地",
+      "note": "形容死得毫无荣耀可言——查尔斯梦想在战场建功立业，却连北军影子都没见着就病死在营地里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p020",
+      "exact": "He had died ignominiously and swiftly of pneumonia, following measles, without ever having gotten any closer to the Yankees than the camp in South Carolina.",
+      "short_gloss": "转折：查尔斯窝囊病逝",
+      "note": "全章首次重大情节转折：查尔斯未能如愿沙场建功，婚后不到两个月便因麻疹并发肺炎草草病逝，思嘉由此跌入漫长而压抑的寡妇生涯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p021",
+      "exact": "downright common",
+      "short_gloss": "adj. 太失身份，粗俗",
+      "note": "在南方种植园阶层用语中，common 作形容词指“没教养、下里巴人式的粗俗”。嬷嬷认为贵妇分娩理应娇弱受苦，像思嘉这样利落恢复反倒“丢了大家闺秀的体面”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p021",
+      "exact": "She felt little affection for the child, hide the fact though she might.",
+      "short_gloss": "句法框：though 倒装让步",
+      "note": "让步状语从句倒装结构：将动词原形短语 hide the fact 提前至 though 之前（等价于 though she might hide the fact），突出思嘉“再怎么竭力掩饰也无济于事”的冷淡母爱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p022",
+      "exact": "perk her up",
+      "short_gloss": "使她振作起来",
+      "note": "perk up 指恢复精神或心情好转；老医生本想靠硫磺糖蜜补剂把思嘉“提振”起来，结果却徒劳无功。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p022",
+      "exact": "listless",
+      "short_gloss": "adj. 倦怠的，无精打采的",
+      "note": "由 list（意愿、兴致，古义）+ -less 构成，专指缺乏活力、懒洋洋提不起劲的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p022",
+      "exact": "woebegone",
+      "short_gloss": "adj. 愁眉苦脸的，悲伤的",
+      "note": "由 woe（悲痛）+ begone 融合而成，画面感极强，形容脸上挂满衰颓委屈的神色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p023",
+      "exact": "devoid of",
+      "short_gloss": "完全缺乏，没有",
+      "note": "常用在正式书面语中（be devoid of + 抽象名词），比 without 更强调“荡然无存、一丝不剩”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p023",
+      "exact": "commissary",
+      "short_gloss": "n. 军需补给队，粮秣处",
+      "note": "指负责为军队征集、运送粮食和肉类的军需机构；与奔赴前线浴血的骑兵相比，后勤采办人员在南方姑娘眼里既老气又乏味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p024",
+      "exact": "the dying-calf look",
+      "short_gloss": "濒死小牛般的痴情苦相",
+      "note": "美国南方幽默俗语，嘲讽男子爱而不得或求婚时眼巴巴、可怜兮兮又略显傻气的痴迷眼神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p024",
+      "exact": "circumspect",
+      "short_gloss": "adj. 慎重的，谨小慎微的",
+      "note": "词根 circum-（四周）+ spect（看）＝“四下张望、处处留意”。生动传达寡妇一举一动都受礼教监视的压抑感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p024",
+      "exact": "get herself talked about",
+      "short_gloss": "招人非议，落人口实",
+      "note": "get oneself talked about 是含蓄而严厉的社交警告，指女子行为不检点而成为乡邻嚼舌根的话柄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p026",
+      "exact": "onyx mourning brooches",
+      "short_gloss": "n. 缟玛瑙丧葬胸针",
+      "note": "19世纪服丧女子禁止佩戴闪亮珠宝，只许戴黑色缟玛瑙、煤玉或用亡夫头发编织的暗色哀悼饰品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p026",
+      "exact": "black crepe veil",
+      "short_gloss": "n. 黑绉纱寡妇面纱",
+      "note": "深丧期（通常一至三年）寡妇出门必戴及膝厚黑绉纱面纱，三年后才可剪短至齐肩，是极严苛的社会标签。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p026",
+      "exact": "vivaciously",
+      "short_gloss": "adv. 活泼轻快地",
+      "note": "vivacious 指生机勃勃、灵动健谈（词根 viv- 表“生命”），恰是思嘉天性却被寡妇守则彻底扼杀。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p026",
+      "exact": "stringy",
+      "short_gloss": "adj. 干瘪瘦削的，筋骨突出的",
+      "note": "本义指纤维多而老韧的肉，用于形容人时带有“年老枯瘦、毫无风韵”的刻薄感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p027",
+      "exact": "posthumous",
+      "short_gloss": "adj. 死后的，遗腹的",
+      "note": "既可指作者“死后出版的（作品）”，也可指父亲“去世后才出生的（遗腹子）”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p027",
+      "exact": "disabuse",
+      "short_gloss": "v. 打消（错觉），使醒悟",
+      "note": "常构成 disabuse sb. of sth. 或 disabuse their minds，指纠正他人一厢情愿的误解。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p028",
+      "exact": "mockers",
+      "short_gloss": "n. 嘲鸫（南方口语昵称）",
+      "note": "美国南方对善鸣的 mockingbird（小嘲鸫）的亲切简称，常与木兰花、煎培根共同构成佐治亚清晨的田园符号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p028",
+      "exact": "fretful",
+      "short_gloss": "adj. 烦躁啼哭的，焦躁的",
+      "note": "特指婴儿或病人在饥饿、不适时发出的一阵阵委屈烦躁的哭闹声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p029",
+      "exact": "springing",
+      "short_gloss": "adj. 抽芽生长的，萌发的",
+      "note": "spring 作动词指植物“抽枝吐绿、蓬勃冒出”，写活初夏红土地上棉苗窜长的生机。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p029",
+      "exact": "bridle path",
+      "short_gloss": "n. 骑马小径",
+      "note": "bridle 原指马勒、缰绳，bridle path 指林间或庄园间专为骑马（或牵马）辟出的土路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p029",
+      "exact": "He belonged to another woman and he had gone to the war, but his ghost still haunted the roads in the twilight, still smiled at her from drowsy gray eyes in the shadows of the porch.",
+      "short_gloss": "修辞点睛：白日幽灵之恋",
+      "note": "以幽灵隐喻加上重复的 still，将阿希礼不在场却无处不在的影子定格在暮色红土路与门廊阴影里，写透思嘉对故土又爱又恨的煎熬。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "幽灵隐喻", "句式排比"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["幽灵隐喻", "结构复沓", "光影营造"],
+          "plain_rewrite": "Even though he was married and away at war, she kept imagining him everywhere around the house and roads.",
+          "why_it_works": "先用两个直白短句交代铁一般的现实（belonged to another woman / gone to the war），再以 but 转入 ghost 与 twilight、shadows 的朦胧意象；两个 still 叠起余韵，把思嘉最爱的塔拉写成了阿希礼“活生生的魂灵”缠绕的囚笼。",
+          "takeaway": "写深重的思念时，可先用客观事实钉死“不在场”，再让回忆以光影或幽灵的形态在日常空间里复现。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p029",
+      "exact": "She never heard the sound of hooves coming up the river road from Twelve Oaks that for a sweet moment she did not think--Ashley!",
+      "short_gloss": "句法框：双重否定“每当…无不…”",
+      "note": "典雅的文学双重否定句型：never ... that ... did not ... 意为“每当……时，无不立刻……”。用否定夹击强调这种条件反射几乎从未落空。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p030",
+      "exact": "stiffnecked",
+      "short_gloss": "adj. 固执傲慢的",
+      "note": "直译“脖子僵硬的”，形象写出英迪亚·威尔克斯永远仰着脖子、不肯低头妥协的清高姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p030",
+      "exact": "prattling",
+      "short_gloss": "adj. 喋喋不休瞎扯的",
+      "note": "常带有贬义或轻蔑，形容像孩子般没完没了、言之无物的闲扯，精准勾勒哈妮的浅薄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p030",
+      "exact": "morosely",
+      "short_gloss": "adv. 郁郁寡欢地，阴沉地",
+      "note": "morose 强调闷闷不乐、冷漠拒绝交流的沉郁心情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p031",
+      "exact": "insinuating",
+      "short_gloss": "v. 婉转暗示，含蓄诱导",
+      "note": "通常带贬义，此处却被嬷嬷用来做温柔的劝食手段——悄悄提醒她“当了寡妇也不用再忍饿束腰了”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p032",
+      "exact": "a decline",
+      "short_gloss": "n. 慢性消耗病，忧郁消瘦症",
+      "note": "19世纪医学与文学常见说法，泛指肺痨或心碎厌食引发的日渐衰弱（常被视为能“伤心致死”的绝症）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p032",
+      "exact": "pined away",
+      "short_gloss": "日渐消瘦憔悴而死",
+      "note": "pine away 是经典文学短语，专指因相思或悲恸日渐枯萎、耗尽生命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p036",
+      "exact": "brittle",
+      "short_gloss": "adj. 生硬冷脆的，脆弱的",
+      "note": "用来形容礼貌（courtesy），既写出老一辈人刻板易碎、不容逾矩的规矩，也暗示其暮气沉沉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p036",
+      "exact": "live oaks",
+      "short_gloss": "n. 常绿维吉尼亚栎",
+      "note": "美国南部沿海标志性常绿巨树，枝干虬曲，常垂挂厚重的银灰色西班牙苔藓（gray moss）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p036",
+      "exact": "gave Scarlett the creeps",
+      "short_gloss": "让思嘉毛骨悚然",
+      "note": "give sb. the creeps 为地道口语习语，指令人浑身发毛、背脊发凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p036",
+      "exact": "The live oaks with their waving curtains of gray moss gave Scarlett the creeps and always brought to her mind Gerald's stories of Irish ghosts roaming in shimmering gray mists.",
+      "short_gloss": "修辞点睛：双地鬼魅叠影",
+      "note": "把查尔斯顿低地摇曳的灰苔树帘，自然叠映进父亲讲述的爱尔兰雾中鬼影，既渲染出南方哥特阴郁氛围，又暗点出思嘉体内与罗比拉德家族格格不入的爱尔兰野性血脉。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "南方哥特", "意象叠印"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["暗喻（curtains）", "感官渲染", "文化记忆嫁接"],
+          "plain_rewrite": "The mossy oak trees scared Scarlett and reminded her of her father's Irish ghost tales.",
+          "why_it_works": "waving curtains of gray moss 与 shimmering gray mists 共享灰色、飘动、朦胧三大视觉要素，使“身处异乡的孤寂感”自然滑向“爱尔兰父亲的鬼故事”，一条视觉纽带便悄然完成了心理阵营的站队。",
+          "takeaway": "借用跨时空的颜色与质感通感（如摇曳灰苔 vs. 微光灰雾），可让陌生风景自然钩出人物的乡愁或身世认同。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p037",
+      "exact": "Battery",
+      "short_gloss": "n. 巴特里海滨长堤（富人区）",
+      "note": "查尔斯顿港最显赫的历史海滨大道，林立着高墙深院的贵族大宅，象征排外守旧的南方旧门第核心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p037",
+      "exact": "mesalliance",
+      "short_gloss": "n. 门第不配的婚姻（法语词）",
+      "note": "源自法语 mésalliance，指贵族名门与出身微贱者结合；查尔斯顿亲戚正是以此暗讽高贵的埃伦当年“下嫁”爱尔兰暴发户杰拉尔德。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p038",
+      "exact": "Fort Sumter",
+      "short_gloss": "n. 萨姆特堡（内战导火索）",
+      "note": "位于查尔斯顿港湾的要塞；1861年4月南军炮击萨姆特堡，正式打响美国南北战争第一枪，当地人因此傲慢地以“战争策源地”自居。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p038",
+      "exact": "affected",
+      "short_gloss": "adj. 矫揉造作的（熟词僻义）",
+      "note": "常见义为“受影响的”，此处为高频文学熟词僻义（源自 affect “假装、装腔作势”），意为“做作的、装模作样的”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p038",
+      "exact": "aped",
+      "short_gloss": "v. 刻意模仿，学样",
+      "note": "由名词 ape（猿猴）转化而来的动词，常指像猴子一样夸张滑稽地模仿他人言行。思嘉故意学父亲粗豪的爱尔兰腔，气得姨妈花容失色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p038",
+      "exact": "brogue",
+      "short_gloss": "n. 爱尔兰口音",
+      "note": "专指浓重的爱尔兰英语腔调。在自命清高的查尔斯顿客厅里，思嘉特意模仿这种乡音，是对门第偏见最痛快的反击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p039",
+      "exact": "Confederacy",
+      "short_gloss": "n. 南部邦联（美利坚联盟国）",
+      "note": "指1861年脱离联邦的南方十一州组成的政府；各地庄园主夫人正全力增产粮棉支援邦联前线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p040",
+      "exact": "Delicacy",
+      "short_gloss": "n. 顾忌，体面避讳（熟词僻义）",
+      "note": "此处并非“精致美食”，而是19世纪体面淑女的礼教避讳——因家丑不便明言，便以“有失雅驯”一笔带过，留下关于亨利舅舅的悬念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p041",
+      "exact": "abhorrent",
+      "short_gloss": "adj. 令人厌恶的，深恶痛绝的",
+      "note": "语气强烈的书面形容词，表现思嘉一想到要与阿希礼的妻子同住一个屋檐下便生理性排斥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 6,
+      "paragraph_id": "c07-p041",
+      "exact": "She thought Aunt Pitty the silliest of old ladies and the very idea of living under the same roof with Ashley's wife was abhorrent. But the County with its memories was impossible now, and any change was welcome.",
+      "short_gloss": "转折：思嘉北上亚特兰大",
+      "note": "全章收束与结构大转折：思嘉宁可忍受愚笨的皮蒂姑妈与情敌梅兰妮，也无法再留在处处烙满阿希礼影子的塔拉。她由此踏入战时新兴城市亚特兰大，全书舞台正式从乡村庄园转向战火都市。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "汉普顿军团与遗腹子之名",
+      "line_style": "solid",
+      "from_chapter": 6,
+      "from_pid": "c07-p003",
+      "from_exact": "Wade Hampton's Legion",
+      "to_chapter": 6,
+      "to_pid": "c07-p021",
+      "to_exact": "Wade Hampton Hamilton",
+      "note": "第3段查尔斯急于奔赴南卡罗来纳投效名将韦德·汉普顿的军团，第20段正是汉普顿上校发来死讯，第21段思嘉的遗腹子也按南方风尚冠以指挥官之名——这段仓促婚姻的荒诞感凝聚在孩子姓名之中。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "亚特兰大之约伏笔兑现",
+      "line_style": "solid",
+      "from_chapter": 6,
+      "from_pid": "c07-p019",
+      "from_exact": "You will come to Atlanta and visit me and Aunt Pittypat, won't you?",
+      "to_chapter": 6,
+      "to_pid": "c07-p041",
+      "to_exact": "off she went to Atlanta with Wade Hampton and his nurse Prissy",
+      "note": "第19段阿希礼出发时梅兰妮发出热情邀约，当时只让思嘉觉得虚伪烦躁；不料在查尔斯顿碰壁、又无法忍受塔拉回忆之后，这句客套竟在第41段直接促成思嘉迁往亚特兰大的命运转折。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Miss Pittypat Hamilton",
+      "entity_type": "Character",
+      "summary": "查尔斯与梅兰妮的姑妈，居于亚特兰大宅邸的未婚老小姐，性格胆小敏感、动辄昏厥，后来热切邀请新寡的思嘉前去同住。",
+      "first_paragraph_id": "c07-p007"
+    },
+    {
+      "name": "Wade Hampton Hamilton",
+      "entity_type": "Character",
+      "summary": "思嘉与查尔斯·汉密尔顿的遗腹子，依南方战时风俗以查尔斯的指挥官韦德·汉普顿上校命名，出生时并未得到母亲多少怜爱。",
+      "first_paragraph_id": "c07-p021"
+    },
+    {
+      "name": "Dr. Fontaine",
+      "entity_type": "Character",
+      "summary": "克莱顿县德高望重的老医生，诊治战后抑郁厌食的思嘉未果，向埃伦建议让女儿出门散心换环境。",
+      "first_paragraph_id": "c07-p022"
+    },
+    {
+      "name": "Frank Kennedy",
+      "entity_type": "Character",
+      "summary": "苏伦的未婚夫，性格温吞怯懦的中年男子，在邦联军需补给队任职，每月经过塔拉庄园征集军粮。",
+      "first_paragraph_id": "c07-p023"
+    },
+    {
+      "name": "Prissy",
+      "entity_type": "Character",
+      "summary": "塔拉庄园的年轻女奴、小韦德·汉密尔顿的贴身保姆，本章末随思嘉一同前往亚特兰大。",
+      "first_paragraph_id": "c07-p041"
+    },
+    {
+      "name": "Atlanta",
+      "entity_type": "Location",
+      "summary": "佐治亚州重要铁路枢纽与战时兵员集散地，也是梅兰妮与皮蒂帕特姑妈所在之城，思嘉在章末启程前往此地。",
+      "first_paragraph_id": "c07-p004"
+    },
+    {
+      "name": "Charleston",
+      "entity_type": "Location",
+      "summary": "南卡罗来纳州古老贵族海港城市，埃伦娘家罗比拉德亲戚所在之地，门第观念森严、气氛沉闷，令思嘉不胜其烦。",
+      "first_paragraph_id": "c07-p035"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 6,
+      "paragraph_id": "c07-p001",
+      "summary_zh": "倒叙定调：闪电结婚、草草守寡与意外产子",
+      "note": "全章开篇直接用极简的三连变故（两周成婚、两月成寡、随即生子）概括思嘉命运急转直下的几个月，瞬间剥落前六章的少女浪漫气息。",
+      "tags": ["开篇定调", "节奏压缩"]
+    },
+    {
+      "chapter_index": 6,
+      "paragraph_id": "c07-p020",
+      "summary_zh": "非英雄式的荒诞死讯：军营病逝而非战死沙场",
+      "note": "查尔斯满怀浪漫英雄梦参军，却在抵达前线前因麻疹并发肺炎病死，既反衬战争初期南方的天真幻想，也把思嘉彻底锁进无爱可怀的寡妇身份。",
+      "tags": ["反讽", "情节转折"]
+    },
+    {
+      "chapter_index": 6,
+      "paragraph_id": "c07-p029",
+      "summary_zh": "塔拉异化：故土变成阿希礼的记忆牢笼",
+      "note": "思嘉第一次痛恨自己深爱的红土地与塔拉庄园——熟悉的每一条骑马小径都化为提醒她失去阿希礼的刺，为后文执意远赴亚特兰大埋下必然心理动因。",
+      "tags": ["心理转折", "空间意象"]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 6,
+      "title": "第 7 章导读：仓促婚礼、草草守寡与逃离塔拉",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1. **战火催逼下的仓促婚礼（第1—15段）**：1861年4月末南北战争狂热席卷全郡，思嘉赌气在两周内仓促嫁给查尔斯·汉密尔顿，把婚礼刻意定在阿希礼大婚前一天。新婚之夜她在现实面前骤然惊醒并拒绝同房，次日又强颜欢笑出席十二橡树盛宴，亲眼目睹梅兰妮变成“梅兰妮·威尔克斯”。\n2. **虚幻寡居与抗拒母职（第16—30段）**：查尔斯与阿希礼相继离郡奔赴前线；七周后，查尔斯未及交战便在南卡罗来纳军营因麻疹并发肺炎骤逝。思嘉诞下遗腹子韦德·汉普顿，却对儿子毫无亲近感，在黑纱礼教与塔拉无处不在的阿希礼回忆中日益抑郁厌食。\n3. **南游碰壁与转赴亚特兰大（第31—41段）**：听从方丹老医生建议，思嘉先后去萨凡纳与查尔斯顿探亲散心，却因不堪忍受罗比拉德亲戚的陈腐排场与低地腔调而提前逃回塔拉。面对憔悴尖刻的长女，埃伦最终同意皮蒂帕特姑妈的邀约，送思嘉带着孩子与保姆百利茜北上亚特兰大。\n\n### 时代与风俗看点\n- **战时婚俗与装束**：从战前讲究的一年订婚期与“次日、三日、四日礼服”巡宴，到土布浣熊皮帽与精呢混杂的狂热民兵，细腻再现旧秩序崩解前夕的躁动。\n- **维多利亚寡妇礼教**：及膝黑绉纱面纱、缟玛瑙或亡夫头发制成的哀悼首饰、禁止大笑与再婚猜忌，构成了束缚思嘉天性的社会枷锁。\n- **乔治亚高地 vs. 查尔斯顿低地**：思嘉鄙夷低地贵族门第偏见与拖长腔调，刻意模仿父亲爱尔兰口音反击，鲜明凸显其务实草根的爱尔兰血统底色。\n\n### 语言与叙事赏析\n本章以“清醒的痛苦”取代前六章的“少女虚荣”，频繁使用**句法延宕**与**虚拟反衬**摹写思嘉窒息般的内心重负；第4段群像排比、第8段“水晶碎裂”明喻与第29段“幽灵萦绕红土路”均极具文学张力。"
+    }
+  ]
+}

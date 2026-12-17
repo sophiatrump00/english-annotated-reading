@@ -1,0 +1,824 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p001",
+      "exact": "drawing to a close",
+      "short_gloss": "习语. 临近尾声、渐近结束",
+      "note": "此处指八月酷热喧嚣的炮击岁月即将走到尽头，为后文围城战突然陷入死寂拉开序幕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p001",
+      "exact": "impending",
+      "short_gloss": "adj. 迫在眉睫的、即将来临",
+      "note": "常带凶兆或压迫感，刻画全城百姓在停炮后对未知灾祸即将落下的忐忑揣测。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p001",
+      "exact": "surcease",
+      "short_gloss": "n. 停止、缓解、喘息",
+      "note": "古雅书面名词，尤指痛苦或煎熬的暂歇；此处写“安静并未带来丝毫喘息”，反衬神经绷得更紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p001",
+      "exact": "strained nerves",
+      "short_gloss": "搭配. 紧绷不堪的神经",
+      "note": "strained 指被长期拉扯至极限的状态，与前文 screaming days 呼应，写出连续三十天炮火下的精神耗竭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p002",
+      "exact": "from mouth to mouth",
+      "short_gloss": "习语. 口耳相传、口口相传",
+      "note": "在断纸断墨、报社停刊且电报与邮政中断的围城末期，消息只能靠街头巷尾口头流传，谣言因此疯长。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p002",
+      "exact": "suspended publication",
+      "short_gloss": "搭配. 暂停出版、停刊",
+      "note": "报业正式表达；前文连用三个 short of（缺纸、缺墨、缺人手），直观交代亚特兰大陷入信息孤岛的原因。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p002",
+      "exact": "tidings",
+      "short_gloss": "n. 消息、音信（书面）",
+      "note": "常用复数形式，比 news 更显庄重迫切；人群涌向电报局与车站苦等好消息，正突出焦灼期盼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p003",
+      "exact": "Autumn with its dusty, breathless heat was slipping in to choke the suddenly quiet town, adding its dry, panting weight to tired, anxious hearts.",
+      "short_gloss": "修辞点睛：秋燥拟人窒息感",
+      "note": "把初秋的燥热尘埃拟人化为悄然潜入、扼住全城咽喉的窒息力量，将气候压迫与人心煎熬叠合。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感拟人"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "环境拟人",
+            "触觉通感"
+          ],
+          "plain_rewrite": "The hot, dusty early autumn weather arrived and made the tired, worried people in the quiet town feel even more uncomfortable.",
+          "why_it_works": "动词 slip in 与 choke 赋予暑热以偷袭与窒息感，breathless 与 dry, panting weight 又把暑气化作压在胸口的实体重负，让天气直接替人物说出喘不过气的焦灼。",
+          "takeaway": "写高压心境时，不必反复直说“很焦虑”，可让季节气候带着触觉动作直接压向人物感官。"
+        }
+      }
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p003",
+      "exact": "To Scarlett, mad to hear from Tara, yet trying to keep up a brave face, it seemed an eternity since the siege began, seemed as though she had always lived with the sound of cannon in her ears until this sinister quiet had fallen.",
+      "short_gloss": "长句拆解：双饰语+双谓语",
+      "note": "句首 To Scarlett 后插入形容词短语（mad to...）与让步分词（yet trying to...）双层修饰心理挣扎；主干以形式主语 it 统领两个并列 seemed 谓语，后接 as though 虚拟语气从句，拉长围城三十日“度日如年”的滞重感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p003",
+      "exact": "keep up a brave face",
+      "short_gloss": "习语. 强装镇定、故作坚强",
+      "note": "斯嘉丽内心急疯了却仍要在梅兰妮和外人面前撑住体面，精准概括她一贯的倔强性格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p003",
+      "exact": "burial squads",
+      "short_gloss": "战争词. 战地掩埋队",
+      "note": "指专门负责清理尸体并草草挖沟集体掩埋的后勤小队；后文 dumping them like so many logs 写尽战时生命的卑微。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "exact": "Never again could she think of them as quiet villages full of welcoming friends, as green places where she picnicked with handsome officers on the soft banks of slow-moving streams.",
+      "short_gloss": "句式：否定置首部分倒装",
+      "note": "否定副词短语 Never again 置于句首引发部分倒装（could she think）；随后并列两个 as 介词短语作宾补，后者嵌入 where 定语从句展开战前田园野餐画面，以“再也不能”宣告纯真记忆彻底破灭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "exact": "fell back",
+      "short_gloss": "军事习语. 撤退、节节后撤",
+      "note": "用于形容约翰斯顿将军一路诱敌退守亚特兰大的战线收缩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "exact": "threshed in agonies",
+      "short_gloss": "语境义. 剧痛中翻滚抽搐",
+      "note": "thresh 本义为“脱粒打谷”或“猛烈拍打”，此处刻画垂死伤兵在青草地上痛苦翻滚挣扎的惨状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "exact": "tangled underbrush",
+      "short_gloss": "地貌词. 盘结密布林下灌丛",
+      "note": "乔治亚州丘陵森林地表盘根错节的荆棘灌木，正是南北战争亚特兰大外围林战中尸体无人收敛的典型荒野。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "exact": "doggedly",
+      "short_gloss": "adv. 顽强死守地、倔强地",
+      "note": "含“像猎犬咬住不放般”的狠劲，赞写胡德手下疲惫的南军在四面合围下仍寸步不让。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "exact": "Never names of places any more. Names of graves where friends lay buried, names of tangled underbrush and thick woods where bodies rotted unburied, names of the four sides of Atlanta where Sherman had tried to force his army in and Hood's men had doggedly beaten him back.",
+      "short_gloss": "修辞点睛：地名排比蜕变",
+      "note": "连用三组 Names of ... where ... 的残缺句排比，把昔日野餐胜地的地名一层层改写成坟冢、腐尸与血战防线。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比对照"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "排比递进",
+            "意象蜕变"
+          ],
+          "plain_rewrite": "Those places were no longer just pleasant names; they now stood for graves, woods with unburied bodies, and the four battlefronts around Atlanta.",
+          "why_it_works": "省略主谓的碎句 Never names of places any more 像一声哽咽顿笔，接着三个由 names of 领起的定语从句由点及面推开——从“友人墓地”到“荒林腐尸”再到“四面包围”，彻底抹去了地理名词的田园滤镜。",
+          "takeaway": "通过“同一个地名在战前战后的所指分裂”，能以极省笔墨写出战争对生活经验的彻底重写。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p006",
+      "exact": "detachments",
+      "short_gloss": "n. 分遣队、小股部队",
+      "note": "军事术语，特指从主力抽调出来的小规模作战单元，与后文 massed Yankee forces（集结主力）形成悬殊对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p006",
+      "exact": "hurl themselves against",
+      "short_gloss": "习语. 猛扑上去、拼死迎击",
+      "note": "hurl 带“孤注一掷猛砸”的力道，写出南军从城防抽调数千兵力南下死拼谢尔曼的决绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p008",
+      "exact": "taken a turn for the worse",
+      "short_gloss": "习语. 病情急转直下、恶化",
+      "note": "形容凯琳的病势骤然加重，瞬间击碎斯嘉丽先前的侥幸心理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p008",
+      "exact": "Melanie or no Melanie",
+      "short_gloss": "口语. 管他什么梅兰妮",
+      "note": "“X or no X”为典型口语让步感叹结构，暴露斯嘉丽在亲人安危面前对梅兰妮的怨怼与不耐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p009",
+      "exact": "sortie",
+      "short_gloss": "n. 突围、短促出击",
+      "note": "源自法语的军事词汇，常指被围者或攻方发起的快速袭扰突击；此处指北军杀入琼斯伯勒焚站毁路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p009",
+      "exact": "crossties",
+      "short_gloss": "n. 铁路枕木",
+      "note": "美国铁路用语（英式常作 sleepers），即垫在铁轨下的木枕；北军拆下枕木点篝火烧弯铁轨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p009",
+      "exact": "wrenched-up",
+      "short_gloss": "adj. 被硬生生撬起的",
+      "note": "wrench 为“猛拧、强行撬拔”，合成形容词精准呈现铁轨被暴力从路基拔出的破坏感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p009",
+      "exact": "corkscrews",
+      "short_gloss": "n. 开瓶螺旋锥；麻花铁条",
+      "note": "生动比喻南北战争中著名的“谢尔曼领带”战术——把铁轨烧红后绕电线杆拧成麻花，使工业匮乏的南方彻底无法修复。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p010",
+      "exact": "dispatches",
+      "short_gloss": "n. 战地急件、军情公文",
+      "note": "军政官方传递的前线战报，由急递信使星夜送往胡德将军指挥部。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p011",
+      "exact": "ill at ease",
+      "short_gloss": "习语. 神情局促、心神不宁",
+      "note": "年轻信使明知塔拉出事却不知如何开口，神色尴尬不安，为下句坏消息做足铺垫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p012",
+      "exact": "between the lines",
+      "short_gloss": "实义. 写在旧信行距间",
+      "note": "日常习语常指“读出弦外之音”，但此处取字面实义：南方纸张奇缺，杰拉尔德只能把回信挤写在斯嘉丽上次来信的行距空白处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p013",
+      "exact": "Your Mother and both girls have the typhoid. They are very ill but we must hope for the best.",
+      "short_gloss": "关键危机：塔拉爆发伤寒",
+      "note": "全章第一记重锤：塔拉传染伤寒，艾伦与苏伦、凯琳同时病重，且艾伦临病倒前严禁斯嘉丽带韦德回家涉险，令斯嘉丽的精神支柱彻底摇晃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p013",
+      "exact": "took to her bed",
+      "short_gloss": "习语. 病倒卧床、卧床不起",
+      "note": "传统英语习语，指因重病或衰弱而不得不躺下卧床。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p013",
+      "exact": "bade",
+      "short_gloss": "v. 嘱咐（bid 过去式）",
+      "note": "较庄重的书面过去式，保留杰拉尔德信中旧派绅士的措辞口吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p015",
+      "exact": "starting at",
+      "short_gloss": "熟词僻义. 闻声猛然惊起",
+      "note": "start 在此作不及物动词“惊跳、猛然惊起”，写出斯嘉丽如惊弓之鸟般扑向每一个马蹄声与敲门声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p016",
+      "exact": "gray and blue",
+      "short_gloss": "代称. 灰衣南军与蓝衣北军",
+      "note": "美国南北战争经典色彩指代：gray 指邦联（南军）制服，blue 指联邦（北军）制服。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p017",
+      "exact": "dread",
+      "short_gloss": "adj. 可怕的、令人恐惧的",
+      "note": "置于名词 disease 前作定语属于高雅书面用法，强调伤寒在战时医院令人闻风丧胆的致命性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p017",
+      "exact": "haven",
+      "short_gloss": "n. 避风港、安身庇护所",
+      "note": "原指船只避风的天然港湾，此处喻指塔拉是斯嘉丽惊恐无助时唯一想逃回的童年安全堡垒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p018",
+      "exact": "sprawling",
+      "short_gloss": "adj. 舒展延伸、占地宽敞",
+      "note": "常带“慵懒散落、不拘一格地向四周铺开”的画面感，精准还原塔拉白屋宽松温暖的轮廓。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p018",
+      "exact": "serene",
+      "short_gloss": "adj. 宁静安详、风平浪静",
+      "note": "与前文亚特兰大燥热紧绷的战火形成极致对照，将塔拉的红土地写成一方净土。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p018",
+      "exact": "The sprawling white house with fluttering white curtains at the windows, the thick clover on the lawn with the bees busy in it, the little black boy on the front steps shooing the ducks and turkeys from the flower beds, the serene red fields and the miles and miles of cotton turning white in the sun!",
+      "short_gloss": "修辞点睛：乡愁画卷白描",
+      "note": "全句无一个主句谓语，连续堆叠五个长名词短语与分词画面，在白屋、白帘、红土与白棉田的色彩撞击中定格她对家园的思念。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "名句",
+        "田园白描"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "名词短语堆叠",
+            "色彩对照"
+          ],
+          "plain_rewrite": "She missed the big white house, the clover lawn with bees, the boy chasing birds from the garden, and the red fields covered with white cotton.",
+          "why_it_works": "五个并列名词结构像电影空镜头一帧帧闪回，fluttering、busy、shooing 等现在分词注入微小的动态生机，而红土地与白棉花的视觉铺陈让“家”成为纯粹感官的乡愁幻象。",
+          "takeaway": "刻画思乡或怀旧情绪时，可以用无主句动词的名词意象串，制造梦境般连续闪回的节奏。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p019",
+      "exact": "with weeks to spare",
+      "short_gloss": "习语. 尚有数周富余时间",
+      "note": "to spare 表示“额外富余出来的（时间、金钱）”，凸显斯嘉丽事后懊悔“本来完全来得及撤离”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p020",
+      "exact": "hang onto",
+      "short_gloss": "习语. 死死扒着、依赖不放",
+      "note": "在斯嘉丽焦灼怨怼的内心独白里，把梅兰妮的依附写成令人窒息的拖累。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p020",
+      "exact": "flag of truce",
+      "short_gloss": "军事词. 休战白旗",
+      "note": "交战双方用来请求停火谈判或护送妇孺伤员安全通过战线的白色旗帜，足见斯嘉丽想回家的疯狂盘算。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p021",
+      "exact": "plaguestricken",
+      "short_gloss": "adj. 瘟疫肆虐、死气沉沉",
+      "note": "复合形容词，将停炮后空寂惶恐的亚特兰大比作遭黑死病洗劫的死城。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p021",
+      "exact": "din",
+      "short_gloss": "n. 喧嚣声、震耳嘈杂声",
+      "note": "短促有力的单音节词，常指刺耳持久的混乱巨响，此处回顾围城炮火的轰鸣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p021",
+      "exact": "pinched",
+      "short_gloss": "adj. 消瘦憔悴、面色发青",
+      "note": "熟词僻义：原意为“被捏住”，形容饥饿、恐惧或寒冷让人双颊凹陷、神色枯槁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p021",
+      "exact": "People's faces looked pinched and the few soldiers Scarlett saw wore the exhausted look of racers forcing themselves on through the last lap of a race already lost.",
+      "short_gloss": "修辞点睛：败局赛跑喻残兵",
+      "note": "把街头仅见的南军士兵比作明知早已输掉比赛却仍硬撑冲向终点的赛跑者，一笔写透穷途末路的悲凉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "精准比喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "体育暗喻",
+            "宿命悲凉"
+          ],
+          "plain_rewrite": "People looked thin and worried, and the few soldiers looked completely exhausted because they knew the war was lost.",
+          "why_it_works": "already lost 四个字放在句末重重落下，前面 forcing themselves on through the last lap 的一切咬牙苦撑瞬间失去胜利的指望，只剩下荣誉与惯性驱动的悲壮。",
+          "takeaway": "写集体的绝望或溃败前夕，用“注定落败的竞赛最后阶段”作喻，比直白写士气低落更具画面穿透力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p023",
+      "exact": "suffocating",
+      "short_gloss": "adj. 令人窒息、压抑难忍",
+      "note": "既写九月一日清晨的生理胸闷，也写斯嘉丽被恐惧压醒的心理窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p023",
+      "exact": "dulled",
+      "short_gloss": "adj. 昏沉迟钝的、发木的",
+      "note": "刚睡醒时意识尚未完全苏醒、被睡意蒙住的迟钝状态，与随后猛然想起战事的惊醒形成落差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p026",
+      "exact": "sullen",
+      "short_gloss": "adj. 沉闷低吼、阴郁不祥",
+      "note": "本义多指人“阴沉愠怒”，此处移情形容天边隐隐传来的炮声如闷雷般阴冷低沉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p026",
+      "exact": "As she stood, looking out of the window, there came to her ears a far-off sound, faint and sullen as the first distant thunder of an approaching storm.",
+      "short_gloss": "修辞点睛：闷雷喻炮伏笔",
+      "note": "用暴风雨前远方第一声沉闷雷鸣比喻初听不真切的炮声，兼具写实听觉误判与灾难逼近的双重象征。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "比喻伏笔"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉比喻",
+            "倒装起势"
+          ],
+          "plain_rewrite": "While she was looking out of the window, she heard a faint, distant noise that sounded like early thunder.",
+          "why_it_works": "there came to her ears 的半倒装句式先吊起悬念，再以 faint and sullen 精准捕捉低频炮火震动空气的质感，令下段“以为要下雨—猛悟是炮声”的反转水到渠成。",
+          "takeaway": "让人物先误判一个模糊感官信号，再揭开残酷真相，能瞬间制造戏剧张力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p028",
+      "exact": "cocked",
+      "short_gloss": "v. 侧着（耳朵）、警觉竖起",
+      "note": "熟词僻义：指微微歪头侧耳聚精会神地分辨声音方向。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p030",
+      "exact": "blurred out",
+      "short_gloss": "搭配. 淹没遮蔽、使模糊",
+      "note": "常用 blur 表视觉模糊，此处指耳膜里咚咚作响的心跳血流声几乎把远方炮声盖糊了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p031",
+      "exact": "It was the thought of Sherman's thousands so close to Tara that brought it all home to her, brought the full horror of the war to her as no sound of siege guns shattering windowpanes, no privations of food and clothing and no endless rows of dying men had done.",
+      "short_gloss": "句式：强调句+三重否定比",
+      "note": "开篇 It was ... that ... 强调句锁定真正击垮她的核心恐惧（谢尔曼大军逼近塔拉）；后接并列谓语 brought，并以 as 引导否定比较状语从句，连用三个 no 名词短语（震碎窗玻璃的围城炮声、衣食匮乏、成排垂死伤兵）与句末代动词 had done 形成强烈心理反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p031",
+      "exact": "tolling the knell",
+      "short_gloss": "习语. 敲响丧钟、宣告毁灭",
+      "note": "knell 特指为死者或消逝之物敲响的慢钟声，此处喻指南方炮声正预示亚特兰大陷落的死期。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p031",
+      "exact": "privations",
+      "short_gloss": "n. 匮乏、生活极度困苦",
+      "note": "正式书面语，多指战争或灾难下衣食医药等基本生活条件的长期剥夺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p032",
+      "exact": "foreboding",
+      "short_gloss": "n. 不祥预感、凶兆忧惧",
+      "note": "比普通的 worry 更具宿命与灾难迫近的阴影感，写斯嘉丽赤脚踱步时越来越浓的恐慌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p033",
+      "exact": "minor",
+      "short_gloss": "音乐. 小调（凄婉曲调）",
+      "note": "音乐术语作名词用，指普里西在楼下哼唱的黑人灵歌带着尖细哀切的小调旋律，撩拨得斯嘉丽毛骨悚然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p033",
+      "exact": "wrapper",
+      "short_gloss": "n. 晨衣、宽大居家外袍",
+      "note": "19世纪女性在睡衣外披穿的宽松居家便袍，斯嘉丽披上它便赤脚冲向后楼梯厉声喝止普里西。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p034",
+      "exact": "drifted up",
+      "short_gloss": "习语. 幽幽飘上来（声音）",
+      "note": "写出普里西挨骂后那声没精打采、闷闷不乐的“Yas'm”从楼下厨房轻飘飘传上来的委屈感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p037",
+      "exact": "bloated",
+      "short_gloss": "adj. 浮肿的、虚胖变形的",
+      "note": "客观写出梅兰妮临产水肿的惨淡容貌，也从斯嘉丽带有恶意与嫉妒的视角放大她的丑态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p038",
+      "exact": "sun-up",
+      "short_gloss": "美式口语. 日出、天刚亮",
+      "note": "美国南方及乡间常见口语词，等同于 sunrise，贴合梅兰妮温和自然的日常说话口吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p040",
+      "exact": "confiding",
+      "short_gloss": "adj. 信赖的、倾心托付的",
+      "note": "与前段斯嘉丽的怨毒形成残酷反差：梅兰妮毫无防备、全心信赖地握住她的手。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p042",
+      "exact": "recurred",
+      "short_gloss": "v. 再次浮现、重回心头",
+      "note": "梅兰妮提起琼斯伯勒方向的炮声，令斯嘉丽刚压下去的恐惧瞬间再度涌上心头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p044",
+      "exact": "ungraciously",
+      "short_gloss": "adv. 没好气地、态度生硬",
+      "note": "一贯讲究南方淑女礼仪的斯嘉丽罕见地连客套也懒得装，直接生硬顶回一个“Yes”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p047",
+      "exact": "If I should die, will you take my baby?",
+      "short_gloss": "关键转折：梅兰妮临产托孤",
+      "note": "梅兰妮预感自己今日分娩且恐难保全，郑重请求斯嘉丽抚养她的孩子；斯嘉丽随后的应允将成为贯穿后半部《飘》的道德誓约。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p050",
+      "exact": "swamped",
+      "short_gloss": "v. 淹没、一下子压垮",
+      "note": "swamp 原指“沼泽淹没”，此处形象写出恐惧如洪水般瞬间漫过并击溃斯嘉丽的心防。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p050",
+      "exact": "roughened",
+      "short_gloss": "v. 使变得沙哑粗硬",
+      "note": "恐惧使斯嘉丽原本甜润的嗓音骤然发紧变粗，泄露了她嘴上否认却内心慌乱的真相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p051",
+      "exact": "goose",
+      "short_gloss": "熟词僻义. 傻瓜、呆丫头",
+      "note": "口语中常指“傻乎乎的人”，此处带有女性密友间既嗔怪又试图安抚的强作轻松。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p053",
+      "exact": "God's nightgown!",
+      "short_gloss": "南方感叹. 我的老天爷！",
+      "note": "19世纪美国南方口语中带俏皮色彩的委婉惊呼，也是斯嘉丽极具辨识度的个人口头禅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p055",
+      "exact": "bewilderment",
+      "short_gloss": "n. 茫然困惑、不知所措",
+      "note": "精明算计的斯嘉丽完全无法理解梅兰妮近乎圣徒般的信任与坦然，只能愣在床边答应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p056",
+      "exact": "wild impulse",
+      "short_gloss": "搭配. 狂乱失控的冲动",
+      "note": "指斯嘉丽几乎脱口而出质问梅兰妮“你究竟是真傻还是装傻、到底知不知道我爱阿什利”的剧烈冲动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p056",
+      "exact": "died on her lips",
+      "short_gloss": "习语. 话到嘴边又咽回去",
+      "note": "被梅兰妮贴脸颊握手的温柔一触软化，满腹尖锐质问瞬间消散在喉间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p056",
+      "exact": "Tranquillity",
+      "short_gloss": "n. 安详、宁静恬淡",
+      "note": "注意双写 l 的传统拼写；托孤得到承诺后，面对死生未知的梅兰妮眼神重归无比澄澈的平静。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 19,
+      "paragraph_id": "c20-p060",
+      "exact": "send word",
+      "short_gloss": "习语. 捎信、传个口信",
+      "note": "常用搭配；梅兰妮在阵痛来袭时仍体恤战伤员众多，只肯让人先给米德医生捎信报备而不敢立刻召他离院。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "双重托付：从照料梅兰妮到收养她的孩子",
+      "line_style": "solid",
+      "from_chapter": 19,
+      "from_pid": "c20-p020",
+      "from_exact": "But he made me promise I'd take care of her.",
+      "to_chapter": 19,
+      "to_pid": "c20-p047",
+      "to_exact": "If I should die, will you take my baby?",
+      "note": "第 20 章中，斯嘉丽一边因阿什利出征前的嘱托而觉得自己被迫留守亚特兰大，一边又在梅兰妮临产前接下了更沉重的托孤之诺，两重承诺彻底锁死了她无法弃梅兰妮而去的命运。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "闷雷幻听与南境炮火",
+      "line_style": "dashed",
+      "from_chapter": 19,
+      "from_pid": "c20-p026",
+      "from_exact": "a far-off sound, faint and sullen as the first distant thunder of an approaching storm",
+      "to_chapter": 19,
+      "to_pid": "c20-p029",
+      "to_exact": "Cannon to the south! And to the south lay Jonesboro and Tara--and Ellen.",
+      "note": "清晨最初听见宛如解旱闷雷的远响，四段之内即被斯嘉丽惊觉为来自琼斯伯勒方向的炮火，既预告亚特兰大防线濒危，也把战火直接引向病母所在的塔拉。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Utoy Creek",
+      "entity_type": "Location",
+      "summary": "亚特兰大西南侧溪流与战地（尤托伊溪）。战前曾是乔治亚青翠幽静的乡村野餐胜地，在亚特兰大保卫战期间沦为泥泞血腥的战场之一。",
+      "first_paragraph_id": "c20-p005"
+    },
+    {
+      "name": "Rough and Ready",
+      "entity_type": "Location",
+      "summary": "亚特兰大与琼斯伯勒之间梅肯铁路沿线的小聚落，距琼斯伯勒仅十余英里，是南方炮声传来时北军逼近的前沿地标。",
+      "first_paragraph_id": "c20-p030"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 19,
+      "paragraph_id": "c20-p005",
+      "summary_zh": "地名意义坍塌：昔日野餐胜地全部沦为战火坟场",
+      "note": "本段是全章最沉痛的战时心理转型之一：道尔顿、桃树溪、迪凯特等地名在短短四个月内完成了从“阳光野餐地”到“友人埋骨处”的剥离与重写，奠定了整章失去退路的绝望基调。",
+      "tags": [
+        "战火摧毁",
+        "今昔对照"
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "paragraph_id": "c20-p021",
+      "summary_zh": "死寂反比炮火更骇人：围城末期的瘟疫感与必败疲态",
+      "note": "作者敏锐捕捉到一种战争心理学悖论——持续三十天的震耳炮轰曾让城市维持着紧张而亢奋的生气，反倒是炮声骤停后的死寂让人看清全城如同遭瘟疫洗劫，连南军士气都显露出“明知必败却跑完最后一圈”的崩塌。",
+      "tags": [
+        "围城心理",
+        "氛围营造"
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "paragraph_id": "c20-p056",
+      "summary_zh": "斯嘉丽的千回百转与梅兰妮的澄澈信任",
+      "note": "面对梅兰妮恳切托孤，实用主义的斯嘉丽本能怀疑她“是不是其实全都知道”，并试图用世俗逻辑揣度对方动机；而梅兰妮贴脸握手的瞬间，却用近乎超越嫉妒的安详令斯嘉丽所有盘算哑火。",
+      "tags": [
+        "人物张力",
+        "双女主对照"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 19,
+      "title": "第 20 章导读：死寂中的噩耗，南方的雷声与临产托孤",
+      "note_type": "summary",
+      "content": "### 本章脉络\n八月底，持续三十天的亚特兰大炮击骤然停歇，整座城市陷入比炮火更令人窒息的死寂。报纸停刊、邮路与电报中断，谣言四起。不久后从南边传来噩耗：北军集结重兵绕袭亚特兰大南侧命脉琼斯伯勒，一度烧毁车站并把铁轨烤红拧成“麻花”。\n\n随后一名战地信使捎来杰拉尔德写在旧信行间的字条——塔拉爆发伤寒，艾伦与苏伦、凯琳三人同时病危，艾伦却严令斯嘉丽留在亚特兰大不许回家涉险。在整整一周音讯断绝的煎熬里，斯嘉丽一边夜夜为母亲祈祷、疯狂思念塔拉的宁静田园，一边暗恨自己被即将临盆的梅兰妮拴在城中。\n\n九月一日清晨，闷热死寂中南方天际传来宛如闷雷的炮声——北军已逼近拉夫安德雷迪与琼斯伯勒，距塔拉近在咫尺。正当斯嘉丽恐惧达到顶点时，已自晨起阵痛的梅兰妮在阳光刺眼的病床边紧紧拉住她的手，平静地请求她：若自己难产离世，请代为抚养这个孩子。\n\n### 核心看点\n- **双重危机同时逼近塔拉**：一方面是伤寒击倒了斯嘉丽心中“永远不会生病”的护身符艾伦，另一方面是谢尔曼大军南下切断梅肯铁路，令远在南边的家宅与病母同时暴露在战火之中。\n- **由“喧嚣的刺激”跌入“无声的绝望”**：前段细致写出了围城后期城市停摆、士兵如“跑在必败赛跑最后一圈”的惨淡气象，氛围压迫感步步升高。\n- **斯嘉丽与梅兰妮的灵魂照面**：斯嘉丽在独白中嫉妒、厌烦甚至诅咒梅兰妮，却在对方全心信赖的托孤面前缴械立誓——这一瞬的“我答应你”，既是她对阿什利旧约的延续，也为即将爆发的产房危机拉响倒计时。"
+    }
+  ]
+}

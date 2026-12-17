@@ -1,0 +1,1136 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p001",
+      "exact": "reticule",
+      "short_gloss": "n. 女子束口小手提袋",
+      "note": "19世纪女性随身携带的丝绸或网眼抽绳小包，斯嘉丽赶火车时只带了它而未收拾行李，凸显急电来得突然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "interminably",
+      "short_gloss": "adv. 漫长无尽地",
+      "note": "形容短短二十英里路程在焦灼中显得没完没了，把火车蜗牛般的爬行拉长成心理煎熬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "bypath",
+      "short_gloss": "n. 乡间小路；偏僻小站",
+      "note": "原指偏僻小径，这里用来形容火车沿途见村口小道就停靠搭客的慢节奏，越发衬出斯嘉丽的抓狂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "Panic stricken",
+      "short_gloss": "adj. 惊慌失措的",
+      "note": "作前置分词状语修饰斯嘉丽，与后半句 mad for speed（急切求快）并列，压出紧绷欲裂的情绪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "lumbered",
+      "short_gloss": "v. 笨重缓慢地行进",
+      "note": "常用以形容庞然大物沉重挪动，此处写火车沿战后失修的铁道隆隆蹒跚而行，质感十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "serpentine",
+      "short_gloss": "adj. 蜿蜒如蛇形的",
+      "note": "来自 serpent（蛇），描绘沿山坡走势曲折盘绕的战壕痕迹，宛如刻在大地上的长疤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "breastworks",
+      "short_gloss": "n. 胸墙；齐胸野战工事",
+      "note": "美国内战时期步兵仓促堆筑、齐胸高的临时土石掩体；1864年约翰斯顿将军一路节节阻击谢尔曼北军南下时便在马里埃塔至亚特兰大沿线遍筑此垒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "battery emplacements",
+      "short_gloss": "n. 炮兵阵地；炮台掩体",
+      "note": "军事术语，指架设大炮的固定工事或土堤炮位。战火熄灭多年，这些残迹仍沿铁路线触目可见。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "skirmish",
+      "short_gloss": "n. 小规模遭遇战；前哨战",
+      "note": "与前文 battle（大型会战）形成规模落差，说明沿途每一座小镇都曾被战火舔舐过。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p002",
+      "exact": "Down the road lumbered the train through forests faintly, tiredly gold, past red hillsides still scarred with serpentine breastworks, past old battery emplacements and weed-grown craters",
+      "short_gloss": "修辞点睛：战痕秋景的沉郁行旅",
+      "note": "以副词短语倒装开篇，借拟人秋色与大地疮疤并置，将一趟归程写成缓缓驶入死寂与记忆长廊的仪式。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "倒装铺陈",
+        "景语含情"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "副词短语倒装",
+            "排比空间推进",
+            "拟人设色"
+          ],
+          "plain_rewrite": "The train moved slowly down the road through pale yellow autumn woods and past hillsides that still showed old war trenches and bomb craters.",
+          "why_it_works": "Down the road 倒装把“火车笨重移动”推到镜头中央；tiredly gold 将晚秋树林写成“疲惫的金黄”，再连用两个 past 推出蜿蜒战壕、旧炮台与长满杂草的弹坑，历史余痛与当下不祥预感浑然一体。",
+          "takeaway": "写旅途情绪不必直白喊“沉重”，可用缓慢动词加带有疲态的色彩词（tiredly gold），再让窗外意象逐层压近。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p005",
+      "exact": "obscured",
+      "short_gloss": "v. 使笼罩；使模糊不清",
+      "note": "写薄雾细雨把整座亚特兰大城遮蒙得影影绰绰，营造出压抑不详的黄昏氛围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p005",
+      "exact": "depot",
+      "short_gloss": "n. 火车站；客运总站",
+      "note": "19世纪美国南部日常极高频的铁路用词，特指客货两用的铁路车站；亚特兰大当年正是靠这座枢纽起家。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p012",
+      "exact": "floundered",
+      "short_gloss": "v. 慌乱结巴；不知所措",
+      "note": "原指人畜陷入泥水扑腾挣扎，此处极生动地写出斯嘉丽听闻“流产”二字后语无伦次、思绪乱作一团。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p012",
+      "exact": "took her breath away",
+      "short_gloss": "令她震惊得窒息；哑口无言",
+      "note": "意指消息来得过于骇人，让人一时喘不上气、大脑一片空白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p021",
+      "exact": "heart",
+      "short_gloss": "n. 一腔赤诚；心气与胆魄",
+      "note": "熟词僻义。瑞德用前句的 physical strength（体魄）与此处 heart 对举，指出梅兰妮纤弱无力，全靠一颗澄澈勇敢的心撑完这一生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p022",
+      "exact": "rocked to a standstill",
+      "short_gloss": "摇晃着戛然停稳",
+      "note": "马车急停时车身因惯性前后晃动停定，侧面呼应瑞德催促车夫狂奔的焦急。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p025",
+      "exact": "never to set foot in",
+      "short_gloss": "永远不准踏进……半步",
+      "note": "当年梅兰妮为护斯嘉丽怒逐大姑姐英迪娅的狠话；此刻英迪娅破禁重返，无声宣告大限已至。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p025",
+      "exact": "still them",
+      "short_gloss": "v. 使止住颤抖；平复下来",
+      "note": "still 在此作及物动词（而非副词“仍然”），指皮蒂姑妈咬住嘴唇强迫自己不再发抖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p029",
+      "exact": "her heart stood still",
+      "short_gloss": "心头骤停；吓得魂飞魄散",
+      "note": "常用来写突然撞见最坏真相那一瞬的生理定格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p029",
+      "exact": "vehemently",
+      "short_gloss": "adv. 激烈地；竭力否认地",
+      "note": "源自 vehement（猛烈的），此处描写斯嘉丽在心里拼命抗拒死讯的慌乱强撑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p030",
+      "exact": "stormily",
+      "short_gloss": "adv. 狂躁地；气急败坏地",
+      "note": "用暴风雨般虚张声势的喊叫掩盖内心的惊恐，正是斯嘉丽一贯的防御姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p030",
+      "exact": "drawn",
+      "short_gloss": "adj. （面容）憔悴紧绷的",
+      "note": "熟词僻义，不作“被画出来的”，而是形容人因剧痛或熬夜而脸颊瘦削、神色灰败。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p037",
+      "exact": "toneless",
+      "short_gloss": "adj. 平板无波的；麻木低沉的",
+      "note": "声音失去了所有抑扬顿挫，往往代表悲痛过深、连哭腔都已耗尽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p037",
+      "exact": "plead",
+      "short_gloss": "v. 恳求；苦苦哀告",
+      "note": "此处作 plead 的过去式（美式口语及19世纪文献中偶代 pleaded），读音同 pled。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p039",
+      "exact": "give me your word",
+      "short_gloss": "向我郑重承诺；发誓保证",
+      "note": "word 作“诺言、信用”解，常见于传统绅士淑女间郑重其事的口头担保。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p042",
+      "exact": "stout",
+      "short_gloss": "adj. 矮胖敦实的；强硬坚定的",
+      "note": "皮蒂姑妈虽身形圆胖、平日胆小爱哭，此刻挺直腰板竟显出令人肃然的体面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p042",
+      "exact": "gave the doctor glance for glance",
+      "short_gloss": "与医生针锋相对；毫不退让回望",
+      "note": "仿效 eye for eye（以眼还眼）构成的鲜活搭配，写怯懦的皮蒂在生死面前罕见地不肯低头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p045",
+      "exact": "hysterics",
+      "short_gloss": "n. 歇斯底里；情绪崩溃失控",
+      "note": "米德医生深知斯嘉丽的脾性，进门前先下死命令禁止她哭闹惊扰临终病人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p045",
+      "exact": "deathbed confessions",
+      "short_gloss": "n. 临终坦白；床前忏悔",
+      "note": "在基督教文化语境中本指垂死者忏悔罪孽，米德医生却反指探望者为求良心安宁而向将死之人揭开丑闻的自私举动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p045",
+      "exact": "wring your neck",
+      "short_gloss": "拧断你的脖子（严厉警告）",
+      "note": "老派医生护短心切时的粗豪狠话，足见米德对梅兰妮的疼惜与对斯嘉丽的积怨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p045",
+      "exact": "ease your own conscience",
+      "short_gloss": "抚平自己良心的愧疚",
+      "note": "一针见血点破“坦白”有时并非为了对方，只是犯错者试图甩掉愧疚包袱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p045",
+      "exact": "you'll answer to me",
+      "short_gloss": "唯我是问；我绝不轻饶你",
+      "note": "answer to sb. 意为“对某人负责、受某人追究”，极具压迫感的最后通牒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p046",
+      "exact": "semidarkness",
+      "short_gloss": "n. 半明半暗；昏暗幽微",
+      "note": "报纸遮罩的煤油灯只留一圈微光，立刻把人拽进病榻前肃穆窒息的空间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p046",
+      "exact": "prim",
+      "short_gloss": "adj. 端庄整洁的；朴素规矩的",
+      "note": "形容卧室如未嫁女学生房般素净拘谨，暗写梅兰妮一生清简克己的品性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p046",
+      "exact": "rag rugs",
+      "short_gloss": "n. 碎布编织地毯",
+      "note": "美国南北战争后南方清贫人家用旧衣布条手工编织的地毯，与斯嘉丽那座“玫瑰撒地”的洋房形成贫富与心灵的刺目对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p046",
+      "exact": "lavishness",
+      "short_gloss": "n. 奢靡排场；铺张华丽",
+      "note": "源自 lavish（挥霍丰奢的），在梅兰妮简朴素净的小屋衬托下，反而生出几分刺眼的虚浮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p046",
+      "exact": "It was as small and prim a room as a schoolgirl's, the narrow little low-backed bed, the plain net curtains looped back, the clean faded rag rugs on the floor, were so different from the lavishness of Scarlett's own bedroom with its towering carved furniture, pink brocade draperies and rose-strewn carpet.",
+      "short_gloss": "双重空间对比长句",
+      "note": "开头使用 `as + adj. + a/an + n. + as` 结构（as small and prim a room as...），随后连续以三个名词短语列举陈设作主语（bed, curtains, rag rugs），再通过 `so different from` 遥接斯嘉丽卧室的三重华贵意象，一静一奢对照如画。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p047",
+      "exact": "counterpane",
+      "short_gloss": "n. 床罩；绗缝盖被",
+      "note": "传统英语家居词，指最外层装饰性床罩，比 quilt 更偏重“罩面”质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p047",
+      "exact": "transfixed",
+      "short_gloss": "adj. 惊呆僵住的；挪不开步的",
+      "note": "原意“被刺穿钉住”，引申为因震惊或恐惧而浑身僵立原地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p047",
+      "exact": "waxy",
+      "short_gloss": "adj. 蜡黄无血色的",
+      "note": "像白蜡一样发黄发僵的肤色，是失血过重与死气上脸的典型写照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p047",
+      "exact": "pinched",
+      "short_gloss": "adj. （临终前鼻翼）瘦削塌陷的",
+      "note": "医学与小说中常见的垂危体征：人在弥留失血时鼻翼两侧向内收窄、显得尖削发青。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p047",
+      "exact": "presaged",
+      "short_gloss": "v. 预示；征兆",
+      "note": "较正式的书面动词，指根据眼下端倪预知即将降临的不祥结局（这里即死亡）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p048",
+      "exact": "recesses",
+      "short_gloss": "n. 深处；幽微角落",
+      "note": "常以复数形式出现在 the deepest recesses of one's soul/mind 中，指内心最隐秘未曾触及的地带。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p048",
+      "exact": "get along without",
+      "short_gloss": "离了……也能过活；应付得了",
+      "note": "口语高频短语，用在否定句中（could not get along without her）显出直白迫切的依赖感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p048",
+      "exact": "Now, as she tiptoed across the room toward the quiet figure, panic clutching at her heart, she knew that Melanie had been her sword and her shield, her comfort and her strength.",
+      "short_gloss": "修辞点睛：迟来的战盾礼赞",
+      "note": "借心跳与脚步的紧张节拍推出四重对称隐喻，让一生自诩独立的斯嘉丽在死别关头承认自己的软弱与亏欠。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对仗隐喻",
+        "心理觉醒"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "独立主格动作定格",
+            "双组对仗隐喻"
+          ],
+          "plain_rewrite": "As she walked quietly toward the bed feeling very frightened, she realized that Melanie had always protected and supported her.",
+          "why_it_works": "tiptoed 的轻缓与 panic clutching at her heart（恐慌攫住心脏）的剧烈形成声响反差；句末连用 sword and shield（攻防之器）、comfort and strength（内外之依）两组平衡对仗，把柔弱的梅兰妮升格为守护骑士。",
+          "takeaway": "写角色迟来的领悟，可在静悄悄的动作描写中插入一个抽象情绪拟人化的独立主格，再用铿锵对称的意象收束。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p049",
+      "exact": "coverlet",
+      "short_gloss": "n. 床单；薄被面",
+      "note": "与前文 counterpane 同义互文，避免在同一幕病榻戏中重复用词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p055",
+      "exact": "strangled",
+      "short_gloss": "adj. 哽咽窒息的；说不出话的",
+      "note": "形容喉咙仿佛被人掐住一般发紧，写透悲恸哽咽到无法开口的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p055",
+      "exact": "by way of assent",
+      "short_gloss": "作为应允；以此表示同意",
+      "note": "by way of 表“作为……之用”，偏书面精炼，比 nod to agree 更贴合压抑无声的病室气氛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p057",
+      "exact": "stifling",
+      "short_gloss": "adj. 闷热窒息的；透不过气的",
+      "note": "一下子把读者的感官拉回亚特兰大陷落前夕那个汗流浃背、兵临城下的九月正午。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p057",
+      "exact": "tramp",
+      "short_gloss": "n. 沉重整齐的军靴踏步声",
+      "note": "熟词僻义：此处不是常见义“流浪汉”，而是作名词指大队溃兵撤退时闷雷般的脚步声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p057",
+      "exact": "Almost as clearly as if that dreadful day had returned, she could feel the stifling heat of the September noon, remembering her terror of the Yankees, hear the tramp of the retreating troops, recall Melanie's voice begging her to take the baby should she die--remember, too, how she had hated Melanie that day and hoped that she would die.",
+      "short_gloss": "虚拟回忆套层与倒装条件",
+      "note": "句首 `as if` 虚拟状语从句定调，主句 `could` 连续统领 feel / hear / recall / remember 四个感官回忆动词；其中 `begging her to take the baby should she die` 嵌套省略 `if` 的倒装虚拟条件 `should she die`，破折号后骤然翻出当年恶毒诅咒，罪疚感直刺心扉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p059",
+      "exact": "pull through",
+      "short_gloss": "挺过险关；康复脱险",
+      "note": "极常用的医护及生活习语，专指重病或大灾之后捡回一条命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p069",
+      "exact": "feebly",
+      "short_gloss": "adv. 虚弱无力地",
+      "note": "源自 feeble（微弱的），贴切摹写梅兰妮垂危之际连抬手唤人都气若游丝的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p070",
+      "exact": "cringed",
+      "short_gloss": "v. 畏缩；羞愧战栗",
+      "note": "常用作身体吓得往后缩，这里写成“她的灵魂畏缩了”（Her soul cringed），写出末日审判般的道德煎熬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p071",
+      "exact": "reproach",
+      "short_gloss": "n. 责备；谴责",
+      "note": "与下文的 accusation（指控）、fear 并列否定，反衬梅兰妮眼底只有纯粹的爱与牵挂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p071",
+      "exact": "She saw only the same dark loving eyes, sunken and drowsy with death, the same tender mouth tiredly fighting pain for breath.",
+      "short_gloss": "修辞点睛：死亡阴影下的温柔特写",
+      "note": "叠用 the same... 拉近特写镜头，以“倦极仍与剧痛争夺一口呼吸”写尽至死不变的温柔韧性。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "特写排比",
+        "拟人抗争"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同词复沓特写",
+            "反差并置"
+          ],
+          "plain_rewrite": "She only saw Melanie's dark loving eyes, looking tired and near death, and her gentle mouth breathing with difficulty.",
+          "why_it_works": "连用两个 the same 确认梅兰妮从未因流言生出半点芥蒂；drowsy with death 将死神温和化为“困倦”，而 tender mouth tiredly fighting pain for breath 则以柔韧对抗剧痛，催泪却绝不煽情。",
+          "takeaway": "刻画弥留之人的尊严与温柔，可聚焦五官微动作（如嘴角与呼吸争夺），让生理挣扎带着角色平素的性情印记。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p084",
+      "exact": "disloyalty",
+      "short_gloss": "n. 不忠；微词背叛",
+      "note": "对一辈子无条件维护丈夫体面的梅兰妮来说，轻轻承认一句“阿什利不切实际”，已是死神逼出的唯一一次“背叛”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p086",
+      "exact": "sealed the bargain",
+      "short_gloss": "拍板立约；达成无声契约",
+      "note": "原指在契约上盖火漆印章，这里形容两位女性用一眼默契完成对阿什利一生的保护权交接。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p089",
+      "exact": "bawl",
+      "short_gloss": "v. 放声嚎哭",
+      "note": "带有一点孩子气或粗野感的放声大哭，显示斯嘉丽差点失去惯常的冷静防线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p090",
+      "exact": "by every art",
+      "short_gloss": "用尽浑身解数；耍尽手段",
+      "note": "art 此处取古雅义“伎俩、手腕”，指斯嘉丽过去处心积虑诱惑阿什利的种种心机。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p090",
+      "exact": "But now it was worse that Melanie, who had trusted her blindly through life, was laying the same love and trust on her in death.",
+      "short_gloss": "心理顿悟：无声背起终生十字架",
+      "note": "斯嘉丽彻底咽回坦白的冲动：承认若此时说出真相，只是用梅兰妮最后的心安换取自己痛快，因此必须独自背起这份沉重信赖、送她安然离去。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p091",
+      "exact": "choking back",
+      "short_gloss": "强咽回去；硬生生忍住",
+      "note": "常见搭配 choke back tears/sobs，突出泪水涌到喉口又被生生压下的窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p100",
+      "exact": "tower of strength",
+      "short_gloss": "中流砥柱；可靠的精神堡垒",
+      "note": "英文经典习语，比喻危难时刻人人依靠的坚强支柱，用在身材矮小朴素的梅兰妮身上更具反差震撼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p100",
+      "exact": "say Boo to a goose",
+      "short_gloss": "胆小如鼠（连鹅都不敢吓）",
+      "note": "英美地道俗语，多用于否定式（wouldn't/lacked the courage to say Boo to a goose），形容人极度腼腆怯弱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p101",
+      "exact": "heft",
+      "short_gloss": "v. 掂量；费力举起",
+      "note": "偏口语与乡土质感的动词，精准贴合当年斯嘉丽看娇小的梅兰妮拎起沉重军刀时的惊诧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p102",
+      "exact": "unobtrusive",
+      "short_gloss": "adj. 低调不张扬的；润物无声的",
+      "note": "源自 obtrude（强加于人），否定前缀构成“不显眼、不争功”的品格，完美概括梅兰妮一生的守护方式。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p102",
+      "exact": "she realized that Melanie had always been there beside her with a sword in her hand, unobtrusive as her own shadow, loving her, fighting for her with blind passionate loyalty, fighting Yankees, fire, hunger, poverty, public opinion and even her beloved blood kin.",
+      "short_gloss": "修辞点睛：影子佩剑与六重血战",
+      "note": "把塔拉楼梯持剑的定格拉长为全书脊梁，以六项递进的战斗对象将“盲目炽烈的忠诚”推向悲壮顶点。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "递进排比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差明喻",
+            "六重宾语递进"
+          ],
+          "plain_rewrite": "She realized Melanie had always quietly stood by her and fought loyally against enemies, hardship, gossip, and even her own relatives.",
+          "why_it_works": "unobtrusive as her own shadow（如自身影子般悄无声息）与 with a sword in her hand 构成绝妙张力；随后两个 fighting 串联起外敌、天灾、饥贫、流言直至“至亲骨肉”，步步逼近最痛的牺牲。",
+          "takeaway": "赞美长期默默付出的角色，可将日常保护具象化为一件兵器意象，再层层列出她为你挡下的由外及内的代价。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p103",
+      "exact": "ooze",
+      "short_gloss": "v. 缓缓渗漏；悄然流尽",
+      "note": "写勇气与自信像沙漏或渗水般从体内一点点抽空，比“突然消失”更有虚脱的无力感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p103",
+      "exact": "sheathed",
+      "short_gloss": "v. 归鞘；收入剑鞘",
+      "note": "呼应前两段反复出现的 sword（军刀），宣告那柄横在斯嘉丽与残酷世界之间的利刃从此永封。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p104",
+      "exact": "clung to her skirts",
+      "short_gloss": "紧紧扯住她的衣裙；依附庇护",
+      "note": "原本形容幼儿躲在母亲裙摆后寻求安全感，这里指全亚特兰大的人（包括斯嘉丽自己）其实都在依附梅兰妮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p105",
+      "exact": "desolate with the knowledge that she could not face life without the terrible strength of the weak, the gentle, the tender hearted.",
+      "short_gloss": "修辞点睛：弱者那骇人的力量",
+      "note": "用“弱者骇人的力量”这一尖锐矛盾修辞，颠覆斯嘉丽半生信奉的丛林强权逻辑。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "矛盾修辞",
+        "哲理升华"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "矛盾修辞（Oxymoron）",
+            "三叠名词化形容词"
+          ],
+          "plain_rewrite": "She felt hopeless knowing she could not face life without the powerful support of a gentle and kind person.",
+          "why_it_works": "terrible strength（近乎令人生畏的强大力量）与 the weak, the gentle, the tender hearted 迎头相撞，揭示出比金钱、算计与蛮力更坚不可摧的品格底色。",
+          "takeaway": "提炼主题哲理时，用性质看似背反的修饰语与中心词直接对撞（如 terrible strength of the weak），最能留下警句余韵。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p106",
+      "exact": "irresolute",
+      "short_gloss": "adj. 犹豫茫然的；无所适从的",
+      "note": "由否定前缀 ir- + resolute（果断坚决）构成，放在向来雷厉风行的斯嘉丽身上，尽显失魂落魄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p106",
+      "exact": "soaked into",
+      "short_gloss": "渗透进；沁透心脾",
+      "note": "把无声的寂静比作细密冰冷的秋雨（like a fine chill rain），写透寒意一寸寸渗入骨髓的体感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p107",
+      "exact": "bolster",
+      "short_gloss": "v. 支撑；加固；鼓舞",
+      "note": "原指长枕或垫木，作动词意为托起或支撑摇摇欲坠的勇气与信心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p109",
+      "exact": "aloofness",
+      "short_gloss": "n. 疏离；超然淡漠",
+      "note": "全书中阿什利最标志性的神态标签，此刻在丧妻打击下彻底崩解。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p109",
+      "exact": "unmasked",
+      "short_gloss": "adj. 卸下面具的；赤裸无防的",
+      "note": "昔日绅士风度与梦幻诗意的外壳剥落，眼底只剩下毫不掩饰的惊慌空洞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p109",
+      "exact": "bewilderment",
+      "short_gloss": "n. 茫然失措；彻底迷失",
+      "note": "比 confusion 更深沉，指整个世界观坍塌后不知自己置身何处的迷惘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p123",
+      "exact": "kept me dangling",
+      "short_gloss": "吊着我胃口；让我空等悬望",
+      "note": "dangle 原指悬空晃荡，此处尖锐控诉阿什利多年以“荣誉与牺牲”作幌子让自己悬而未决。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p124",
+      "exact": "droop",
+      "short_gloss": "n. 低垂；垮塌萎靡",
+      "note": "双肩颓然垮下，一个极简的轮廓细节便写尽阿什利精神脊梁的折断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p124",
+      "exact": "selfcastigation",
+      "short_gloss": "n. 自我苛责；良心自鞭",
+      "note": "原书连拼为 selfcastigation；castigation 原指严厉鞭笞或训斥，此处形容他内心自责比任何外在辱骂都更残酷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p124",
+      "exact": "tinged",
+      "short_gloss": "adj. 略带……意味的",
+      "note": "常与 with 搭配（tinged with contempt“夹杂着一丝轻蔑”），精准拿捏情绪转折的微妙比例。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p124",
+      "exact": "smote",
+      "short_gloss": "v. 猛击；狠狠刺痛",
+      "note": "smite 的过去式，常用在古雅或圣经语体中（conscience smote her“良心猛然一阵剧痛”）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p128",
+      "exact": "sweet",
+      "short_gloss": "n. 乖；好孩子（母性安抚称呼）",
+      "note": "表面是亲昵爱称，语境却已悄然错位：斯嘉丽不再是仰望情郎的小女孩，而是像哄受惊的孩子一样哄着阿什利。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p131",
+      "exact": "shuddering away from",
+      "short_gloss": "不寒而栗地退避；不敢直面",
+      "note": "用“战栗退缩”写身体对漫长孤独未来的本能恐惧，具象可感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p131",
+      "exact": "squared her shoulders",
+      "short_gloss": "挺直双肩（准备扛起重担）",
+      "note": "英文极其经典的刚毅肢体动作，与前段阿什利的 droop of his shoulders 构成强烈构图对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p131",
+      "exact": "As once before, in the moonlight at Tara, drunk, exhausted, she had thought: \"Burdens are for shoulders strong enough to carry them.\" Well, her shoulders were strong and Ashley's were not.",
+      "short_gloss": "修辞点睛：跨章回响的强弱易位",
+      "note": "唤回塔拉月夜的旧誓言，再用一锤定音的短句对照，利落完成男女精神地位的彻底翻转。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "跨章回响",
+        "对比反衬"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "经典自我互文",
+            "短句对比收束"
+          ],
+          "plain_rewrite": "Just like that night at Tara when she told herself strong people must carry heavy burdens, she now saw she was strong and Ashley was weak.",
+          "why_it_works": "重提塔拉酒后那句名言，不仅勾连起战后求生的全书脊梁，紧随其后的 Well, her shoulders were strong and Ashley's were not 不带任何怨怼，冷静得像一份判决。",
+          "takeaway": "在长篇收束处让主角昔日的自我宣言原句重现，再以冷静短句对照现实变化，能瞬间拉出时间的厚重感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p137",
+      "exact": "Galvanized",
+      "short_gloss": "adj. 像通电般猛然惊醒的",
+      "note": "原指金属镀锌或通电刺激肌肉抽搐，引申为受外力猛推而瞬间从呆滞中弹起行动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p138",
+      "exact": "laboring",
+      "short_gloss": "v. 在重压下苦苦支撑",
+      "note": "熟词僻义：并非“劳动”，而是与 under the strain 搭配，指人背负极度紧绷的神经负荷艰难前行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p138",
+      "exact": "mantel",
+      "short_gloss": "n. 壁炉架",
+      "note": "19世纪起居室与卧室常见陈设，上面常放着钟表；此刻斯嘉丽大脑也像壁炉架上的旧钟一样机械滴答。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p138",
+      "exact": "With the sound of the closing door, the strain under which she had been laboring, the strain which had given her strength, suddenly snapped.",
+      "short_gloss": "双重定语同位与骤断谓语",
+      "note": "主语 `the strain` 借助同位重复叠加两个定语从句（`under which...` 与 `which...`），层层蓄满紧绷感后，句末仅以极简的 `suddenly snapped` 干净利落地模拟心弦崩断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p139",
+      "exact": "He did not love her and she did not care. She did not care because she did not love him. She did not love him and so nothing he could do or say could hurt her.",
+      "short_gloss": "关键转折：十年执念陡然归零",
+      "note": "连用三句首尾相衔的简单陈述句（顶针递推），将斯嘉丽萦绕全书的核心迷恋彻底卸除——原来早已不爱，所以终于不会再痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p140",
+      "exact": "apathy",
+      "short_gloss": "n. 麻木；无动于衷",
+      "note": "由否定前缀 a- + pathy（情感）构成，指激情骤冷之后一片死水般的冷漠平静。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p142",
+      "exact": "I made a pretty suit of clothes and fell in love with it. And when Ashley came riding along, so handsome, so different, I put that suit on him and made him wear it whether it fitted him or not.",
+      "short_gloss": "修辞点睛：“漂亮衣裳”的幻觉剖析",
+      "note": "用极通俗却锐利的裁衣隐喻，将十年狂恋还原成一场一厢情愿的“强行套壳”。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "日常喻体",
+        "自我剖析"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "具象隐喻拆解心理",
+            "口语化节奏"
+          ],
+          "plain_rewrite": "I created an ideal image in my mind and forced it onto Ashley, even though it never matched who he really was.",
+          "why_it_works": "不说抽象的“精神投射”，而说“缝了一套漂亮衣裳并强迫路过的人穿上，不管合身与否”。衣服的合身与否一看即知，荒诞与执迷也就无需多言。",
+          "takeaway": "把抽象的心理学执念翻译成生活细节动作（比如给不合身的人套上自己裁的衣裳），瞬间就有了刺痛人心的说服力。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "dimity",
+      "short_gloss": "n. 细条纹轻薄白棉布",
+      "note": "美国南方夏日少女裙装常用面料；这里精确回扣全书开篇塔拉门廊上那个穿绿色碎花薄棉布裙的十六岁少女。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "aquamarine",
+      "short_gloss": "n./adj. 海蓝宝石（的）",
+      "note": "源自拉丁语“海水”（aqua marina），点出那对当年被斯嘉丽当成珍宝哄讨到手后很快腻烦的绿玉耳环。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "earbobs",
+      "short_gloss": "n. 垂吊式耳环（南方方言）",
+      "note": "美国南部传统口语词，相当于 earrings（特指带坠子的耳饰），在小说前半部曾是斯嘉丽向父亲撒娇索求的少女任性符号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "coaxed out of",
+      "short_gloss": "软磨硬泡讨要来；哄骗到手",
+      "note": "coax sb. out of sth. 生动写出女儿对父亲娇嗔缠磨、最终得逞的小聪明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "importunate",
+      "short_gloss": "adj. 纠缠不休的；死缠烂打的",
+      "note": "高级书面形容词，指追求者急切恳求到令人厌烦的程度，与阿什利昔日疏离神秘的诱惑形成反比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "infatuation",
+      "short_gloss": "n. 盲目迷恋；冲动痴情",
+      "note": "区别于持久的 love，强调一时蒙蔽理智的狂热迷恋，斯嘉丽终于敢直呼其名。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "exact": "If she had ever had him at her mercy, seen him grown passionate, importunate, jealous, sulky, pleading, like the other boys, the wild infatuation which had possessed her would have passed, blowing away as lightly as mist before sunshine and light wind when she met a new man.",
+      "short_gloss": "与过去事实相反的虚拟长句",
+      "note": "If 引导过去完成时虚拟条件（had ever had... seen...），连用五个形容词/分词描摹追求者沦为裙下之臣后的窘相；主句 `would have passed` 中嵌入定语从句 `which had possessed her`，末尾伴随分词短语以“晴风散雾”作喻，冷峻拆穿这段感情的虚妄根底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p144",
+      "exact": "on a silver platter",
+      "short_gloss": "（即便）恭恭敬敬白送上门",
+      "note": "常用在 wouldn't have/take sth. on a silver platter 否定句中，表“白送都嫌腻歪、绝不要”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p144",
+      "exact": "round my neck",
+      "short_gloss": "甩不掉的包袱；套在颈上的枷锁",
+      "note": "近似 albatross around one's neck（甩不掉的厄运重负），把阿什利彻底定位成一辈子的拖累。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 60,
+      "paragraph_id": "c61-p144",
+      "exact": "I've lost my lover and I've got another child. And if I hadn't promised Melly, I'd--I wouldn't care if I never saw him again.",
+      "short_gloss": "全章定局：失却幻梦，肩负托孤",
+      "note": "斯嘉丽一夜间失去了“灵魂支柱梅兰妮”和“少女幻梦阿什利”，肩头却因临终诺言平白多出一个长不大的“孩子”，人生至此彻底翻篇。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "“剑与盾”意象的诞生与入鞘",
+      "line_style": "solid",
+      "from_chapter": 60,
+      "from_pid": "c61-p048",
+      "from_exact": "Melanie had been her sword and her shield",
+      "to_chapter": 60,
+      "to_pid": "c61-p103",
+      "to_exact": "the sword which had flashed between her and the world was sheathed forever",
+      "note": "病床前斯嘉丽刚刚认出梅兰妮一直是自己的“剑与盾”；门外独自伫立时，塔拉举刀的旧影与眼前的死寂重叠，那柄护主之剑从此永远收鞘。",
+      "from_prefix": "she knew that ",
+      "from_suffix": ", her comfort and her strength."
+    },
+    {
+      "link_type": "coreference",
+      "label": "“照顾他与博”的隐秘苦心被参透",
+      "line_style": "solid",
+      "from_chapter": 60,
+      "from_pid": "c61-p084",
+      "from_exact": "Look after him, Scarlett--but--don't ever let him know.",
+      "to_chapter": 60,
+      "to_pid": "c61-p125",
+      "to_exact": "That's why she said look after him and Beau, in the same breath.",
+      "note": "梅兰妮临终像交代孩子一样悄悄托付照顾阿什利并叮嘱瞒着他；直到阿什利在卧室捧着旧手套崩溃，斯嘉丽才顿悟梅兰妮早把丈夫看成另一个孩子。",
+      "from_prefix": "",
+      "from_suffix": ""
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "关于瑞德深情的临终遗嘱与盲区",
+      "line_style": "dashed",
+      "from_chapter": 60,
+      "from_pid": "c61-p095",
+      "from_exact": "Captain Butler--be kind to him. He--loves you so.",
+      "to_chapter": 60,
+      "to_pid": "c61-p096",
+      "to_exact": "the words meant nothing to her.",
+      "note": "梅兰妮用尽最后气力试图点醒斯嘉丽珍惜瑞德的爱，可深陷丧友惊惶中的斯嘉丽此刻完全听不进这句话——这一刻的茫然无视埋下了迫近的危机。",
+      "from_prefix": "",
+      "from_suffix": ""
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 60,
+      "paragraph_id": "c61-p048",
+      "summary_zh": "颠覆认知：平日看似怯弱的梅兰妮竟是自己的“剑与盾”",
+      "note": "一辈子自傲独立的斯嘉丽在病榻前骤然看清真相：自己之所以能横冲直撞，全赖梅兰妮在背后默默兜底。领悟偏偏发生在即将永别的一瞬。",
+      "tags": [
+        "精神支柱",
+        "认知反转"
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "paragraph_id": "c61-p090",
+      "summary_zh": "真正的克制：以缄默成全死者的尊严与安宁",
+      "note": "斯嘉丽咬住大拇指忍下嘶喊，终于读懂瑞德当年那句“就让它成为你的十字架”。爱不是痛快忏悔以减轻自己的愧疚，而是独自咽下余生的负重。",
+      "tags": [
+        "十字架意象",
+        "道德克制"
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "paragraph_id": "c61-p143",
+      "summary_zh": "祛魅时刻：塔拉海蓝耳环与“得不到才珍贵”的真相",
+      "note": "借回忆少年时代纠缠父亲讨要的海蓝宝石耳环，斯嘉丽冷静剖开对阿什利的十年单恋——他不过是自己青春虚荣与占有欲投射出的幻影。",
+      "tags": [
+        "幻灭觉醒",
+        "跨章呼应"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 60,
+      "title": "第 61 章导读：剑归于鞘，幻梦初醒",
+      "note_type": "summary",
+      "content": "### 本章脉络\n一封来自瑞德的急电将斯嘉丽从马里埃塔拽回细雨昏暗的亚特兰大。在威尔克斯家素净的小卧室里，弥留之际的梅兰妮不提半句流言，只将儿子博、未竟的生意以及“不切实际”的阿什利一并托付给斯嘉丽，并在最后一口气时轻声叮嘱：“善待巴特勒船长，他那么爱你。”\n\n随后，失魂落魄的斯嘉丽走进卧室向阿什利寻求依靠，却只撞见一个捧着梅兰妮旧手套茫然颤抖、彻底垮掉的男人。当房门重重关上、梅兰妮离世的消息传来，斯嘉丽紧绷的神经猛然松断——她在极致疲惫中骤然惊觉，自己对阿什利的十年狂恋竟已化为一片虚无。\n\n### 核心看点\n- **“弱者的可怕力量”**：直到梅兰妮临近油尽灯枯，斯嘉丽才骤然明白这个连鹅都不敢吓的娇小女人，其实一直手握长剑站在自己身前，挡下了贫穷、战火、流言与宗族的刀锋。\n- **从“情郎”到“孩子”的角色易位**：阿什利一句“她是我唯一活在现实中的梦”，撕碎了斯嘉丽最后一点依赖。挺直双肩说出“我们总有办法”的她，被迫接过了梅兰妮的担子。\n- **海蓝耳环与幻衣的破灭**：回望塔拉初见的银发青年，斯嘉丽终于看清自己爱上的只是亲手缝制、强套在阿什利身上的“漂亮衣裳”；可惜梅兰妮已逝，她只得凭一纸死前诺言，背起这个多出来的“孩子”度过余生。"
+    }
+  ]
+}

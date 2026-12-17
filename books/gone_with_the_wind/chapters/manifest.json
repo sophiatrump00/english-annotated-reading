@@ -1,0 +1,622 @@
+[
+  {
+    "index": 1,
+    "ch_num": 2,
+    "title": "Chapter 2",
+    "word_count": 7344,
+    "paragraph_count": 145,
+    "line_count": 146,
+    "byte_size": 42327,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch02.txt"
+  },
+  {
+    "index": 2,
+    "ch_num": 3,
+    "title": "Chapter 3",
+    "word_count": 9121,
+    "paragraph_count": 121,
+    "line_count": 122,
+    "byte_size": 52835,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch03.txt"
+  },
+  {
+    "index": 3,
+    "ch_num": 4,
+    "title": "Chapter 4",
+    "word_count": 5190,
+    "paragraph_count": 95,
+    "line_count": 96,
+    "byte_size": 30202,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch04.txt"
+  },
+  {
+    "index": 4,
+    "ch_num": 5,
+    "title": "Chapter 5",
+    "word_count": 7807,
+    "paragraph_count": 130,
+    "line_count": 131,
+    "byte_size": 45142,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch05.txt"
+  },
+  {
+    "index": 5,
+    "ch_num": 6,
+    "title": "Chapter 6",
+    "word_count": 14659,
+    "paragraph_count": 278,
+    "line_count": 279,
+    "byte_size": 84341,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch06.txt"
+  },
+  {
+    "index": 6,
+    "ch_num": 7,
+    "title": "Chapter 7",
+    "word_count": 3942,
+    "paragraph_count": 41,
+    "line_count": 42,
+    "byte_size": 22548,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch07.txt"
+  },
+  {
+    "index": 7,
+    "ch_num": 8,
+    "title": "Chapter 8",
+    "word_count": 8168,
+    "paragraph_count": 91,
+    "line_count": 92,
+    "byte_size": 47974,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch08.txt"
+  },
+  {
+    "index": 8,
+    "ch_num": 9,
+    "title": "Chapter 9",
+    "word_count": 14288,
+    "paragraph_count": 315,
+    "line_count": 316,
+    "byte_size": 83803,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch09.txt"
+  },
+  {
+    "index": 9,
+    "ch_num": 10,
+    "title": "Chapter 10",
+    "word_count": 4738,
+    "paragraph_count": 140,
+    "line_count": 141,
+    "byte_size": 27970,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch10.txt"
+  },
+  {
+    "index": 10,
+    "ch_num": 11,
+    "title": "Chapter 11",
+    "word_count": 3098,
+    "paragraph_count": 34,
+    "line_count": 35,
+    "byte_size": 17275,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch11.txt"
+  },
+  {
+    "index": 11,
+    "ch_num": 12,
+    "title": "Chapter 12",
+    "word_count": 7775,
+    "paragraph_count": 118,
+    "line_count": 119,
+    "byte_size": 45094,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch12.txt"
+  },
+  {
+    "index": 12,
+    "ch_num": 13,
+    "title": "Chapter 13",
+    "word_count": 6547,
+    "paragraph_count": 119,
+    "line_count": 120,
+    "byte_size": 37007,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch13.txt"
+  },
+  {
+    "index": 13,
+    "ch_num": 14,
+    "title": "Chapter 14",
+    "word_count": 4827,
+    "paragraph_count": 87,
+    "line_count": 88,
+    "byte_size": 28182,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch14.txt"
+  },
+  {
+    "index": 14,
+    "ch_num": 15,
+    "title": "Chapter 15",
+    "word_count": 5835,
+    "paragraph_count": 88,
+    "line_count": 89,
+    "byte_size": 32821,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch15.txt"
+  },
+  {
+    "index": 15,
+    "ch_num": 16,
+    "title": "Chapter 16",
+    "word_count": 3853,
+    "paragraph_count": 65,
+    "line_count": 66,
+    "byte_size": 22489,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch16.txt"
+  },
+  {
+    "index": 16,
+    "ch_num": 17,
+    "title": "Chapter 17",
+    "word_count": 9176,
+    "paragraph_count": 164,
+    "line_count": 165,
+    "byte_size": 53282,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch17.txt"
+  },
+  {
+    "index": 17,
+    "ch_num": 18,
+    "title": "Chapter 18",
+    "word_count": 6348,
+    "paragraph_count": 96,
+    "line_count": 97,
+    "byte_size": 36480,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch18.txt"
+  },
+  {
+    "index": 18,
+    "ch_num": 19,
+    "title": "Chapter 19",
+    "word_count": 6057,
+    "paragraph_count": 137,
+    "line_count": 138,
+    "byte_size": 34951,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch19.txt"
+  },
+  {
+    "index": 19,
+    "ch_num": 20,
+    "title": "Chapter 20",
+    "word_count": 3518,
+    "paragraph_count": 63,
+    "line_count": 64,
+    "byte_size": 20182,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch20.txt"
+  },
+  {
+    "index": 20,
+    "ch_num": 21,
+    "title": "Chapter 21",
+    "word_count": 6084,
+    "paragraph_count": 153,
+    "line_count": 154,
+    "byte_size": 35065,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch21.txt"
+  },
+  {
+    "index": 21,
+    "ch_num": 22,
+    "title": "Chapter 22",
+    "word_count": 2570,
+    "paragraph_count": 65,
+    "line_count": 66,
+    "byte_size": 14851,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch22.txt"
+  },
+  {
+    "index": 22,
+    "ch_num": 23,
+    "title": "Chapter 23",
+    "word_count": 7829,
+    "paragraph_count": 190,
+    "line_count": 191,
+    "byte_size": 44218,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch23.txt"
+  },
+  {
+    "index": 23,
+    "ch_num": 24,
+    "title": "Chapter 24",
+    "word_count": 11637,
+    "paragraph_count": 284,
+    "line_count": 285,
+    "byte_size": 67437,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch24.txt"
+  },
+  {
+    "index": 24,
+    "ch_num": 25,
+    "title": "Chapter 25",
+    "word_count": 5838,
+    "paragraph_count": 97,
+    "line_count": 98,
+    "byte_size": 33270,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch25.txt"
+  },
+  {
+    "index": 25,
+    "ch_num": 26,
+    "title": "Chapter 26",
+    "word_count": 9078,
+    "paragraph_count": 168,
+    "line_count": 169,
+    "byte_size": 51904,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch26.txt"
+  },
+  {
+    "index": 26,
+    "ch_num": 27,
+    "title": "Chapter 27",
+    "word_count": 4999,
+    "paragraph_count": 125,
+    "line_count": 126,
+    "byte_size": 29167,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch27.txt"
+  },
+  {
+    "index": 27,
+    "ch_num": 28,
+    "title": "Chapter 28",
+    "word_count": 6714,
+    "paragraph_count": 120,
+    "line_count": 121,
+    "byte_size": 38316,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch28.txt"
+  },
+  {
+    "index": 28,
+    "ch_num": 29,
+    "title": "Chapter 29",
+    "word_count": 5502,
+    "paragraph_count": 106,
+    "line_count": 107,
+    "byte_size": 31360,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch29.txt"
+  },
+  {
+    "index": 29,
+    "ch_num": 30,
+    "title": "Chapter 30",
+    "word_count": 6681,
+    "paragraph_count": 125,
+    "line_count": 126,
+    "byte_size": 38324,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch30.txt"
+  },
+  {
+    "index": 30,
+    "ch_num": 31,
+    "title": "Chapter 31",
+    "word_count": 7105,
+    "paragraph_count": 165,
+    "line_count": 166,
+    "byte_size": 40004,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch31.txt"
+  },
+  {
+    "index": 31,
+    "ch_num": 32,
+    "title": "Chapter 32",
+    "word_count": 6523,
+    "paragraph_count": 116,
+    "line_count": 117,
+    "byte_size": 36927,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch32.txt"
+  },
+  {
+    "index": 32,
+    "ch_num": 33,
+    "title": "Chapter 33",
+    "word_count": 6182,
+    "paragraph_count": 95,
+    "line_count": 96,
+    "byte_size": 35245,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch33.txt"
+  },
+  {
+    "index": 33,
+    "ch_num": 34,
+    "title": "Chapter 34",
+    "word_count": 8537,
+    "paragraph_count": 245,
+    "line_count": 246,
+    "byte_size": 48932,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch34.txt"
+  },
+  {
+    "index": 34,
+    "ch_num": 35,
+    "title": "Chapter 35",
+    "word_count": 10247,
+    "paragraph_count": 196,
+    "line_count": 197,
+    "byte_size": 57799,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch35.txt"
+  },
+  {
+    "index": 35,
+    "ch_num": 36,
+    "title": "Chapter 36",
+    "word_count": 13662,
+    "paragraph_count": 254,
+    "line_count": 255,
+    "byte_size": 76549,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch36.txt"
+  },
+  {
+    "index": 36,
+    "ch_num": 37,
+    "title": "Chapter 37",
+    "word_count": 6796,
+    "paragraph_count": 98,
+    "line_count": 99,
+    "byte_size": 39281,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch37.txt"
+  },
+  {
+    "index": 37,
+    "ch_num": 38,
+    "title": "Chapter 38",
+    "word_count": 11762,
+    "paragraph_count": 179,
+    "line_count": 180,
+    "byte_size": 66420,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch38.txt"
+  },
+  {
+    "index": 38,
+    "ch_num": 39,
+    "title": "Chapter 39",
+    "word_count": 7022,
+    "paragraph_count": 120,
+    "line_count": 121,
+    "byte_size": 38591,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch39.txt"
+  },
+  {
+    "index": 39,
+    "ch_num": 40,
+    "title": "Chapter 40",
+    "word_count": 7672,
+    "paragraph_count": 125,
+    "line_count": 126,
+    "byte_size": 43331,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch40.txt"
+  },
+  {
+    "index": 40,
+    "ch_num": 41,
+    "title": "Chapter 41",
+    "word_count": 10110,
+    "paragraph_count": 198,
+    "line_count": 199,
+    "byte_size": 58144,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch41.txt"
+  },
+  {
+    "index": 41,
+    "ch_num": 42,
+    "title": "Chapter 42",
+    "word_count": 6926,
+    "paragraph_count": 136,
+    "line_count": 137,
+    "byte_size": 39712,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch42.txt"
+  },
+  {
+    "index": 42,
+    "ch_num": 43,
+    "title": "Chapter 43",
+    "word_count": 5812,
+    "paragraph_count": 174,
+    "line_count": 175,
+    "byte_size": 33261,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch43.txt"
+  },
+  {
+    "index": 43,
+    "ch_num": 44,
+    "title": "Chapter 44",
+    "word_count": 5354,
+    "paragraph_count": 120,
+    "line_count": 121,
+    "byte_size": 29592,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch44.txt"
+  },
+  {
+    "index": 44,
+    "ch_num": 45,
+    "title": "Chapter 45",
+    "word_count": 8714,
+    "paragraph_count": 228,
+    "line_count": 229,
+    "byte_size": 50908,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch45.txt"
+  },
+  {
+    "index": 45,
+    "ch_num": 46,
+    "title": "Chapter 46",
+    "word_count": 3550,
+    "paragraph_count": 74,
+    "line_count": 75,
+    "byte_size": 20485,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch46.txt"
+  },
+  {
+    "index": 46,
+    "ch_num": 47,
+    "title": "Chapter 47",
+    "word_count": 10560,
+    "paragraph_count": 276,
+    "line_count": 277,
+    "byte_size": 60113,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch47.txt"
+  },
+  {
+    "index": 47,
+    "ch_num": 48,
+    "title": "Chapter 48",
+    "word_count": 4758,
+    "paragraph_count": 106,
+    "line_count": 107,
+    "byte_size": 27402,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch48.txt"
+  },
+  {
+    "index": 48,
+    "ch_num": 49,
+    "title": "Chapter 49",
+    "word_count": 8383,
+    "paragraph_count": 116,
+    "line_count": 117,
+    "byte_size": 48292,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch49.txt"
+  },
+  {
+    "index": 49,
+    "ch_num": 50,
+    "title": "Chapter 50",
+    "word_count": 4400,
+    "paragraph_count": 117,
+    "line_count": 118,
+    "byte_size": 25128,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch50.txt"
+  },
+  {
+    "index": 50,
+    "ch_num": 51,
+    "title": "Chapter 51",
+    "word_count": 2182,
+    "paragraph_count": 55,
+    "line_count": 56,
+    "byte_size": 12335,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch51.txt"
+  },
+  {
+    "index": 51,
+    "ch_num": 52,
+    "title": "Chapter 52",
+    "word_count": 7013,
+    "paragraph_count": 179,
+    "line_count": 180,
+    "byte_size": 41042,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch52.txt"
+  },
+  {
+    "index": 52,
+    "ch_num": 53,
+    "title": "Chapter 53",
+    "word_count": 6872,
+    "paragraph_count": 141,
+    "line_count": 142,
+    "byte_size": 38863,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch53.txt"
+  },
+  {
+    "index": 53,
+    "ch_num": 54,
+    "title": "Chapter 54",
+    "word_count": 5696,
+    "paragraph_count": 120,
+    "line_count": 121,
+    "byte_size": 31911,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch54.txt"
+  },
+  {
+    "index": 54,
+    "ch_num": 55,
+    "title": "Chapter 55",
+    "word_count": 3788,
+    "paragraph_count": 40,
+    "line_count": 41,
+    "byte_size": 22184,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch55.txt"
+  },
+  {
+    "index": 55,
+    "ch_num": 56,
+    "title": "Chapter 56",
+    "word_count": 5176,
+    "paragraph_count": 77,
+    "line_count": 78,
+    "byte_size": 28781,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch56.txt"
+  },
+  {
+    "index": 56,
+    "ch_num": 57,
+    "title": "Chapter 57",
+    "word_count": 5320,
+    "paragraph_count": 134,
+    "line_count": 135,
+    "byte_size": 30480,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch57.txt"
+  },
+  {
+    "index": 57,
+    "ch_num": 58,
+    "title": "Chapter 58",
+    "word_count": 2673,
+    "paragraph_count": 45,
+    "line_count": 46,
+    "byte_size": 15621,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch58.txt"
+  },
+  {
+    "index": 58,
+    "ch_num": 59,
+    "title": "Chapter 59",
+    "word_count": 5148,
+    "paragraph_count": 111,
+    "line_count": 112,
+    "byte_size": 28499,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch59.txt"
+  },
+  {
+    "index": 59,
+    "ch_num": 60,
+    "title": "Chapter 60",
+    "word_count": 2251,
+    "paragraph_count": 25,
+    "line_count": 26,
+    "byte_size": 12742,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch60.txt"
+  },
+  {
+    "index": 60,
+    "ch_num": 61,
+    "title": "Chapter 61",
+    "word_count": 4909,
+    "paragraph_count": 144,
+    "line_count": 145,
+    "byte_size": 28736,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch61.txt"
+  },
+  {
+    "index": 61,
+    "ch_num": 62,
+    "title": "Chapter 62",
+    "word_count": 2236,
+    "paragraph_count": 30,
+    "line_count": 31,
+    "byte_size": 12527,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch62.txt"
+  },
+  {
+    "index": 62,
+    "ch_num": 63,
+    "title": "Chapter 63",
+    "word_count": 5809,
+    "paragraph_count": 134,
+    "line_count": 135,
+    "byte_size": 32331,
+    "text_path": "/Projects/english-annotated-reading/books/gone_with_the_wind/chapters/ch63.txt"
+  }
+]

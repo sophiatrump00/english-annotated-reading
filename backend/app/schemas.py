@@ -36,6 +36,9 @@ class BookOut(BaseModel):
     annotation_count: int = 0
     link_count: int = 0
     starred_count: int = 0
+    vocab_count: int = 0
+    mastered_count: int = 0
+    due_review_count: int = 0
 
 
 class BookPatch(BaseModel):
@@ -52,6 +55,16 @@ class FromUrlRequest(BaseModel):
     generation_mode: GenerationMode = "article"
     auto_generate: bool = True
     llm_provider: str | None = None
+
+
+class FromTextRequest(BaseModel):
+    title: str
+    text: str
+    author: str = ""
+    generation_mode: GenerationMode = "article"
+    auto_generate: bool = True
+    llm_provider: str | None = None
+    study_pack: dict[str, Any] | None = None
 
 
 class GenerateRequest(BaseModel):
@@ -101,6 +114,14 @@ class AnnotationOut(BaseModel):
     short_gloss: str
     note: str
     sentence_zh: str
+    context_sentence: str = ""
+    tags: list[str] = Field(default_factory=list)
+    extra_data: dict[str, Any] = Field(default_factory=dict)
+    mastery_level: int = 0
+    ease_factor: float = 2.5
+    interval_days: int = 0
+    review_count: int = 0
+    next_review_at: datetime | None = None
     starred: bool
     origin: str
     state: str
@@ -119,6 +140,9 @@ class AnnotationCreate(BaseModel):
     short_gloss: str = ""
     note: str = ""
     sentence_zh: str = ""
+    context_sentence: str = ""
+    tags: list[str] = Field(default_factory=list)
+    extra_data: dict[str, Any] = Field(default_factory=dict)
     starred: bool = False
 
 
@@ -128,6 +152,10 @@ class AnnotationPatch(BaseModel):
     short_gloss: str | None = None
     note: str | None = None
     sentence_zh: str | None = None
+    context_sentence: str | None = None
+    tags: list[str] | None = None
+    extra_data: dict[str, Any] | None = None
+    mastery_level: int | None = None
     starred: bool | None = None
     cfi: str | None = None
 
@@ -211,12 +239,71 @@ class EntityOut(BaseModel):
     first_paragraph_id: str
 
 
+class ParagraphNoteOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    book_id: UUID
+    chapter_index: int
+    paragraph_id: str
+    summary_zh: str
+    note: str
+    tags: list[str] = Field(default_factory=list)
+    origin: str
+    state: str
+    updated_at: datetime
+
+
+class ParagraphNoteCreate(BaseModel):
+    chapter_index: int = 0
+    paragraph_id: str
+    summary_zh: str = ""
+    note: str = ""
+    tags: list[str] = Field(default_factory=list)
+
+
+class ParagraphNotePatch(BaseModel):
+    summary_zh: str | None = None
+    note: str | None = None
+    tags: list[str] | None = None
+
+
+class BookNoteOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    book_id: UUID
+    scope: str
+    chapter_index: int | None
+    title: str
+    content: str
+    note_type: str
+    updated_at: datetime
+
+
+class BookNoteCreate(BaseModel):
+    scope: Literal["chapter", "book"] = "chapter"
+    chapter_index: int | None = None
+    title: str = ""
+    content: str = ""
+    note_type: Literal["summary", "retelling", "reflection"] = "summary"
+
+
+class BookNotePatch(BaseModel):
+    title: str | None = None
+    content: str | None = None
+    note_type: Literal["summary", "retelling", "reflection"] | None = None
+    chapter_index: int | None = None
+
+
 class StudyPackOut(BaseModel):
     book: BookOut
     legend_categories: list[LegendCategoryOut]
     annotations: list[AnnotationOut]
     links: list[LinkOut]
     entities: list[EntityOut]
+    paragraph_notes: list[ParagraphNoteOut] = Field(default_factory=list)
+    book_notes: list[BookNoteOut] = Field(default_factory=list)
 
 
 class MergeStatsOut(BaseModel):
@@ -227,6 +314,9 @@ class MergeStatsOut(BaseModel):
     updated_links: int = 0
     preserved_links: int = 0
     inserted_entities: int = 0
+    inserted_paragraph_notes: int = 0
+    preserved_paragraph_notes: int = 0
+    inserted_book_notes: int = 0
     verification: dict[str, Any] = Field(default_factory=dict)
 
 
@@ -237,6 +327,33 @@ class AnnImportPayload(BaseModel):
     annotations: list[dict[str, Any]] = Field(default_factory=list)
     links: list[dict[str, Any]] = Field(default_factory=list)
     entities: list[dict[str, Any]] = Field(default_factory=list)
+    paragraph_notes: list[dict[str, Any]] = Field(default_factory=list)
+    book_notes: list[dict[str, Any]] = Field(default_factory=list)
+
+
+class VocabItemOut(AnnotationOut):
+    book_title: str = ""
+
+
+class SrsReviewRequest(BaseModel):
+    rating: Literal[1, 2, 3, 4]
+
+
+class SrsSummaryOut(BaseModel):
+    due_count: int
+    total_vocab: int
+    mastered_count: int
+    learning_count: int
+    new_count: int
+
+
+class DictionaryOut(BaseModel):
+    word: str
+    phonetic: str = ""
+    audio_url: str = ""
+    meanings: list[dict[str, Any]] = Field(default_factory=list)
+    mw_url: str
+    source: str = "dictionaryapi"
 
 
 class SearchHitOut(BaseModel):

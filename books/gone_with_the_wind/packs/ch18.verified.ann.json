@@ -1,0 +1,1949 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p001",
+      "exact": "preoccupied",
+      "short_gloss": "adj. 心事重重的，若有所思的",
+      "note": "与下文的 occupied 构成同根呼应，写出全城人手里虽照常忙碌、心神却全被炮声牵走的恍惚感。",
+      "sentence_zh": "",
+      "prefix": " sound. The town wore a ",
+      "suffix": " look, for no matter wha",
+      "context_sentence": "The town wore a preoccupied look, for no matter what occupied their hands, all were listening, listening, their hearts leaping suddenly a hundred times a day."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p001",
+      "exact": "taboo",
+      "short_gloss": "adj. 忌讳的，避而不谈的",
+      "note": "在人人强装乐观的战时氛围中，“害怕”成了谁也不能点破的心理禁忌。",
+      "sentence_zh": "",
+      "prefix": "fears. That subject was ",
+      "suffix": ", but strained nerves fo",
+      "context_sentence": "That subject was taboo, but strained nerves found expression in loud criticism of the General."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p001",
+      "exact": "at fever heat",
+      "short_gloss": "群情激愤，白热化",
+      "note": "习语，原指高烧热度，此处喻指压抑的恐慌转为对主帅约翰斯顿的激烈声讨，公众情绪几近沸腾。",
+      "sentence_zh": "",
+      "prefix": "ral. Public feeling was ",
+      "suffix": ". Sherman was at the ver",
+      "context_sentence": "Public feeling was at fever heat."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p001",
+      "exact": "The town wore a preoccupied look, for no matter what occupied their hands, all were listening, listening, their hearts leaping suddenly a hundred times a day.",
+      "short_gloss": "修辞点睛：词根撞击与心跳节奏",
+      "note": "以拟人化开篇，再用同根词复现与叠词停顿，把全城人强装镇定却草木皆兵的紧绷神经写得丝丝入扣。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人",
+        "词根复沓"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "城市拟人（wore a look）",
+            "同词根对比（preoccupied vs. occupied）",
+            "叠词与夸张"
+          ],
+          "plain_rewrite": "Everyone in the town looked worried, because whatever they were doing, they kept listening carefully and felt frightened many times a day.",
+          "why_it_works": "将整座城市拟作一张神色恍惚的脸，紧接着让 preoccupied（心事被占满）与 occupied（手头正忙活）精准咬合；“listening, listening”的重复拉长听觉悬念，再以“一天骤跳百次”收束成具象的生理惊悸。",
+          "takeaway": "描写群体焦虑时，用“外在动作 vs. 内在心神”的同根词碰撞，比单纯写 everyone was nervous 更有心理穿透力。"
+        }
+      },
+      "prefix": "strained for the sound. ",
+      "suffix": " Was the booming louder?",
+      "context_sentence": "The town wore a preoccupied look, for no matter what occupied their hands, all were listening, listening, their hearts leaping suddenly a hundred times a day. Was the booming louder?"
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p003",
+      "exact": "Joe Brown's Pets",
+      "short_gloss": "史. “乔·布朗的宝贝”（州民兵）",
+      "note": "指佐治亚州长约瑟夫·布朗组建的州民兵团；因早先获免于邦联正规军征召，常被前线将士嘲讽为州长庇护的“宠儿”。",
+      "sentence_zh": "",
+      "prefix": "rs, the state militia, \"",
+      "suffix": ",\" and the Home Guard ma",
+      "context_sentence": "With the far-off rumbling of cannon in their ears, the state militia, \"Joe Brown's Pets,\" and the Home Guard marched out of Atlanta, to defend the bridges and ferries of the Chattahoochee River at Johnston's back."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p003",
+      "exact": "Home Guard",
+      "short_gloss": "史. 乡勇卫队（老少留守防卫队）",
+      "note": "南北战争后期由老弱、未达兵役年龄的少年及免役人员编成的后方守备队，此时也被迫拉上前线守卫河桥渡口。",
+      "sentence_zh": "",
+      "prefix": " Brown's Pets,\" and the ",
+      "suffix": " marched out of Atlanta,",
+      "context_sentence": "With the far-off rumbling of cannon in their ears, the state militia, \"Joe Brown's Pets,\" and the Home Guard marched out of Atlanta, to defend the bridges and ferries of the Chattahoochee River at Johnston's back."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p003",
+      "exact": "wooden awnings",
+      "short_gloss": "物. 临街店铺木遮阳棚",
+      "note": "19世纪美国南方城镇商业街常见的木檐雨棚，雨天送行人群挤在棚下观望出征队伍。",
+      "sentence_zh": "",
+      "prefix": "close packed, under the ",
+      "suffix": " of the stores on Peacht",
+      "context_sentence": "The whole town had turned out to see them off and they stood, close packed, under the wooden awnings of the stores on Peachtree Street and tried to cheer."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "Scarlett, though filled with the universal Southern desire to believe only the pleasantest and most reassuring things about the progress of the fighting, felt cold as she watched the motley ranks go by.",
+      "short_gloss": "主谓隔离+让步分词插入语",
+      "note": "主干为 Scarlett... felt cold；主语与系动词之间插入由 though 引导的省略让步状语（省去 she was），内部又嵌套不定式后置定语 to believe...，先铺垫南方人的自我催眠，再冷峻落笔 felt cold。",
+      "sentence_zh": "",
+      "prefix": "g to get a better view. ",
+      "suffix": " Surely, things must be ",
+      "context_sentence": "Scarlett, though filled with the universal Southern desire to believe only the pleasantest and most reassuring things about the progress of the fighting, felt cold as she watched the motley ranks go by. Surely, things must be in a desperate pass if this rabble of bombproofers, old men and little boys were being called out!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "motley",
+      "short_gloss": "adj. 杂乱拼凑的，五花八门的",
+      "note": "形容出征队伍老少混杂、军装简陋不整，与下文“衣着鲜亮的贵族民兵”形成凄凉对比。",
+      "sentence_zh": "",
+      "prefix": "cold as she watched the ",
+      "suffix": " ranks go by. Surely, th",
+      "context_sentence": "Scarlett, though filled with the universal Southern desire to believe only the pleasantest and most reassuring things about the progress of the fighting, felt cold as she watched the motley ranks go by."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "desperate pass",
+      "short_gloss": "危急关头，走投无路的境地",
+      "note": "熟词僻义，pass 在此作名词表示“紧要处境/关口”；in a desperate pass 即局势已岌岌可危。",
+      "sentence_zh": "",
+      "prefix": "ly, things must be in a ",
+      "suffix": " if this rabble of bombp",
+      "context_sentence": "Surely, things must be in a desperate pass if this rabble of bombproofers, old men and little boys were being called out!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "rabble",
+      "short_gloss": "n. 乌合之众，散兵游勇",
+      "note": "带强烈贬抑与绝望色彩，凸显斯嘉丽目睹这支拼凑队伍时心头骤凉的真实判断。",
+      "sentence_zh": "",
+      "prefix": " desperate pass if this ",
+      "suffix": " of bombproofers, old me",
+      "context_sentence": "Surely, things must be in a desperate pass if this rabble of bombproofers, old men and little boys were being called out!"
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "bombproofers",
+      "short_gloss": "俚. 避战者，躲在后方的免役人",
+      "note": "南北战争时期南方俗俚，原指“防炮弹掩体”，转指靠政府职务、关系或金钱留在后方免上前线的人。",
+      "sentence_zh": "",
+      "prefix": " pass if this rabble of ",
+      "suffix": ", old men and little boy",
+      "context_sentence": "Surely, things must be in a desperate pass if this rabble of bombproofers, old men and little boys were being called out!"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "tricked out",
+      "short_gloss": "装扮得华丽耀眼",
+      "note": "动词短语，常带“花哨摆阔、金玉其外”的微妙反讽，暗指豪门子弟民兵尚未见血前的体面架势。",
+      "sentence_zh": "",
+      "prefix": "n in the passing lines, ",
+      "suffix": " in the bright uniforms ",
+      "context_sentence": "To be sure there were young and able-bodied men in the passing lines, tricked out in the bright uniforms of socially select militia units, plumes waving, sashes dancing."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "graybeards",
+      "short_gloss": "n. 白胡子老翁，长须老人",
+      "note": "合成词，直白勾勒本该颐养天年、如今却披挂上阵的衰迈老人群像。",
+      "sentence_zh": "",
+      "prefix": "d with fear. There were ",
+      "suffix": " older than her father t",
+      "context_sentence": "There were graybeards older than her father trying to step jauntily along in the needlefine rain to the rhythm of the fife and drum corps."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "jauntily",
+      "short_gloss": "adv. 精神抖擞地，神气轻快地",
+      "note": "与 trying to 连用尤显辛酸：老人们勉力昂首迈步，想走出年轻军人的威风，实则步履维艰。",
+      "sentence_zh": "",
+      "prefix": "r father trying to step ",
+      "suffix": " along in the needlefine",
+      "context_sentence": "There were graybeards older than her father trying to step jauntily along in the needlefine rain to the rhythm of the fife and drum corps."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "needlefine",
+      "short_gloss": "adj. 细如针丝的，蒙蒙冷湿的",
+      "note": "形象复合形容词，写出冷雨丝丝缕缕刺透单衣的潮湿寒意。",
+      "sentence_zh": "",
+      "prefix": "p jauntily along in the ",
+      "suffix": " rain to the rhythm of t",
+      "context_sentence": "There were graybeards older than her father trying to step jauntily along in the needlefine rain to the rhythm of the fife and drum corps."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "fife and drum corps",
+      "short_gloss": "史. 横笛鼓乐队（军乐前导）",
+      "note": "内战时期美军行军仪仗与鼓舞士气的经典配置，由高音短笛与小鼓合奏行进曲。",
+      "sentence_zh": "",
+      "prefix": "in to the rhythm of the ",
+      "suffix": ". Grandpa Merriwether, w",
+      "context_sentence": "There were graybeards older than her father trying to step jauntily along in the needlefine rain to the rhythm of the fife and drum corps."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "exact": "lumbago",
+      "short_gloss": "n. 腰痛，腰肌风湿痛",
+      "note": "医学名词，梅贝尔一句脱口而出的担忧，立刻把宏大出征拉回老人淋雨犯病的残酷现实。",
+      "sentence_zh": "",
+      "prefix": "t about finish him! His ",
+      "suffix": "--\"",
+      "context_sentence": "His lumbago--\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p005",
+      "exact": "carpetbag",
+      "short_gloss": "物. 毯布旅行袋",
+      "note": "19世纪常见廉价手提行李袋，由地毯织物缝制而成；亨利舅舅提着这种日常行囊上战场，更显滑稽而凄凉。",
+      "sentence_zh": "",
+      "prefix": "in his belt and a small ",
+      "suffix": " in his hand. Beside him",
+      "context_sentence": "Uncle Henry Hamilton marched in the rank behind Grandpa Merriwether, the collar of his long black coat turned up about his ears, two Mexican War pistols in his belt and a small carpetbag in his hand."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p005",
+      "exact": "sodden",
+      "short_gloss": "adj. 湿透的，被雨水浸透的",
+      "note": "写出雨中军校生洁白帆布背带吸水后发沉贴身的狼狈质感。",
+      "sentence_zh": "",
+      "prefix": "s crossing their chests ",
+      "suffix": ". Phil Meade was among t",
+      "context_sentence": "Many of them had run away from school to join the army, and here and there were clumps of them in the cadet uniforms of military academies, the black cock feathers on their tight gray caps wet with rain, the clean white canvas straps crossing their chests sodden."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p006",
+      "exact": "bowie knives",
+      "short_gloss": "史. 鲍伊猎刀（单刃长柄大刀）",
+      "note": "因美国拓荒英雄吉姆·鲍伊得名的重型格斗猎刀，弹药匮乏的民兵只能将其插在靴筒里作近战武器。",
+      "sentence_zh": "",
+      "prefix": "d Yankees. Many carried ",
+      "suffix": " in their boots and bore",
+      "context_sentence": "Many carried bowie knives in their boots and bore in their hands long thick poles with iron-pointed tips known as \"Joe Brown pikes.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p006",
+      "exact": "Joe Brown pikes",
+      "short_gloss": "史. “乔·布朗长矛”",
+      "note": "佐治亚州长因步枪短缺而下令大批锻造的木杆铁尖长矛，近乎冷兵器时代装备，足见南方军工山穷水尽。",
+      "sentence_zh": "",
+      "prefix": "-pointed tips known as \"",
+      "suffix": ".\" The lucky ones had ol",
+      "context_sentence": "Many carried bowie knives in their boots and bore in their hands long thick poles with iron-pointed tips known as \"Joe Brown pikes.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p006",
+      "exact": "flintlock",
+      "short_gloss": "史. 燧发枪（老式前装火枪）",
+      "note": "独立战争时期的老掉牙燧石击发滑膛枪，内战时连这等古董枪都被视为“幸运儿”才有的装备。",
+      "sentence_zh": "",
+      "prefix": " The lucky ones had old ",
+      "suffix": " muskets slung over thei",
+      "context_sentence": "The lucky ones had old flintlock muskets slung over their shoulders and powder-horns at their belts."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p006",
+      "exact": "powder-horns",
+      "short_gloss": "史. 牛角火药筒",
+      "note": "挖空牛角制成的防潮黑火药容器，配合老式燧发枪使用，早已落后于当时的定装弹药。",
+      "sentence_zh": "",
+      "prefix": "ver their shoulders and ",
+      "suffix": " at their belts.",
+      "context_sentence": "The lucky ones had old flintlock muskets slung over their shoulders and powder-horns at their belts."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p008",
+      "exact": "saddle-colored",
+      "short_gloss": "语. 马鞍褐色的",
+      "note": "19世纪南方文学常见肤色描摹，喻指如油润皮革般的浅棕肤色。",
+      "sentence_zh": "",
+      "prefix": "er eye. He was a young, ",
+      "suffix": " negro with a serious fa",
+      "context_sentence": "He was a young, saddle-colored negro with a serious face, and when Scarlett saw him she cried: \"It's Mose!"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p009",
+      "exact": "light a fire under",
+      "short_gloss": "狠狠催促，给点颜色瞧瞧",
+      "note": "美式口语习语，军曹借“在底下点把火”威胁骑骡子的黑奴莫斯赶紧跟队，凸显行军之急。",
+      "sentence_zh": "",
+      "prefix": "that mule, boy, or I'll ",
+      "suffix": " you! We got to git to t",
+      "context_sentence": "A soaking sergeant, riding behind him, called: \"Stay on that mule, boy, or I'll light a fire under you!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p010",
+      "exact": "stirrup",
+      "short_gloss": "n. 马镫",
+      "note": "骑乘用具，斯嘉丽冲进泥泞车流一把拽住莫斯的马镫皮带，急切探问到底怎么回事。",
+      "sentence_zh": "",
+      "prefix": "heels, caught at Moses' ",
+      "suffix": " strap.",
+      "context_sentence": "Uncertainly, Mose looked from the sergeant to Scarlett and she, splashing through the mud, close to the passing wheels, caught at Moses' stirrup strap."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p016",
+      "exact": "lurched",
+      "short_gloss": "v. 颠簸摇晃，猛然倾斜",
+      "note": "动词精准描出沉重炮车陷过泥坑时左右歪斜晃动的笨重态势。",
+      "sentence_zh": "",
+      "prefix": "deep in mud as the guns ",
+      "suffix": " by. Oh, no! She thought",
+      "context_sentence": "Scarlett stood for a moment, ankle deep in mud as the guns lurched by."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p016",
+      "exact": "limber chest",
+      "short_gloss": "军. 炮车前架弹药箱",
+      "note": "连接在马匹与火炮身管之间的两轮前车箱，内盛炮弹与发射药。",
+      "sentence_zh": "",
+      "prefix": " as the last cannon and ",
+      "suffix": " came groaning and splas",
+      "context_sentence": "Then, as the last cannon and limber chest came groaning and splashing up, she saw him, slender, erect, his long silver hair wet upon his neck, riding easily upon a little strawberry mare that picked her way as daintily through the mud holes as a lady in a satin dress."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p016",
+      "exact": "strawberry mare",
+      "short_gloss": "名. 草莓沙毛小母马",
+      "note": "指白毛与栗红毛夹杂、在光下泛着柔和玫瑰红调的混色骏马（strawberry roan），正是塔尔顿太太心爱的名驹内莉。",
+      "sentence_zh": "",
+      "prefix": "ng easily upon a little ",
+      "suffix": " that picked her way as ",
+      "context_sentence": "Then, as the last cannon and limber chest came groaning and splashing up, she saw him, slender, erect, his long silver hair wet upon his neck, riding easily upon a little strawberry mare that picked her way as daintily through the mud holes as a lady in a satin dress."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p016",
+      "exact": "riding easily upon a little strawberry mare that picked her way as daintily through the mud holes as a lady in a satin dress.",
+      "short_gloss": "修辞点睛：战马拟作缎裙淑女",
+      "note": "把踩泥坑的小母马比作穿缎面礼服的贵妇，在枪炮泥水中勾勒出老派庄园最后的精致余晖。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "跨界明喻",
+        "反差美感"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差明喻（mare vs. lady in satin）",
+            "精准动词（picked her way）"
+          ],
+          "plain_rewrite": "sitting comfortably on a small reddish horse that stepped carefully around the mud holes.",
+          "why_it_works": "picked her way 细写马蹄小心避开泥水洼的试探步态，随后一个“宛如穿绸缎礼服的仕女”将沙场泥泞与优雅沙龙瞬间叠印，既写活了内莉马的骄矜，也衬出古稀老绅士约翰·威尔克斯与残酷战争格格不入的体面。",
+          "takeaway": "用和平年代的精致生活意象去比喻战时或粗粝场景中的动作，能瞬间拉出强烈的悲悯反差。"
+        }
+      },
+      "prefix": "hair wet upon his neck, ",
+      "suffix": " Why--that mare was Nell",
+      "context_sentence": "Then, as the last cannon and limber chest came groaning and splashing up, she saw him, slender, erect, his long silver hair wet upon his neck, riding easily upon a little strawberry mare that picked her way as daintily through the mud holes as a lady in a satin dress. Why--that mare was Nellie!"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p020",
+      "exact": "well mounted",
+      "short_gloss": "坐骑精良，配得好马",
+      "note": "骑兵/骑马常用表达，mount 作动词表示“提供坐骑”，此处指约翰·威尔克斯借到好马，行军不成问题。",
+      "sentence_zh": "",
+      "prefix": "lent me Nellie, so I am ",
+      "suffix": ". I hope nothing happens",
+      "context_sentence": "Tarleton so kindly lent me Nellie, so I am well mounted."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p022",
+      "exact": "Your mother agreed, providing he was able to jump the pasture fence, for, she said, there would be a lot of rough riding to be done in the army.",
+      "short_gloss": "条件连词+插入语+被动不定式定语",
+      "note": "providing 相当于 provided that 引导条件状语从句；后半句 for 引出原因，中间插入 she said，结尾用不定式被动式 to be done 作后置定语修饰 rough riding，还原艾伦冷静治夫的高明手腕。",
+      "sentence_zh": "",
+      "prefix": "or riding away with us. ",
+      "suffix": " Your father thought tha",
+      "context_sentence": "Your mother agreed, providing he was able to jump the pasture fence, for, she said, there would be a lot of rough riding to be done in the army. Your father thought that easy, but--would you believe it?"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p022",
+      "exact": "in a taking",
+      "short_gloss": "气急败坏，心烦恼火",
+      "note": "旧式口语习语，形容人又羞又恼、坐立难安的激动神态，活现杰拉尔德摔下马后赌气耍赖的脾气。",
+      "sentence_zh": "",
+      "prefix": "sted him to bed. He was ",
+      "suffix": " about it, swearing that",
+      "context_sentence": "He was in a taking about it, swearing that your mother had 'spoken a wee word in the beast's ear.' He just isn't up to active service, Scarlett."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p028",
+      "exact": "I should have liked to see my first grandchild. Good-by, my dear.",
+      "short_gloss": "关键剧情：老威尔克斯的诀别感",
+      "note": "年近七旬的约翰·威尔克斯平淡道出未能见到头胎孙辈的遗憾，语气宛如遗言，为下文生死未卜埋下沉重伏笔。",
+      "sentence_zh": "",
+      "prefix": "king on another world. \"",
+      "suffix": "\"",
+      "context_sentence": "\"I should have liked to see my first grandchild. Good-by, my dear.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p029",
+      "exact": "import",
+      "short_gloss": "n. 深层含义，重大意味",
+      "note": "熟词僻义，作名词意为“话中深意/要紧分量”；直到再聚众人之中，斯嘉丽才猛然悟出他临别话里的死志。",
+      "sentence_zh": "",
+      "prefix": "d Mrs. Meade before the ",
+      "suffix": " of his last words broke",
+      "context_sentence": "Meade before the import of his last words broke upon her."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p029",
+      "exact": "tempting Providence",
+      "short_gloss": "冒犯天意，自招凶兆",
+      "note": "西方传统忌讳，认为在战时轻易言死会触动冥冥天意（Providence）让厄运成真。",
+      "sentence_zh": "",
+      "prefix": " speak of death! It was ",
+      "suffix": " to mention death. As th",
+      "context_sentence": "It was tempting Providence to mention death."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p029",
+      "exact": "He swung onto Nellie and cantered off, his hat in his hand, his silver hair bare to the rain.",
+      "short_gloss": "修辞点睛：双独立主格定格诀别",
+      "note": "以两枚简短的独立主格作收尾特写，在雨幕中定格老绅士潇洒却决绝的银发背影。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "独立主格",
+        "电影长镜头"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "双独立主格（his hat..., his silver hair...）",
+            "白描特写"
+          ],
+          "plain_rewrite": "He got onto Nellie and rode away, holding his hat while his silver hair got wet in the rain.",
+          "why_it_works": "去掉繁复连词，连续两个名词短语直接悬停在句末（手执礼帽、银发任雨淋洒），令画面突然慢放静音，如一帧极具骑士哀歌色彩的电影告别镜头。",
+          "takeaway": "描写人物渐行渐远的背影时，句尾并置一两个“名词+介词短语”独立主格，极能制造余韵绵长的画面定格感。"
+        }
+      },
+      "prefix": "",
+      "suffix": " Scarlett had rejoined M",
+      "context_sentence": "He swung onto Nellie and cantered off, his hat in his hand, his silver hair bare to the rain. Scarlett had rejoined Maybelle and Mrs."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p030",
+      "exact": "dislodge",
+      "short_gloss": "v. 逐出，将……逼离阵地",
+      "note": "军事高频动词，原指撬出移开，此处指舍曼久攻不下、无法把南军从高地啃下来。",
+      "sentence_zh": "",
+      "prefix": "d and Sherman failed to ",
+      "suffix": " the Confederates from t",
+      "context_sentence": "The retreat from Dalton to Kennesaw Mountain had taken from early May to mid-June and as the hot rainy days of June passed and Sherman failed to dislodge the Confederates from the steep slippery slopes, hope again raised its head."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p030",
+      "exact": "entrenched",
+      "short_gloss": "adj. 筑壕固守的，深据险要的",
+      "note": "源自 trench（战壕），形容南军依托山体挖好工事死守高地。",
+      "sentence_zh": "",
+      "prefix": " desperately around the ",
+      "suffix": " heights, still held She",
+      "context_sentence": "As wet June days passed into a wetter July and the Confederates, fighting desperately around the entrenched heights, still held Sherman at bay, a wild gaiety took hold of Atlanta."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p030",
+      "exact": "made much of",
+      "short_gloss": "百般宠待，众星捧月般重视",
+      "note": "地道动词习语，意为对某人特别关照捧场；女孩比士兵多出十倍，上阵归来的军官自然成了香饽饽。",
+      "sentence_zh": "",
+      "prefix": "ing the men ten to one, ",
+      "suffix": " them and fought to danc",
+      "context_sentence": "Whenever groups of men from the fighting were in town for the night, dinners were given for them and afterwards there was dancing and the girls, outnumbering the men ten to one, made much of them and fought to dance with them."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p030",
+      "exact": "Hope went to their heads like champagne.",
+      "short_gloss": "修辞点睛：希望如香槟上头",
+      "note": "九个词的极简明喻，一语道破战时短暂僵持带来的盲目醉意与虚幻狂喜。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "短句警策"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "抽象情绪具象明喻",
+            "生理借代（went to their heads）"
+          ],
+          "plain_rewrite": "People became overly excited and optimistic because of hope.",
+          "why_it_works": "借用酒劲上头的固定短语 go to one's head，再配以轻盈冒气泡却最易醉人的“香槟”，不仅写出喜悦之猛，更暗伏“宿醉必醒”的残酷反讽。",
+          "takeaway": "把抽象情绪塞进描述酒精或药物反应的动词短语里，能用极短篇幅同时写出狂热与危险。"
+        }
+      },
+      "prefix": "y took hold of Atlanta. ",
+      "suffix": " Hurrah! Hurrah! We're h",
+      "context_sentence": "Hope went to their heads like champagne. Hurrah!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p031",
+      "exact": "bevies",
+      "short_gloss": "n. 一群群（妙龄女子）",
+      "note": "专指成群结队的少女或飞禽，极具群芳喧闹抢夫婿的画面感。",
+      "sentence_zh": "",
+      "prefix": "of wounds. In addition, ",
+      "suffix": " of belles from the coun",
+      "context_sentence": "In addition, bevies of belles from the country districts, where all remaining men were under sixteen or over sixty, descended upon the town."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p031",
+      "exact": "twice-turned",
+      "short_gloss": "语. 翻面改缝过两次的（旧裙）",
+      "note": "内战物资匮乏时妇女常拆开旧裙布料，把磨损褪色的外层翻到里面重缝继续穿，twice-turned 足见窘迫。",
+      "sentence_zh": "",
+      "prefix": "s made one forget their ",
+      "suffix": " frocks and patched shoe",
+      "context_sentence": "She did not care for the eager competition furnished by the sixteen-year-olds whose fresh cheeks and bright smiles made one forget their twice-turned frocks and patched shoes."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p032",
+      "exact": "minxes",
+      "short_gloss": "n. 俏皮狐媚的小丫头",
+      "note": "带嫉妒与微嗔色彩，精准贴合十九岁寡妇斯嘉丽打量十六岁新晋小姑娘时酸溜溜的心理。",
+      "sentence_zh": "",
+      "prefix": "ntage with these pretty ",
+      "suffix": ", she thought. But in th",
+      "context_sentence": "A widow with a child was at a disadvantage with these pretty minxes, she thought."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "rifle pits",
+      "short_gloss": "军. 散兵掩体，单兵战壕",
+      "note": "浅挖供步枪手蹲伏射击的简易掩体，士兵刚从泥泞战壕休整进城就立刻涌入灯火舞会。",
+      "sentence_zh": "",
+      "prefix": "dy fighters in from the ",
+      "suffix": " were entertained, and t",
+      "context_sentence": "The big houses from Washington Street to Peachtree Street blazed with lights, as the muddy fighters in from the rifle pits were entertained, and the sound of banjo and fiddle and the scrape of dancing feet and light laughter carried far on the night air."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "lustily",
+      "short_gloss": "adv. 洪亮起劲地，放声高歌地",
+      "note": "形容歌声中气十足、饱含青春热望，越是悲情歌词唱得越响亮热烈。",
+      "sentence_zh": "",
+      "prefix": " pianos and voices sang ",
+      "suffix": " the sad words of \"Your ",
+      "context_sentence": "Groups hung over pianos and voices sang lustily the sad words of \"Your Letter Came but Came Too Late\" while ragged gallants looked meaningly at girls who laughed from behind turkey-tail fans, begging them not to wait until it was too late."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "gallants",
+      "short_gloss": "n. 翩翩风流男子，年轻追求者",
+      "note": "熟词僻义，作名词（注意重音常在首音节或末音节）指旧时代对女性献殷勤的潇洒男子。",
+      "sentence_zh": "",
+      "prefix": " Too Late\" while ragged ",
+      "suffix": " looked meaningly at gir",
+      "context_sentence": "Groups hung over pianos and voices sang lustily the sad words of \"Your Letter Came but Came Too Late\" while ragged gallants looked meaningly at girls who laughed from behind turkey-tail fans, begging them not to wait until it was too late."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "turkey-tail fans",
+      "short_gloss": "物. 火鸡尾羽扇",
+      "note": "战时南方买不到象牙蕾丝折扇，姑娘们便用火鸡尾羽扎成自制折扇，在扇影后含笑调情。",
+      "sentence_zh": "",
+      "prefix": "who laughed from behind ",
+      "suffix": ", begging them not to wa",
+      "context_sentence": "Groups hung over pianos and voices sang lustily the sad words of \"Your Letter Came but Came Too Late\" while ragged gallants looked meaningly at girls who laughed from behind turkey-tail fans, begging them not to wait until it was too late."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "matrimony",
+      "short_gloss": "n. 婚姻，结为连理",
+      "note": "比 marriage 更正式书面，与 rushed into（仓促冲进）碰撞出战时闪电成婚的喜剧与悲凉感。",
+      "sentence_zh": "",
+      "prefix": " city, they rushed into ",
+      "suffix": ". There were so many mar",
+      "context_sentence": "With the tide of hysterical gaiety and excitement flooding the city, they rushed into matrimony."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "finery",
+      "short_gloss": "n. 华服盛装，漂亮首饰衣物",
+      "note": "集合名词，指礼服配饰；战时新娘穿的“华服”竟是东拼西凑向十二位闺蜜借来的。",
+      "sentence_zh": "",
+      "prefix": "nd the hastily borrowed ",
+      "suffix": " of a dozen friends and ",
+      "context_sentence": "There were so many marriages that month while Johnston was holding the enemy at Kennesaw Mountain, marriages with the bride turned out in blushing happiness and the hastily borrowed finery of a dozen friends and the groom with saber banging at patched knees."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "Groups hung over pianos and voices sang lustily the sad words of \"Your Letter Came but Came Too Late\" while ragged gallants looked meaningly at girls who laughed from behind turkey-tail fans, begging them not to wait until it was too late.",
+      "short_gloss": "双并列+同步伴随+定语+分词状语",
+      "note": "主句由两组并列分句（Groups hung... and voices sang...）起头，while 引导同期画面，内套 who 定语从句修饰 girls，句末再用现在分词短语 begging them... 作伴随状语，一气铺开战时情爱众生相。",
+      "sentence_zh": "",
+      "prefix": "d far on the night air. ",
+      "suffix": " None of the girls waite",
+      "context_sentence": "Groups hung over pianos and voices sang lustily the sad words of \"Your Letter Came but Came Too Late\" while ragged gallants looked meaningly at girls who laughed from behind turkey-tail fans, begging them not to wait until it was too late. None of the girls waited, if they could help it."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p033",
+      "exact": "marriages with the bride turned out in blushing happiness and the hastily borrowed finery of a dozen friends and the groom with saber banging at patched knees.",
+      "short_gloss": "修辞点睛：借衣新娘与破裤新郎",
+      "note": "用两个视觉特写把“娇羞喜气”与“寒酸战火”捆在同一场婚礼里，乱世儿女的荒唐与深情尽在其中。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "细节对比",
+        "乱世婚礼"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "并置对照（borrowed finery vs. patched knees）",
+            "伴随结构（with + 名词 + 修饰）"
+          ],
+          "plain_rewrite": "weddings where the happy bride wore clothes borrowed from friends and the groom wore worn-out trousers with his sword.",
+          "why_it_works": "句中未写一个“穷”字，却用“向十二个朋友仓促借来的行头”配新娘的红晕，“马刀哐当撞击打补丁的膝盖”配新郎的军威，声色并举地写出战争夺走了体面、却夺不走青春急切相爱。",
+          "takeaway": "表现大时代里的穷困或动荡时，避开空洞感叹，挑两个紧贴身体的物件对比（如借来的盛装 vs. 打补丁的膝盖），效果立即立住。"
+        }
+      },
+      "prefix": "y at Kennesaw Mountain, ",
+      "suffix": " So much excitement, so ",
+      "context_sentence": "There were so many marriages that month while Johnston was holding the enemy at Kennesaw Mountain, marriages with the bride turned out in blushing happiness and the hastily borrowed finery of a dozen friends and the groom with saber banging at patched knees. So much excitement, so many parties, so many thrills!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p034",
+      "exact": "impregnable",
+      "short_gloss": "adj. 固若金汤的，攻不破的",
+      "note": "考研/GRE 核心词汇，正面强攻确实打不下肯尼索山，却也反衬下文舍曼改用迂回包抄的高明。",
+      "sentence_zh": "",
+      "prefix": " Kennesaw Mountain were ",
+      "suffix": ". After twenty-five days",
+      "context_sentence": "Yes, the lines around Kennesaw Mountain were impregnable."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p034",
+      "exact": "slogged",
+      "short_gloss": "v. 在泥泞中艰苦跋涉",
+      "note": "拟声与质感兼具的动词，仿佛能听见军靴在雨后烂泥里一步一拔的沉重水声。",
+      "sentence_zh": "",
+      "prefix": "fight and the remainder ",
+      "suffix": " tiredly through the rai",
+      "context_sentence": "He had lost a third of his men in that fight and the remainder slogged tiredly through the rain across the country toward the Chattahoochee River."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p036",
+      "exact": "flanked",
+      "short_gloss": "v. 从侧翼包抄迂回",
+      "note": "军事术语作动词，舍曼避实就虚、绕过防线侧翼渡河，迫使南军再次后撤。",
+      "sentence_zh": "",
+      "prefix": "But Sherman ",
+      "suffix": " them again, crossing th",
+      "context_sentence": "But Sherman flanked them again, crossing the stream above them, and the weary gray files were forced to hurry across the yellow water and throw themselves again between the invaders and Atlanta."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p036",
+      "exact": "files",
+      "short_gloss": "n. 士兵纵列，行军队列",
+      "note": "熟词僻义，军事词汇中 file 指前后对齐的纵队士兵，weary gray files 即疲惫不堪的灰衣长龙。",
+      "sentence_zh": "",
+      "prefix": "hem, and the weary gray ",
+      "suffix": " were forced to hurry ac",
+      "context_sentence": "But Sherman flanked them again, crossing the stream above them, and the weary gray files were forced to hurry across the yellow water and throw themselves again between the invaders and Atlanta."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p036",
+      "exact": "dug in",
+      "short_gloss": "挖掘战壕固守阵地",
+      "note": "军事固定短语 dig in，指士兵迅速刨土挖坑构筑掩体准备迎敌。",
+      "sentence_zh": "",
+      "prefix": "aders and Atlanta. They ",
+      "suffix": " hastily in shallow pits",
+      "context_sentence": "They dug in hastily in shallow pits to the north of the town in the valley of Peachtree Creek."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p038",
+      "exact": "General Johnston was removed from command. General Hood, one of his corps commanders, took over the army",
+      "short_gloss": "战局拐点：约翰斯顿遭撤换",
+      "note": "里士满政府迫于舆论撤下擅长保全实力的约翰斯顿，改任好勇斗狠的胡德，直接触发随后城外数次大出血式强攻。",
+      "sentence_zh": "",
+      "prefix": "ssed the Chattahoochee, ",
+      "suffix": ", and the town breathed ",
+      "context_sentence": "Richmond knew that if Atlanta was lost, the war was lost, and after the army had crossed the Chattahoochee, General Johnston was removed from command. General Hood, one of his corps commanders, took over the army, and the town breathed a little easier."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p042",
+      "exact": "By late afternoon the first news came, but it was uncertain, contradictory, frightening, brought as it was by men wounded in the early hours of the battle.",
+      "short_gloss": "三连表语+倒装让步过去分词",
+      "note": "but 后三个递进形容词构成尾重；句末 brought as it was by... 为书面倒装解释/让步状语（相当于 since it was brought by...），再接过去分词定语 wounded in...，准确说明为何战报含糊惊悚。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": " These men began straggl",
+      "context_sentence": "By late afternoon the first news came, but it was uncertain, contradictory, frightening, brought as it was by men wounded in the early hours of the battle. These men began straggling in, singly and in groups, the less seriously wounded supporting those who limped and staggered."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p042",
+      "exact": "straggling",
+      "short_gloss": "v. 零星掉队蹒跚走来",
+      "note": "形容伤兵三三两两、不成队列地从战场断断续续挪回城中。",
+      "sentence_zh": "",
+      "prefix": "battle. These men began ",
+      "suffix": " in, singly and in group",
+      "context_sentence": "These men began straggling in, singly and in groups, the less seriously wounded supporting those who limped and staggered."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p043",
+      "exact": "tottered",
+      "short_gloss": "v. 步履蹒跚，摇摇欲坠地走",
+      "note": "比 walk/stagger 更偏重伤重虚弱到随时要栽倒的状态。",
+      "sentence_zh": "",
+      "prefix": "one after another, they ",
+      "suffix": " to the gate, sank down ",
+      "context_sentence": "Aunt Pitty's was one of the first houses which the wounded reached as they struggled in from the north of the town, and one after another, they tottered to the gate, sank down on the green lawn and croaked:"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p043",
+      "exact": "croaked",
+      "short_gloss": "v. 嘶哑低叫，干哑发声",
+      "note": "原指乌鸦或青蛙嘶鸣，此处写失血干渴的伤兵喉咙如砂纸摩擦般挤出“水”字。",
+      "sentence_zh": "",
+      "prefix": "n on the green lawn and ",
+      "suffix": ":",
+      "context_sentence": "Aunt Pitty's was one of the first houses which the wounded reached as they struggled in from the north of the town, and one after another, they tottered to the gate, sank down on the green lawn and croaked:"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p045",
+      "exact": "ladling",
+      "short_gloss": "v. 用长柄大勺舀取分发",
+      "note": "动词用法源于 ladle（长柄汤勺），一桶接一桶舀水救渴的忙碌感跃然纸上。",
+      "sentence_zh": "",
+      "prefix": " of water and bandages, ",
+      "suffix": " drinks, binding wounds ",
+      "context_sentence": "All that burning afternoon, Aunt Pitty and her family, black and white, stood in the sun with buckets of water and bandages, ladling drinks, binding wounds until the bandages gave out and even the torn sheets and towels were exhausted."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p045",
+      "exact": "great with child",
+      "short_gloss": "古. 身怀六甲，腹大临盆",
+      "note": "古雅书面语/圣经体表达，既点出梅兰妮身孕已极沉重，也衬出她不顾身躯投入救护的刚毅。",
+      "sentence_zh": "",
+      "prefix": " her. Even Melanie, now ",
+      "suffix": ", forgot her modesty and",
+      "context_sentence": "Even Melanie, now great with child, forgot her modesty and worked feverishly side by side with Prissy, Cookie and Scarlett, her face as tense as any of the wounded."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p046",
+      "exact": "banisters",
+      "short_gloss": "n. 楼梯或门廊栏杆立柱",
+      "note": "建筑细部词汇，幼小的韦德躲在门廊栏杆柱后偷窥草坪上的血腥修罗场。",
+      "sentence_zh": "",
+      "prefix": "ade crouched behind the ",
+      "suffix": " on the front porch, pee",
+      "context_sentence": "Forgotten in the tumult, little Wade crouched behind the banisters on the front porch, peering out onto the lawn like a caged, frightened rabbit, his eyes wide with terror, sucking his thumb and hiccoughing."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p046",
+      "exact": "hiccoughing",
+      "short_gloss": "v. 抽噎打嗝",
+      "note": "传统拼法（同 hiccupping），写尽惊恐过度的小孩子哭岔气后的生理反应。",
+      "sentence_zh": "",
+      "prefix": ", sucking his thumb and ",
+      "suffix": ". Once Scarlett saw him ",
+      "context_sentence": "Forgotten in the tumult, little Wade crouched behind the banisters on the front porch, peering out onto the lawn like a caged, frightened rabbit, his eyes wide with terror, sucking his thumb and hiccoughing."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p046",
+      "exact": "little Wade crouched behind the banisters on the front porch, peering out onto the lawn like a caged, frightened rabbit, his eyes wide with terror, sucking his thumb and hiccoughing.",
+      "short_gloss": "修辞点睛：幼童盲角映衬炼狱",
+      "note": "将惊呆的幼儿比作困笼受惊的小白兔，连用四组细微动作捕捉孩童被大人遗忘的恐惧瞬间。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动物明喻",
+        "孩童视角"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "弱小动物明喻（caged rabbit）",
+            "动作微距连缀（crouched/peering/sucking/hiccoughing）"
+          ],
+          "plain_rewrite": "little Wade hid behind the porch railing, looking at the lawn in fear while sucking his thumb.",
+          "why_it_works": "全段不直接描写韦德眼中伤兵有多惨，只把镜头锁在栏杆后的“困兽幼兔”身上——瞪大的眼睛、吮指头、吓出的打嗝，越是弱小无助的生理细节，越反衬前院救护场面的骇人程度。",
+          "takeaway": "写大灾难的冲击力时，把镜头切给旁边被遗忘的小孩或弱小旁观者，通过他们的身体小动作去折射灾难，比正面渲染血肉更有震撼力。"
+        }
+      },
+      "prefix": "orgotten in the tumult, ",
+      "suffix": " Once Scarlett saw him a",
+      "context_sentence": "Forgotten in the tumult, little Wade crouched behind the banisters on the front porch, peering out onto the lawn like a caged, frightened rabbit, his eyes wide with terror, sucking his thumb and hiccoughing. Once Scarlett saw him and cried sharply: \"Go play in the back yard, Wade Hampton!\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p047",
+      "exact": "prostrate",
+      "short_gloss": "adj. 筋疲力尽倒伏在地的",
+      "note": "考研核心词，指伤兵耗尽最后一丝气力，直挺挺瘫倒在草地上寸步难行。",
+      "sentence_zh": "",
+      "prefix": "e lawn was covered with ",
+      "suffix": " men, too tired to walk ",
+      "context_sentence": "The lawn was covered with prostrate men, too tired to walk farther, too weak from wounds to move."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p047",
+      "exact": "lathered",
+      "short_gloss": "adj. 浑身汗出如沫的",
+      "note": "lather 原指肥皂泡沫，形容马匹往返狂奔后体表淌出白花花汗沫的疲惫状态。",
+      "sentence_zh": "",
+      "prefix": "until the old horse was ",
+      "suffix": ". Mrs. Meade and Mrs. Me",
+      "context_sentence": "These Uncle Peter loaded into the carriage and drove to the hospital, making trip after trip until the old horse was lathered."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p048",
+      "exact": "commissary wagons",
+      "short_gloss": "军. 军需粮秣运输车",
+      "note": "本用于给前线运送粮食被服的补给篷车，此刻全部被征来往回抢运伤亡士兵。",
+      "sentence_zh": "",
+      "prefix": "om the battle field and ",
+      "suffix": ", covered with muddy can",
+      "context_sentence": "Later, in the long, hot summer twilight, the ambulances came rumbling down the road from the battle field and commissary wagons, covered with muddy canvas."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p048",
+      "exact": "commandeered",
+      "short_gloss": "v. 军方强行征用",
+      "note": "原属军事用语，连城里体面人家的私家马车都被医疗队强征去拉伤员。",
+      "sentence_zh": "",
+      "prefix": " even private carriages ",
+      "suffix": " by the medical corps. T",
+      "context_sentence": "Then farm wagons, ox carts and even private carriages commandeered by the medical corps."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p048",
+      "exact": "conveyances",
+      "short_gloss": "n. 运输工具，各类车辆",
+      "note": "略显正式的统称，囊括前句从救护车、粮车、牛车到私家轿车的五花八门运伤工具。",
+      "sentence_zh": "",
+      "prefix": "uckets and dippers, the ",
+      "suffix": " halted and the chorus w",
+      "context_sentence": "At the sight of the women with buckets and dippers, the conveyances halted and the chorus went up in cries, in whispers:"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p050",
+      "exact": "parched",
+      "short_gloss": "adj. 干裂焦渴的",
+      "note": "形容失血和尘土炙烤下像旱地般裂开的嘴唇。",
+      "sentence_zh": "",
+      "prefix": "eld wobbling heads that ",
+      "suffix": " lips might drink, poure",
+      "context_sentence": "Scarlett held wobbling heads that parched lips might drink, poured buckets of water over dusty, feverish bodies and into open wounds that the men might enjoy a brief moment's relief."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p050",
+      "exact": "her heart in her throat",
+      "short_gloss": "心悬到嗓子眼，心惊肉跳",
+      "note": "独立主格充当伴随状语，精准写透斯嘉丽打听前方战况时屏息紧张的瞬间。",
+      "sentence_zh": "",
+      "prefix": "of each she questioned, ",
+      "suffix": ": \"What news? What news?",
+      "context_sentence": "She tiptoed to hand dippers to ambulance drivers and of each she questioned, her heart in her throat: \"What news?"
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p051",
+      "exact": "fer sartin",
+      "short_gloss": "方. 肯定的，说准的",
+      "note": "美国南方乡野口音拼写，即标准英语 for certain，还原普通马车夫质朴仓皇的腔调。",
+      "sentence_zh": "",
+      "prefix": "the answer: \"Don't know ",
+      "suffix": ", lady. It's too soon to",
+      "context_sentence": "From all came back the answer: \"Don't know fer sartin, lady."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p052",
+      "exact": "pine knots",
+      "short_gloss": "物. 松明火把（富脂松木结）",
+      "note": "南方乡村夜间常用的廉价照明物，富含松脂的松木疙瘩燃烧猛烈且黑烟滚滚、更添闷热。",
+      "sentence_zh": "",
+      "prefix": "r moved and the flaring ",
+      "suffix": " the negroes held made t",
+      "context_sentence": "No air moved and the flaring pine knots the negroes held made the air hotter."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p052",
+      "exact": "calico",
+      "short_gloss": "物. 印花粗棉布",
+      "note": "战时日常家居连衣裙的常见素淡棉布料，早上尚浆洗笔挺的淡紫裙子此刻已血污斑斑。",
+      "sentence_zh": "",
+      "prefix": " her lips. Her lavender ",
+      "suffix": " dress, so freshly clean",
+      "context_sentence": "Her lavender calico dress, so freshly clean and starched that morning, was streaked with blood, dirt and sweat."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p053",
+      "exact": "cast",
+      "short_gloss": "n. 色调，诡异氛围气息",
+      "note": "熟词僻义，作名词指笼罩全场的色调、神采或质感，a nightmarish cast 即宛如噩梦般的诡魅底色。",
+      "sentence_zh": "",
+      "prefix": " an unreal, nightmarish ",
+      "suffix": " to the whole scene. It ",
+      "context_sentence": "Fatigue gave an unreal, nightmarish cast to the whole scene."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p053",
+      "exact": "gnats",
+      "short_gloss": "n. 蠓虫，吸叮血迹的小蚊蚋",
+      "note": "南方夏夜嗜血飞虫（首字母 g 不发音），成群扑在伤员血肉模糊的脸上，惨不忍睹。",
+      "sentence_zh": "",
+      "prefix": "er eyes, mosquitoes and ",
+      "suffix": " swarming their bloody f",
+      "context_sentence": "There were so many men jolting down this dark, dusty road whom she knew so well, so many men dying here before her eyes, mosquitoes and gnats swarming their bloody faces, men with whom she had danced and laughed, for whom she had played music and sung songs, teased, comforted and loved--a little."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p053",
+      "exact": "why should she be standing here in Aunt Pitty's peaceful front yard, amid wavering lights, pouring water over dying beaux?",
+      "short_gloss": "修辞点睛：宁静庭院与垂死旧欢",
+      "note": "借反问句把“祥和前院”与“垂死追求者”猛烈对撞，撕开斯嘉丽记忆与现实的荒诞裂谷。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "场景并置",
+        "反问撕裂"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空间反差（peaceful yard vs. dying beaux）",
+            "摇曳光影（wavering lights）"
+          ],
+          "plain_rewrite": "it felt unreal that she was giving water to her dying admirers in Aunt Pitty's quiet yard at night.",
+          "why_it_works": "peaceful front yard 曾是千金小姐喝茶调笑的安全舞台，如今摇曳火把下却躺满昔日裙下之臣的垂死躯体；beaux（旧日倾慕者）一词尤为刺心，将抽象死亡拉成一张张曾共舞的熟面孔。",
+          "takeaway": "把和平时期最日常温驯的场所（如前院草坪）改造成灾难现场，并用象征旧日欢乐的称呼来指代受害者，能瞬间制造荒诞刺痛感。"
+        }
+      },
+      "prefix": "d had gone mad. If not, ",
+      "suffix": " For so many of them wer",
+      "context_sentence": "If not, why should she be standing here in Aunt Pitty's peaceful front yard, amid wavering lights, pouring water over dying beaux? For so many of them were her beaux and they tried to smile when they saw her."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p053",
+      "exact": "There were so many men jolting down this dark, dusty road whom she knew so well, so many men dying here before her eyes, mosquitoes and gnats swarming their bloody faces, men with whom she had danced and laughed, for whom she had played music and sung songs, teased, comforted and loved--a little.",
+      "short_gloss": "双重排比+独立主格+介宾定从",
+      "note": "以两轮 so many men 存在句开篇，先插独立主格 mosquitoes and gnats swarming... 刻画残酷近景，再连用两个“介词+whom”定语从句（with whom / for whom）串起昔日笙歌笑语，末尾破折号急停于 --a little，克制又心酸。",
+      "sentence_zh": "",
+      "prefix": "mile when they saw her. ",
+      "suffix": "",
+      "context_sentence": "There were so many men jolting down this dark, dusty road whom she knew so well, so many men dying here before her eyes, mosquitoes and gnats swarming their bloody faces, men with whom she had danced and laughed, for whom she had played music and sung songs, teased, comforted and loved--a little."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p054",
+      "exact": "extricate",
+      "short_gloss": "v. 费力救出，脱身解脱",
+      "note": "正式书面动词，指无法在不惊动压在上面的六名伤员的情况下把底层的凯里抬出来。",
+      "sentence_zh": "",
+      "prefix": "head. But she could not ",
+      "suffix": " him without disturbing ",
+      "context_sentence": "But she could not extricate him without disturbing six other wounded men, so she let him go on to the hospital."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p055",
+      "exact": "buckling",
+      "short_gloss": "v. 发软打颤，弯折支撑不住",
+      "note": "原指金属或梁柱受压弯曲，此处形容膝盖彻底软掉、险些跪倒。",
+      "sentence_zh": "",
+      "prefix": " aching and their knees ",
+      "suffix": " from weariness, Scarlet",
+      "context_sentence": "As the hot night wore on and their backs were aching and their knees buckling from weariness, Scarlett and Pitty cried to man after man: \"What news?"
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p060",
+      "exact": "breastworks",
+      "short_gloss": "军. 胸墙，齐胸防御土垒",
+      "note": "战地临时筑至胸口高度的土木防线，便于步兵依托射击并遮挡炮弹碎片。",
+      "sentence_zh": "",
+      "prefix": " got a million miles of ",
+      "suffix": " 'round this town.\" \"I h",
+      "context_sentence": "\"No, Ma'm, we got a million miles of breastworks 'round this town.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p060",
+      "exact": "kinfolks",
+      "short_gloss": "方. 亲戚宗族，娘家婆家亲人",
+      "note": "美国南方口语常用词（等同 kinsfolk），战乱时投奔各地亲戚避难是南方世家的惯常网络。",
+      "sentence_zh": "",
+      "prefix": "safer? Ain't you got no ",
+      "suffix": " there?\" \"The Yankees ai",
+      "context_sentence": "Ain't you got no kinfolks there?\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p060",
+      "exact": "powerful lot",
+      "short_gloss": "方. 非常多，猛烈至极",
+      "note": "南方口语中 powerful 作程度副词用，表示“极大量的/骇人的”，预告即将到来的猛烈炮击。",
+      "sentence_zh": "",
+      "prefix": "\"There's goin' ter be a ",
+      "suffix": " of shellin'.\"",
+      "context_sentence": "\"There's goin' ter be a powerful lot of shellin'.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p061",
+      "exact": "caissons",
+      "short_gloss": "军. 炮弹补给车",
+      "note": "四轮军用弹药箱车，此时连挽具都用碎绳与生牛皮凑合绑着。",
+      "sentence_zh": "",
+      "prefix": "crows, their cannon and ",
+      "suffix": " harnessed with odds and",
+      "context_sentence": "In a warm steaming rain the next day, the defeated army poured though Atlanta by thousands, exhausted by hunger and weariness, depleted by seventy-six days of battle and retreat, their horses starved scarecrows, their cannon and caissons harnessed with odds and ends of rope and strips of rawhide."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p061",
+      "exact": "rawhide",
+      "short_gloss": "n. 生牛皮条",
+      "note": "未经熟制加工的硬牛皮，战时皮革紧缺，炮队只能拿生牛皮条代替正规马具。",
+      "sentence_zh": "",
+      "prefix": "s of rope and strips of ",
+      "suffix": ". But they did not come ",
+      "context_sentence": "In a warm steaming rain the next day, the defeated army poured though Atlanta by thousands, exhausted by hunger and weariness, depleted by seventy-six days of battle and retreat, their horses starved scarecrows, their cannon and caissons harnessed with odds and ends of rope and strips of rawhide."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p061",
+      "exact": "in full rout",
+      "short_gloss": "全线溃散，狼狈大败",
+      "note": "军事习语，rout 指丢盔弃甲的无序溃逃，与下一句的 marched in good order 形成尊严对照。",
+      "sentence_zh": "",
+      "prefix": "n as disorderly rabble, ",
+      "suffix": ". They marched in good o",
+      "context_sentence": "But they did not come in as disorderly rabble, in full rout."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p062",
+      "exact": "resplendent",
+      "short_gloss": "adj. 光彩夺目的，衣冠鲜亮的",
+      "note": "高阶文学形容词，指早先州民兵华丽亮眼的新制服，经此一役瞬间变得与老兵一样灰头土脸。",
+      "sentence_zh": "",
+      "prefix": "so short a time before, ",
+      "suffix": " in new uniforms, could ",
+      "context_sentence": "The state militia who had gone out so short a time before, resplendent in new uniforms, could hardly be distinguished from the seasoned troops, so dirty and unkempt were they."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p062",
+      "exact": "unkempt",
+      "short_gloss": "adj. 蓬头垢面的，邋遢不整的",
+      "note": "仅作贬义或沧桑描写，常与 dirty 搭配，写出炮火洗礼后衣衫泥污、胡须拉碴的士兵仪态。",
+      "sentence_zh": "",
+      "prefix": "ed troops, so dirty and ",
+      "suffix": " were they. There was a ",
+      "context_sentence": "The state militia who had gone out so short a time before, resplendent in new uniforms, could hardly be distinguished from the seasoned troops, so dirty and unkempt were they."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p062",
+      "exact": "acquitted themselves",
+      "short_gloss": "表现出色，不辱使命",
+      "note": "书面佳语 acquit oneself well，意为在考验中发挥得当、赢得体面；后方民兵终于摘掉了“怯战”耻辱。",
+      "sentence_zh": "",
+      "prefix": " the same, and they had ",
+      "suffix": " well. They searched out",
+      "context_sentence": "They were veterans now, veterans of brief service, but veterans just the same, and they had acquitted themselves well."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p063",
+      "exact": "oilcloth",
+      "short_gloss": "物. 防雨油布",
+      "note": "涂有亚麻仁油的防水粗布，亨利舅舅拿块破油布中间挖洞套在头上权当雨披，颇具战时狼狈滑稽感。",
+      "sentence_zh": "",
+      "prefix": " hole in a piece of old ",
+      "suffix": ". Grandpa Merriwether ro",
+      "context_sentence": "Uncle Henry went limping by, hatless in the rain, his head stuck through a hole in a piece of old oilcloth."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p064",
+      "exact": "gibes",
+      "short_gloss": "n. 讥讽，嘲弄话",
+      "note": "老兵看到街旁没穿军装的适龄男子仍忍不住吹口哨嘲讽几句，显出死里逃生后的桀骜精气神。",
+      "sentence_zh": "",
+      "prefix": " girls and to call rude ",
+      "suffix": " to men not in uniform. ",
+      "context_sentence": "Johnston's veterans, however, went by with the tireless, careless step which had carried them for three years, and they still had the energy to grin and wave at pretty girls and to call rude gibes to men not in uniform."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p064",
+      "exact": "staves",
+      "short_gloss": "n. 削尖木桩（staff 复数）",
+      "note": "此处为防步兵攀越的拒马尖桩，插在土垒上方形成森严防线。",
+      "sentence_zh": "",
+      "prefix": "d tipped with sharpened ",
+      "suffix": " of wood. For mile after",
+      "context_sentence": "They were on their way to the entrenchments that ringed the town--no shallow, hastily dug trenches, these, but earthworks, breast high, reinforced with sandbags and tipped with sharpened staves of wood."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p064",
+      "exact": "surmounted",
+      "short_gloss": "v. 顶上加盖，高耸于……之上",
+      "note": "书面动词，写出红色深沟上沿堆起一道道高耸红土胸墙的几何画面。",
+      "sentence_zh": "",
+      "prefix": "ed the town, red gashes ",
+      "suffix": " by red mounds, waiting ",
+      "context_sentence": "For mile after mile the trenches encircled the town, red gashes surmounted by red mounds, waiting for the men who would fill them."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p064",
+      "exact": "For mile after mile the trenches encircled the town, red gashes surmounted by red mounds, waiting for the men who would fill them.",
+      "short_gloss": "修辞点睛：大地血口待人填",
+      "note": "把佐治亚红土战壕隐喻成绕城而开的“鲜红伤口”，句末拟人静候“将要填满它的人”，寒意彻骨。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "红色隐喻",
+        "宿命伏笔"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同位语伤口隐喻（red gashes）",
+            "拟人静候（waiting for the men）"
+          ],
+          "plain_rewrite": "Long red trenches surrounded the city, ready for the soldiers to enter them.",
+          "why_it_works": "gashes 原指刀剑划出的深长裂口，既吻合佐治亚特有的赤红土壤色泽，又如大地被利刃剖开等待鲜血灌注；最后用 fill them 而非 occupy them，隐约把战壕写成了张口待葬的坟坑。",
+          "takeaway": "把地理景物的颜色（红土）与带痛感的伤口名词（gashes）扣合，能让冷硬的工事描写瞬间长出血肉寒意。"
+        }
+      },
+      "prefix": "arpened staves of wood. ",
+      "suffix": "",
+      "context_sentence": "For mile after mile the trenches encircled the town, red gashes surmounted by red mounds, waiting for the men who would fill them."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p066",
+      "exact": "forebore",
+      "short_gloss": "v. 忍住不说，克制避免",
+      "note": "forbear 的过去式（古典拼法带 e），后接动名词 saying it，写市民虽已后悔换帅，却默契地咽下抱怨不敢挫伤士气。",
+      "sentence_zh": "",
+      "prefix": " Old Joe back, but they ",
+      "suffix": " saying it and took cour",
+      "context_sentence": "Now that Hood had had to retreat, quite a number wished, with the soldiers, that they had Old Joe back, but they forebore saying it and took courage from Old Joe's remark:"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p068",
+      "exact": "skirmish",
+      "short_gloss": "n. 前哨小冲突，小规模交火",
+      "note": "与前词 major engagements（大规模会战）形成鲜明对比，连尸横遍野的桃树溪之战事后看来都成了小打小闹。",
+      "sentence_zh": "",
+      "prefix": "htree Creek seem like a ",
+      "suffix": ".",
+      "context_sentence": "Within the space of a few days the battles of Atlanta and of Ezra Church were fought, and both of them were major engagements which made Peachtree Creek seem like a skirmish."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p069",
+      "exact": "cuts",
+      "short_gloss": "n. 铁路路堑，切山凹槽路基",
+      "note": "熟词僻义，railroad cuts 指铺设铁轨时在坡地开挖出的深沟通道，市民便在两侧斜壁挖洞躲炮弹。",
+      "sentence_zh": "",
+      "prefix": "tunnels dug in railroad ",
+      "suffix": ". Atlanta was under sieg",
+      "context_sentence": "The townsfolk sheltered as best they could in cellars, in holes in the ground and in shallow tunnels dug in railroad cuts."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p069",
+      "exact": "And all the while their batteries poured shells into Atlanta, killing people in their homes, ripping roofs off buildings, tearing huge craters in the streets.",
+      "short_gloss": "战局拐点：亚特兰大正式被围",
+      "note": "连续三个现在分词短语写尽炮火直接倾泻入平民街区，正式宣告亚特兰大进入残酷围城阶段。",
+      "sentence_zh": "",
+      "prefix": "y could afford to lose. ",
+      "suffix": " The townsfolk sheltered",
+      "context_sentence": "And all the while their batteries poured shells into Atlanta, killing people in their homes, ripping roofs off buildings, tearing huge craters in the streets. The townsfolk sheltered as best they could in cellars, in holes in the ground and in shallow tunnels dug in railroad cuts."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p070",
+      "exact": "hemmed in",
+      "short_gloss": "三面受困，被重重包抄",
+      "note": "短语动词 hem in（像缝衣锁边一样把人围住），形象说明四条出城铁路已断其三。",
+      "sentence_zh": "",
+      "prefix": "etreat, and Atlanta was ",
+      "suffix": " on three sides.",
+      "context_sentence": "Within eleven days after he had taken command, General Hood had lost almost as many men as Johnston had lost in seventy-four days of battle and retreat, and Atlanta was hemmed in on three sides."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p071",
+      "exact": "stricken",
+      "short_gloss": "adj. 遭受重创的，饱受摧残的",
+      "note": "文学书面形容词（strike 的古旧分词），比 damaged 更有“劫难临头、奄奄一息”的悲剧重量。",
+      "sentence_zh": "",
+      "prefix": "the crying needs of the ",
+      "suffix": " city. But as long as th",
+      "context_sentence": "The town was crowded with soldiers, swamped with wounded, jammed with refugees, and this one line was inadequate for the crying needs of the stricken city."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p072",
+      "exact": "Tara seemed like a haven of refuge by comparison with the screaming hell of Atlanta, but Tara was only five miles from Jonesboro!",
+      "short_gloss": "修辞点睛：避风港五英里外的寒意",
+      "note": "先以天堂庇护所与尖啸地狱对立，再用同一地名重复收尾，瞬间踩碎最后的侥幸。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷峻反讽",
+        "重复收束"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "强烈对照（haven of refuge vs. screaming hell）",
+            "尾句重锤重复（only five miles from Jonesboro）"
+          ],
+          "plain_rewrite": "Tara felt much safer than Atlanta, except it was very close to Jonesboro where fighting would happen.",
+          "why_it_works": "全句与上句末尾连用两次“Tara was only five miles from Jonesboro!”，宛如算盘落珠般冷酷复核地理死结：只要南线铁路必争，家乡便根本无处可逃。",
+          "takeaway": "利用相同短句的冷峻复现配合一个具体数字（如 five miles），能比长篇心理独白更迅速地制造绝望的窒息感。"
+        }
+      },
+      "prefix": "e miles from Jonesboro! ",
+      "suffix": "",
+      "context_sentence": "Tara seemed like a haven of refuge by comparison with the screaming hell of Atlanta, but Tara was only five miles from Jonesboro!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p073",
+      "exact": "exodus",
+      "short_gloss": "n. 大批撤离，成群出逃",
+      "note": "带历史与圣经《出埃及记》质感的大词，写尽老弱妇孺连夜乘火车逃离危城的规模之大。",
+      "sentence_zh": "",
+      "prefix": "ars, and that night the ",
+      "suffix": " of women, children and ",
+      "context_sentence": "But when shells began falling in the streets for the first time, they fled to the cellars, and that night the exodus of women, children and old people from the city began."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p073",
+      "exact": "refugeed",
+      "short_gloss": "语. 辗转逃难，避兵逃亡",
+      "note": "南北战争期间美国南方特有的词类活用：把名词 refugee 直接当动词用，形容从北佐治亚一路换地躲避战火五六次之多。",
+      "sentence_zh": "",
+      "prefix": " that night had already ",
+      "suffix": " five and six times befo",
+      "context_sentence": "Macon was their destination and many of those who took the train that night had already refugeed five and six times before, as Johnston fell back from Dalton."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p073",
+      "exact": "salvaged",
+      "short_gloss": "v. 从战火中抢救带出",
+      "note": "原指海难或火灾抢救财物，体现逃难世家在多次搬迁后死守的最后几件传家银器。",
+      "sentence_zh": "",
+      "prefix": "t or two which had been ",
+      "suffix": " in the first fight.",
+      "context_sentence": "Here and there, frightened servants carried silver pitchers, knives and forks and a family portrait or two which had been salvaged in the first fight."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p075",
+      "exact": "denounce",
+      "short_gloss": "v. 公开痛斥，强烈指责",
+      "note": "与下文“头一批收拾箱子逃跑”对照，狠狠讽刺皮蒂姑妈嘴上最强硬、腿上跑最快。",
+      "sentence_zh": "",
+      "prefix": "o had been the first to ",
+      "suffix": " Old Joe for his policy ",
+      "context_sentence": "Aunt Pitty, who had been the first to denounce Old Joe for his policy of retreat, was among the first to pack her trunks."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p075",
+      "exact": "martial",
+      "short_gloss": "adj. 刚毅尚武的，凛然严厉的",
+      "note": "用威武词修饰“樱桃小嘴”却紧接着 failed，喜剧效果极强地画出皮蒂色厉内荏的娇憨。",
+      "sentence_zh": "",
+      "prefix": "y mouth tried to set in ",
+      "suffix": " lines but failed. She'd",
+      "context_sentence": "Her baby mouth tried to set in martial lines but failed."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p076",
+      "exact": "cordially",
+      "short_gloss": "adv. 衷心地，彻头彻尾地",
+      "note": "熟词僻义兼反讽搭配：cordially 通常配 welcome/invite（热情诚挚地），此处配 hated，幽默点明“发自肺腑地痛恨”。",
+      "sentence_zh": "",
+      "prefix": "she hated old Mrs. Burr ",
+      "suffix": ". Years ago, Mrs. Burr h",
+      "context_sentence": "Burr cordially."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p076",
+      "exact": "fast",
+      "short_gloss": "语. 轻浮放荡的，举止出格的",
+      "note": "19世纪旧道德对年轻女子的严厉指控，指不守闺范、主动亲吻男子，令斯嘉丽记恨至今。",
+      "sentence_zh": "",
+      "prefix": " Burr had said she was \"",
+      "suffix": "\" after catching her kis",
+      "context_sentence": "Burr had said she was \"fast\" after catching her kissing her son Willie at one of the Wilkes' house parties."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p078",
+      "exact": "wanly",
+      "short_gloss": "adv. 苍白凄然地，强颜无力地",
+      "note": "词根 wan 表病态惨白无血色，写出临产孕妇在恐慌中强挤出的虚弱微笑。",
+      "sentence_zh": "",
+      "prefix": "nd besides,\" she smiled ",
+      "suffix": ", \"you promised Ashley y",
+      "context_sentence": "You've been just like a sister to me, and besides,\" she smiled wanly, \"you promised Ashley you'd take care of me."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p079",
+      "exact": "wonderment",
+      "short_gloss": "n. 惊愕诧异，莫名不解",
+      "note": "比 surprise 更强调百思不得其解的呆愣感：斯嘉丽怎么也想不通情敌何以对自己如此赤诚。",
+      "sentence_zh": "",
+      "prefix": "t stared down at her in ",
+      "suffix": ". With her own dislike o",
+      "context_sentence": "Scarlett stared down at her in wonderment."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p079",
+      "exact": "clutches",
+      "short_gloss": "v. 死死攫住，牢牢抓住",
+      "note": "将无形的“诺言”写成一只死后仍伸出来紧拽自己的鬼手，令人心头一紧。",
+      "sentence_zh": "",
+      "prefix": "promise reaches out and ",
+      "suffix": " me!",
+      "context_sentence": "And now your promise reaches out and clutches me!"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p080",
+      "exact": "claw her eyes out",
+      "short_gloss": "抓瞎她的眼睛（气极泼辣话）",
+      "note": "生动口语诅咒，把斯嘉丽骨子里爱尔兰式的泼辣狠劲一下子暴露无遗。",
+      "sentence_zh": "",
+      "prefix": " that old Burr cat. I'd ",
+      "suffix": " in five minutes. I'm go",
+      "context_sentence": "I'd claw her eyes out in five minutes."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p082",
+      "exact": "Dr. Meade, who had arrived out of breath, expecting to find Melanie in premature labor at least, judging by Aunt Pitty's alarmed summoning, was indignant and said as much.",
+      "short_gloss": "非限制定从+双重分词分隔主谓",
+      "note": "主语 Dr. Meade 后先接 who 非限制性定语从句，从句内又层叠两个分词短语（expecting... 交代跑来的预期，judging by... 交代判断依据），主谓直到句尾 was indignant 才落下；said as much 意为“直截了当地这么说了”。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": " And upon learning the c",
+      "context_sentence": "Dr. Meade, who had arrived out of breath, expecting to find Melanie in premature labor at least, judging by Aunt Pitty's alarmed summoning, was indignant and said as much. And upon learning the cause of the upset, he settled the matter with words that left no room for argument."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p082",
+      "exact": "summoning",
+      "short_gloss": "n. 急召，火急传唤",
+      "note": "动名词作名词用，指皮蒂姑妈大惊小怪把医生十万火急找来的举动。",
+      "sentence_zh": "",
+      "prefix": "by Aunt Pitty's alarmed ",
+      "suffix": ", was indignant and said",
+      "context_sentence": "Meade, who had arrived out of breath, expecting to find Melanie in premature labor at least, judging by Aunt Pitty's alarmed summoning, was indignant and said as much."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p083",
+      "exact": "answer for",
+      "short_gloss": "担保，对……后果负责",
+      "note": "地道动词搭配，I won't answer for you 意为“你若硬要动身，出了事我可担待不起”。",
+      "sentence_zh": "",
+      "prefix": "on, Miss Melly. I won't ",
+      "suffix": " you if you move. The tr",
+      "context_sentence": "I won't answer for you if you move."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p085",
+      "exact": "prevail",
+      "short_gloss": "v. 普遍存在，盛行",
+      "note": "熟词僻义，此处不作“占上风”解，而是指“同样糟糕的路况与混乱普遍存在”。",
+      "sentence_zh": "",
+      "prefix": "and the same conditions ",
+      "suffix": ". Moreover, no one knows",
+      "context_sentence": "The train to Tara is the train to Macon and the same conditions prevail."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p085",
+      "exact": "delicate condition",
+      "short_gloss": "语. 娇弱身孕（维多利亚委婉语）",
+      "note": "19世纪体面社交中绝不直说 pregnant，常以 in a delicate condition 委婉代指“有身孕”。",
+      "sentence_zh": "",
+      "prefix": "o trip for a woman in a ",
+      "suffix": ". Besides, there's not a",
+      "context_sentence": "It's no trip for a woman in a delicate condition."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p087",
+      "exact": "brusquely",
+      "short_gloss": "adv. 粗鲁生硬地，直截了当地",
+      "note": "考研核心副词，体现老医生急躁权威、不容小姑娘插嘴的脾气。",
+      "sentence_zh": "",
+      "prefix": " a doctor,\" he answered ",
+      "suffix": " and his eyes unconsciou",
+      "context_sentence": "\"I said a doctor,\" he answered brusquely and his eyes unconsciously went over her tiny frame."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p090",
+      "exact": "Unchaperoned",
+      "short_gloss": "社. 无人监护陪伴的",
+      "note": "旧南方礼法规定年轻女子居家或外出须有年长女性或男亲属监护，皮蒂姑妈一听要把两个少妇单留家中便花容失色。",
+      "sentence_zh": "",
+      "prefix": "\"",
+      "suffix": "?\" she cried, aghast.",
+      "context_sentence": "\"Unchaperoned?\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p090",
+      "exact": "aghast",
+      "short_gloss": "adj. 惊骇失色的，目瞪口呆的",
+      "note": "表语形容词，精准定格皮蒂闻言时大惊失色的夸张反应。",
+      "sentence_zh": "",
+      "prefix": "chaperoned?\" she cried, ",
+      "suffix": ".",
+      "context_sentence": "she cried, aghast."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p091",
+      "exact": "testily",
+      "short_gloss": "adv. 不耐烦地，易怒急躁地",
+      "note": "源自 testy（性急易怒的），写出战火压顶时医生对繁文缛节彻底失去耐性。",
+      "sentence_zh": "",
+      "prefix": "trons,\" said the doctor ",
+      "suffix": ". \"And Mrs. Meade is jus",
+      "context_sentence": "\"They are matrons,\" said the doctor testily."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p091",
+      "exact": "proprieties",
+      "short_gloss": "n. 礼教体统，社交规矩",
+      "note": "复数常用，专指旧时代繁琐的男女避嫌与体面戒律。",
+      "sentence_zh": "",
+      "prefix": ". We can't think of the ",
+      "suffix": " now. We must think of M",
+      "context_sentence": "We can't think of the proprieties now."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p093",
+      "exact": "forceps",
+      "short_gloss": "n. 产钳（助产手术钳）",
+      "note": "医学名词（单复数同形），医生私下向斯嘉丽交底：梅兰妮骨盆过窄，极可能难产需动用产钳。",
+      "sentence_zh": "",
+      "prefix": " and probably will need ",
+      "suffix": " for her delivery, so I ",
+      "context_sentence": "She is going to have a difficult time, even in the best of circumstances--very narrow in the hips, as you know, and probably will need forceps for her delivery, so I don't want any ignorant darky midwife meddling with her."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p093",
+      "exact": "meddling",
+      "short_gloss": "v. 乱插手，瞎掺和",
+      "note": "带有强烈斥责意味，医生严禁让不专业产婆贸然上手摆弄梅兰妮。",
+      "sentence_zh": "",
+      "prefix": " ignorant darky midwife ",
+      "suffix": " with her. Women like he",
+      "context_sentence": "She is going to have a difficult time, even in the best of circumstances--very narrow in the hips, as you know, and probably will need forceps for her delivery, so I don't want any ignorant darky midwife meddling with her."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p093",
+      "exact": "You stay with Miss Melly till the baby comes.",
+      "short_gloss": "命运锁定：奉命留守围城",
+      "note": "米德医生下达最后通牒，加上阿什利的旧约与梅兰妮难产的风险，斯嘉丽彻底失去脱身退路。",
+      "sentence_zh": "",
+      "prefix": "you going home, either. ",
+      "suffix": " Not afraid, are you?\"",
+      "context_sentence": "You stay with Miss Melly till the baby comes. Not afraid, are you?\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p094",
+      "exact": "stoutly",
+      "short_gloss": "adv. 强撑硬气地，坚决地",
+      "note": "与前词 lied 妙搭：明明吓得半死，好强的嘴上却硬撑着回嘴“才不怕”。",
+      "sentence_zh": "",
+      "prefix": "Oh, no!\" lied Scarlett, ",
+      "suffix": ".",
+      "context_sentence": "lied Scarlett, stoutly."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p095",
+      "exact": "chaperonage",
+      "short_gloss": "n. 名义长辈监护陪同",
+      "note": "由 chaperone 派生的抽象名词，即派米德太太住得近便做个“监护照应”，好安抚流言与礼教。",
+      "sentence_zh": "",
+      "prefix": " will give you whatever ",
+      "suffix": " you need and I'll send ",
+      "context_sentence": "Meade will give you whatever chaperonage you need and I'll send over old Betsy to cook for you, if Miss Pitty wants to take her servants with her."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p096",
+      "exact": "in floods of tears",
+      "short_gloss": "泪如泉涌，哭成泪人",
+      "note": "经典形象习语，收尾皮蒂姑妈一边慷慨捐马车一边又肉疼哭泣的可笑模样。",
+      "sentence_zh": "",
+      "prefix": "Pittypat went to Macon, ",
+      "suffix": ", taking Uncle Peter and",
+      "context_sentence": "So Aunt Pittypat went to Macon, in floods of tears, taking Uncle Peter and Cookie with her."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 17,
+      "paragraph_id": "c18-p096",
+      "exact": "cannonading",
+      "short_gloss": "n. 连绵不绝的炮击轰鸣",
+      "note": "全章始于炮声，又在持续炮声中落幕，只剩两个年轻女子与一老一少仆童守在空屋之中，悬念拉满。",
+      "sentence_zh": "",
+      "prefix": "uieter, even though the ",
+      "suffix": " continued.",
+      "context_sentence": "And Scarlett and Melanie were left alone with Wade and Prissy in a house that was much quieter, even though the cannonading continued."
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "死志遗言与失踪悬念",
+      "line_style": "solid",
+      "from_chapter": 17,
+      "from_pid": "c18-p028",
+      "from_exact": "I should have liked to see my first grandchild. Good-by, my dear.",
+      "to_chapter": 17,
+      "to_pid": "c18-p063",
+      "to_exact": "she saw no sign of John Wilkes",
+      "note": "老约翰·威尔克斯出征前吐露“没能见到第一个孙儿”的死别之语，等到残兵退回亚特兰大、满街搜寻却唯独不见他的身影，不祥预感骤然收紧。",
+      "from_prefix": "king on another world. \"",
+      "from_suffix": "\"",
+      "to_prefix": "earch though she might, ",
+      "to_suffix": "."
+    },
+    {
+      "link_type": "coreference",
+      "label": "民意逆转：从喊换帅到求老乔",
+      "line_style": "solid",
+      "from_chapter": 17,
+      "from_pid": "c18-p002",
+      "from_exact": "Give us a general who won't retreat! Give us a man who will stand and fight!",
+      "to_chapter": 17,
+      "to_pid": "c18-p067",
+      "to_exact": "I can hold Atlanta forever!",
+      "note": "章初市民痛骂稳健撤退的约翰斯顿、呼喊猛攻将领；等换上胡德连番血战却仍退入围城，全城又转而抓着老乔撤职前的豪言壮语自我安慰，讽刺十足。",
+      "from_prefix": "",
+      "from_suffix": "",
+      "to_prefix": "\"",
+      "to_suffix": "\""
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "双重分词隔离的主谓骨架",
+      "line_style": "dashed",
+      "from_chapter": 17,
+      "from_pid": "c18-p082",
+      "from_exact": "Dr. Meade",
+      "to_chapter": 17,
+      "to_pid": "c18-p082",
+      "to_exact": "was indignant and said as much",
+      "note": "主语 Dr. Meade 与核心谓语 was indignant and said as much 之间被 who 非限制性定语从句以及 expecting...、judging by... 两层分词结构拉开了三十余词。",
+      "from_prefix": "",
+      "from_suffix": ", who had arrived out of",
+      "to_prefix": "ty's alarmed summoning, ",
+      "to_suffix": ". And upon learning the "
+    },
+    {
+      "link_type": "coreference",
+      "label": "道德诺言与医学铁律合围",
+      "line_style": "solid",
+      "from_chapter": 17,
+      "from_pid": "c18-p078",
+      "from_exact": "you promised Ashley you'd take care of me",
+      "to_chapter": 17,
+      "to_pid": "c18-p093",
+      "to_exact": "You stay with Miss Melly till the baby comes.",
+      "note": "梅兰妮搬出斯嘉丽对阿什利的承诺苦苦哀求，随后米德医生又以产妇性命攸关下令禁行，一柔一刚两道锁链把斯嘉丽牢牢钉死在围城里。",
+      "from_prefix": "es,\" she smiled wanly, \"",
+      "from_suffix": ". He told me he was goin",
+      "to_prefix": "you going home, either. ",
+      "to_suffix": " Not afraid, are you?\""
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kennesaw Mountain",
+      "entity_type": "Location",
+      "summary": "亚特兰大西北约二十二英里处的高地防线，南军曾在此据险阻击舍曼二十五天，也是亚特兰大首次清晰听见炮声的战场。",
+      "first_paragraph_id": "c18-p001"
+    },
+    {
+      "name": "General Johnston",
+      "entity_type": "Character",
+      "summary": "约瑟夫·约翰斯顿将军（军中昵称“Old Joe”），南军田纳西军团统帅，因采取稳健保存实力、节节后撤的战术遭后方舆论非议而遭撤职。",
+      "first_paragraph_id": "c18-p001"
+    },
+    {
+      "name": "Sherman",
+      "entity_type": "Character",
+      "summary": "威廉·特库姆塞·舍曼将军，北军指挥官，凭绝对兵力与屡次侧翼迂回包抄一路逼近并炮击围困亚特兰大。",
+      "first_paragraph_id": "c18-p001"
+    },
+    {
+      "name": "Chattahoochee River",
+      "entity_type": "Location",
+      "summary": "距亚特兰大仅七英里的天然水障，曾被市民寄予阻挡北军的最后厚望，但仍被舍曼渡河突破。",
+      "first_paragraph_id": "c18-p003"
+    },
+    {
+      "name": "Grandpa Merriwether",
+      "entity_type": "Character",
+      "summary": "梅里韦瑟家的白发老翁，虽年迈且患严重腰痛，仍披着格子披肩随乡勇卫队出征并在雨中强打精神向姑娘们致意。",
+      "first_paragraph_id": "c18-p004"
+    },
+    {
+      "name": "Mose",
+      "entity_type": "Character",
+      "summary": "威尔克斯家年轻忠实的非裔仆从，此前随阿什利出征，如今骑骡护送年近七十的约翰·威尔克斯老先生再度上阵。",
+      "first_paragraph_id": "c18-p008"
+    },
+    {
+      "name": "Dalton",
+      "entity_type": "Location",
+      "summary": "佐治亚州北部城镇，约翰斯顿率军自五月初起一路血战撤退至肯尼索山与亚特兰大的起点。",
+      "first_paragraph_id": "c18-p030"
+    },
+    {
+      "name": "General Hood",
+      "entity_type": "Character",
+      "summary": "约翰·贝尔·胡德将军，肯塔基出身、外号“斗牛犬”的猛将，接替约翰斯顿后连番强攻北军，十一天内折损大批兵力。",
+      "first_paragraph_id": "c18-p038"
+    },
+    {
+      "name": "Decatur",
+      "entity_type": "Location",
+      "summary": "亚特兰大以东六英里的小镇，舍曼迅速攻占此地并切断通往东部各州及弗吉尼亚的铁路大动脉。",
+      "first_paragraph_id": "c18-p039"
+    },
+    {
+      "name": "Carey Ashburn",
+      "entity_type": "Character",
+      "summary": "克莱顿县青年，斯嘉丽昔日的倾慕者之一，在桃树溪战役头部中弹，于送医牛车底层尚未见到医生便已身亡。",
+      "first_paragraph_id": "c18-p054"
+    },
+    {
+      "name": "Ezra Church",
+      "entity_type": "Location",
+      "summary": "亚特兰大城西的重要战役发生地，胡德继亚特兰大战役之后再度在此与北军爆发惨烈强攻。",
+      "first_paragraph_id": "c18-p068"
+    },
+    {
+      "name": "Mrs. Burr",
+      "entity_type": "Character",
+      "summary": "皮蒂帕特姑妈居住在梅肯的老表亲，极重礼教体面，曾因撞见斯嘉丽亲吻自己儿子威利而怒斥其“轻浮”。",
+      "first_paragraph_id": "c18-p075"
+    },
+    {
+      "name": "Old Betsy",
+      "entity_type": "Character",
+      "summary": "米德医生家的年长非裔女厨娘，因皮蒂姑妈将仆从库基与彼得带去梅肯，米德医生承诺派老贝齐来照料斯嘉丽与梅兰妮饮食。",
+      "first_paragraph_id": "c18-p095"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 17,
+      "paragraph_id": "c18-p004",
+      "summary_zh": "杂牌军出征游行：天真幻觉首次遭现实击穿",
+      "note": "本段借斯嘉丽的眼睛扫过送行队列——一边是贵族民兵镀金的羽饰与腰带，另一边是偷跑出校的十六岁孩子和患腰痛的白发老翁。那句 sudden cold 标志着她首次看破南方“必胜神话”背后的兵源枯竭。",
+      "tags": [
+        "群像素描",
+        "幻觉破灭"
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "paragraph_id": "c18-p045",
+      "summary_zh": "草坪急救：战火逼出淑女皮囊下的刚烈",
+      "note": "平日见血必晕的皮蒂姑妈站到双脚肿胀，身怀六甲的梅兰妮彻底抛开男女顾忌拼命救伤，最后昏倒在唯一空着的厨房案板上。短短百余字写出了战争对传统维多利亚女性规训的瞬间重塑。",
+      "tags": [
+        "人物弧光",
+        "战时女性"
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "paragraph_id": "c18-p079",
+      "summary_zh": "无言的铁锁：情敌的信任与死者的嘱托",
+      "note": "斯嘉丽骨子里嫌弃梅兰妮、又早已认定阿什利战死沙场，偏偏梅兰妮赤诚盲目的信赖与那句“你答应过阿什利”从坟墓般伸出手来死死扣住她。这份既讨厌又甩不掉的契约，构成了她下半部命运的深层心理动因。",
+      "tags": [
+        "心理张力",
+        "核心诺言"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 17,
+      "title": "第 18 章导读：香槟幻梦碎裂，战火烧至家门口的围城前夜",
+      "note_type": "summary",
+      "content": "### 本章脉络\n远方肯尼索山的沉闷炮声第一次传进亚特兰大。全城人在“强装如常”与“痛骂主帅约翰斯顿只退不战”的焦灼中目送由贵族民兵、白发老翁与军校少年拼凑而成的队伍泥泞出征，斯嘉丽更在炮队末尾意外遇上骑着内莉马随军赴死的约翰·威尔克斯老先生。\n\n五月至七月初的肯尼索山僵持，短暂点燃了全城“香槟上头”式的末日狂欢；然而舍曼再度侧翼迂回渡河，主帅约翰斯顿遭撤换，猛将胡德一上任便发动惨烈的桃树溪战役与随后几场恶战。皮蒂姑妈家的草坪沦为血水横流的临时救护站，继而炮弹砸入市区，亚特兰大正式陷入三面断绝的围城危机。逃难潮爆发之际，梅兰妮恳求、米德医生严令，彻底锁死了斯嘉丽回塔拉的退路。\n\n### 核心看点\n- **战局与民意的双线反转**：从痛骂“老乔”约翰斯顿只会撤退、欢呼胡德上任，到目睹伤亡倍增的溃退与围城后转而抱着老乔的遗言自我安慰，刻画战时舆论的短视与脆弱。\n- **乱世中女性角色的隐性蜕变**：无论见血就晕却撑到脚肿的皮蒂、临产昏倒在厨房案板的梅兰妮，还是在炮火中压住恐慌强撑留守的斯嘉丽，战争正在悄悄撕碎旧南方的温室。\n- **诺言与困境的合围**：斯嘉丽虽心里盘算着逃回塔拉，却被阿什利的临别嘱托和梅兰妮险象环生的产期死死按在危城中央，全书最惊心动魄的围城之夜即将拉开序幕。"
+    }
+  ],
+  "verification": {
+    "total_raw": 137,
+    "verified_count": 137,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "17": 133
+    }
+  }
+}

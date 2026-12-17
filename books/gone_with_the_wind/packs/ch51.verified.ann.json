@@ -1,0 +1,772 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p001",
+      "exact": "stays",
+      "short_gloss": "n. 鲸骨紧身胸衣（复数）",
+      "note": "19世纪女性塑形所穿的硬质绑带束腰，靠背后抽绳拼命勒紧，生动点出斯嘉丽产后迫不及待想勒回十八寸半纤腰的执念。",
+      "sentence_zh": "",
+      "prefix": "t had Lou lace her into ",
+      "suffix": " as tightly as the strin",
+      "context_sentence": "When she was finally able to go out again, Scarlett had Lou lace her into stays as tightly as the strings would pull."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p003",
+      "exact": "bust",
+      "short_gloss": "v. 挣断，崩开（方言）",
+      "note": "非裔女仆卢（Lou）操用的美国南方黑人口语，即 burst 的口音变体，配合后半句方言把束腰绳都快拉断的窘态写得活灵活现。",
+      "sentence_zh": "",
+      "prefix": "\"It'll ",
+      "suffix": " de strings,\" said Lou. ",
+      "context_sentence": "\"It'll bust de strings,\" said Lou."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p004",
+      "exact": "let out",
+      "short_gloss": "v. phr. 放宽，放大（衣缝）",
+      "note": "裁缝用语，指拆开旧缝线把衣服尺寸放宽，与前两句斯嘉丽“死也要勒进紧身衣”的倔强形成颇带讽刺感的退让。",
+      "sentence_zh": "",
+      "prefix": "e seams of her dress to ",
+      "suffix": " the necessary inches. \"",
+      "context_sentence": "\"There is something to do about it,\" thought Scarlett as she ripped savagely at the seams of her dress to let out the necessary inches."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p004",
+      "exact": "\"I just won't have any more babies.\"",
+      "short_gloss": "关键转折：决意不再为瑞德生育",
+      "note": "产后勒不回细腰的挫败感，加上对瑞德难以掌控的烦躁，促使斯嘉丽萌生“不再怀孕”的念头——这一赌气般的决定，正是引爆本章后半段夫妻分房决裂的最初火种。",
+      "sentence_zh": "",
+      "prefix": "t the necessary inches. ",
+      "suffix": "",
+      "context_sentence": "\"I just won't have any more babies.\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p005",
+      "exact": "for all that",
+      "short_gloss": "conj. phr. 尽管，虽说",
+      "note": "让步连词短语，引出与前文相反的事实：尽管瑞德嘴上狠话连篇说生儿子就淹死，心里其实还是想要个儿子。",
+      "sentence_zh": "",
+      "prefix": "anting a son next year, ",
+      "suffix": " he said he'd drown any ",
+      "context_sentence": "It would probably be difficult with Rhett acting so foolishly about Bonnie and probably wanting a son next year, for all that he said he'd drown any boy she gave him."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p006",
+      "exact": "immured",
+      "short_gloss": "adj. 被幽禁的，足不出户的",
+      "note": "源自拉丁词根 murus（墙），本指“筑墙关押”，此处斯嘉丽用它形容自己怀孕坐月子期间仿佛蹲牢般憋闷难耐。",
+      "sentence_zh": "",
+      "prefix": " business while she was ",
+      "suffix": ". Of course, she did not",
+      "context_sentence": "She had missed the importance and activity of her lumber business while she was immured."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p008",
+      "exact": "handed her out of",
+      "short_gloss": "v. phr. 搀扶（女士）下车",
+      "note": "19世纪标准绅士礼仪动作，特指男子伸手扶女士稳步走出马车，瞬间将阿什利老派温柔的贵族风度衬托出来。",
+      "sentence_zh": "",
+      "prefix": "seeing her again and he ",
+      "suffix": " her carriage and into t",
+      "context_sentence": "Ashley came to the door of the little office, his eyes joyful with the pleasure of seeing her again and he handed her out of her carriage and into the office as if she were a queen."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p009",
+      "exact": "forbore",
+      "short_gloss": "v. 忍住，克制（过去式）",
+      "note": "forbear 的过去式，指强压下心头的不满与指责而保持缄默，表现一向直来直去的斯嘉丽对阿什利罕见的顾全颜面。",
+      "sentence_zh": "",
+      "prefix": " sum to his credit. She ",
+      "suffix": " to say anything as she ",
+      "context_sentence": "She forbore to say anything as she looked at the two sheets but Ashley read her face."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p010",
+      "exact": "free darkies",
+      "short_gloss": "获得自由的黑人雇工",
+      "note": "战后重建期的历史称谓：废奴后不再免费干活、需按日支薪的自由黑人劳工，与州里廉价租用的囚犯劳工构成道德与成本的尖锐对立。",
+      "sentence_zh": "",
+      "prefix": " wish you'd let me hire ",
+      "suffix": " instead of using convic",
+      "context_sentence": "All I can say is that I wish you'd let me hire free darkies instead of using convicts."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p011",
+      "exact": "break us",
+      "short_gloss": "v. phr. 拖垮我们，使破产",
+      "note": "商业口语中的重话，意为“高昂的工钱会直接击垮厂子的现金流”，凸显斯嘉丽冷峻务实的商人底色。",
+      "sentence_zh": "",
+      "prefix": "s! Why, their pay would ",
+      "suffix": ". Convicts are dirt chea",
+      "context_sentence": "Why, their pay would break us."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p012",
+      "exact": "Ashley's eyes went over her shoulder, looking at something she could not see, and the glad light went out of his eyes.",
+      "short_gloss": "修辞点睛：眼神失焦写尽心碎",
+      "note": "以“视线越过肩头望向虚空”和“喜悦之光从眼中熄灭”两个极简动作，无声拉开二人精神世界的鸿沟。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "眼神白描"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "眼神白描",
+            "明暗对照"
+          ],
+          "plain_rewrite": "Ashley stopped looking at her happily and stared past her with a sad expression.",
+          "why_it_works": "原句不直接说“阿什利伤心了”，而是让他的目光越过斯嘉丽肩头投向“她看不见的东西”，再用“glad light went out”像吹灭烛火般收走神采，将“她只在乎赚钱、他却看重良知”的错位感具象化。",
+          "takeaway": "写人物突如其来的失望或疏离时，写视线落点从对方脸上移开、眼神光彩黯淡，比直白形容“sad”更有画面张力。"
+        }
+      },
+      "prefix": "",
+      "suffix": "",
+      "context_sentence": "Ashley's eyes went over her shoulder, looking at something she could not see, and the glad light went out of his eyes."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p013",
+      "exact": "drive men",
+      "short_gloss": "督工逼迫，驱策劳工",
+      "note": "带有战前种植园工头“驱赶牲口般压榨奴工”的刺耳历史余味，点出阿什利良知上过不去的那道坎。",
+      "sentence_zh": "",
+      "prefix": "nnie Gallegher. I can't ",
+      "suffix": ".\"",
+      "context_sentence": "I can't drive men.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p014",
+      "exact": "God's nightgown!",
+      "short_gloss": "天哪！（老派南方惊叹语）",
+      "note": "19世纪美国南部带有浓郁乡土气的委婉感叹词，借戏谑说法避开直接亵渎神名，符合斯嘉丽急躁时的脱口而出。",
+      "sentence_zh": "",
+      "prefix": "\"",
+      "suffix": " Johnnie's a wonder at i",
+      "context_sentence": "\"God's nightgown! Johnnie's a wonder at it."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p014",
+      "exact": "malingerer",
+      "short_gloss": "n. 装病偷懒者",
+      "note": "精准的书面名词，特指士兵或劳工故意装病逃避苦役，此处是工头加拉格尔向斯嘉丽告状时贴在囚犯身上的标签。",
+      "sentence_zh": "",
+      "prefix": "told me that any time a ",
+      "suffix": " wanted to get out of wo",
+      "context_sentence": "Johnnie told me that any time a malingerer wanted to get out of work he told you he was sick and you gave him a day off."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p014",
+      "exact": "licks",
+      "short_gloss": "n. 鞭打，抽打（南方俚语）",
+      "note": "在此非“舔舐”，而是美国南方口语中“抽几皮鞭或木棍”的意思；斯嘉丽轻描淡写的“抽两下就治好”，彻底刺痛了阿什利。",
+      "sentence_zh": "",
+      "prefix": "make money. A couple of ",
+      "suffix": " will cure most any sick",
+      "context_sentence": "A couple of licks will cure most any sickness short of a broken leg--\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p015",
+      "exact": "stopped her short",
+      "short_gloss": "v. phr. 猛然打断，使戛然而止",
+      "note": "short 作副词表“突然地、骤然止步”，写出平日温和忍让的阿什利罕见动怒时，瞬间镇住斯嘉丽的气场。",
+      "sentence_zh": "",
+      "prefix": " with a fierceness that ",
+      "suffix": ". \"Don't you realize tha",
+      "context_sentence": "I can't bear to hear you talk that way,\" cried Ashley, his eyes coming back to her with a fierceness that stopped her short."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p015",
+      "exact": "brutalized",
+      "short_gloss": "v. 使变得冷酷残忍，兽化",
+      "note": "由 brutal（野蛮残酷）派生，阿什利痛心指责瑞德的市侩做派磨灭了斯嘉丽少女时代的温柔善良。",
+      "sentence_zh": "",
+      "prefix": "r to see the way he has ",
+      "suffix": " you, you who were alway",
+      "context_sentence": "\"Don't you realize that they are men--some of them sick, underfed, miserable and-- Oh, my dear, I can't bear to see the way he has brutalized you, you who were always so sweet--\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p016",
+      "exact": "whatted",
+      "short_gloss": "v. 说了什么来着（临时造词）",
+      "note": "斯嘉丽对 brutalized 这个重词措手不及，把疑问词 what 生硬加上过去式词尾当动词反问，一词写尽她的懵懂与脾气。",
+      "sentence_zh": "",
+      "prefix": "\"Who has ",
+      "suffix": " me?\"",
+      "context_sentence": "\"Who has whatted me?\""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p018",
+      "exact": "guilt struggling with joy that Ashley should feel so deeply about her, should still think her sweet.",
+      "short_gloss": "修辞点睛：双词对撞解剖心理",
+      "note": "用“内疚与狂喜搏斗”五字浓缩斯嘉丽荒诞的心理活动：明知自己理亏，却因阿什利把黑锅扣给瑞德而暗爽。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理张力"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "情绪角力",
+            "心理反讽"
+          ],
+          "plain_rewrite": "She felt guilty, yet she was also very happy that Ashley cared so much and still believed she was gentle.",
+          "why_it_works": "平铺直叙的“guilty yet happy”失去了戏剧冲突；原句用 struggling 让“羞愧”和“欣喜”在胸腔里贴身肉搏，随后连用两个情感虚拟语气 should，精准还原她沉浸在“我在他心里依然圣洁”里的虚荣狂喜。",
+          "takeaway": "描写复杂矛盾心情时，可用 struggle、war 等动作动词让两种情绪直接交锋。"
+        }
+      },
+      "prefix": "Oh,\" breathed Scarlett, ",
+      "suffix": " Thank God, he thought R",
+      "context_sentence": "\"Oh,\" breathed Scarlett, guilt struggling with joy that Ashley should feel so deeply about her, should still think her sweet. Thank God, he thought Rhett to blame for her penny-pinching ways."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p018",
+      "exact": "penny-pinching",
+      "short_gloss": "adj. 斤斤计较的，抠门吝啬的",
+      "note": "形象的复合形容词，仿佛连一便士都要攥紧不放，斯嘉丽心里一清二楚这副贪财狠劲全是自己天性使然。",
+      "sentence_zh": "",
+      "prefix": " Rhett to blame for her ",
+      "suffix": " ways. Of course, Rhett ",
+      "context_sentence": "Thank God, he thought Rhett to blame for her penny-pinching ways."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p021",
+      "exact": "coarsened",
+      "short_gloss": "v. 使变粗鄙，使麻木庸俗",
+      "note": "由 coarse（粗糙）派生，与前两个词 fineness（高洁精致）构成尖锐反差，表达阿什利对“鲜花被俗手揉碎”的痛惜。",
+      "sentence_zh": "",
+      "prefix": "t, seeing your fineness ",
+      "suffix": " by him, knowing that yo",
+      "context_sentence": "\"I tell you I can't bear it, seeing your fineness coarsened by him, knowing that your beauty and your charm are in the keeping of a man who-- When I think of him touching you, I--\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p022",
+      "exact": "ecstatically",
+      "short_gloss": "adv. 狂喜地，欣喜若狂地",
+      "note": "源自 ecstasy（狂喜出神），写出斯嘉丽听完阿什利失态告白后以为偷吻在即、整个人飘飘欲仙的痴态。",
+      "sentence_zh": "",
+      "prefix": "s me!\" thought Scarlett ",
+      "suffix": ". \"And it won't be my fa",
+      "context_sentence": "thought Scarlett ecstatically."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p023",
+      "exact": "insinuating",
+      "short_gloss": "v. 含沙射影，暗讽",
+      "note": "指不直截了当点破、却拐弯抹角贬损别人品行；阿什利刚一脱口便猛然惊醒自己背后议论人家丈夫有失绅士体统。",
+      "sentence_zh": "",
+      "prefix": " Scarlett. I--I've been ",
+      "suffix": " that your husband is no",
+      "context_sentence": "I--I've been insinuating that your husband is not a gentleman and my own words have proved that I'm not one."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p023",
+      "exact": "faltered",
+      "short_gloss": "v. 声音颤抖，支吾迟疑",
+      "note": "刻画话到嘴边却被道德理智硬生生掐断时，嗓音发颤、语意卡顿的狼狈瞬间。",
+      "sentence_zh": "",
+      "prefix": "se except--except--\" He ",
+      "suffix": " and his face twisted. S",
+      "context_sentence": "I haven't any excuse except--except--\" He faltered and his face twisted."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p025",
+      "exact": "If it wasn't for the knowledge that his relations with Melanie were, necessarily, those of brother and sister, her own life would be a torment.",
+      "short_gloss": "虚拟条件+同位语从句嵌套",
+      "note": "主干为对现在事实的虚拟条件句（If it wasn't for..., ... would be...）；条件从句内部用 that 引导同位语从句解释 the knowledge，并以 those 指代前文复数名词 relations，中间插入副词 necessarily 更显斯嘉丽一厢情愿的笃定。",
+      "sentence_zh": "",
+      "prefix": " could understand that. ",
+      "suffix": " And Rhett's embraces co",
+      "context_sentence": "If it wasn't for the knowledge that his relations with Melanie were, necessarily, those of brother and sister, her own life would be a torment. And Rhett's embraces coarsened her, brutalized her!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p026",
+      "exact": "exaltation",
+      "short_gloss": "n. 狂喜陶醉，情绪高扬",
+      "note": "书面名词，指方才因幻想与阿什利“精神与肉体忠贞”而升腾起的崇高亢奋感，一跨进家门面对瑞德便迅速泄了气。",
+      "sentence_zh": "",
+      "prefix": "e carriage, some of the ",
+      "suffix": " which had filled her at",
+      "context_sentence": "When she reached home and dismissed the carriage, some of the exaltation which had filled her at Ashley's words began to fade as she faced the prospect of telling Rhett that she wanted separate bedrooms and all which that implied."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p026",
+      "exact": "What earthly good",
+      "short_gloss": "究竟有什么鬼用",
+      "note": "earthly 用于疑问或否定句中加强语气，意同“世上到底有啥用”，暴露斯嘉丽若不能向阿什利邀功、就不甘心白白牺牲的实用算计。",
+      "sentence_zh": "",
+      "prefix": " because of his wishes? ",
+      "suffix": " was a sacrifice if no o",
+      "context_sentence": "What earthly good was a sacrifice if no one knew about it?"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p027",
+      "exact": "made much of them",
+      "short_gloss": "v. phr. 百般宠爱，格外看重",
+      "note": "固定表达 make much of sb.，连斯嘉丽也不得不承认瑞德对前夫留下的韦德和艾拉也极其耐心疼爱，并非冷酷继父。",
+      "sentence_zh": "",
+      "prefix": "hett liked children and ",
+      "suffix": "! Some stepfathers were ",
+      "context_sentence": "What a blessing Rhett liked children and made much of them!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p030",
+      "exact": "lounged",
+      "short_gloss": "v. 懒洋洋地走动，漫不经心斜靠",
+      "note": "精准的肢体动词，写出瑞德听见妻子下达“禁生令”后不仅毫不动容，反而故意晃到椅边仰靠挑衅的从容做派。",
+      "sentence_zh": "",
+      "prefix": " he did not show it. He ",
+      "suffix": " to a chair and sitting ",
+      "context_sentence": "He lounged to a chair and sitting down, tilted it back."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p031",
+      "exact": "immaterial",
+      "short_gloss": "adj. 无关紧要的，无所谓的",
+      "note": "此处非“非物质的”，而是常见书面义“不打紧、全不在意”；瑞德用近乎外交辞令的冷淡，轻巧卸掉斯嘉丽的发难。",
+      "sentence_zh": "",
+      "prefix": " Bonnie was born, it is ",
+      "suffix": " to me whether you have ",
+      "context_sentence": "\"My pet, as I told you before Bonnie was born, it is immaterial to me whether you have one child or twenty.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p032",
+      "exact": "perverse",
+      "short_gloss": "adj. 执拗别扭的，故意唱反调的",
+      "note": "形容瑞德明明听懂了潜台词却装傻绕弯子，让满腔斗志准备摊牌的斯嘉丽仿佛一拳打在棉花上。",
+      "sentence_zh": "",
+      "prefix": "How ",
+      "suffix": " of him to evade the iss",
+      "context_sentence": "How perverse of him to evade the issue so neatly, as if not caring whether children came had anything to do with their actual arrival."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p032",
+      "exact": "How perverse of him to evade the issue so neatly, as if not caring whether children came had anything to do with their actual arrival.",
+      "short_gloss": "感叹省略句+虚拟方式从句",
+      "note": "前半句省略 it is 构成 How + adj. + of sb. to do 感叹结构；后半句 as if 引导非真实方式状语从句，从句主语为整个动名词短语 not caring whether children came（内嵌 whether 宾语从句），搭配虚拟过去式 had，犀利嘲讽瑞德偷换概念。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": "",
+      "context_sentence": "How perverse of him to evade the issue so neatly, as if not caring whether children came had anything to do with their actual arrival."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p036",
+      "exact": "marital rights",
+      "short_gloss": "夫妻同房权（法律术语）",
+      "note": "19世纪英美婚姻法中，一方无故长期拒绝夫妻同居可构成遗弃或离婚诉由；瑞德故意用冷冰冰的法条反将一军，羞得斯嘉丽涨红了脸。",
+      "sentence_zh": "",
+      "prefix": " you for refusing me my ",
+      "suffix": "?\"",
+      "context_sentence": "Do you realize that I can divorce you for refusing me my marital rights?\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p037",
+      "exact": "chivalry",
+      "short_gloss": "n. 骑士风度，绅士怜香惜玉之情",
+      "note": "南方贵族最推崇的男性美德，斯嘉丽搬出它来道德绑架瑞德，却急切间顺口把阿什利抬出来作样板，正中瑞德下怀。",
+      "sentence_zh": "",
+      "prefix": "ned it. \"If you had any ",
+      "suffix": " you'd--you'd be nice li",
+      "context_sentence": "\"If you had any chivalry you'd--you'd be nice like-- Well, look at Ashley Wilkes."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p038",
+      "exact": "\"Quite the little gentleman, Ashley,\" said Rhett and his eyes began to gleam oddly. \"Pray go on with your discourse.\"",
+      "short_gloss": "修辞点睛：反语微光冷刺伪善",
+      "note": "用赞美“乖孩子”般的反语配合眼神闪过的异样冷光，外加一句古雅的 Pray go on，在礼貌微笑中尽显危险与嘲弄。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "反语讽刺"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "冷嘲反语",
+            "神态留白"
+          ],
+          "plain_rewrite": "\"Ashley is so polite,\" Rhett said with a strange look in his eyes. \"Please keep talking.\"",
+          "why_it_works": "Quite the little gentleman 用哄小孩似的轻蔑称谓彻底矮化了阿什利；中间插入 gleam oddly 的眼神微光暗示瑞德已识破玄机，再以庄重正式的 Pray 与 discourse 形成反差，讽刺拉满却滴水不漏。",
+          "takeaway": "刻画高手交锋的压迫感，常用“极度礼貌的措辞 + 微妙反常的眼神”来制造笑里藏刀的冷意。"
+        }
+      },
+      "prefix": "",
+      "suffix": "",
+      "context_sentence": "\"Quite the little gentleman, Ashley,\" said Rhett and his eyes began to gleam oddly. \"Pray go on with your discourse.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p038",
+      "exact": "discourse",
+      "short_gloss": "n. 长篇高论，说教（反讽）",
+      "note": "本指严肃学术论述或布道，此处被瑞德用来讽刺斯嘉丽刚才那番结结巴巴、半截卡壳的“道德训话”。",
+      "sentence_zh": "",
+      "prefix": ". \"Pray go on with your ",
+      "suffix": ".\"",
+      "context_sentence": "\"Pray go on with your discourse.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p039",
+      "exact": "amicably",
+      "short_gloss": "adv. 和平友好地，体面融洽地",
+      "note": "源自拉丁词根 amicus（朋友），反衬出斯嘉丽起初以为能轻描淡写、心平气和地谈妥分房一事的天真幻想。",
+      "sentence_zh": "",
+      "prefix": "sh had been her hope of ",
+      "suffix": " settling so important a",
+      "context_sentence": "Now she saw how foolish had been her hope of amicably settling so important a matter, especially with a selfish swine like Rhett."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p039",
+      "exact": "Now she saw how foolish had been her hope of amicably settling so important a matter, especially with a selfish swine like Rhett.",
+      "short_gloss": "感叹宾从表语前置倒装",
+      "note": "saw 后接 how 引导的感叹式宾语从句，因主语 her hope of amicably settling... 较长，表语 how foolish 前置并触发系动词 had been 倒装；其中 so important a matter 采用 so + adj. + a + n. 经典语序。",
+      "sentence_zh": "",
+      "prefix": "ad nothing more to say. ",
+      "suffix": "",
+      "context_sentence": "Now she saw how foolish had been her hope of amicably settling so important a matter, especially with a selfish swine like Rhett."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p042",
+      "exact": "kennels or mangers",
+      "short_gloss": "狗窝还是马槽（典故暗讽）",
+      "note": "化用《伊索寓言》“马槽里的狗”（The Dog in the Manger）：狗自己不吃草，也趴在马槽里不让马吃。瑞德以此毒舌讽刺阿什利自己碰不得斯嘉丽，也不准别人拥有她。",
+      "sentence_zh": "",
+      "prefix": "? Do you prefer them in ",
+      "suffix": "?\"",
+      "context_sentence": "Do you prefer them in kennels or mangers?\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p043",
+      "exact": "was lost on her",
+      "short_gloss": "她压根没听懂，对牛弹琴",
+      "note": "be lost on sb. 指某句妙语、讽刺或典故白费功夫、对方完全没领会。素来不读书的斯嘉丽没听出伊索寓言，怒火却越烧越旺。",
+      "sentence_zh": "",
+      "prefix": "The allusion ",
+      "suffix": " as the tide of her ange",
+      "context_sentence": "The allusion was lost on her as the tide of her anger and disappointment rose."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p046",
+      "exact": "entreaties",
+      "short_gloss": "n. 恳求，哀求（复数）",
+      "note": "书面庄重词汇，瑞德冷冷放话：若自己还对她有半分迷恋，别说白眼，连哭天抹泪的哀求也挡不住他进门。",
+      "sentence_zh": "",
+      "prefix": "for me, no looks and no ",
+      "suffix": " could keep me away. And",
+      "context_sentence": "If you and your bed still held any charms for me, no looks and no entreaties could keep me away."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p046",
+      "exact": "chaste",
+      "short_gloss": "adj. 贞洁的，守身如玉的",
+      "note": "原本带有清高道德褒义的词汇，从瑞德嘴里说出却满含讥刺——嘲笑她好端端一个有夫之妇偏要替阿什利守节。",
+      "sentence_zh": "",
+      "prefix": "now breaking. Keep your ",
+      "suffix": " bed, my dear.\"",
+      "context_sentence": "Keep your chaste bed, my dear.\""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p046",
+      "exact": "Keep your chaste bed, my dear.",
+      "short_gloss": "重大转折：瑞德冷然接受分房",
+      "note": "瑞德一眼拆穿斯嘉丽去过木场后的居心，非但不怒反笑、甩手将“贞洁之床”退还给她。夫妻亲密关系自此断绝，也为后文瑞德将全副深情倾注于邦妮和外遇埋下转折点。",
+      "sentence_zh": "",
+      "prefix": "d you are now breaking. ",
+      "suffix": "\"",
+      "context_sentence": "Keep your chaste bed, my dear.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p048",
+      "exact": "sanctity",
+      "short_gloss": "n. 神圣性，圣洁（反讽）",
+      "note": "宗教意味极浓的词，与下文“到处是女人”形成粗俗与圣洁的剧烈落差，把斯嘉丽自以为伟大的牺牲狠狠踩进泥里。",
+      "sentence_zh": "",
+      "prefix": "y than women. Keep your ",
+      "suffix": ", Scarlett. It will work",
+      "context_sentence": "Keep your sanctity, Scarlett."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p048",
+      "exact": "work no hardship on",
+      "short_gloss": "对……毫无难处，毫不委屈",
+      "note": "较正式的否定搭配，瑞德轻松表明分房对自己没有任何损失或煎熬，瞬间夺走斯嘉丽自以为握在手里的全部筹码。",
+      "sentence_zh": "",
+      "prefix": "tity, Scarlett. It will ",
+      "suffix": " me. It doesn't matter,\"",
+      "context_sentence": "It will work no hardship on me."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p048",
+      "exact": "\"Fortunately the world is full of beds--and most of the beds are full of women.\"",
+      "short_gloss": "修辞点睛：顶真冷幽默击碎筹码",
+      "note": "以“full of beds — beds are full of women”构成工整顶真，用浪荡玩笑的腔调彻底碾碎斯嘉丽的骄傲。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "顶真修辞"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "顶真结构",
+            "轻佻反击"
+          ],
+          "plain_rewrite": "\"Luckily, there are plenty of other women I can be with.\"",
+          "why_it_works": "普通直白的狠话容易显得气急败坏，瑞德偏用“full of beds”接“beds are full of women”的俏皮对称句式，仿佛在聊天气般轻描淡写，反而比暴怒咆哮更让斯嘉丽觉得自己不过是个可替代的普通女人。",
+          "takeaway": "反击威胁时，采用工整轻快的对称警句（如顶真或回文），往往比正经怒斥更有“举重若轻”的杀伤力。"
+        }
+      },
+      "prefix": "e shrugged and grinned. ",
+      "suffix": "",
+      "context_sentence": "\"Fortunately the world is full of beds--and most of the beds are full of women.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p050",
+      "exact": "ere",
+      "short_gloss": "prep. 在……之前（古雅用法）",
+      "note": "长语 long ere this 意为“早在那之前”，瑞德故意用略带书卷气甚至古雅的虚词调侃自己的放浪本性，越发显出老谋深算。",
+      "sentence_zh": "",
+      "prefix": " I haven't strayed long ",
+      "suffix": " this. I never held fide",
+      "context_sentence": "It's a wonder I haven't strayed long ere this."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p053",
+      "exact": "mortified",
+      "short_gloss": "adj. 深感屈辱的，羞恼交加的",
+      "note": "词义远比 embarrassed 沉重，带有自尊心被彻底刺穿、颜面扫地的羞辱感，写出斯嘉丽胜利之后反被羞辱的刺痛。",
+      "sentence_zh": "",
+      "prefix": "ty was sore and she was ",
+      "suffix": " at the thought that Rhe",
+      "context_sentence": "Her vanity was sore and she was mortified at the thought that Rhett had taken it all so lightly, that he didn't want her, that he put her on the level of other women in other beds."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p054",
+      "exact": "ember",
+      "short_gloss": "n. 余烬，暗夜中的烟头微光",
+      "note": "极具温度与画面感的细节词，暗夜里雪茄将熄未熄的微红火光，恰好照亮了斯嘉丽此刻才发觉自己无比贪恋的温存。",
+      "sentence_zh": "",
+      "prefix": "bed with Rhett when the ",
+      "suffix": " of his cigar glowed in ",
+      "context_sentence": "She would miss the long amusing conversations in bed with Rhett when the ember of his cigar glowed in the dark."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 50,
+      "paragraph_id": "c51-p054",
+      "exact": "She would miss the long amusing conversations in bed with Rhett when the ember of his cigar glowed in the dark. She would miss the comfort of his arms when she woke terrified from the dreams that she was running through cold mist.",
+      "short_gloss": "修辞点睛：排比对照冷暖潜意识",
+      "note": "两个 She would miss 排比收束全章，借暗夜余烬与温暖怀抱对照噩梦寒雾，悄悄泄露出斯嘉丽真正的依恋所在。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷暖意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "排比复沓",
+            "冷暖意象"
+          ],
+          "plain_rewrite": "She realized she would miss talking to Rhett at night and feeling safe in his arms after bad dreams.",
+          "why_it_works": "原句重复“She would miss... when...”句式形成咏叹般的失落感；第一句定格“黑暗中微红的雪茄余烬”与欢声笑语，第二句切入“在冰冷迷雾中奔跑的噩梦”与厚实臂膀，一暖一寒、一动一静，把她平时嘴硬不认的依赖全盘托出。",
+          "takeaway": "通过“排比记忆细节 + 冷暖感官意象对撞”，可以不着“爱”字却写出人物潜意识里最深切的不舍。"
+        }
+      },
+      "prefix": " said nothing about it. ",
+      "suffix": "",
+      "context_sentence": "She would miss the long amusing conversations in bed with Rhett when the ember of his cigar glowed in the dark. She would miss the comfort of his arms when she woke terrified from the dreams that she was running through cold mist."
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "分房导火索：腰围执念到借口守节",
+      "line_style": "solid",
+      "from_chapter": 50,
+      "from_pid": "c51-p004",
+      "from_exact": "\"I just won't have any more babies.\"",
+      "to_chapter": 50,
+      "to_pid": "c51-p025",
+      "to_exact": "It would mean that she would not have to have any more children.",
+      "note": "章节伊始斯嘉丽因嫌生育毁身材而发誓不再生孩子；听完阿什利痛斥瑞德的告白后，她迅速把“为阿什利守节”的浪漫幻想与“免于再孕”的私心合二为一。",
+      "from_prefix": "t the necessary inches. ",
+      "from_suffix": "",
+      "to_prefix": "e practical side of it. ",
+      "to_suffix": ""
+    },
+    {
+      "link_type": "coreference",
+      "label": "失言露馅：木场密谈被一眼看穿",
+      "line_style": "solid",
+      "from_chapter": 50,
+      "from_pid": "c51-p037",
+      "from_exact": "Well, look at Ashley Wilkes.",
+      "to_chapter": 50,
+      "to_pid": "c51-p040",
+      "to_exact": "\"You've been to the lumber office this afternoon, haven't you?\"",
+      "note": "斯嘉丽争执中急不择言搬出阿什利作楷模，瞬间让老辣的瑞德抓到破绽，当场点破她刚从木场见完阿什利回来。",
+      "from_prefix": "d--you'd be nice like-- ",
+      "from_suffix": " Melanie can't have any ",
+      "to_prefix": "",
+      "to_suffix": ""
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 50,
+      "paragraph_id": "c51-p018",
+      "summary_zh": "道德嫁祸下的窃喜：阿什利与斯嘉丽的彼此错读",
+      "note": "本段是两人情感错位的绝妙写照。阿什利宁可把斯嘉丽的市侩残忍全数推给瑞德“带坏了她”，以此保全心目中那个甜美无瑕的少女幻影；而斯嘉丽则欣然接受这份道德豁免，两人各自活在对彼此最舒适的误解里。",
+      "tags": [
+        "心理误读",
+        "人物反讽"
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "paragraph_id": "c51-p046",
+      "summary_zh": "婚床契约破裂：瑞德看透人心后的冷静抽离",
+      "note": "面对妻子单方面宣布分房，瑞德没有暴怒挽留，反而挑眉冷笑点破“我曾信守契约，如今毁约的是你”。这句话看似潇洒放手，实则是他自尊受创后立刻收起脆弱、竖起冷漠甲胄的自我防卫。",
+      "tags": [
+        "婚姻裂痕",
+        "心理防线"
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "paragraph_id": "c51-p054",
+      "summary_zh": "胜利后的空虚：斯嘉丽潜意识里的真正依恋",
+      "note": "斯嘉丽如愿以偿赢下了分房的“主权”，却在静下来的夜想中感到前所未有的孤寂。暗夜雪茄余烬与逃离冷雾噩梦的拥抱，无声揭示了一个连她自己都还不肯承认的真相：嘴上念着阿什利，灵魂却早已习惯栖息在瑞德身旁。",
+      "tags": [
+        "意象对照",
+        "情感伏笔"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 50,
+      "title": "第 51 章导读：木场密谈燃妄念，一纸分房裂鸳鸯",
+      "note_type": "summary",
+      "content": "### 本章脉络\n产后休养结束的斯嘉丽重整穿戴，却懊恼发现腰围再也勒不回十八寸半，遂暗暗发誓绝不再替瑞德生孩子。她迫不及待前往锯木场查账，借机与久违的阿什利独处。账本显出阿什利勉强保本而加拉格尔盈利丰厚，二人因是否该驱策囚犯劳工产生剧烈冲突。阿什利痛惜瑞德的铜臭“玷污”了斯嘉丽，情难自抑险些倾吐心意，又被道德感拉回而仓皇致歉。\n\n归途中的斯嘉丽脑中飞转，立刻将“为阿什利守节”的浪漫想象与“免于再孕”的私心合二为一，回家便在卧室向瑞德摊牌要求分房。敏锐的瑞德一眼看穿她刚去过木场，不仅用“马槽里的狗”冷嘲阿什利占着人心却毫无担当，更轻蔑宣称外面的花花世界多的是女人，随即转身回婴儿室逗弄孩子。如愿“取胜”的斯嘉丽留在空房里，想起从此再无暗夜雪茄微光与噩梦时的拥抱，终于伏椅失声痛哭。\n\n### 核心看点\n- **各自为营的自我欺骗**：阿什利为维护心中白月光，强行把斯嘉丽的冷酷归咎于瑞德；斯嘉丽乐得借阿什利的深情包装自己的私欲，两人的暧昧始终建立在精致的错读之上。\n- **分房摊牌的权力反转**：斯嘉丽本想拿夫妻关系当筹码拿捏瑞德，反被瑞德用冷酷的坦荡与潇洒抽身彻底击碎虚荣，巴特勒夫妇的婚姻自此走向名存实亡。\n- **章末意象照见真心**：暗夜雪茄余烬与冷雾噩梦中的怀抱，在全章尾声温柔又残忍地点破了斯嘉丽尚未自知的真实依恋。"
+    }
+  ],
+  "verification": {
+    "total_raw": 52,
+    "verified_count": 52,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "50": 50
+    }
+  }
+}

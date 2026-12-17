@@ -1,0 +1,2657 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p001",
+      "exact": "hickory",
+      "short_gloss": "n. 山核桃木",
+      "note": "美国南方传统露天烤肉最推崇的燃料木材，能为猪肉和羊肉熏出独特的甜醇木香。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p002",
+      "exact": "troughs",
+      "short_gloss": "n. 长槽，炭坑",
+      "note": "原指饲槽或长沟，此处写通宵闷烧、盛满玫瑰色炽热木炭的烤肉深坑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p002",
+      "exact": "spits",
+      "short_gloss": "n. 烤肉铁叉",
+      "note": "熟词僻义：非“吐痰”，指架在炭火上方用来穿肉并不断翻转的金属长钎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p002",
+      "exact": "sweltered",
+      "short_gloss": "v. 酷热难耐，闷汗",
+      "note": "生动对比卡尔弗特太太家毫无遮阴的烤肉晒场与威尔克斯家林荫盛宴的惬意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p002",
+      "exact": "The barbecue pits, which had been slowly burning since last night, would now be long troughs of rose-red embers, with the meats turning on spits above them and the juices trickling down and hissing into the coals.",
+      "short_gloss": "句法：推测情态与独立主格",
+      "note": "非限制性定语从句插入主谓之间；would 表“此刻想必已是”的推测；句末 with 引导两组并列现在分词短语，细腻勾勒烤肉声色香味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p003",
+      "exact": "trestled",
+      "short_gloss": "adj. 支架搭成的",
+      "note": "户外宴会常用的临时长桌，由宽木板架在锯木架（trestle）上铺以细麻桌布。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p003",
+      "exact": "hassocks",
+      "short_gloss": "n. 矮软垫凳",
+      "note": "从正屋搬到橡树林荫下的厚实脚凳或软坐垫，供不喜欢坐无靠背长凳的宾客使用。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p003",
+      "exact": "chitterlings",
+      "short_gloss": "n. 炸猪大肠",
+      "note": "美国南方黑奴饮食（后发展为灵魂食物）的代表菜肴，由清洗烹制的猪肠制成。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p003",
+      "exact": "satiate",
+      "short_gloss": "v. 彻底饱足，餍足",
+      "note": "较正式的及物动词，在此不带宾语作绝对用法，写出盛夏西瓜管够吃到撑的豪爽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p004",
+      "exact": "belch",
+      "short_gloss": "v. 打饱嗝",
+      "note": "早饭吃撑又勒紧束身衣后随时可能酿成的“社交灾难”，唯有老先生老太太才享有特权。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p005",
+      "exact": "the white house reared its perfect symmetry before her, tall of columns, wide of verandas, flat of roof, beautiful as a woman is beautiful who is so sure of her charm that she can be generous and gracious to all.",
+      "short_gloss": "修辞点睛：宅邸拟人化",
+      "note": "用一组优雅的古雅短语“形容词+of+名词”描绘对称建筑，再将整座庄园拟作笃定优雅的贵妇，为全章末尾的“疏离”埋下呼应。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人",
+        "句式对称"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "建筑拟人",
+            "三段式短语",
+            "关系从句后置"
+          ],
+          "plain_rewrite": "The symmetrical white house with tall columns, wide verandas, and a flat roof stood before her, looking as charming and welcoming as a confident woman.",
+          "why_it_works": "tall of columns, wide of verandas, flat of roof 的倒置“形容词+of+复数名词”节奏与宅邸的古典对称之美完全同构；who 定语从句从 woman 处后移，拉出从容舒展的语流，把建筑气度与十二橡树的待客之道融为一体。",
+          "takeaway": "写建筑或景物气场时，可用“高之于柱、阔之于廊”的凝练短语叠用，再嫁接同气质的人物明喻。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p005",
+      "exact": "mellowed",
+      "short_gloss": "adj. 历久温润的",
+      "note": "形容十二橡树经岁月沉淀出的从容华贵，与杰拉尔德新建的朴素塔拉形成反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p005",
+      "exact": "crinolines",
+      "short_gloss": "n. 硬衬蓬蓬裙",
+      "note": "19世纪南北战争前盛行的鲸骨或钢圈支撑大裙衬，常以材质直接代指盛装少女。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p005",
+      "exact": "banisters",
+      "short_gloss": "n. 楼梯扶手栏杆",
+      "note": "二楼弧形扶梯旁的精致栏杆，少女们伏在上面与楼下青年调笑，宛如画卷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p005",
+      "exact": "The wide hall which ran from front to back of the house was swarming with people, and as the O'Hara carriage drew up at the front steps, Scarlett saw girls in crinolines, bright as butterflies, going up and coming down the stairs from the second floor, arms about each other's waists, stopping to lean over the delicate handrail of the banisters, laughing and calling to young men in the hall below them.",
+      "short_gloss": "框式：独立主格与分词链",
+      "note": "长句以 saw girls ... going up and coming down 为主干，中间嵌 bright as butterflies 作后置补语，后接独立主格 arms about each other's waists 与三组现在分词，一镜到底拍活门厅动态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p007",
+      "exact": "thronged",
+      "short_gloss": "v. 挤满，云集",
+      "note": "比 crowded 更具群聚喧腾感的书面动词，写出阳光明媚的前廊宾客摩肩接踵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p007",
+      "exact": "governess",
+      "short_gloss": "n. 住家女教师",
+      "note": "在等级森严的南方种植园社会里，既是北方佬又当过受薪家庭教师，算“双重出身缺陷”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p007",
+      "exact": "ceaseless",
+      "short_gloss": "adj. 永不停歇的",
+      "note": "渲染整座老宅仿佛要被此起彼伏的攀谈、咯咯笑和少女尖叫撑破的狂欢气氛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p008",
+      "exact": "indiscriminately",
+      "short_gloss": "adv. 不加区分地",
+      "note": "霍妮连父亲带田间黑奴一概叫“宝贝（Honey）”，看似亲昵实则暴露其轻佻缺乏分寸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p009",
+      "exact": "poise",
+      "short_gloss": "n. 沉稳风度",
+      "note": "约翰·威尔克斯身上那份不动声色的优雅气场，反衬出女儿的局促做作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p012",
+      "exact": "britches",
+      "short_gloss": "n. 马裤（口语指男人）",
+      "note": "美国南方口语对 breeches 的拼读音变；“穿裤子的老处女”极尽刻薄讽刺弗兰克的娘娘腔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p013",
+      "exact": "bridling",
+      "short_gloss": "v. 仰头扭捏作态",
+      "note": "原指马被勒紧缰绳扬首挺胸，此处刻画苏埃伦故意摆出矜持矫揉样迎接追求者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p013",
+      "exact": "goggled",
+      "short_gloss": "v. 瞪圆双眼呆看",
+      "note": "弗兰克本去扶妹妹，冷不防挨了斯嘉丽一记明艳飞眼，当场愣成呆头鹅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p015",
+      "exact": "impertinent",
+      "short_gloss": "adj. 傲慢无礼的",
+      "note": "瑞德毫不回避、像审视货品般的目光，打破了所有南方绅士对淑女的敬而远之。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p016",
+      "exact": "swarthy",
+      "short_gloss": "adj. 皮肤黝黑的",
+      "note": "常带神秘或危险气质的面庞色泽，立刻把瑞德·巴特勒从苍白儒雅的南方男宾中区隔开来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p016",
+      "exact": "galleon",
+      "short_gloss": "n. 西班牙大帆船",
+      "note": "16-18世纪满载珍宝的重型武装商船，在海盗眼中既是猎物也是战利品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p016",
+      "exact": "scuttled",
+      "short_gloss": "v. 凿沉（船只）",
+      "note": "延续海盗暗喻，写瑞德目光中那股掠夺后扬长而去的冷酷果决。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p016",
+      "exact": "ravished",
+      "short_gloss": "v. 强占，蹂躏",
+      "note": "古典文学高阶词，赤裸点破瑞德眼神中毫不掩饰的男性侵略性与情欲审视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p016",
+      "exact": "his eyes were as bold and black as any pirate's appraising a galleon to be scuttled or a maiden to be ravished.",
+      "short_gloss": "修辞点睛：海盗明喻",
+      "note": "将瑞德的打量比作海盗估量待沉大船或待夺少女，一笔定调他危险而迷人的局外人魅力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "人物初登场"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "传奇明喻",
+            "动静双关",
+            "平行不定式"
+          ],
+          "plain_rewrite": "His dark eyes looked at her boldly, like a pirate sizing up a prize.",
+          "why_it_works": "动词 appraising 兼具商业估价与狩猎打量之冷峻；to be scuttled 与 to be ravished 形成音节对称的被动不定式双翼，将物质毁灭与情感占有并置，把斯嘉丽既惊又喜的悸动全部托出。",
+          "takeaway": "刻画反叛型魅力角色，可借极具职业/时代张力的动作比喻（如海盗估货），取代平淡的“眼神大胆”。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p016",
+      "exact": "There was a cool recklessness in his face and a cynical humor in his mouth as he smiled at her, and Scarlett caught her breath.",
+      "short_gloss": "关键剧情：瑞德初登场",
+      "note": "瑞德·巴特勒首次正面进入斯嘉丽视野；她本该为这种失礼注视动怒，却暗暗屏息，显出两人本性里的同类相吸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p018",
+      "exact": "scandalous",
+      "short_gloss": "adj. 丑闻缠身的",
+      "note": "“带点愉悦的丑闻感”精准道出名媛表面矜持、私下偏爱打听风流秘辛的心理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p020",
+      "exact": "jutting",
+      "short_gloss": "adj. 向前凸出的",
+      "note": "形象写出英迪娅尖削前伸的下巴，暗示她骨子里与斯嘉丽不相上下的倔强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p021",
+      "exact": "perfunctory",
+      "short_gloss": "adj. 敷衍了事的",
+      "note": "斯嘉丽过去对笨拙木讷的查尔斯顶多施舍例行公事的微笑，更显今日反常。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p021",
+      "exact": "vivacious",
+      "short_gloss": "adj. 活泼娇俏的",
+      "note": "社交场上最吃香的名媛特质，正是自卑内向男孩最难以抗拒的光芒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p021",
+      "exact": "He was a nice-looking boy with a riot of soft brown curls on his white forehead and eyes as deep brown, as clean and as gentle as a collie dog's.",
+      "short_gloss": "句法：所有格省略对比",
+      "note": "with 介词短语并列修饰外貌特征（a riot of curls 与 eyes）；句末 a collie dog's 省略中心词 eyes，以牧羊犬般湿润忠诚的眼神定格查尔斯的纯良。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p023",
+      "exact": "gallantries",
+      "short_gloss": "n. 讨好情话，风雅殷勤",
+      "note": "19世纪男子向淑女献殷勤时本该脱口而出的风趣赞美，查尔斯总在夜里事后补课。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p024",
+      "exact": "diffident",
+      "short_gloss": "adj. 怯懦局促的",
+      "note": "查尔斯哪怕面对早已私定默契的霍妮，依旧缺乏自信、缄默寡言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p024",
+      "exact": "proprietary",
+      "short_gloss": "adj. 宣示主权的",
+      "note": "霍妮在人前摆出“他是我的”的得意做派，反而令查尔斯暗生反感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p024",
+      "exact": "coquetries",
+      "short_gloss": "n. 卖弄风情，调情手段",
+      "note": "霍妮卖弄得太拙劣太不挑人，反而让生性羞怯的查尔斯觉着跌份。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p027",
+      "exact": "philandering",
+      "short_gloss": "v. 到处沾花惹草",
+      "note": "本指风流浪子的滥情，斯嘉丽故意拿来打趣呆头鹅查尔斯，瞬间满足其虚荣心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p029",
+      "exact": "deference",
+      "short_gloss": "n. 恭敬礼让",
+      "note": "南方绅士对名媛一贯流露的敬意，而瑞德眼神里恰恰把这层虚伪礼敬撕得精光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p030",
+      "exact": "shimmy",
+      "short_gloss": "n. 贴身女衬裙",
+      "note": "南方口语对法语 chemise 的音变，指紧贴皮肤的女性内衣，极私密的意象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p031",
+      "exact": "preening",
+      "short_gloss": "v. 对镜臭美，理妆",
+      "note": "原指鸟类用喙梳理羽毛，讽刺凯瑟琳在镜前咬红嘴唇卖弄风骚的可爱俗态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p032",
+      "exact": "corsage",
+      "short_gloss": "n. 礼服紧身胸衣",
+      "note": "熟词僻义：此处非现代汉语“手腕花”，而是19世纪女裙贴合上身的紧身胸衣部分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p033",
+      "exact": "a weather eye on",
+      "short_gloss": "短语. 暗中留神提防",
+      "note": "源自水手边操船边防风浪的习语，写凯瑟琳边说八卦边偷瞄隔壁老保姆的贼样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p038",
+      "exact": "not received",
+      "short_gloss": "短语. 不被名门接纳",
+      "note": "旧南方社交界最高等级的封杀令：体面人家绝不允许此人踏入客厅或名媛社交圈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p042",
+      "exact": "chaperon",
+      "short_gloss": "n. 陪护长辈女伴",
+      "note": "礼教规定未婚淑女与单身男子出游必须有年长女眷陪同，违背即视同失贞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p045",
+      "exact": "her hopes dashed",
+      "short_gloss": "短语. 期待落了空",
+      "note": "独立主格短语；斯嘉丽本盼着听香艳丑闻，听说人没干什么顿时有些扫兴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p046",
+      "exact": "called him out",
+      "short_gloss": "短语. 下战书约决斗",
+      "note": "旧南方荣誉法典下的固定说法：若妹妹清白受损，兄长必须向当事人发出决斗挑战。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p049",
+      "exact": "compromise",
+      "short_gloss": "v. 牵连毁损名节",
+      "note": "熟词僻义：非“妥协”，指制造孤男寡女独处把柄，好逼迫讲究体面的阿什利娶自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p050",
+      "exact": "ottoman",
+      "short_gloss": "n. 无靠背软矮凳",
+      "note": "四面无遮挡的红木软凳，便于斯嘉丽周围同时围坐一圈七位仰慕者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p050",
+      "exact": "redolent",
+      "short_gloss": "adj. 芳香馥郁的",
+      "note": "文学书面词，浓重肉汁香气四溢，烘托盛夏室外野宴的感官饱满度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p050",
+      "exact": "veered",
+      "short_gloss": "v. （风向）突然改变",
+      "note": "微风一偏转，炭火坑的白烟便飘进淑女堆，引来一阵娇滴滴的尖叫扑扇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p050",
+      "exact": "palmetto",
+      "short_gloss": "n. 棕榈叶蒲扇",
+      "note": "美国东南部盛产的矮棕榈叶片，晒干编成轻便雅致的夏季折扇或蒲扇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p051",
+      "exact": "elected",
+      "short_gloss": "v. 刻意挑选，决定",
+      "note": "熟词僻义：非“投票选举”，接不定式表精心权衡后选择“独坐一隅”，好聚拢最多男宾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p052",
+      "exact": "decorous",
+      "short_gloss": "adj. 端庄肃穆的",
+      "note": "形容已婚妇人的深色衣裙像庄重灰暗的音符，嵌在五彩斑斓的青春舞会里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p052",
+      "exact": "Matrons",
+      "short_gloss": "n. 已婚主妇，贵妇",
+      "note": "无论才十七岁还是古稀之年，只要结了婚就一律归入老成矜持的“主妇圈”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p052",
+      "exact": "genealogical",
+      "short_gloss": "adj. 家族谱系的",
+      "note": "南方老牌庄园社会热衷攀亲带故，闲谈最爱盘算谁家与谁家的血缘通婚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p052",
+      "exact": "obstetrical",
+      "short_gloss": "adj. 产科育儿的",
+      "note": "已婚妇女聚在花棚下窃窃交流的另一永恒主题：孕吐、生产与坐月子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p053",
+      "exact": "relegated",
+      "short_gloss": "v. 被打发降格到",
+      "note": "常带贬义色彩，写少女眼中婚后瞬间丧失魅力、被迫退居客厅角落的凄凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p053",
+      "exact": "staid",
+      "short_gloss": "adj. 沉闷古板的",
+      "note": "形容已婚女子穿上暗沉丝绸后变得死气沉沉、毫无半分鲜活少女气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p053",
+      "exact": "It did not occur to her that if she married Ashley she would automatically be relegated to arbors and front parlors with staid matrons in dull silks, as staid and dull as they and not a part of the fun and frolicking.",
+      "short_gloss": "句法：形式主语嵌套条件",
+      "note": "It 作形式主语，真正主语是 that 从句并内嵌 if 条件句；句尾 as staid and dull as they... 为形容词同位补语，直接揭示斯嘉丽婚前幻想的盲点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p054",
+      "exact": "superfluity",
+      "short_gloss": "n. 过剩，充溢",
+      "note": "书面词；裙下倾慕者多到溢出来，反而越发照出唯一想抓的那个人不在其中。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p056",
+      "exact": "masquerading",
+      "short_gloss": "v. 乔装假扮",
+      "note": "身材纤弱的梅兰妮套在硕大撑裙里，像极了偷穿母亲长裙玩过家家的小女孩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p056",
+      "exact": "vagrant",
+      "short_gloss": "adj. 散逸不羁的",
+      "note": "原义“流浪的”，在此雅致地指发网束得极紧、不许任何一缕小碎发垂落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p056",
+      "exact": "widow's peak",
+      "short_gloss": "n. 美人尖",
+      "note": "前额正中呈 V 字形向下延伸的发际线，将梅兰妮尖下巴心形脸映衬得更分明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p056",
+      "exact": "accentuated",
+      "short_gloss": "v. 突出强调，衬显",
+      "note": "深色密发与高颧骨、尖下巴形成强对比，令梅兰妮略显单薄却格外端庄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p056",
+      "exact": "She looked--and was--as simple as earth, as good as bread, as transparent as spring water.",
+      "short_gloss": "修辞点睛：三重朴素明喻",
+      "note": "全书最著名的梅兰妮定妆句：不借珠宝花朵，单用泥土、面包与泉水三个大地日常意象写尽她纯净无伪的灵魂底色。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "三重排比",
+        "白描意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三重明喻",
+            "破折号插白",
+            "日常意象"
+          ],
+          "plain_rewrite": "She seemed and actually was very simple, kind, and honest.",
+          "why_it_works": "破折号插入“--and was--”立刻粉碎了表里不一的可能；随后的 earth, bread, spring water 构成人类生存最本源的三重意象，音节短促平实，与前文斯嘉丽蝴蝶般的华丽矫饰形成全书最核心的人格反差。",
+          "takeaway": "赞美朴实厚重的人物性格，越是剥离华丽形容词、回归“泥土与面包”级的日常喻体，越有穿透力。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p057",
+      "exact": "organdie",
+      "short_gloss": "n. 蝉翼薄棉纱",
+      "note": "19世纪夏季女装常用的一种经浆洗处理、半透明且挺括蓬松的细棉纱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p057",
+      "exact": "earbobs",
+      "short_gloss": "n. 吊坠耳环",
+      "note": "美国南方常用方言词，指垂着金流苏、随走动在耳畔轻晃的耳坠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p057",
+      "exact": "eyes that had the still gleam of a forest pool in winter when brown leaves shine up through quiet water.",
+      "short_gloss": "修辞点睛：冬潭秋叶喻眸",
+      "note": "不用“明亮闪烁”写褐眸，而借冬日林间深潭透过静水微光的褐叶，赋予梅兰妮静水流深的沉稳之美。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "自然意象",
+        "静态写神"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "冷调微光",
+            "色彩呼应",
+            "时间定语"
+          ],
+          "plain_rewrite": "She had calm, shining brown eyes.",
+          "why_it_works": "still gleam 先将“静”与“光”熔于一词；接着用 winter forest pool 与水面下的 brown leaves 精确对应棕色虹膜的深邃光泽，让读者一眼看进梅兰妮安宁而忠贞的内心。",
+          "takeaway": "描摹眼睛时不妨把颜色放进特定季节与光影场景（如冬潭水底落叶），瞬间立起神韵。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p058",
+      "exact": "civil",
+      "short_gloss": "adj. 客套礼貌的",
+      "note": "熟词僻义：非“公民的”，斯嘉丽嫉火中烧，连对情敌敷衍一声基本礼貌都难以为继。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p059",
+      "exact": "redoubled",
+      "short_gloss": "v. 加倍，愈演愈烈",
+      "note": "越想移开目光越挪不开，于是越发肆意喧闹地和周围男生打情骂俏以掩饰煎熬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p061",
+      "exact": "furore",
+      "short_gloss": "n. 轰动，狂热旋风",
+      "note": "法意借词，形容斯嘉丽在全郡男青年中间掀起的狂热哄抢效应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "emboldened",
+      "short_gloss": "adj. 壮起胆子的",
+      "note": "受宠若惊的查尔斯得了斯嘉丽一笑，居然敢霸着右座不挪窝对抗双胞胎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "dislodged",
+      "short_gloss": "v. 被挤走，被赶离",
+      "note": "塔尔顿双胞胎连番夹击也撬不动死守在斯嘉丽右手的呆萌查尔斯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "smoldering",
+      "short_gloss": "adj. 暗自冒火的",
+      "note": "原指无明火焖烧，形容情敌之间礼貌面具底下随时炸裂的火药味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "chagrin",
+      "short_gloss": "n. 懊恼，憋屈",
+      "note": "受过良好教养的小姐发现自家舞伴叛逃却不得不绷住笑脸的委屈与失落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "defection",
+      "short_gloss": "n. 倒戈，临阵变节",
+      "note": "原本常用于军政叛逃的大词，幽默移用来调侃方丹兄弟集体抛弃门罗家姑娘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "jockeying",
+      "short_gloss": "v. 暗中抢占有利位置",
+      "note": "源自赛马骑师贴身卡位，生猛写出两兄弟在人群外围伺机插队的架势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p062",
+      "exact": "The Munroe girls were concealing their chagrin at the defection of the swarthy Fontaine boys, but they were annoyed at the way Tony and Alex stood about the circle, jockeying for a position near Scarlett should any of the others arise from their places.",
+      "short_gloss": "框式：省略if虚拟倒装",
+      "note": "后半句以分词 jockeying 作伴随状语，紧接 should any of the others arise... 构成省略 if 的将来虚拟条件倒装句，紧凑写出绅士们虎视眈眈抢位之态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p063",
+      "exact": "Fast",
+      "short_gloss": "adj. 轻浮放荡的",
+      "note": "熟词僻义：19世纪淑女圈内极具杀伤力的贬义评价，指故意招摇引诱多名男子的行为。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p063",
+      "exact": "clamored",
+      "short_gloss": "v. 娇声嚷嚷着吵闹",
+      "note": "门罗姐妹眼见不妙，拉着身旁男伴吵着去看花园水泉，实为战术撤退保全颜面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p064",
+      "exact": "cut her eye",
+      "short_gloss": "短语. 飞快斜眼一瞥",
+      "note": "美国南方口语鲜活表达，不转动脑袋仅眼珠一斜偷瞄阿什利有没有吃醋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p065",
+      "exact": "sardonic",
+      "short_gloss": "adj. 冷嘲讥诮的",
+      "note": "瑞德的招牌神态：仿佛全场只有他看穿斯嘉丽疯狂炫耀魅力背后的真实心碎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p067",
+      "exact": "Honey was a shrillvoiced sparrow and Scarlett a gleaming hummingbird.",
+      "short_gloss": "修辞点睛：双鸟隐喻对比",
+      "note": "在坠入情网的查尔斯眼里，旧未婚妻是聒噪灰暗的麻雀，眼前佳人却是流光溢彩的蜂鸟，一笔道尽爱情滤镜。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动物暗喻",
+        "反差对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "声色对比",
+            "鸟类隐喻",
+            "主观视角"
+          ],
+          "plain_rewrite": "Compared to Scarlett's charm, Honey seemed loud and plain.",
+          "why_it_works": "shrillvoiced sparrow 以听觉刺耳和毛色土灰作结，gleaming hummingbird 则集炫目羽色与灵动悬停于一身，短短十余词完成情人眼里旧爱退色、新欢夺目的心理切换。",
+          "takeaway": "表现视角人物的偏心比较，可用同纲不同科的动物喻体（麻雀 vs 蜂鸟）形成精准反差。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p069",
+      "exact": "somnolence",
+      "short_gloss": "n. 昏昏欲睡的倦意",
+      "note": "午后两点烈日与饱食后的集体松弛状态，为下一秒陡然爆发的政治争吵蓄势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p070",
+      "exact": "drawling",
+      "short_gloss": "v. 拖长腔调慢说",
+      "note": "南方贵族子弟标志性的松弛懒腔，表面柔和有礼，实则暗藏一触即燃的烈性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p070",
+      "exact": "languor",
+      "short_gloss": "n. 慵懒无力，倦怠",
+      "note": "与暴烈脾气对举：正午空气越是懒洋洋，骨子里随时准备决斗的杀气就越显惊心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p070",
+      "exact": "Moving from group to group, drawling in their soft voices, they were as handsome as blooded stallions and as dangerous.",
+      "short_gloss": "修辞点睛：纯种烈马明喻",
+      "note": "将南方世家子弟比作皮毛光亮却随时伤人的纯种公马，温柔嗓音与危险天性碰撞出迷人的野性张力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "表里反差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "驯化与野性",
+            "尾重补语",
+            "贵族群像"
+          ],
+          "plain_rewrite": "They moved calmly and spoke softly, but they were handsome and had dangerous tempers.",
+          "why_it_works": "前置分词 drawling in their soft voices 刻意铺垫温驯优雅的表象，句末却用“and as dangerous”单独悬垂收尾，像马刺骤然刺入，揭示旧南方绅士文化“礼貌之下藏血性”的本质。",
+          "takeaway": "在“as A as X and as B”结构中把更具颠覆性的形容词放在结尾，能制造陡然加重的余韵。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p071",
+      "exact": "lull",
+      "short_gloss": "n. 喧闹中的间隙",
+      "note": "人群各自昏昏欲睡谈话渐歇的空档，恰好成了杰拉尔德大嗓门的扩音器。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p072",
+      "exact": "Fort Sumter",
+      "short_gloss": "专名. 萨姆特堡",
+      "note": "位于南卡查尔斯顿港；1861年4月南军炮击该堡垒，正式引爆美国南北战争。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p074",
+      "exact": "impending",
+      "short_gloss": "adj. 迫在眉睫的",
+      "note": "悬在头顶、随时要落下来的战事阴云，男宾原被主人嘱咐今天只许谈风月不许提。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p074",
+      "exact": "bawled",
+      "short_gloss": "v. 敞开嗓门大吼",
+      "note": "粗豪直率的杰拉尔德嗓门炸雷般响起，一举掀翻整个早晨的克制默契。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p075",
+      "exact": "States' rights",
+      "short_gloss": "专名. 州权主义",
+      "note": "南方邦联论证自身有权脱离联邦及维护地方制度的核心政治学说，也是杰拉尔德最爱的口头禅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p076",
+      "exact": "Secession",
+      "short_gloss": "n. 脱离联邦独立",
+      "note": "特指1860-1861年美国南部十一州相继退出合众国组建美利坚联盟国的历史事件。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p076",
+      "exact": "haranguing",
+      "short_gloss": "v. 高谈阔论，激昂辩论",
+      "note": "带些厌烦感的词，写斯嘉丽眼中男人们没完没了地对着彼此发表政治演说。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p081",
+      "exact": "flippant",
+      "short_gloss": "adj. 轻率敷衍的",
+      "note": "斯嘉丽故意拿“每晚哭湿枕头”打趣糊弄，傻小子却一板一眼当成了真情告白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p081",
+      "exact": "wormed",
+      "short_gloss": "v. 如蚯蚓般悄悄钻进",
+      "note": "极为滑稽的动词，把害羞男孩手心出汗、小心翼翼在裙褶里摸她手的局促写活了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p081",
+      "exact": "acquiescence",
+      "short_gloss": "n. 默许，默认顺从",
+      "note": "斯嘉丽心思全在别处懒得抽手，在查尔斯眼里竟成了闺秀矜持的应允。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p083",
+      "exact": "surreptitious",
+      "short_gloss": "adj. 偷偷摸摸的",
+      "note": "斯嘉丽暗自悄悄四下张望，巴不得有哪个男生突然冒出来救她脱离苦海。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p085",
+      "exact": "Rosaries",
+      "short_gloss": "n. 玫瑰经祷文",
+      "note": "爱尔兰天主教家庭每天晚祷的标志性仪式；斯嘉丽连信口扯谎都顺手用上了教堂功课。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p089",
+      "exact": "rapture",
+      "short_gloss": "n. 狂喜陶醉",
+      "note": "查尔斯照小说想象姑娘听说“我爱你”必定晕倒尖叫，见她安稳坐着立刻陷入狂喜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p089",
+      "exact": "found his tongue",
+      "short_gloss": "短语. 终于能开口畅言",
+      "note": "平时一见女孩就卡壳的小伙子，第一次被幸福冲得话匣子大开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p091",
+      "exact": "finesse",
+      "short_gloss": "n. 手腕分寸，情调技巧",
+      "note": "法语借词；斯嘉丽嫌他连挑日子求婚都不懂风情，偏挑在她焦头烂额的烤肉宴上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p092",
+      "exact": "keeping him on the string",
+      "short_gloss": "短语. 吊着某人胃口",
+      "note": "把追求者当风筝或鱼儿般用细线牵着，既不拒死也不答应，留待他用。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p094",
+      "exact": "grappling",
+      "short_gloss": "v. 笨拙摸索抓握",
+      "note": "原指摔跤缠斗，极传神地嘲弄查尔斯在裙褶里摸索抓她手时的毛手毛脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p097",
+      "exact": "abashed",
+      "short_gloss": "adj. 窘迫羞愧的",
+      "note": "查尔斯先被这记不耐烦吓了一跳，随即自己脑补出全新甜蜜解释。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p097",
+      "exact": "rebuff",
+      "short_gloss": "n. 冷遇，断然推拒",
+      "note": "原本是实打实的冷脸回绝，偏偏被热恋冲昏头的查尔斯脑补成少女害羞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p097",
+      "exact": "reproof",
+      "short_gloss": "n. 责备，轻嗔",
+      "note": "“小心地回拧回去表示理解她的娇嗔”，将恋爱中的自我感动写得入木三分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p097",
+      "exact": "Charles felt a surge of masculinity such as he had never experienced, for this was the first time in his life that he had ever embarrassed any girl.",
+      "short_gloss": "句法：such as定语与完成框",
+      "note": "such as 作关系代词引导定语从句修饰 a surge of masculinity；后半句用 this was the first time that... 固定句式配过去完成时，反讽查尔斯的盲目得意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p099",
+      "exact": "bluestocking",
+      "short_gloss": "n. 卖弄学问的女学究",
+      "note": "18世纪起对热衷文学沙龙女性的戏称，在重娇媚的南方名媛看来等同“无趣书呆子”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p099",
+      "exact": "plied",
+      "short_gloss": "v. 卖力挥舞，殷勤使用",
+      "note": "查尔斯抓起扇子拼命扇风献殷勤，结果把美人头发都吹乱了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p100",
+      "exact": "negligent",
+      "short_gloss": "adj. 慵懒随性的",
+      "note": "熟词僻义：非贬义“疏忽大意”，而是赞美阿什利不经意却极优雅从容的绅士站姿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p101",
+      "exact": "babel",
+      "short_gloss": "n. 七嘴八舌的喧闹",
+      "note": "典出《圣经》巴别塔众语混杂故事，形容塔尔顿、方丹两家少年瞬间炸锅的抗议声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p104",
+      "exact": "unassailable",
+      "short_gloss": "adj. 无可置疑的",
+      "note": "阿什利在骑士团里的勇敢名声早已稳如磐石，否则这番反战言论当场就会惹出决斗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p104",
+      "exact": "clamor",
+      "short_gloss": "n. 喧嚣抗议声",
+      "note": "怒火中烧的青年们不肯善罢甘休，瞬间围着阿什利起哄争辩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p108",
+      "exact": "fumbling",
+      "short_gloss": "v. 摸索瞎找",
+      "note": "耳背老头憋了半天终于逮着话头谈打仗，激昂摸手杖准备起身雄辩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p109",
+      "exact": "stumped",
+      "short_gloss": "v. 柱拐蹒跚疾走",
+      "note": "动作感极强的词：麦克雷老先生柱着拐杖噔噔噔大步冲进战圈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p110",
+      "exact": "fire-eating",
+      "short_gloss": "adj. 好战狂热的",
+      "note": "美国内战前政治专用语，特指叫嚣立刻开战、绝不妥协的南方主战激进派（Fire-Eaters）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p110",
+      "exact": "bowels",
+      "short_gloss": "n. 肠道，肠胃",
+      "note": "耳背老兵毫无顾忌地在花枝招展的淑女面前高谈排泄问题，令女眷们尴尬涨红了脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p110",
+      "exact": "dysentery",
+      "short_gloss": "n. 痢疾",
+      "note": "残酷揭破浪漫骑士梦的硬核医学词——内战中死于痢疾等营地疫病的士兵远超战死人数。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p113",
+      "exact": "milled",
+      "short_gloss": "v. 挤作一团乱转",
+      "note": "形容情绪高涨的男女在树下如石磨般焦躁围拢晃动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p113",
+      "exact": "impassionedly",
+      "short_gloss": "adv. 情绪激昂地",
+      "note": "与瑞德“hands shoved deep in his trouser pockets”的绝对冷静构成剧场对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p113",
+      "exact": "glint",
+      "short_gloss": "n. 闪耀的微光",
+      "note": "写瑞德黑眼睛里一瞬掠过的冰冷戏谑——像大人看小孩挥木剑打仗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p113",
+      "exact": "tousled",
+      "short_gloss": "adj. 蓬松凌乱的",
+      "note": "斯图尔特争得红发乱翘，写尽年轻热血战士鲁莽可爱的草率劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p113",
+      "exact": "rabble",
+      "short_gloss": "n. 乌合之众，贱民",
+      "note": "南方贵族子弟对北方工厂工人、小商贩及新移民的傲慢轻蔑称呼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p114",
+      "exact": "bespoke",
+      "short_gloss": "v. 显露出，证明",
+      "note": "bespeak 的过去式，较庄重，表明瑞德那平直拖长的语调虽冷傲却纯属查尔斯顿名门出身。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p115",
+      "exact": "burlesqued",
+      "short_gloss": "v. 戏仿嘲弄",
+      "note": "精准点出瑞德的高明毒舌：用极度标准却过分夸张的绅士礼数把南方人的虚文反讽了个遍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p116",
+      "exact": "accorded",
+      "short_gloss": "v. 授予，给予",
+      "note": "即便厌恶他的傲慢，出于主人家教养仍不得不按规矩给外客发言礼遇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p117",
+      "exact": "Mason-Dixon Line",
+      "short_gloss": "专名. 梅森-迪克森线",
+      "note": "18世纪测绘的宾夕法尼亚与马里兰边界线，后成为美国北方自由州与南方蓄奴州的地理与文化分界。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p117",
+      "exact": "foundries",
+      "short_gloss": "n. 铸铁厂，冶炼厂",
+      "note": "制造大炮、枪管与弹药的现代军工命脉，农业为主的南部邦联当时几乎寥寥无几。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p117",
+      "exact": "tanneries",
+      "short_gloss": "n. 制革厂",
+      "note": "战争中军靴、马鞍、枪带全仰赖制革工业，瑞德一一数清南方农业国的致命短板。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p118",
+      "exact": "passel",
+      "short_gloss": "n. 一帮，一伙（贬）",
+      "note": "美国南方乡村口语词（parcel 的音变），配“蠢货”使用极传神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p120",
+      "exact": "Why, all we have is cotton and slaves and arrogance. They'd lick us in a month.",
+      "short_gloss": "关键剧情：冷眼揭破战局",
+      "note": "瑞德以冰冷现实主义撕碎“一个南方人能打二十个北方佬”的神话，预言全书即将到来的漫长败局与幻灭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p121",
+      "exact": "flicked",
+      "short_gloss": "v. 轻弹拂去",
+      "note": "全场怒火沸腾之际，瑞德慢条斯理掏手帕轻弹袖口灰尘，将傲慢挑衅演到骨子里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p121",
+      "exact": "ominous",
+      "short_gloss": "adj. 阴郁不祥的",
+      "note": "死一般的寂静过后，树林里响起暴风雨欲来般的低沉嗡鸣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p121",
+      "exact": "wrath",
+      "short_gloss": "n. 勃然大怒",
+      "note": "比 anger 更具烈度的古典词；斯嘉丽务实心底隐隐觉得他说得对，可脸面挂不住照样怒不可遏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p121",
+      "exact": "from under the arbor came a humming as unmistakable as that of a hive of newly disturbed bees.",
+      "short_gloss": "修辞点睛：蜂巢嗡鸣喻众怒",
+      "note": "用刚被捅破的马蜂窝发出嗡嗡闷响，传神写出老派庄园主妇们虽不便泼妇骂街却集体炸毛的威慑声浪。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "听觉明喻",
+        "群体反应"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉化群体情绪",
+            "倒装开句",
+            "自然喻体"
+          ],
+          "plain_rewrite": "The women under the arbor began to murmur angrily together.",
+          "why_it_works": "介词短语 from under the arbor 倒装前置，把视听焦点引向花棚阴影处；蜂巢意象既写出人数众多且声调低沉，又精准传达淑女表面矜持背后随时蜇人的敌意。",
+          "takeaway": "写守礼群体压抑着的众怒，不必用“大喊大叫”，用“受惊蜂巢的低嗡”更具张力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p122",
+      "exact": "lowering",
+      "short_gloss": "adj. 阴沉着脸的",
+      "note": "熟词僻义（此处读作 /ˈlaʊərɪŋ/）：非“降低”，专指双眉紧锁、面露凶光或乌云压顶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p123",
+      "exact": "heavily",
+      "short_gloss": "adv. 沉声压迫地",
+      "note": "斯图尔特忍着绅士风度一字一顿质问，声音里藏着拳头分量。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p125",
+      "exact": "unfeigned",
+      "short_gloss": "adj. 真诚不造作的",
+      "note": "瑞德对小年轻全是嘲讽，唯独面对豁达仁厚的约翰·威尔克斯露出了货真价实的敬意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p126",
+      "exact": "bowed like a dancing master, a bow that was graceful for so powerful a man, and as full of impertinence as a slap in the face.",
+      "short_gloss": "修辞点睛：礼仪化作耳光",
+      "note": "把最恭谨的鞠躬行礼写得如同一记响亮耳光，极致展现瑞德·巴特勒用优雅形式践踏虚伪礼法的功力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动作反讽",
+        "矛盾并置"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同位语展开",
+            "感官反差",
+            "性格定格"
+          ],
+          "plain_rewrite": "He bowed gracefully to the crowd, though his manner was actually very rude and insulting.",
+          "why_it_works": "主句先用 dancing master 勾出轻巧矫捷的身段，同位语 a bow that... 陡然翻出“体魄魁梧却优雅得刺眼”的冲突，最后以 slap in the face 的脆响收束，让全场男宾想发火却无从指责。",
+          "takeaway": "善用同位语对前文动作做二次定性反转，能用最省的笔墨写出“绵里藏针”的社交挑衅。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p127",
+      "exact": "blatantly",
+      "short_gloss": "adv. 明目张胆地",
+      "note": "斯嘉丽头一次冒出半分内疚，想起当年自己在政治集会上大摇大摆勾走斯图尔特。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p131",
+      "exact": "Borgias",
+      "short_gloss": "专名. 博尔吉亚家族",
+      "note": "文艺复兴时期以阴谋、冷酷与权术闻名于世的意大利豪门；读书人阿什利信手拈来，不料斯嘉丽竟当成佐治亚邻居姓氏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p134",
+      "exact": "incredulity",
+      "short_gloss": "n. 难以置信",
+      "note": "查尔斯听见心上人连欧洲显赫历史名门都不认识，瞬间震惊又难堪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p134",
+      "exact": "hamper",
+      "short_gloss": "v. 妨碍，拖累",
+      "note": "查尔斯立刻用爱意帮她开脱：女孩甜美乖巧就够了，念太多书反而折损魅力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p137",
+      "exact": "punctuated",
+      "short_gloss": "v. 时而穿插，间或打断",
+      "note": "熟词僻义：如标点般点缀隔断，写楼上卧室嗡嗡私语里时不时迸出一声咯咯惊呼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p137",
+      "exact": "stays",
+      "short_gloss": "n. 鲸骨束身衣",
+      "note": "由硬衬骨条支撑的紧身胸衣；全天宴会中途必须解开束带，姑娘们午睡才能喘匀气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p137",
+      "exact": "culminating",
+      "short_gloss": "v. 以……推向高潮",
+      "note": "从清早吃到夜晚、以盛大舞会收官的传统南方全天候乡间聚会。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p139",
+      "exact": "prowling",
+      "short_gloss": "v. 潜行窥探",
+      "note": "本指野兽鬼祟觅食，斯嘉丽自嘲别人都去美容觉，独她像做贼一样在宅子里乱溜达。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p140",
+      "exact": "adieux",
+      "short_gloss": "n. 礼貌道别（复）",
+      "note": "法语借词 adieu 的复数，带有一丝旧派名流讲究周全礼节的优雅质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p141",
+      "exact": "tryst",
+      "short_gloss": "n. 情人幽会",
+      "note": "古雅浪漫词汇，斯嘉丽原本期待的是花园月色下的告白，而非堆满沉闷厚书的暗黑书房。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p141",
+      "exact": "squatty",
+      "short_gloss": "adj. 矮胖敦实的",
+      "note": "专为穿大撑裙女宾准备的矮墩天鹅绒软椅，反衬出威尔克斯家男子座椅的瘦高阔大。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p144",
+      "exact": "quizzical",
+      "short_gloss": "adj. 饶有兴味又纳闷的",
+      "note": "阿什利站在门缝外打量她时脸上带着的一抹温和打趣，完全不知即将迎来的风暴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p146",
+      "exact": "unutterably",
+      "short_gloss": "adv. 难以言喻地",
+      "note": "强调少女对心上人那股近乎盲目狂热的崇拜与深爱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p148",
+      "exact": "incoherent",
+      "short_gloss": "adj. 支离破碎，语无伦次",
+      "note": "万千念头在脑子里乱蹿，偏偏捏不出一句完整的话说出口。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p150",
+      "exact": "forthright",
+      "short_gloss": "adj. 直率坦白的",
+      "note": "概括杰拉尔德爱尔兰天性的一词，在最紧要关头压倒了母亲教条的千般迂回。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p150",
+      "exact": "Suddenly she found her tongue and just as suddenly all the years of Ellen's teachings fell away, and the forthright Irish blood of Gerald spoke from his daughter's lips.",
+      "short_gloss": "关键剧情：斯嘉丽直白告白",
+      "note": "书房决战的转折引信：斯嘉丽抛弃淑女矜持规则直接表白，也是她身体里父系直率本性第一次冲破母系名门规训。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p152",
+      "exact": "For an instance there was a silence so acute it seemed that neither of them even breathed.",
+      "short_gloss": "框式：省略that结果状语",
+      "note": "so acute (that) it seemed... 省略连词 that 加快节奏；acute 形容静默锋利如针，瞬间把告白后的窒息凝固感拉满。（注：此处 instance 属原文拼写，等价 instant）",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p153",
+      "exact": "consternation",
+      "short_gloss": "n. 惊惶失措，大惊失色",
+      "note": "比 surprise 沉重得多，阿什利听见表白的一刻神情如同不得不亲手毙掉折断腿爱驹的杰拉尔德。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p154",
+      "exact": "unanimous",
+      "short_gloss": "adj. 全员一致的",
+      "note": "阿什利急中生智用“你是想集齐今天所有男人的心吗”来替双方找台阶下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p162",
+      "exact": "plucked at",
+      "short_gloss": "短语. 伸手轻扯，抓住",
+      "note": "惊慌失措、发不出声音时像孩子一样无助地拽住对方衣袖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p166",
+      "exact": "unhearing",
+      "short_gloss": "adj. 听而不闻、麻木的",
+      "note": "极精微的心理词：并非耳朵聋了，而是巨大打击令大脑拒收一切温柔安抚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p166",
+      "exact": "his words made no more impression than rain on glass.",
+      "short_gloss": "修辞点睛：雨打玻璃喻麻木",
+      "note": "将阿什利温柔而满怀怜惜的解释比作落在玻璃上的雨点，滑落即逝不留半点印痕，精准刻画心碎瞬间的听觉屏蔽。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感明喻",
+        "心理创伤"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "比较否定",
+            "冷质阻隔意象",
+            "精微知觉"
+          ],
+          "plain_rewrite": "She did not really hear or feel anything he was saying.",
+          "why_it_works": "no more ... than 否定比较句让印象彻底归零；玻璃光滑坚硬、冰凉隔绝，雨水密密砸下却透不进分毫，比“左耳进右耳出”高明得多地写出了休克般的感情封闭。",
+          "takeaway": "写极度震惊导致“话听不进去”，可以寻找“液体/声波撞击透明隔断”的物理意象。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p167",
+      "exact": "remoteness",
+      "short_gloss": "n. 疏离遥远感",
+      "note": "阿什利最让斯嘉丽着迷又抓狂的特质：人就在眼前，灵魂却远在云端。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p173",
+      "exact": "pressed him on",
+      "short_gloss": "短语. 逼着他继续说",
+      "note": "不回答反而变成无形逼供，迫使阿什利讲出那番伤人却诚实的肺腑剖白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p182",
+      "exact": "blot out",
+      "short_gloss": "短语. 彻底遮蔽吞没",
+      "note": "怒火一起，便如浓墨打翻般把羞愧、疑惑和理智全数抹黑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p183",
+      "exact": "cad",
+      "short_gloss": "n. 卑鄙小人，负心汉",
+      "note": "19世纪英美上流社会极重的人格侮辱：对女子失礼、不守诺言的无赖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p185",
+      "exact": "elemental",
+      "short_gloss": "adj. 原始自然力般的",
+      "note": "阿什利一语点破斯嘉丽的本质：如地水火风般野性炽烈，令温文软弱的他既着迷又畏惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p185",
+      "exact": "Why you are as elemental as fire and wind and wild things",
+      "short_gloss": "修辞点睛：火风野物喻天性",
+      "note": "阿什利对斯嘉丽最精准的灵魂判词：她不属于礼教沙龙，而是属于火、风与荒野的原始生命。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "核心主题",
+        "自然意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "多义形容词",
+            "连词堆叠",
+            "灵魂定性"
+          ],
+          "plain_rewrite": "You are extremely passionate and untamed.",
+          "why_it_works": "elemental 一词在全书分量极重，兼含“基本元素”与“暴烈自然力”双重意味；三个并列宾语用两个 and 连起（polysyndeton），刻意放慢节奏，宛如礼赞斯嘉丽野蛮不屈的生命力。",
+          "takeaway": "在关键人物剖析台词中，用“A and B and C”的多重连词列举天然元素，可制造庄重而宿命的诗意。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p186",
+      "exact": "misdeeds",
+      "short_gloss": "n. 鲁莽恶行",
+      "note": "暗指奥哈拉爱尔兰先祖因暴烈脾气惹祸甚至丢掉性命的家族宿命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p186",
+      "exact": "well-bred",
+      "short_gloss": "adj. 教养良好的名门",
+      "note": "母亲罗比拉德家族的法国贵族克制修养，在此刻被斯嘉丽体内的爱尔兰怒火彻底冲垮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p186",
+      "exact": "There was nothing in her now of the well-bred Robillards who could bear with white silence anything the world might cast.",
+      "short_gloss": "句法：隔断定语与长后移",
+      "note": "nothing ... of 被 in her now 隔断；定语从句中 bear 的宾语 anything... 被状语 with white silence 后置拉出平衡感，冷峻对比母系“惨白沉默”与斯嘉丽的暴烈喷发。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p187",
+      "exact": "mealymouthed",
+      "short_gloss": "adj. 虚伪嘴软、拐弯抹角",
+      "note": "斯嘉丽破口大骂梅兰妮只会怯生生说“是”与“否”，专生一窝同样软弱的小崽子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p189",
+      "exact": "be damned to you",
+      "short_gloss": "短语. 去你的，见鬼去吧",
+      "note": "撕破一切淑女伪装后的粗野回呛，也是她彻底失控失去理智的标志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p190",
+      "exact": "crossed the borders of",
+      "short_gloss": "短语. 越过……的界限",
+      "note": "即便在暴怒中，她内心也隐隐承认阿什利从始至终严守“友善边界”，从未撩拨承诺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p190",
+      "exact": "whey-faced",
+      "short_gloss": "adj. 面如乳清般寡淡苍白",
+      "note": "乳清呈惨白微黄水色，极具侮辱性地贬损情敌梅兰妮毫无明艳生机。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p190",
+      "exact": "precepts",
+      "short_gloss": "n. 教条，行为准则",
+      "note": "母亲与嬷嬷千叮万嘱的“永远别让男人看出你喜欢他”，此刻后悔得肝肠寸断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p190",
+      "exact": "scorching",
+      "short_gloss": "adj. 火辣灼人的",
+      "note": "仿佛脸皮被人用烙铁烫过一般的耻辱感，令十六岁骄傲的斯嘉丽无地自容。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p192",
+      "exact": "lowdown",
+      "short_gloss": "adj. 下作卑鄙的",
+      "note": "美式口语里极其难听的贬损词，急昏头的淑女一时竟想不出更脏的话骂人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p194",
+      "exact": "He put out his hand toward her and, as he did, she slapped him across the face with all the strength she had.",
+      "short_gloss": "关键剧情：耳光决裂瞬间",
+      "note": "爱的表白彻底堕入羞愤报复；这一记耳光既打碎了她少女时期玫瑰色的阿什利美梦，也把她推向随后一连串荒唐决定。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p194",
+      "exact": "desolation",
+      "short_gloss": "n. 荒凉死寂，心灰意冷",
+      "note": "暴怒发泄完之后紧随而至的空洞废墟感，写活冲动报复后的自我反噬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p194",
+      "exact": "The noise cracked like a whip in the still room and suddenly her rage was gone, and there was desolation in her heart.",
+      "short_gloss": "修辞点睛：鞭响骤寂写心灰",
+      "note": "前段以皮鞭炸裂般的听觉冲击定格耳光，随即“suddenly”陡转直下，声浪消失，只留死寂般的荒芜。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "声效骤转",
+        "情绪落差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟声脆响",
+            "情绪断崖",
+            "空间反衬"
+          ],
+          "plain_rewrite": "The slap sounded very loud in the quiet room, and immediately she stopped feeling angry and felt empty instead.",
+          "why_it_works": "cracked like a whip 将巴掌声与静室形成爆裂反差，动词 crack 自带瞬时破裂感；紧接着 rage was gone 与 desolation 形成极速冷却，写出伤人者比被打者更迅速坠入空虚的心理真实。",
+          "takeaway": "情绪爆发顶点往往紧跟着骤冷的真空，先写“一声脆响”，再写“瞬间荒凉”，最能打动人心。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p196",
+      "exact": "stricken",
+      "short_gloss": "adj. 受创痛极的",
+      "note": "阿什利被扇后非但没发火反而轻轻吻了她手指才离开，那副悲凉神色将缠绕她一生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p197",
+      "exact": "enormity",
+      "short_gloss": "n. 荒唐骇人的严重性",
+      "note": "易错高阶词：正统义指罪行或荒谬举动“极其严重、出格的程度”，并非单纯指体积巨大。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p198",
+      "exact": "titters",
+      "short_gloss": "n. 做作矫情的窃笑",
+      "note": "专带轻蔑意味的娇笑声，斯嘉丽一想到自己跟平时看不起的霍妮竟是一路货色便羞愤交加。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p198",
+      "exact": "thwarted",
+      "short_gloss": "adj. 挫败受阻的",
+      "note": "十六岁娇纵大小姐人生头一遭求而不得的暴怒与羞辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p198",
+      "exact": "spectacle",
+      "short_gloss": "n. 众人眼中的笑柄",
+      "note": "搭配 make a public spectacle of oneself，意指大庭广众下出尽洋相、供人看戏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p199",
+      "exact": "cherubs",
+      "short_gloss": "n. 胖小天使雕饰",
+      "note": "花瓷碗上那两个似笑非笑的小天使浮雕，仿佛也在嘲笑她的狼狈，令她一把抓起砸烂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p202",
+      "exact": "passage",
+      "short_gloss": "n. 激烈交锋插曲",
+      "note": "熟词僻义：非“走廊”或“段落”，瑞德拿戏剧/比武雅词戏谑刚才那场撕心裂肺的对白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p203",
+      "exact": "semblance",
+      "short_gloss": "n. 勉强维系的外壳",
+      "note": "魂都吓飞了还强打精神拼凑出几分名媛架子（rally her forces into a semblance of dignity）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p205",
+      "exact": "persona non grata",
+      "short_gloss": "拉丁语. 不受欢迎的人",
+      "note": "国际外交礼仪常用拉丁词，瑞德借此自嘲自己在院子里被众人敌视，极显其学识与促狭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p208",
+      "exact": "Eavesdroppers",
+      "short_gloss": "n. 偷听壁角者",
+      "note": "原指躲在屋檐滴水处（eavesdrop）偷听屋内谈话的人；瑞德接过话头坦然认领偷听者身份。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p210",
+      "exact": "apt",
+      "short_gloss": "adj. 恰如其分、犀利的",
+      "note": "骂他“不是绅士”，瑞德欣然笑纳并立刻反将一军：“而小姐你也不是淑女。”",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p210",
+      "exact": "tempestuous",
+      "short_gloss": "adj. 暴风雨般猛烈的",
+      "note": "瑞德比任何人（包括阿什利）更欣赏斯嘉丽炽热暴烈的真面目。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p210",
+      "exact": "wretch",
+      "short_gloss": "n. 窝囊可怜虫",
+      "note": "瑞德毫不客气贬低畏首畏尾的阿什利，一语道破两位男主截然相反的价值观。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p210",
+      "exact": "He should thank God on bended knee for a girl with your--how did he put it?--'passion for living,' but being a poor-spirited wretch--",
+      "short_gloss": "框式：插白与悬置分词",
+      "note": "破折号打断嵌入讽刺反问 how did he put it?；转折后以 being a poor-spirited wretch 现在分词作原因状语，又被第二道破折号故意截断收尾，令反讽悬于空中。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p214",
+      "exact": "vinaigrette",
+      "short_gloss": "n. 嗅盐小香瓶",
+      "note": "重要熟词僻义：现代多指“油醋沙拉汁”，19世纪淑女语境下指内置挥发氨盐与香料、防止晕倒的镂空小银瓶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p217",
+      "exact": "hubbub",
+      "short_gloss": "n. 七嘴八舌的喧哗",
+      "note": "象声词感极强，写远处人群陡然炸开锅般的追问声浪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p217",
+      "exact": "exultant",
+      "short_gloss": "adj. 狂喜振奋的",
+      "note": "和平终结、战争来临非但没让南方青年害怕，反而激发了猎场般的狂喜嘶吼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p217",
+      "exact": "Rebel yell",
+      "short_gloss": "专名. 南部邦联战吼",
+      "note": "南北战争中南军发起冲锋时的标志性高亢呼啸声，多脱胎于南方猎狐的呼哨，全书首次在此响起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p220",
+      "exact": "A heavy warm somnolence lay over the house, as if it slept at ease like the girls, until night when it would burst into its full beauty with music and candle flames.",
+      "short_gloss": "修辞点睛：宅邸沉睡的反讽",
+      "note": "写宅邸正像姑娘们一样酣睡静待夜间的烛光舞会，可读者与窗外马蹄已知今晚根本不会有舞会——极致的悲剧反讽。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "宅邸拟人",
+        "暴风雨前静"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反讽静谧",
+            "比喻睡意",
+            "烛火意象"
+          ],
+          "plain_rewrite": "The house was very quiet and warm during the afternoon nap before the evening dance.",
+          "why_it_works": "somnolence 是无形的抽象名词，动词 lay 却将其化作厚重棉被盖在屋顶；burst into its full beauty 与前文斯嘉丽看到的“战马奔出”刚柔并撞，暗示旧南方的和平盛夏就在这一刻戛然而止。",
+          "takeaway": "转折点前刻意渲染一笔“安稳静候盛放的错觉”，能成倍放大命运改道的冲击力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p222",
+      "exact": "jibed",
+      "short_gloss": "v. 讥讽嘲弄地回响",
+      "note": "瑞德那句“偷听者常听到真材实料”像根刺一样在她耳边嘲笑着回荡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p224",
+      "exact": "take up for",
+      "short_gloss": "短语. 替某人说话袒护",
+      "note": "美式常用口语“护短/辩白”；梅兰妮真心护着她，在多疑的斯嘉丽听来却是猫哭耗子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p225",
+      "exact": "out-and-out",
+      "short_gloss": "adj. 彻头彻尾的",
+      "note": "斯嘉丽宁可挨霍妮的直白毒舌，也受不了梅兰妮居高临下的善意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p225",
+      "exact": "cattiness",
+      "short_gloss": "n. 尖酸刻薄，使小坏",
+      "note": "由 catty 派生的名词，专指女性之间表面轻柔、暗里挠人的刻薄话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p226",
+      "exact": "tartly",
+      "short_gloss": "adv. 酸溜溜、尖刻地",
+      "note": "源自酸味（tart），恰如其分写出霍妮被梅兰妮噎住后嗓门拔高回呛的酸劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p229",
+      "exact": "carrying on with",
+      "short_gloss": "短语. 胡乱勾搭调情",
+      "note": "南方保守派责备女孩放肆勾引多个男人的常用口语表达。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p233",
+      "exact": "aggrieved",
+      "short_gloss": "adj. 愤愤委屈的",
+      "note": "赫蒂·塔尔顿想到家里双胞胎哥哥都迷恋斯嘉丽，顿觉平白受了天大委屈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p233",
+      "exact": "give a rap about",
+      "short_gloss": "短语. 丝毫在乎",
+      "note": "口语习语，几乎总用于否定或疑问句，表示“压根没把……放在心上”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p235",
+      "exact": "simpleton",
+      "short_gloss": "n. 糊涂虫，傻大姐",
+      "note": "斯嘉丽一向看轻霍妮在男人面前蠢笨，没料到女人在同性八卦上的嗅觉竟如此毒辣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p235",
+      "exact": "mortification",
+      "short_gloss": "n. 奇耻大辱，羞愤交加",
+      "note": "书面重词：在女生私密圈里被拆穿“痴心倒贴阿什利”比书房被打脸痛苦十倍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p235",
+      "exact": "giving tongue",
+      "short_gloss": "短语. 狂吠追咬（猎犬）",
+      "note": "狩猎行话：猎犬嗅见猎物踪迹便大声狂吠招呼同伴；喻霍妮六点前就会把丑事传遍全郡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p235",
+      "exact": "Men could be trusted to keep their mouths shut, even men like Mr. Butler, but with Honey Wilkes giving tongue like a hound in the field, the entire County would know about it before six o'clock.",
+      "short_gloss": "关键剧情：恐惧全郡嘲笑",
+      "note": "推动斯嘉丽急促改嫁查尔斯的真正隐形推手：她不怕被男人看到失态，最怕沦为全郡女伴茶余饭后的笑柄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p235",
+      "exact": "Clammy",
+      "short_gloss": "adj. 湿冷黏腻的",
+      "note": "惊恐与屈辱吓出一身冷汗，湿黏黏地沿着肋骨滑落下去的生理质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p236",
+      "exact": "measured",
+      "short_gloss": "adj. 沉稳克制的",
+      "note": "熟词僻义：形容嗓音语速拿捏稳妥、字字分明，在叽喳女生堆里更显梅兰妮的定力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p236",
+      "exact": "reproving",
+      "short_gloss": "adj. 带责备意味的",
+      "note": "虽然不喜流言，梅兰妮却温言柔声地制止小姑子，显出骨子里的温柔原则。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p240",
+      "exact": "white trash",
+      "short_gloss": "短语. 穷白人（旧南方蔑称）",
+      "note": "蓄奴制种植园社会最底层的贫苦白人称谓；斯嘉丽自觉今日撒泼吵架丢尽了名媛体统。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p241",
+      "exact": "stealthily",
+      "short_gloss": "adv. 悄无声息地",
+      "note": "攥紧硬衬裙摆免得布料摩擦沙沙作响，像受惊猫科动物般悄悄倒退溜走。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p242",
+      "exact": "ammunition",
+      "short_gloss": "n. 攻击把柄，弹药",
+      "note": "比喻用法：一旦半途灰溜溜回家，正好白给那帮长舌妇递上笑话自己的新炮弹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p243",
+      "exact": "Samson",
+      "short_gloss": "专名. 《圣经》大力士参孙",
+      "note": "旧约英雄参孙临死推倒非利士神庙巨柱与敌人同归于尽；斯嘉丽砸着门廊白柱发出同款狠愿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p244",
+      "exact": "part and parcel of",
+      "short_gloss": "短语. 密不可分的部分",
+      "note": "法律古语遗留的高级习语；爱意骤灭时，阿什利与整个嘲笑她的威尔克斯家族融为一体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p245",
+      "exact": "braced",
+      "short_gloss": "v. 咬牙挺住，振作",
+      "note": "硬起心肠、攥紧双拳准备重新走回那个虎狼般的二楼闺房。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p246",
+      "exact": "geranium",
+      "short_gloss": "adj. 鲜红如天竺葵的",
+      "note": "以常见花卉名直接作形容词用，写傻男孩为战争消息激动涨得通红的脸膛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p250",
+      "exact": "didoes",
+      "short_gloss": "n. 胡闹把戏（口语）",
+      "note": "19世纪美式口语，意为“胡折腾、幺蛾子”；心碎的斯嘉丽眼里，林肯调兵七万五全是男人的无聊把戏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p255",
+      "exact": "sooty",
+      "short_gloss": "adj. 乌黑浓密的",
+      "note": "原指烟灰黑，写浓密黝黑如刷墨的长睫毛在月光或树影下轻颤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p256",
+      "exact": "piercingly",
+      "short_gloss": "adv. 锐利穿透地",
+      "note": "直愣愣盯着他却穿透过去，眼神早已飞回十二橡树仇恨与盘算的世界。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p258",
+      "exact": "fret",
+      "short_gloss": "v. 忧心烦躁",
+      "note": "傻呼呼的未婚夫叮嘱她“别操心”，以为她苍白发抖全是因为舍不得自己上战场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p258",
+      "exact": "howling",
+      "short_gloss": "v. 鬼哭狼嚎，嗷嗷逃窜",
+      "note": "查尔斯狂热豪言“一个月内就把北方佬打得鬼哭狼嚎”，再一次回响出前文瑞德的冷笑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p259",
+      "exact": "sufficed",
+      "short_gloss": "v. 足够打发了",
+      "note": "她灵魂出窍般随口敷衍了一声“哦”，对昏了头的追求者已经绰绰有余。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p260",
+      "exact": "A frost lay over all her emotions and she thought that she would never feel anything warmly again.",
+      "short_gloss": "修辞点睛：寒霜冰封情感",
+      "note": "盛夏灼热午后却写出一层寒霜覆盖全副感情，与前文“炽烈怒火”形成极端温差，为她冷血答应婚事定调。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷感隐喻",
+        "情绪冻结"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反季气候隐喻",
+            "无声覆盖",
+            "绝对副词"
+          ],
+          "plain_rewrite": "She felt completely cold and numb inside and thought she would never care again.",
+          "why_it_works": "动词 lay 再次化虚为实（前文是 somnolence lay，此处是 frost lay），悄然将四月乔治亚暖春逼成严冬；warmly 一词呼应 frost，精准传达少年心碎时“以为此生再也不会爱了”的绝决幻觉。",
+          "takeaway": "表现狂怒后的彻底冷漠，用“一层薄霜悄然覆上”比直接写“心里冷冰冰”更具季节错位感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p261",
+      "exact": "Atlanta Gate City Guard",
+      "short_gloss": "专名. 亚特兰大城门卫队",
+      "note": "历史真实存在的一支亚特兰大名流志愿步兵连（1854年建），后编入乔治亚州第1志愿步兵团。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p262",
+      "exact": "undoing",
+      "short_gloss": "n. 彻底沦陷，毁灭",
+      "note": "带宿命意味的高阶名词：那两排扑闪的黑睫毛彻底击溃了查尔斯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p264",
+      "exact": "veiled",
+      "short_gloss": "adj. 遮掩莫测的",
+      "note": "眼帘低垂仿佛罩上一层薄纱，将内心的算计、复仇快感与麻木严严实实藏进柔顺外表。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p264",
+      "exact": "\"I wouldn't want to wait,\" she said and her eyes were veiled.",
+      "short_gloss": "关键剧情：仓促应允早婚",
+      "note": "斯嘉丽以报复阿什利、霍妮与梅兰妮的唯一动机草率许下闪电婚约，开启日后一连串始料未及的寡妇与乱世命运。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p265",
+      "exact": "gigged frog",
+      "short_gloss": "短语. 被渔叉叉住的青蛙",
+      "note": "南方乡野用多齿长柄鱼叉（gig）夜间照蛙叉鱼的意象，冷酷讽刺查尔斯受宠若惊张大嘴的傻样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p265",
+      "exact": "detachedly",
+      "short_gloss": "adv. 冷眼抽离地",
+      "note": "正谈婚论嫁的生死大事，心神却飘在三尺外冷静打量对方的滑稽嘴脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p267",
+      "exact": "unmaidenly",
+      "short_gloss": "adj. 有违淑女矜持的",
+      "note": "旧时代礼教观念认为体面姑娘绝不该当面回答“你爱不爱我”这种直白问题。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p267",
+      "exact": "caper",
+      "short_gloss": "v. 雀跃蹦跳",
+      "note": "像撒欢山羊般当场乱蹦乱跳，生动刻画老实人突然中大奖的狂喜失态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p271",
+      "exact": "ominously",
+      "short_gloss": "adv. 阴沉不祥地",
+      "note": "听到要跟梅兰妮合办双人婚礼，斯嘉丽眼底寒光一闪，险些压不住狠话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p271",
+      "exact": "blunderings",
+      "short_gloss": "n. 莽撞蠢举",
+      "note": "傻呼呼的查尔斯还自觉惭愧，不断自责笨嘴拙舌惹未来新娘扫兴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p274",
+      "exact": "radiantly",
+      "short_gloss": "adv. 满面荣光地",
+      "note": "查尔斯人生中最璀璨真诚的爱意凝视，可惜给了一个完全心如死灰的女人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p274",
+      "exact": "detachment",
+      "short_gloss": "n. 奇异的抽离冷漠",
+      "note": "与前文“牛犊”意象首尾呼应，映衬出一热一冰、至纯至冷的残酷婚姻起点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p278",
+      "exact": "threshold",
+      "short_gloss": "n. 门槛（婚俗抱跨门）",
+      "note": "西方传统婚礼中，新郎要亲手抱起新娘跨过新家门槛，象征她一生的归属已彻底断念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p278",
+      "exact": "The white house reared its tall columns before her, seeming to withdraw with dignified aloofness from her.",
+      "short_gloss": "修辞点睛：柱廊退却收尾",
+      "note": "与第 5 段庄园张开怀抱的拟人遥相呼应，十二橡树庄重而冷淡地从她面前退隐，象征理想家园的永远丧失。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "首尾呼应",
+        "移情拟人"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "开合呼应",
+            "动词反差",
+            "移情收束"
+          ],
+          "plain_rewrite": "The white house with its tall columns stood in front of her, looking cold and distant now.",
+          "why_it_works": "重用第 5 段的“reared”动词构成精确镜像，但将“generous and gracious”换成“withdraw with dignified aloofness”，建筑本身并未移动，退走的是斯嘉丽内心因赌气婚约而断绝的归宿希望。",
+          "takeaway": "在长篇章节首尾使用同一组建筑意象并反转其拟人态度，能产生宿命轮回的厚重感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p278",
+      "exact": "hurtingly",
+      "short_gloss": "adv. 刺痛揪心地",
+      "note": "全章最后一段的关键词：成年人的真实爱意不再是骄纵炫耀，而是伴着锥心剧痛才破壳而出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 5,
+      "paragraph_id": "c06-p278",
+      "exact": "She loved Ashley and she knew she loved him and she had never cared so much as in that instant when she saw Charles disappearing around the curved graveled walk.",
+      "short_gloss": "句法：and连推与定语嵌套",
+      "note": "连用两个 and 形成情感三连推（loved -> knew she loved -> never cared so much）；句末 never ... so much as in that instant when... 以“未婚夫走远找爹提亲”的反讽瞬间锁定全章最痛的顿悟。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "十二橡树的开合镜像",
+      "line_style": "solid",
+      "from_chapter": 5,
+      "from_pid": "c06-p005",
+      "from_exact": "the white house reared its perfect symmetry before her",
+      "to_chapter": 5,
+      "to_pid": "c06-p278",
+      "to_exact": "The white house reared its tall columns before her, seeming to withdraw with dignified aloofness from her.",
+      "note": "首尾精确呼应：初来时十二橡树如自信贵妇向她敞开优雅怀抱；黄昏时因她赌气答应查尔斯求婚，同一座白宅仿佛冷漠抽身退开，宣告她与理想家园永别。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "瑞德的“彻底看穿”",
+      "line_style": "solid",
+      "from_chapter": 5,
+      "from_pid": "c06-p030",
+      "from_exact": "He looks as if--as if he knew what I looked like without my shimmy",
+      "to_chapter": 5,
+      "to_pid": "c06-p208",
+      "to_exact": "Eavesdroppers often hear highly entertaining and instructive things",
+      "note": "门厅初见时她便惊觉瑞德似能剥开淑女伪装直视赤裸本性；午后他果真躲在书房沙发后听尽了她最直白、最失态的一场剖白与暴怒。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "冷血预言撞上征兵号角",
+      "line_style": "solid",
+      "from_chapter": 5,
+      "from_pid": "c06-p117",
+      "from_exact": "there's not a cannon factory south of the Mason-Dixon Line?",
+      "to_chapter": 5,
+      "to_pid": "c06-p249",
+      "to_exact": "Mr. Lincoln has called for men, soldiers--I mean volunteers-- seventy-five thousand of them!",
+      "note": "瑞德中午刚在橡树林点破南方全无工业底牌；话音未落不过几小时，信使策马带来林肯征召七万五千名志愿兵的急报，烤肉派对当场转入战时状态。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "占有欲与恋爱观错位",
+      "line_style": "dashed",
+      "from_chapter": 5,
+      "from_pid": "c06-p099",
+      "from_exact": "The way to get a man interested and to hold his interest was to talk about him, and then gradually lead the conversation around to yourself-- and keep it there.",
+      "to_chapter": 5,
+      "to_pid": "c06-p176",
+      "to_exact": "You would want all of a man, Scarlett, his body, his heart, his soul, his thoughts.",
+      "note": "斯嘉丽以为爱情是把话题和目光牢牢锁死在自己身上的游戏；阿什利却冷峻看穿这股吞噬一切的占有欲会彻底毁掉两人的婚姻。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "挥之不去的“待宰牛犊”意象",
+      "line_style": "dashed",
+      "from_chapter": 5,
+      "from_pid": "c06-p028",
+      "from_exact": "never dreaming that she was thinking he looked like a calf waiting for the butcher.",
+      "to_chapter": 5,
+      "to_pid": "c06-p274",
+      "to_exact": "in her queer detachment she only thought that he looked like a calf.",
+      "note": "从门厅初试撩拨到树下正式应婚，斯嘉丽对查尔斯的脑内比喻惊人一致——这注定了查尔斯在这段复仇婚姻里沦为无辜祭品。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "已婚妇人命运的暗讽照应",
+      "line_style": "dotted",
+      "from_chapter": 5,
+      "from_pid": "c06-p052",
+      "from_exact": "Matrons, regardless of their ages, always grouped together apart from the bright-eyed girls, beaux and laughter, for there were no married belles in the South.",
+      "to_chapter": 5,
+      "to_pid": "c06-p053",
+      "to_exact": "It did not occur to her that if she married Ashley she would automatically be relegated to arbors and front parlors with staid matrons in dull silks",
+      "note": "全章前段讽刺十七岁已婚少妇也只能退居花棚下枯坐闲聊，紧接揭示斯嘉丽婚前想象止步于教堂圣坛——这层盲点恰恰预演了她匆忙嫁人后的巨大心理落差。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Twelve Oaks",
+      "entity_type": "Location",
+      "summary": "威尔克斯家族的宏伟种植园宅邸，白柱高耸、优雅开阔，是第 6 章全郡烤肉盛会及斯嘉丽命运骤变的核心舞台。",
+      "first_paragraph_id": "c06-p001"
+    },
+    {
+      "name": "John Wilkes",
+      "entity_type": "Character",
+      "summary": "十二橡树庄园男主人，阿什利、英迪娅与霍妮之父；银发挺拔、温和好客，在群情激愤时仍坚守主和立场与待客之道。",
+      "first_paragraph_id": "c06-p002"
+    },
+    {
+      "name": "Mrs. Calvert",
+      "entity_type": "Character",
+      "summary": "邻家卡尔弗特家的女主人，生于北方、曾任家庭教师而遭旧南方隐隐轻视，因嫌烤肉油烟熏屋而把客人晒在烈日下。",
+      "first_paragraph_id": "c06-p002"
+    },
+    {
+      "name": "Tom",
+      "entity_type": "Character",
+      "summary": "十二橡树庄园的老黑人管家，宴会上端着银托盘穿行大厅殷勤为男宾奉酒。",
+      "first_paragraph_id": "c06-p006"
+    },
+    {
+      "name": "Cathleen Calvert",
+      "entity_type": "Character",
+      "summary": "卡尔弗特家泼辣美艳的金发千金，酷爱传播私密八卦，在楼上闺房向斯嘉丽抖出瑞德·巴特勒被社会放逐的丑闻往事。",
+      "first_paragraph_id": "c06-p007"
+    },
+    {
+      "name": "Honey Wilkes",
+      "entity_type": "Character",
+      "summary": "阿什利的妹妹，眼神如兔子般淡漠却急于讨好所有男人；与查尔斯有未公开婚约，在午睡房尖酸拆穿斯嘉丽对阿什利的心思。",
+      "first_paragraph_id": "c06-p008"
+    },
+    {
+      "name": "Frank Kennedy",
+      "entity_type": "Character",
+      "summary": "来自琼斯伯勒的四十岁富商，身形瘦弱、蓄姜黄胡须且神经质，原本追求苏埃伦，却被斯嘉丽的刻意放电惊得晕头转向。",
+      "first_paragraph_id": "c06-p011"
+    },
+    {
+      "name": "Rhett Butler",
+      "entity_type": "Character",
+      "summary": "来自查尔斯顿的“不受社会接纳者”，体魄魁梧、目光如海盗般冷嘲犀利；曾被西点军校开除并在决斗中枪杀女方兄长，在本章洞悉战局惨烈与斯嘉丽真心。",
+      "first_paragraph_id": "c06-p017"
+    },
+    {
+      "name": "Grandma Fontaine",
+      "entity_type": "Character",
+      "summary": "方丹家族年高德劭的老祖母，倚老卖老在宴会上公然打嗝，也是花棚下主妇八卦圈的中心人物。",
+      "first_paragraph_id": "c06-p052"
+    },
+    {
+      "name": "Mr. McRae",
+      "entity_type": "Character",
+      "summary": "来自费耶特维尔的耳背老兵，曾历经塞米诺尔与美墨两场战争，不顾淑女羞臊当众戳穿战场只有饥饿、肺炎与痢疾的真相。",
+      "first_paragraph_id": "c06-p108"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 5,
+      "paragraph_id": "c06-p056",
+      "summary_zh": "梅兰妮的白描定妆：朴素至极却稳重动人",
+      "note": "米切尔在此段落特意压低华丽辞藻，以“泥土、面包、泉水”三个最基础的日常隐喻建立梅兰妮的道德坐标，与斯嘉丽的蝴蝶/蜂鸟意象构成贯穿全书的人格双极。",
+      "tags": [
+        "人物对比",
+        "意象定调"
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "paragraph_id": "c06-p120",
+      "summary_zh": "瑞德·巴特勒的战争经济学冷水",
+      "note": "在全郡狂热鼓吹“一战定乾坤”的浪漫浪潮中，唯有被礼教驱逐的瑞德列举铁厂、造船厂、移民兵源与港口封锁等硬核现实，把南方的底牌冷酷剥成“棉花、奴隶与狂妄”。",
+      "tags": [
+        "历史现实",
+        "反浪漫化"
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "paragraph_id": "c06-p278",
+      "summary_zh": "战马踏破宁静，命运反讽收束",
+      "note": "全章前半段的盛宴欢乐至此烟消云散：青年们发着南部邦联战吼纵马奔赴战争，而刚亲手把终身赌气托付给查尔斯的斯嘉丽，独自站在“冷漠退开”的白柱前，尝到了真正的成人之痛。",
+      "tags": [
+        "结构闭环",
+        "命运转折"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 5,
+      "title": "第 6 章导读：十二橡树的幻灭与战鼓初鸣",
+      "note_type": "summary",
+      "content": "### 本章脉络\n第 6 章是全书前半部最关键的戏剧高潮与命运分水岭。在十二橡树庄园盛大的烤肉聚会上，两条线索平行收紧：\n1. **情场博弈与幻灭**：斯嘉丽刻意撩拨查尔斯·汉密尔顿与众男宾以刺激阿什利，却在午休潜入书房直白告白后遭到断然拒绝；怒扇耳光、摔碎瓷碗之际，才发现遭社交放逐的瑞德·巴特勒全程在沙发后旁观，随后又在楼上偷听到霍妮·威尔克斯冷嘲她倒贴阿什利。羞愤与虚荣反噬之下，她抓住了刚听闻征兵消息赶来的查尔斯的求婚，仓促答应立即成婚。\n2. **时代狂热与战争降临**：在萨姆特堡炮击消息之后，主和的约翰·威尔克斯、阿什利与历经战火的麦克雷老兵均劝阻无果，瑞德一针见血点破南方缺乏重工业与军工厂的死穴反遭孤立；傍晚信使快马报来林肯征召七万五千名志愿兵的急电，舞会取消，青年骑手们呼啸奔赴集结地。\n\n### 核心阅读关注\n- **两位男性对照组**：温文、崇尚同质婚姻却怯于面对现实激流的阿什利（“like must marry like”），对比粗粝洞明、看穿礼教虚伪且独赏斯嘉丽“原始生命力”的瑞德。\n- **女性生存法则的反讽**：开篇讽刺已婚主妇枯坐花棚的命运，章末却因恐惧流言而把自己推进匆忙婚姻；斯嘉丽直到目送查尔斯背影远去，才真正生出成年人的爱与悔痛。\n- **建筑首尾呼应**：留意第 5 段十二橡树拟人化“宽厚迎客”与第 278 段“庄重疏离地退却”之间的镜像写法。"
+    }
+  ]
+}

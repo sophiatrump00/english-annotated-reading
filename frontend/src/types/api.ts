@@ -40,6 +40,9 @@ export interface Book {
   annotation_count: number;
   link_count: number;
   starred_count: number;
+  vocab_count: number;
+  mastered_count: number;
+  due_review_count: number;
 }
 
 export interface LegendCategory {
@@ -56,6 +59,23 @@ export interface LegendCategory {
   sort_order: number;
 }
 
+export interface AppreciationData {
+  craft_tags?: string[];
+  plain_rewrite?: string;
+  why_it_works?: string;
+  takeaway?: string;
+}
+
+export interface AnnotationExtraData {
+  phonetic?: string;
+  pos?: string;
+  lemma?: string;
+  en_def?: string;
+  my_examples?: string[];
+  appreciation?: AppreciationData;
+  [key: string]: unknown;
+}
+
 export interface Annotation {
   id: string;
   book_id: string;
@@ -70,10 +90,22 @@ export interface Annotation {
   short_gloss: string;
   note: string;
   sentence_zh: string;
+  context_sentence: string;
+  tags: string[];
+  extra_data: AnnotationExtraData;
+  mastery_level: number;
+  ease_factor: number;
+  interval_days: number;
+  review_count: number;
+  next_review_at: string | null;
   starred: boolean;
   origin: "external" | "user";
   state: "active" | "edited" | "deleted";
   updated_at: string;
+}
+
+export interface VocabItem extends Annotation {
+  book_title: string;
 }
 
 export interface LinkItem {
@@ -110,12 +142,38 @@ export interface EntityItem {
   first_paragraph_id: string;
 }
 
+export interface ParagraphNote {
+  id: string;
+  book_id: string;
+  chapter_index: number;
+  paragraph_id: string;
+  summary_zh: string;
+  note: string;
+  tags: string[];
+  origin: "external" | "user";
+  state: "active" | "edited" | "deleted";
+  updated_at: string;
+}
+
+export interface BookNote {
+  id: string;
+  book_id: string;
+  scope: "chapter" | "book";
+  chapter_index: number | null;
+  title: string;
+  content: string;
+  note_type: "summary" | "retelling" | "reflection";
+  updated_at: string;
+}
+
 export interface StudyPack {
   book: Book;
   legend_categories: LegendCategory[];
   annotations: Annotation[];
   links: LinkItem[];
   entities: EntityItem[];
+  paragraph_notes: ParagraphNote[];
+  book_notes: BookNote[];
 }
 
 export interface SearchHit {
@@ -129,6 +187,37 @@ export interface SearchHit {
   short_gloss: string;
   note: string;
   starred: boolean;
+}
+
+export interface SrsSummary {
+  due_count: number;
+  total_vocab: number;
+  mastered_count: number;
+  learning_count: number;
+  new_count: number;
+}
+
+export interface DictionaryResult {
+  word: string;
+  phonetic: string;
+  audio_url: string;
+  meanings: Array<{
+    partOfSpeech: string;
+    definitions: Array<{ definition: string; example?: string }>;
+  }>;
+  mw_url: string;
+  source: string;
+}
+
+export interface AllNotesResponse {
+  book_notes: Array<BookNote & { book_title: string }>;
+  paragraph_notes: Array<ParagraphNote & { book_title: string }>;
+}
+
+export interface TocItem {
+  label: string;
+  href: string;
+  subitems?: TocItem[];
 }
 
 export interface TTSSynthesizeResponse {
@@ -165,6 +254,7 @@ export interface AppSettingsData {
   openai_tts_api_key_masked: string;
   pdf_engine: "pymupdf4llm" | "docling";
   default_generation_mode: GenerationMode;
+  gemini_prompt_template: string;
   system: {
     database_masked: string;
     data_dir: string;
@@ -174,3 +264,36 @@ export interface AppSettingsData {
   };
 }
 
+export interface DroppedAnchorItem {
+  kind: "annotation" | "link";
+  chapter_index?: number | null;
+  paragraph_id?: string | null;
+  exact: string;
+  reason: string;
+}
+
+export interface VerificationSummary {
+  total_raw?: number;
+  verified_count?: number;
+  corrected_count?: number;
+  dropped_count?: number;
+  pass_rate?: number;
+  dropped_items?: DroppedAnchorItem[];
+  per_chapter_counts?: Record<string, number>;
+  skipped?: boolean;
+  reason?: string;
+}
+
+export interface MergeStats {
+  inserted_annotations: number;
+  updated_annotations: number;
+  preserved_annotations: number;
+  inserted_links: number;
+  updated_links: number;
+  preserved_links: number;
+  inserted_entities: number;
+  inserted_paragraph_notes: number;
+  preserved_paragraph_notes: number;
+  inserted_book_notes: number;
+  verification?: VerificationSummary;
+}

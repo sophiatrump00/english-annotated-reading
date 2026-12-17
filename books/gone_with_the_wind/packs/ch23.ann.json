@@ -1,0 +1,1790 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p001",
+      "exact": "noontide",
+      "short_gloss": "n. 正午烈日之时",
+      "note": "文学性较强的时间词，指正午太阳最毒辣的时段；老宅的墙壁仿佛把白天的酷热全捂在了屋里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p001",
+      "exact": "clamoring",
+      "short_gloss": "v. 喧嚷着索要",
+      "note": "本义指大声喧闹抗议，此处拟人化地写空了一整天的胃在肚子里面闹着要吃东西。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p001",
+      "exact": "hominy",
+      "short_gloss": "n. 南方玉米糁粥",
+      "note": "美国南方家常主食，用碱水脱皮的干玉米粒煮成；围城物资匮乏时，汉密尔顿家厨房里只剩这锅没盐的剩粥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p001",
+      "exact": "stifling",
+      "short_gloss": "adj. 闷热窒息的",
+      "note": "既可指空气酷热令人喘不过气，也可喻指压抑窒息；炉火虽熄，厨房余热仍逼得斯佳丽待不住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p001",
+      "exact": "pone",
+      "short_gloss": "n. 烤玉米硬饼",
+      "note": "美国南部方言词（常作 `corn pone`），指不加酵母、直接放在平底锅里烤硬的玉米面饼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p001",
+      "exact": "skillet",
+      "short_gloss": "n. 长柄平底煎锅",
+      "note": "美式英语中常用的深底铁煎锅（英式多称 `frying pan`），南方黑人厨娘常拿它直接烙玉米饼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p002",
+      "exact": "repulsive",
+      "short_gloss": "adj. 令人厌恶反感的",
+      "note": "比 `unpleasant` 强烈得多，指本能的生理厌恶；楼上那间熬过接生噩梦的卧室让她连看一眼都反胃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p002",
+      "exact": "candle stand",
+      "short_gloss": "n. 烛台小圆桌",
+      "note": "19世纪常见的小型高脚圆桌，专门放在窗边或床旁搁放蜡烛与油灯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p003",
+      "exact": "portended",
+      "short_gloss": "v. 预示，征兆不祥",
+      "note": "书面动词，几乎专用于“预示灾难或重大变故”；城里传来的隐约嗡鸣让她本能觉出大事不妙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p003",
+      "exact": "strained forward",
+      "short_gloss": "短语：紧绷着探身倾听",
+      "note": "`strain` 写全身肌肉绷紧往前倾的姿态，呼应后文她因久久绷着身子倾听而浑身酸痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p003",
+      "exact": "yearned",
+      "short_gloss": "v. 切盼，极度渴望",
+      "note": "带有强烈情感迫切性的动词；此前屡屡与瑞特斗嘴的她，此刻发自肺腑地盼着听见他的马蹄声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p004",
+      "exact": "tongue of flame",
+      "short_gloss": "短语：窜起的火舌",
+      "note": "形象比喻冲破树梢猛然窜上夜空的火柱，揭开亚特兰大焚城之夜的视觉序幕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p006",
+      "exact": "lurid",
+      "short_gloss": "adj. 骇人刺目的，火光映红的",
+      "note": "原义指在黑夜中泛出惨烈橘红或青白的怪异光色，极适合描绘大火映天时的妖异天色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p006",
+      "exact": "billowy",
+      "short_gloss": "adj. 翻涌如波涛的",
+      "note": "由 `billow`（巨浪）派生的形容词，精准勾勒出浓烟一团团滚翻升腾、悬在火光上方的厚重质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p006",
+      "exact": "Her mind rushed incoherently here and there, thinking how soon the flames would spread up Peachtree Street and burn this house, how soon the Yankees would be rushing in upon her, where she would run, what she would do.",
+      "short_gloss": "长句：分词伴随+四层连环疑问宾语",
+      "note": "主句用 `rushed incoherently` 写思绪乱窜，随后用现在分词 `thinking` 挂出四组急促并列的名词性从句（两个 `how soon...` 与 `where...`、`what...`），句法断奏直接模拟人慌到六神无主的窒息节奏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p008",
+      "exact": "rent",
+      "short_gloss": "v. 猛然撕裂，劈开",
+      "note": "熟词僻义：不是“出租”，而是古雅动词 `rend`（撕裂）的过去分词，写巨大爆炸把整片夜空撕开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p008",
+      "exact": "shivered",
+      "short_gloss": "v. 震碎，碎裂成片",
+      "note": "熟词僻义：通常表“打寒战”，此处为文学旧义“碎成无数碎片”（`shatter into splinters`），写窗格玻璃被气浪震落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p009",
+      "exact": "inferno",
+      "short_gloss": "n. 烈焰地狱，火海",
+      "note": "源自意大利语“地狱”（但丁《神曲·地狱篇》），英语里专指吞噬一切的滔天大火与炼狱惨象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p009",
+      "exact": "earsplitting",
+      "short_gloss": "adj. 震耳欲聋的",
+      "note": "复合形容词，字面意为“把耳膜劈开”，准确形容七十节弹药车皮接连引爆时的惊天巨响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p009",
+      "exact": "paid it no heed",
+      "short_gloss": "短语：毫不理会",
+      "note": "固定书面搭配，等价于 `paid no attention to it`；恐惧彻底吞没了她，连隔壁梅兰妮微弱的呼唤也顾不上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p009",
+      "exact": "No time for anything except a fear that licked through her veins as swiftly as the flames she saw.",
+      "short_gloss": "修辞点睛：内外火舌同频共振",
+      "note": "将血管里窜起的恐惧感喻作窗外迅疾舔舐夜空的火舌，用同一动作把人物内心的恐慌与城池的毁灭焊在一起。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "隐喻",
+        "心理外化"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动词暗喻",
+            "内外映射",
+            "短句急促"
+          ],
+          "plain_rewrite": "She had no time to think of anything else because sudden panic rushed through her body while she watched the fire.",
+          "why_it_works": "普通写法只会交代“她吓坏了”；作者让 `fear` 借用火焰的动词 `licked`，再接 `as swiftly as the flames`，让读者瞬间感到斯佳丽的血管仿佛也被大火点燃。",
+          "takeaway": "写极度惊恐时，直接借用眼前危险意象的动词来描写体内感受，能让环境与心理产生强烈共振。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p010",
+      "exact": "nerve-shivering",
+      "short_gloss": "adj. 令神经战栗的",
+      "note": "作者自造复合词，写爆炸声不仅震动耳膜，还像电流般让全身神经跟着打颤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p010",
+      "exact": "yelping",
+      "short_gloss": "v. 尖声哀嚎，犬吠般叫喊",
+      "note": "原指小狗受惊或挨踢后的短促尖叫，此处用迷路猎犬来比拟普里西失魂落魄的嚎哭声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p012",
+      "exact": "gempmums",
+      "short_gloss": "黑人方言：gentlemen（老爷们）",
+      "note": "黑人奴仆方言口音拼写；南方女仆习惯把南军官兵敬称为“咱们的先生们”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p012",
+      "exact": "gwine ter",
+      "short_gloss": "黑人方言：going to（就要）",
+      "note": "美国南部种植园黑人英语经典缩略形式（`gwine` = going，`ter` = to），常见于危机时刻脱口而出的急呼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p014",
+      "exact": "rallied",
+      "short_gloss": "v. 重振，重新集结",
+      "note": "军事词汇“集结溃军”的心理转用，写斯佳丽一听说北军还没进城，立刻收拢惊散的心神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p015",
+      "exact": "get a hold on myself",
+      "short_gloss": "短语：稳住自己，控制心神",
+      "note": "地道口语习语，即 `pull myself together`；斯佳丽靠看着普里西更狼狈的丑态逼自己冷静下来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p015",
+      "exact": "abject",
+      "short_gloss": "adj. 极度卑屈惨状的",
+      "note": "常与 `terror`、`poverty`、`misery` 搭配，表示毫无尊严、彻底垮掉的惨淡恐惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p020",
+      "exact": "amberlance",
+      "short_gloss": "方言：ambulance（救护马车）",
+      "note": "方言音变拼写，反映1864年撤退混乱中南军连私人马车和马匹都征用充当伤员救护车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p025",
+      "exact": "terreckly",
+      "short_gloss": "南方方言：directly（立刻）",
+      "note": "由 `directly` 吞音讹变而来，是南部乡间与黑人英语中常见的“马上、紧接着”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p025",
+      "exact": "tech off",
+      "short_gloss": "方言：touch off（点燃引爆）",
+      "note": "`tech` 是方言对 `touch` 的元音读法；`touch off` 指纵火点燃货栈或引爆军火。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p025",
+      "exact": "Fibe Points",
+      "short_gloss": "方言：Five Points（五岔路口）",
+      "note": "亚特兰大市中心最繁华的五条干道交汇点，黑人方言将浊擦音 `v` 读作 `b`。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p025",
+      "exact": "bustin' ter",
+      "short_gloss": "口语：急得火烧眉毛要……",
+      "note": "即 `bursting to`，形容急不可耐得简直要撑破肚皮，生动转述普里西当时火急火燎的求救口吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p025",
+      "exact": "studyin' 'bout",
+      "short_gloss": "南方方言：打算，琢磨着要",
+      "note": "南方老式俚语 `studying about`，意为“盘算、打主意要去”，瑞特特意用当地腔调逗问普里西。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p025",
+      "exact": "boun' ter",
+      "short_gloss": "方言：bound to（必定，非……不可）",
+      "note": "省去尾音 `d` 与 `to` 弱化连读，表达“非得赶在北军进城前离开不可”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p026",
+      "exact": "Scarlett's heart went leaden as the last hope left her.",
+      "short_gloss": "修辞点睛：一线希望熄灭的铅沉感",
+      "note": "不写抽象的“绝望”，而让心骤然变成冷硬沉重的铅块，精准传递最后救命稻草折断时的下坠感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "质感隐喻",
+        "短句留白"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "质感隐喻",
+            "极简句式",
+            "触觉化情绪"
+          ],
+          "plain_rewrite": "Scarlett felt completely hopeless when she realized there was no horse left.",
+          "why_it_works": "`went leaden` 将心理瞬间转化为金属的重量与冷感，与前文轻飘飘的幻想形成剧烈反差，短短十一个词把心沉谷底写得极具分量。",
+          "takeaway": "描写突如其来的失望时，借助重物（铅、石、铁）的物理质感比直接堆砌情绪词更抓人。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p027",
+      "exact": "res' easy",
+      "short_gloss": "方言：rest easy（放心宽心）",
+      "note": "即习语 `rest easy`（高枕无忧、别犯愁），瑞特即便在枪林弹雨里抢马仍透着漫不经心的笃定。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p027",
+      "exact": "crall",
+      "short_gloss": "方言：corral（军马围栏）",
+      "note": "`corral` 的省音拼写，指军队集中圈养骡马的临时栅栏；瑞特直言要去军队马圈偷马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p027",
+      "exact": "ary one",
+      "short_gloss": "南方方言：any one（哪怕一匹）",
+      "note": "`ary` 是南部乡土口语中 `any` 或 `e'er a` 的变体（对应否定词 `nary`），意为“只要圈里还剩一匹”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p027",
+      "exact": "Cut an' run",
+      "short_gloss": "短语：拔腿就跑，撒丫子溜",
+      "note": "航海出身的俚语（原指剪断锚缆开船逃跑），转指快步抽身跑路；瑞特催普里西赶紧滚回家报信。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p027",
+      "exact": "lak ter",
+      "short_gloss": "南方方言：liked to（差点儿就）",
+      "note": "美国南方方言特有表达（`liked to` = nearly/almost），后接 `drap in mah tracks`（差点当场吓趴在原地）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p034",
+      "exact": "unabated",
+      "short_gloss": "adj. 丝毫未减的，猛烈不息的",
+      "note": "考研高频文学形容词，指暴风雨、噪音或怒火毫不消停地持续下去。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p035",
+      "exact": "rag rug",
+      "short_gloss": "n. 碎布编织地毯",
+      "note": "19世纪美国家庭用废旧布条编织的平织小地毯，质地轻滑，人慌忙踩上去极易打滑摔跤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p036",
+      "exact": "protesting screech",
+      "short_gloss": "短语：刺耳的嘎吱抗议声",
+      "note": "拟人修辞把未上油的车轴刺耳尖叫写成“抗议”，暗示这辆破马车随时可能散架。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p036",
+      "exact": "plodding",
+      "short_gloss": "n. 沉重迟缓的脚步声",
+      "note": "指步履沉重而拖沓地挪动，远未见面已先靠马蹄声铺垫出老马的垂危衰弱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p037",
+      "exact": "debonaire",
+      "short_gloss": "adj. 潇洒自若的，风度翩翩的",
+      "note": "源自法语，原书作古拼法 `debonaire`（今常作 `debonair`），写出瑞特火海当前却衣冠楚楚赴晚宴般的从容。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p038",
+      "exact": "springy",
+      "short_gloss": "adj. 轻快矫健的，富有弹性的",
+      "note": "形容步伐踩在地上像装了弹簧般敏捷有力，像潜行猎食的野兽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p038",
+      "exact": "He came up the walk with the springy stride of a savage and his fine head was carried like a pagan prince.",
+      "short_gloss": "修辞点睛：野性与尊贵并置的步态",
+      "note": "用“野蛮人的弹跃步伐”配“异教王子的高昂头颅”，一举打破南方绅士的温文套路，刻出瑞特乱世枭雄的致命魅力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "人物肖像"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差并置",
+            "双重明喻",
+            "气场定格"
+          ],
+          "plain_rewrite": "He walked up the path quickly and confidently, holding his head high despite the chaos around them.",
+          "why_it_works": "`savage` 与 `pagan prince` 同属基督教南方社会以外的“化外”意象，既写身体肌肉的警觉张力，又写骨子里的孤傲轻狂，完美反衬出末日危机如何唤醒他本性中的狂野。",
+          "takeaway": "刻画反叛型魅力人物时，把“野兽般的身体敏捷”与“王公般的神态傲岸”组合在同一句中极有杀伤力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p038",
+      "exact": "intoxicant",
+      "short_gloss": "n. 麻醉致醉物，兴奋剂",
+      "note": "别人遇险魂飞魄散，危险于瑞特却像烈酒般直冲脑门，令他越发清醒亢奋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p038",
+      "exact": "ferocity",
+      "short_gloss": "n. 凶猛，暗藏的戾气",
+      "note": "对应 `fierce` 的名词形式，指刻意压抑在风流笑意之下、随时可能暴起伤人的狠劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p038",
+      "exact": "ruthlessness",
+      "short_gloss": "n. 冷酷无情，狠辣",
+      "note": "字面为“毫无怜悯之心”，暗示今晚他偷马突围决不手软、谁挡路就毙了谁的亡命决断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p038",
+      "exact": "There was a carefully restrained ferocity in his dark face, a ruthlessness which would have frightened her had she the wits to see it.",
+      "short_gloss": "句式盒：同位延展+省略if虚拟倒装",
+      "note": "逗号后的 `a ruthlessness` 作前文 `ferocity` 的同位递进；其后 `which` 定语从句里嵌入虚拟结果 `would have frightened her`，再接省略 `if` 的条件倒装 `had she the wits to see it`（若她当时还有神智看清的话），点破她恐慌盲目之深。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p040",
+      "exact": "sweeping gesture",
+      "short_gloss": "短语：大幅度潇洒挥手礼",
+      "note": "形容旧派骑士单手握帽檐划出一道大弧线的行礼动作，在炮火黑烟中显得格外嚣张戏谑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p043",
+      "exact": "sense God gave a goat",
+      "short_gloss": "俚语：哪怕一丁点儿脑子",
+      "note": "美国南方鲜活俗谚，意为“上帝分给山羊的那点微薄常识（你连这都没有）”，比骂人“愚蠢”更带乡土泼辣气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p044",
+      "exact": "figuring on",
+      "short_gloss": "短语：盘算着，打算",
+      "note": "美式口语常用搭配，`figure on doing sth.` 即“指望/打定主意干某事”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p044",
+      "exact": "rear-guard action",
+      "short_gloss": "军事：后卫掩护阻击战",
+      "note": "主力大部队撤退时，留在末尾拼死拖住敌军追兵、保住最后一条撤离通道的阻击作战。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p046",
+      "exact": "\"I'm going home,\" she said.",
+      "short_gloss": "关键转折：回家执念破土而出",
+      "note": "面对四面合围的死局，斯佳丽终于说出整天深埋心底的真正目的地——回塔拉。这个决定不仅点燃了全章最疯狂的突围之旅，也标志着她此后彻底告别浮华小姐生涯、回归土地求生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p052",
+      "exact": "stragglers",
+      "short_gloss": "n. 掉队溃散的散兵",
+      "note": "由 `straggle`（掉队漫步）派生，指败退途中脱离建制、在树林里四处游荡抢掠的散兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p055",
+      "exact": "tumbled",
+      "short_gloss": "adj. 蓬乱散落的",
+      "note": "熟词僻义：非“跌倒”，而是修饰发髻散乱蓬松的模样，写出她一天一夜没工夫梳头的狼狈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p055",
+      "exact": "So gentle, so quiet, so devoid of mockery, it did not seem Rhett Butler's voice at all but the voice of some kind strong stranger who smelled of brandy and tobacco and horses, comforting smells because they reminded her of Gerald.",
+      "short_gloss": "修辞点睛：气味记忆唤醒父爱港湾",
+      "note": "三叠 `so...` 突出瑞特难得收敛锋芒的温柔，再借白兰地、烟草与马匹的气味通感直连父亲杰拉尔德，写透少女惊惶下对强力庇护的本能依恋。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "嗅觉通感",
+        "心理锚定"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三叠排比",
+            "嗅觉回忆",
+            "人物关系投射"
+          ],
+          "plain_rewrite": "His voice was unexpectedly gentle and comforting, and his familiar scent reminded her of her father, Gerald.",
+          "why_it_works": "先用三个否定冷嘲的短语制造反差，再落到男人身上最实在的三种气味（酒、烟、马）；读者立刻理解为什么铁石心肠的斯佳丽会在此刻卸下防备——她潜意识里把他当成了父亲的替身。",
+          "takeaway": "调动具体的嗅觉细节（而非抽象赞美），往往是打通人物过往记忆与当下安全感的最短路径。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p058",
+      "exact": "fumbled",
+      "short_gloss": "v. 笨拙摸索，掏找",
+      "note": "指手指在衣袋里摸索半天，与平时滴水不漏的瑞特略显反差，透出一丝罕见的柔情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p061",
+      "exact": "rickety",
+      "short_gloss": "adj. 摇晃快散架的",
+      "note": "形容木车、桌椅等松动咯吱作响，预示拉着重伤产妇跑二十五英里土路凶多吉少。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p065",
+      "exact": "feather bed",
+      "short_gloss": "n. 羽绒厚褥垫",
+      "note": "历史词义：19世纪并不是指整张木床，而是塞满鸭鹅羽毛、铺在床板上的厚软褥垫，用来减震垫在梅兰妮身下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p066",
+      "exact": "vitality",
+      "short_gloss": "n. 充沛生命力，旺盛活力",
+      "note": "瑞特浑身散发出的充沛生命能量，顺着臂弯的紧握仿佛直接灌进了脱力的斯佳丽体内。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p069",
+      "exact": "in a swoon",
+      "short_gloss": "短语：昏厥过去，晕倒",
+      "note": "`swoon` 为旧派“昏倒”，瑞特故意拿维多利亚娇小姐爱晕倒的做派激她，迫使她清醒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p070",
+      "exact": "impotently",
+      "short_gloss": "adv. 无能为力地，干着急地",
+      "note": "由 `impotent`（无力、徒劳）而来；气不过却又反驳不了，只能徒劳地跺脚泄愤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p070",
+      "exact": "stiffened her spine",
+      "short_gloss": "短语：让她硬起脊梁骨",
+      "note": "形象习语，指被人激将后立刻憋着一股硬气挺直腰杆；瑞特的轻笑正戳中了她的好强开关。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p070",
+      "exact": "feather tick",
+      "short_gloss": "n. 羽毛褥垫套",
+      "note": "`tick` 指用来装填羽毛或稻草做床垫的粗斜纹布套，这里与前文的 `feather bed` 同指小韦德床上的软垫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p072",
+      "exact": "serene",
+      "short_gloss": "adj. 安详沉静的",
+      "note": "即使死神贴在门外、眼窝深陷发黑，梅兰妮眼神依旧透出圣洁般的平和，与斯佳丽的慌乱判若云泥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p076",
+      "exact": "slipped",
+      "short_gloss": "v. 轻巧伸入（手臂）",
+      "note": "熟词僻义：不是“滑倒”，而是动作极轻、不惊动伤痛地将手臂悄悄托进肩背和膝弯下方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p083",
+      "exact": "mewed",
+      "short_gloss": "v. 像小猫般细弱啼哭",
+      "note": "拟声词，专门描写新生儿刚出生几小时、气力微弱如小猫哼唧的细声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p083",
+      "exact": "For the first time, she realized that this was Ashley's baby and suddenly wished with all the strength left in her that he were her baby, hers and Ashley's.",
+      "short_gloss": "情感执念：对阿什利的终极占有欲",
+      "note": "刚看过第一任亡夫查尔斯几乎已记不起容貌的遗像，一低头却突然痛切觉悟怀里婴儿流着阿什利的血——在逃生边缘，这份虚幻执念仍是她的软肋与心结。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p084",
+      "exact": "mourning bonnet",
+      "short_gloss": "n. 黑色寡妇丧帽",
+      "note": "内战时期南方寡妇严格穿戴的黑色丧帽，斯佳丽匆忙抓错帽子，戴上梅兰妮的帽檐歪斜上路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p085",
+      "exact": "swathed",
+      "short_gloss": "adj. 裹得严严实实的",
+      "note": "用厚布或绷带层层包裹捆紧；新生儿连件像样襁褓都没有，只用厚毛巾裹住躺在车斗里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p086",
+      "exact": "emaciated",
+      "short_gloss": "adj. 骨瘦如柴的，干瘪的",
+      "note": "医学与文学高频词，形容因长期饥饿或疾病瘦到皮包骨的凄惨模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p086",
+      "exact": "harness galls",
+      "short_gloss": "n. 马具磨出的血疮",
+      "note": "`gall` 指马具或鞍辔长期压迫摩擦动物皮肤造成的溃烂疮伤，说明这匹马被军方压榨到了极限。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p086",
+      "exact": "sound",
+      "short_gloss": "adj. 健壮无病的",
+      "note": "熟词僻义：畜牧与马匹买卖专词，意为“四肢无伤、呼吸健康的”（`sound wind and limb`），此处反衬这匹马已成病马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p087",
+      "exact": "in the shafts",
+      "short_gloss": "短语：套在车辕里（中途）",
+      "note": "`shafts` 指车前左右两根长木车辕；`die in the shafts` 意为还没跑出城就活活累死在车辕间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p087",
+      "exact": "embellishments",
+      "short_gloss": "n. 添油加醋的润色",
+      "note": "原指文章或建筑的装饰点缀，口语常指讲故事时故意夸大渲染的精彩细节。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p088",
+      "exact": "bodily",
+      "short_gloss": "adv. 整个人一把抱起",
+      "note": "熟词僻义：并非“肉体地”，而是口语里极常见的副词“连人带裙整块搬起”，体现瑞特的臂力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "rutty",
+      "short_gloss": "adj. 满是车辙坑洼的",
+      "note": "由 `rut`（深车辙）加后缀构成，一车轮碾进坑里立刻把后斗里重伤昏迷的梅兰妮颠得闷哼出声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "wrenched",
+      "short_gloss": "v. 硬生生挤出，猛拧",
+      "note": "力度极大的动词，仿佛是剧烈颠簸硬生生从梅兰妮咬紧的牙关里撬出一声瞬间憋回去的呻吟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "interlaced",
+      "short_gloss": "v. 交织缠绕",
+      "note": "两侧大树枝杈在街道上方交叉搭棚，把夜路罩成一条阴森的树洞隧道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "palings",
+      "short_gloss": "n. 尖头木栅栏板",
+      "note": "美式住宅庭院外常见的刷白尖头立木栅栏，在火光余晖下惨白得犹如墓碑队列。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "Dark trees interlaced above their heads, dark silent houses loomed up on either side and the white palings of fences gleamed faintly like a row of tombstones.",
+      "short_gloss": "修辞点睛：幽暗街巷的墓园意象",
+      "note": "三个并列画面层层收窄视野，最终让惨白的木栅栏闪成一排墓碑，把撤离夜行写出步入死地的惊悚窒息感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "哥特氛围",
+        "明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三段空间压迫",
+            "色彩明暗对比",
+            "不祥明喻"
+          ],
+          "plain_rewrite": "Tall dark trees hung over the street, and the empty houses and white fences looked scary in the dim light.",
+          "why_it_works": "树冠封顶、黑屋夹道，再用 `white palings` 刺破黑暗并与 `tombstones` 挂钩，把日常最温顺的居家篱笆瞬间异化成死亡符号。",
+          "takeaway": "营造夜行压抑感时，可按“上—左右—近景细节”移动镜头，并在末端落在一个反差色的不祥比喻上。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "pandemonium",
+      "short_gloss": "n. 魔窟般的喧嚣大乱",
+      "note": "弥尔顿《失乐园》所造词（万魔殿），后专指鬼哭狼嚎、秩序崩坏的极致混乱声浪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p094",
+      "exact": "skyrocket",
+      "short_gloss": "n. 窜天火柱，冲天烟火",
+      "note": "本指高空烟花火箭，此处用以比喻城西弹药大爆炸瞬间直冲云霄的巨型火烟蘑菇柱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p095",
+      "exact": "ammunition trains",
+      "short_gloss": "n. 军火补给列车",
+      "note": "指停靠在铁路编组站待运的成列弹药车皮；南军没能及时拉走，只好就地引爆以免资敌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p095",
+      "exact": "miss my guess",
+      "short_gloss": "短语：我没猜错的话",
+      "note": "英语口语固定假定尾句 `or I miss my guess`，相当于“要是我没判断失误，那就在玛丽埃塔街附近”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p097",
+      "exact": "limb",
+      "short_gloss": "n. 粗树枝",
+      "note": "熟词僻义：并非“四肢”，在英语里也指大树分出的粗枝；瑞特随手折了一根当马鞭用。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p097",
+      "exact": "shambling",
+      "short_gloss": "adj. 拖沓蹒跚的，瘸拐的",
+      "note": "形容虚弱或脚跛之人拖着腿走路的丑态，老马挨抽后也只能勉强跑出这种踉跄小碎步。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p097",
+      "exact": "labored",
+      "short_gloss": "adj. 吃力沉重的，喘息艰难的",
+      "note": "作形容词常修饰呼吸、步履或文风，指每喘一口气都要拼尽全身力气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p098",
+      "exact": "casting monstrous shadows that twisted as wildly as torn sails flapping in a gale on a sinking ship.",
+      "short_gloss": "修辞点睛：沉船狂风中的黑影残帆",
+      "note": "把摇曳拉长的怪物黑影比作沉没帆船上在飓风里乱拍的破帆，既写出火焰乱舞的动态，又暗喻南方大厦将倾。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动态明喻",
+        "灾难象征"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动态长喻",
+            "声音与视觉联动",
+            "末日象征"
+          ],
+          "plain_rewrite": "The bright fire made huge shadows move wildly across the buildings.",
+          "why_it_works": "普通比喻只求形似，这个明喻还带来了暴风雨的听觉联想（`flapping in a gale`）和整座城市正在沉没（`on a sinking ship`）的宿命感。",
+          "takeaway": "给明喻加上一个处于危机中的完整场景（如“沉船上的飓风”），比单一比喻物更有画面张力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p099",
+      "exact": "unholy",
+      "short_gloss": "adj. 妖异阴森的，邪恶的",
+      "note": "带有宗教诅咒色彩的形容词，把整条火光笼罩的街区写得宛如魔鬼祭坛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p099",
+      "exact": "decadent",
+      "short_gloss": "adj. 颓废糜丽的，冷艳危险的",
+      "note": "源于“衰落堕落”，在文艺刻画中指兼具古罗马贵族般的精致美感与道德冷酷感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p099",
+      "exact": "In the unholy crimson glow that bathed them, his dark profile stood out as clearly as the head on an ancient coin, beautiful, cruel and decadent.",
+      "short_gloss": "修辞点睛：火光浮雕与古币侧影",
+      "note": "以妖异猩红火光为背景打光，将瑞特黝黑冷峻的侧脸雕成古钱币浮雕，并用三词连珠定格他的危险诱惑。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "浮雕肖像",
+        "三词收束"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "光影雕塑感",
+            "古币明喻",
+            "三词形容词链"
+          ],
+          "plain_rewrite": "In the bright red light of the fire, his sharp face looked handsome yet cruel.",
+          "why_it_works": "“古币头像”既刻出线条的硬朗锐利，又自带历史的沧桑与帝王般的傲慢；句末把 `beautiful, cruel and decadent` 放到后置，像三个重音槌子敲在读者心上。",
+          "takeaway": "在强光背影下描写人物侧脸，采用“金石/钱币浮雕”意象加后置三元形容词，极易写出电影特写感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p099",
+      "exact": "exhilarated",
+      "short_gloss": "adj. 亢奋愉悦的，兴高采烈的",
+      "note": "肾上腺素飙升时的高度振奋感；这种反常的快意让吓破胆的斯佳丽既害怕又隐隐觉得可依靠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p099",
+      "exact": "contemptuous",
+      "short_gloss": "adj. 轻蔑不屑的，傲慢的",
+      "note": "对应 `contempt`（鄙夷），写他对漫天战火与世人惊慌的一脸嗤之以鼻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p100",
+      "exact": "nag",
+      "short_gloss": "n. 瘦劣老马",
+      "note": "俚俗语中指干瘦衰弱、不中用的老马；瑞特拿“别打死这匹老驽马”开玩笑叮嘱她开枪准头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p114",
+      "exact": "route step",
+      "short_gloss": "军事：行军便步",
+      "note": "部队长途行军时下达的口令，允许士兵不必齐步、无需保持队形与静默以节省体力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p114",
+      "exact": "wreathed",
+      "short_gloss": "adj. 缀有花环纹饰的",
+      "note": "南军军帽正面常别着带有橄榄枝花环图案的铜质 `C.S.A.`（美利坚联盟国）帽徽，这是辨认军官的唯一残迹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p114",
+      "exact": "They went past, looking neither to left nor right, so silent that had it not been for the steady tramp of feet they might all have been ghosts.",
+      "short_gloss": "修辞点睛：无声幽灵队列的悲怆",
+      "note": "以沉重单调的脚步声反衬整支溃军的死寂，再借省略 `if` 的虚拟结构点出“宛如游魂”，胜过千言万语的煽情。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "听觉反衬",
+        "幽灵隐喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反衬留白",
+            "虚拟条件句",
+            "亡魂群像"
+          ],
+          "plain_rewrite": "The soldiers marched by quietly without looking around, and only their footsteps showed they were real people.",
+          "why_it_works": "大战败退却不见哭喊抱怨，只剩麻木的 `steady tramp of feet`；`had it not been for...` 的顿挫让这支疲惫之师透出“虽生犹死”的悲壮史诗感。",
+          "takeaway": "写败兵或惨烈队伍时，剥离喊杀声、只保留机械重复的脚步声，最能营造如鬼似魅的沧桑感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p115",
+      "exact": "gibing",
+      "short_gloss": "adj. 冷嘲热讽的，讥诮的",
+      "note": "即 `gibe`（嘲讽）的现在分词作定语，写瑞特这句毒舌把整晚堆积在斯佳丽心头的感恩瞬间打成厌恶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p116",
+      "exact": "sneering at",
+      "short_gloss": "短语：冷笑鄙夷，嗤之以鼻",
+      "note": "比 `laugh at` 带有更明显的撇嘴轻蔑神情；哪怕斯佳丽自己曾经也嫌这些男孩傻，也绝不容许局外人瑞特糟践他们。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p116",
+      "exact": "She thought of Charles who was dead and Ashley who might be dead and all the gay and gallant young men who were rotting in shallow graves and she forgot that she, too, had once thought them fools.",
+      "short_gloss": "句式盒：三连who从句与记忆反转",
+      "note": "三个 `who` 定语从句由个人至爱扩展到整代青年的浅坟尸骨，情绪步步悲愤；末尾 `and she forgot that...` 忽然冷峻补上一笔——她早忘了自己当年也骂过他们傻，写尽人性记忆的护短与真实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p117",
+      "exact": "unbearded",
+      "short_gloss": "adj. 嘴上无毛的，稚气未脱的",
+      "note": "否定前缀 `un-` 加 `bearded`，一眼点出这个脏兮兮的士兵根本还是个没长胡子的半大孩子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p118",
+      "exact": "infuriated",
+      "short_gloss": "adj. 羞恼暴怒的",
+      "note": "少年被当众像小孩一样扛上肩头，既累得虚脱又受不了大男人的自尊受损，气得破口大骂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p118",
+      "exact": "sleight of hand",
+      "short_gloss": "短语：变戏法般灵巧干脆",
+      "note": "原指魔术师手法迅捷，此处形容黑胡子高瘦老兵弯腰顺手把少年甩上肩头的举重若轻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p118",
+      "exact": "He started off slowly after the retreating column, his shoulders bowed under the weight, while the boy, weak, infuriated like a child teased by its elders, screamed out: \"Put me down, damn you! Put me down! I can walk!\"",
+      "short_gloss": "长句：独立主格+对比状语镶嵌",
+      "note": "前半句用独立主格 `his shoulders bowed under the weight` 勾勒老兵沉默负重的剪影；`while` 引导对比场面，主语 `the boy` 后插入双重同位修饰 `weak, infuriated like...`，突出沉默忍耐与少年倔强喊叫的戏剧反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p120",
+      "exact": "lax",
+      "short_gloss": "adj. 松弛垂落的",
+      "note": "向来牢牢掌控局面的瑞特，此刻手里缰绳竟无意识地松垂下来，足见内心震动之深。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p120",
+      "exact": "Rhett sat still, the reins lax in his hands, looking after them, a curious moody look on his swarthy face.",
+      "short_gloss": "心理转折：犬儒外壳的裂痕",
+      "note": "瑞特刚说完风凉话，目送那对并无血缘却生死相扶的散兵后却怔在当场、神情阴郁沉思。这一瞬间的静默，直接埋下了他半小时后毅然撇下斯佳丽奔赴必败前线的动机种子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p120",
+      "exact": "pennons",
+      "short_gloss": "n. 尖尾长旗，军旗",
+      "note": "中世纪骑士或骑兵长矛顶端系的细长三角旗，常与 `battle flags` 并提，写火焰像胜利军旗插上屋顶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p120",
+      "exact": "Then pennons and battle flags of flame flared triumphantly to the sky above them.",
+      "short_gloss": "修辞点睛：火焰化作凯旋战旗",
+      "note": "用“长旗与战旗”喻火舌，以“凯旋般（triumphantly）”拟人，让摧毁家园的大火仿佛在替代败军向夜空宣示主权。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "战旗隐喻",
+        "讽刺拟人"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "军事意象隐喻",
+            "拟人副词",
+            "命运反讽"
+          ],
+          "plain_rewrite": "Tall flames shot up wildly into the sky above the roof.",
+          "why_it_works": "南军刚刚夹着尾巴撤过街口，房顶大火却如“战旗”凯旋般升起，暗喻人类自相残杀退场后，毁灭本身成了唯一胜利者。",
+          "takeaway": "把灾难元素比拟成战败方刚刚失去的东西（如战旗），能制造出辛辣而苍凉的反讽效果。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p122",
+      "exact": "seared",
+      "short_gloss": "v. 灼伤，烧焦",
+      "note": "原指用烧红烙铁烙伤或猛火煎焦肉面，极传神地写出穿越两侧火墙那一刻皮肉发紧刺痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p122",
+      "exact": "torment",
+      "short_gloss": "n. 酷刑，剧烈煎熬",
+      "note": "语气重于 `pain`，多指炼狱般的漫长折磨，短短几十码的火焰隧道在感官里被拉成永恒酷刑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p124",
+      "exact": "lost her bearings",
+      "short_gloss": "短语：彻底迷失方向",
+      "note": "航海术语转用（`bearings` 指方位角），连续急拐弯后斯佳丽已经完全分辨不清自己身在城中何处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p125",
+      "exact": "hard swell",
+      "short_gloss": "短语：结实鼓起的臂肌",
+      "note": "`swell` 作名词指隆起、丰满鼓胀的弧度，这里写隔着衣袖触到瑞特上臂紧实有力的肌肉线条。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p125",
+      "exact": "unnamable",
+      "short_gloss": "adj. 难以名状的，说不出的",
+      "note": "黑暗旷野中不知何时会钻出的伏兵与厄运，统统化作这句“无法直呼其名的恐怖”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p127",
+      "exact": "curled down",
+      "short_gloss": "短语：嘴角向下撇出鄙夷",
+      "note": "与后文他露出的愤怒迷惘眼神呼应：连听她夸“幸好你没去当兵”，都让他瞬间厌恶自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p127",
+      "exact": "viciously",
+      "short_gloss": "adv. 恶狠狠地，下手毒辣地",
+      "note": "被瑞特那一眼刺痛又不敢发泄，斯佳丽把积攒的委屈与烦躁全发泄在背后抽泣的普里西身上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p127",
+      "exact": "in good earnest",
+      "short_gloss": "短语：动真格地，惨烈地",
+      "note": "固定习语“认真地、实打实地”；先前普里西只是小声哼唧，这一掐直接疼得她扯破嗓子真嚎起来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p127",
+      "exact": "relapsed into",
+      "short_gloss": "短语：重新退回（沉默）",
+      "note": "`relapse` 常用于旧病复发或情绪倒退，写挨掐吓破胆的普里西又缩回战战兢兢的死寂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p137",
+      "exact": "wagon trace",
+      "short_gloss": "n. 林间旧马车土道",
+      "note": "美国早期拓荒/南方用语，`trace` 指马车和牲畜踩出来的林间泥土小径（非铺石大路），恰好能绕开战区主路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p142",
+      "exact": "\"No. I'm leaving you here.\"",
+      "short_gloss": "情节急转：孤军遗弃夜路",
+      "note": "刚刚跨出亚特兰大火网、以为熬过最危险一关的斯佳丽迎头挨了一闷棍：瑞特在城外大路突然撒手告别，把保护伞生生抽走，逼出她独自撑起一车老幼病弱的绝境求生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p143",
+      "exact": "livid",
+      "short_gloss": "adj. 铅灰青紫的，惨暗火红的",
+      "note": "既有淤青惨白义，也常形容暴雨或焚城火光下透着死气的紫红天幕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p143",
+      "exact": "hemming them in",
+      "short_gloss": "短语：四面围困，堵死退路",
+      "note": "`hem in` 原指把衣服卷边锁住，引申为像牢笼高墙般把人死死夹在中间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p147",
+      "exact": "enticed",
+      "short_gloss": "v. 诱骗，蛊惑上钩",
+      "note": "带有“甜言蜜语哄上贼船”的贬义；瑞特平日最痛骂的就是用鼓点和豪言把年轻人哄去送死的政客。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p149",
+      "exact": "return with my shield or on it",
+      "short_gloss": "典故：斯巴达“持盾归来或躺盾殉国”",
+      "note": "出自古希腊普鲁塔克记载的斯巴达母亲送子出征语（逃兵会丢弃沉重盾牌，阵亡者则被战友抬在盾牌上抬回）；瑞特故意拿这句古典豪言反讽自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p150",
+      "exact": "blithely",
+      "short_gloss": "adv. 轻快地，漫不经心地",
+      "note": "常带“对别人苦难毫不在意地轻松快活”的色彩，把瑞特口吻里那种残忍的洒脱写到骨子里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p150",
+      "exact": "pilot",
+      "short_gloss": "v. 领航带路，护送穿越",
+      "note": "熟词僻义：本为领港员/飞行员，动词指像老练领航员穿越暗礁一样带领全车人躲过战场和散兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p150",
+      "exact": "It just wasn't believable that he could talk so blithely of leaving her here on this dark road with a woman who might be dying, a new-born infant, a foolish black wench and a frightened child, leaving her to pilot them through miles of battle fields and stragglers and Yankees and fire and God knows what.",
+      "short_gloss": "句式盒：形式主语+绝望清单叠词",
+      "note": "以 `It just wasn't believable that...` 统领全句；先细数她要独自背负的“四个累赘”（产妇、婴儿、傻女仆、吓坏的孩子），再用 `leaving her to pilot them` 复现重担，末尾连用五个 `and` 把战场、溃兵、北军、大火一路推向“鬼知道还有什么”，铺天盖地的无助感扑面而来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p151",
+      "exact": "nauseated",
+      "short_gloss": "adj. 恶心反胃的，发晕的",
+      "note": "从心理震撼写到生理反胃，衔接她六岁从树上摔平肚皮喘不上气的那段童年恐怖记忆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p153",
+      "exact": "arily",
+      "short_gloss": "adv. 轻飘飘地，漫不经心地",
+      "note": "原书拼写即 `arily`（标准拼法 `airily`），写他托起她泪湿的手漫不经心亲一下的做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p154",
+      "exact": "precious hide",
+      "short_gloss": "短语：宝贝皮囊，小命（讽）",
+      "note": "`hide` 原指兽皮，口语戏谑指人的性命身家（如 `save one's own hide`），瑞特冷笑她只顾着自己的小命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p154",
+      "exact": "eleventh-hour",
+      "short_gloss": "短语：最后关头的，临危赶到的",
+      "note": "典出《圣经·马太福音》葡萄园雇工比喻（第11小时才进场做工），指胜负已定前夕的最后时刻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p154",
+      "exact": "malicious",
+      "short_gloss": "adj. 恶作剧似的，带刺的",
+      "note": "`malicious tenderness` 是一组绝妙的矛盾修辞——温柔是真的，往她心窝扎针也是真的。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p156",
+      "exact": "lurks",
+      "short_gloss": "v. 潜伏，暗藏",
+      "note": "常用于危险、念头或本能悄悄潜伏在暗处伺机而动；嘴上再骂南方傻，骨子里的浪漫多愁却埋伏未死。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p161",
+      "exact": "The still hot darkness wrapped her like a dream.",
+      "short_gloss": "修辞点睛：十词定格梦魇窒息",
+      "note": "全句仅十个简单词，却用“静止闷热的黑暗”与“包裹如梦”的触感，把人遭受重击后的神思抽离写得如在梦中。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "极简短句",
+        "触觉明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "极简节奏",
+            "触觉拟包裹",
+            "现实抽离感"
+          ],
+          "plain_rewrite": "Standing in the warm dark night made everything feel unreal to her.",
+          "why_it_works": "`still`（静止）与 `hot`（燥热）两枚单音节形容词压迫感十足，`wrapped` 则让空气变成有厚度的织物裹住感官，在瑞特长段调侃间隙猛地按下“暂停键”。",
+          "takeaway": "高密度对白与激烈情绪之间，穿插一句不到十个字的感官短句，最能制造如梦似幻的心理留白。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p162",
+      "exact": "quixoticism",
+      "short_gloss": "n. 堂吉诃德式的骑士傻气",
+      "note": "源自塞万提斯名著主角 Don Quixote，专指不顾现实利害、一头撞向风车的天真理想主义。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p162",
+      "exact": "Not matter",
+      "short_gloss": "原书用语：无所谓，算了",
+      "note": "等同于 `No matter`，是早年版本保留至今的口语/排版用法，表挥手自嘲“管他呢”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p163",
+      "exact": "'I could not love thee, Dear, so much, loved I not Honour more.'",
+      "short_gloss": "诗句倒装：古典虚拟条件句",
+      "note": "17世纪骑士诗人理查德·拉夫莱斯名句；`loved I not Honour more` 为省略 `if` 的条件倒装虚拟（= `if I did not love Honour more`），意为“我若非更爱荣誉，便不能如此深爱你”，瑞特借来调侃自己临阵投军。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p163",
+      "exact": "pat",
+      "short_gloss": "adj. 顺嘴现成的，圆滑恰当的",
+      "note": "熟词僻义：不是“轻拍”，作形容词多含轻微贬义，指话说得滴水不漏、现成俏皮却略显油滑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p164",
+      "exact": "renegades",
+      "short_gloss": "n. 叛徒，离经叛道者",
+      "note": "指背叛旧秩序或本阶级信条的人；瑞特在漆黑树影下第一次坦白他爱她的真正原因：同类的默契。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p164",
+      "exact": "cares a rap",
+      "short_gloss": "短语：在乎哪怕一丁点儿",
+      "note": "`rap` 原指18世纪爱尔兰伪造的小铜币（几乎一文不值），多用于否定句“管它哪怕半个铜板”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p164",
+      "exact": "goes to pot",
+      "short_gloss": "短语：彻底完蛋，一败涂地",
+      "note": "原指老瘦牲口切块丢进汤锅里炖了，引申为事业、世界彻底崩盘毁灭，瑞特笑称只要咱俩舒坦管它天下完蛋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p167",
+      "exact": "fillip",
+      "short_gloss": "n. 额外刺激，助兴之物",
+      "note": "书面精致词汇，本义为弹指声，转指平淡生活里突然添进的一点惊险与情趣刺激。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p170",
+      "exact": "piping",
+      "short_gloss": "n. 尖细清脆的稚声",
+      "note": "如细竹笛吹出的清脆高音，写小韦德稚嫩颤抖的哭喊声恰如冷水般穿透成年人的痴迷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p171",
+      "exact": "fwightened",
+      "short_gloss": "幼儿口音：frightened（吓坏了）",
+      "note": "用 `w` 替代发不准的卷舌音 `r`（同样把 Mother 念成 `Muvver`），极传神地还原幼儿吓哭时的奶音。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p172",
+      "exact": "infamous",
+      "short_gloss": "adj. 臭名昭著的，无耻下流的",
+      "note": "并非“不著名”，而是“因极度恶劣而声名狼藉”；清醒后的斯佳丽把他的调情定性为无耻侮辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p172",
+      "exact": "tore herself loose",
+      "short_gloss": "短语：猛力挣脱",
+      "note": "`tear loose` 力度极猛，表现羞怒交加时连皮带肉似的一把挣开拥抱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p172",
+      "exact": "Rage and hate flowed into her and stiffened her spine and with one wrench she tore herself loose from his arms.",
+      "short_gloss": "关系裂痕：一记耳光撕裂暧昧",
+      "note": "小韦德的一声啼哭把正被热吻迷得发软的斯佳丽拉回残酷现实——瑞特既要抛下她，临走还要趁火打劫占便宜。这一挣脱与随后的耳光，使两人原本擦出的真心火花重新凝成对峙多年的仇怨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p173",
+      "exact": "balky",
+      "short_gloss": "adj. 倔强耍脾气的，死活不肯走的",
+      "note": "专门形容骡马犯倔停在半路一步也不挪；她急着找脏话骂他，却发现平生听过最凶的不过是杰拉尔德骂骡子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p173",
+      "exact": "crushing",
+      "short_gloss": "adj. 致命解气的，一击毙命的",
+      "note": "熟词僻义：不只是“压碎”，指足以把对手自尊当场砸烂、狠辣解恨的毒骂词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p175",
+      "exact": "inadequate",
+      "short_gloss": "adj. 软弱无力的，不敷使用的",
+      "note": "瑞特挨了耳光被骂“不是绅士”，却反过来轻描淡写评一句“措辞多苍白无力啊”，气得她几乎发疯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p176",
+      "exact": "goaded",
+      "short_gloss": "v. 刺痛激怒，逼得跳脚",
+      "note": "原指用带刺长棍驱赶牛群前行，形象写出瑞特那声冷笑把她的火气狠狠挑了起来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p178",
+      "exact": "on the altar of my country",
+      "short_gloss": "短语：在祖国祭坛上捐躯",
+      "note": "模仿当年南方报纸歌颂烈士的矫情套语，用来回敬她“祝你被炮弹炸成百万片”，将黑色幽默拉满。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p182",
+      "exact": "Gawdlmighty",
+      "short_gloss": "黑人方言：God Almighty（天哪）",
+      "note": "连读缩写拼写，写普里西黑夜里听见瑞特查问梅兰妮时吓得脱口而出的惊呼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p186",
+      "exact": "Thankee suh",
+      "short_gloss": "方言：Thank you, sir（谢谢老爷）",
+      "note": "19世纪南部方言连读，普里西拿了纸币赏钱后条件反射般客气谢恩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p188",
+      "exact": "ground",
+      "short_gloss": "v. 踩得沙沙作响，碾磨",
+      "note": "熟词僻义：不是“地面”，而是动词 `grind` 的过去式，写高跟硬底靴踩碾碎石路面的沉重摩擦声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p188",
+      "exact": "looming up",
+      "short_gloss": "短语：赫然显出庞大轮廓",
+      "note": "常写山影、黑船或高大身躯在夜色雾气中模糊而压迫地浮现，随后即被黑暗吞没。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p189",
+      "exact": "Why had he gone, Rhett who loved the pleasures of women and liquor, the comfort of good food and soft beds, the feel of fine linen and good leather, who hated the South and jeered at the fools who fought for it?",
+      "short_gloss": "长句：极简问句+多重who定语反衬",
+      "note": "主干仅 `Why had he gone`，主语 `he` 却在逗号后通过同位语 `Rhett` 引出两大平行 `who` 定语从句（一好一恶，内部又嵌三组感官享乐名词对与嵌套第三层 `who fought for it`），把享乐派本性与赴死抉择的反差逼到顶点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p189",
+      "exact": "varnished",
+      "short_gloss": "adj. 涂漆锃亮的（漆皮靴）",
+      "note": "高级礼服漆皮靴与泥泞荒路、饥寒战火形成刺目反差，他偏穿着这一身讲究去迎向毁灭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p189",
+      "exact": "tramped",
+      "short_gloss": "v. 沉重跋涉，大步踩踏",
+      "note": "拟人化写“饥饿”迈着不知疲倦的大步在苦路上横行，仿佛一名永远甩不掉的冷酷行军伴侣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 22,
+      "paragraph_id": "c23-p189",
+      "exact": "Now he had set his varnished boots upon a bitter road where hunger tramped with tireless stride and wounds and weariness and heartbreak ran like yelping wolves.",
+      "short_gloss": "修辞点睛：漆皮靴踏入饥狼苦路",
+      "note": "以“锃亮漆皮靴”起笔，却踏上一条由拟人“饥饿”领路、“伤痛疲惫心碎”化作嗥叫野狼围追的苦路，华美与惨烈猛烈对撞。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人与明喻",
+        "末章华彩"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "物象反差",
+            "抽象概念拟人",
+            "野狼群喻"
+          ],
+          "plain_rewrite": "Now this wealthy, stylish man was walking into a future full of starvation, injuries, and deep sadness.",
+          "why_it_works": "`varnished boots` 浓缩了瑞特半生锦衣玉食；`where` 定语从句里把抽象苦难拆成两路猎手——饥饿负责大步紧逼，伤疲心碎如恶狼环伺吠叫，将战败末路的凶险具象化到让人战栗。",
+          "takeaway": "表现人物“自甘舍弃优渥跳入火坑”时，挑一件他身上最精致的穿戴（如漆皮靴）与荒野恶兽意象直接相撞，最具悲剧诗意。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "悬念揭晓：城东冲天大火的真相",
+      "line_style": "solid",
+      "from_chapter": 22,
+      "from_pid": "c23-p004",
+      "from_exact": "a huge tongue of flame leap high to the heavens",
+      "to_chapter": 22,
+      "to_pid": "c23-p012",
+      "to_exact": "dey done set off dem sebenty freight cahs of cannon balls an' gunpowder",
+      "note": "第4段斯佳丽望见城东火柱冲天，吓得以为北军已破城纵火；第12段普里西跑回来才揭晓真相——是南军撤离前自行引爆铸造厂、补给仓与七十节弹药列车。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "情绪反弹：外在刺激逼出斯佳丽的韧劲",
+      "line_style": "solid",
+      "from_chapter": 22,
+      "from_pid": "c23-p015",
+      "from_exact": "the sight of Prissy's abject terror helped steady her",
+      "to_chapter": 22,
+      "to_pid": "c23-p070",
+      "to_exact": "she could hear him laughing softly to himself. That sound stiffened her spine.",
+      "note": "全章两次写斯佳丽几乎惊慌瘫倒时，如何靠外力瞬间回魂：先是普里西的丑态激出她的主子脾气，后是瑞特的窃笑刺痛她的骄傲，逼她挺直脊梁扛起逃难。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "命运反转：从嘲讽“光荣事业”到转身投军",
+      "line_style": "solid",
+      "from_chapter": 22,
+      "from_pid": "c23-p115",
+      "from_exact": "you saw the rear guard of the Glorious Cause in retreat",
+      "to_chapter": 22,
+      "to_pid": "c23-p146",
+      "to_exact": "I am going, dear girl, with the army.",
+      "note": "第115段瑞特还在冷嘲热讽“光荣事业”的残兵败将；仅隔三段目睹瘦老兵背起小逃兵后便陷入阴郁沉默，最终在第146段宣布自己也要随这支败军出征。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "前章回响：上月门廊夜谈的“情妇提议”",
+      "line_style": "dashed",
+      "from_chapter": 22,
+      "from_pid": "c23-p163",
+      "from_exact": "in spite of what I said that night on the porch last month",
+      "to_chapter": 22,
+      "to_pid": "c23-p167",
+      "to_exact": "what I said last month",
+      "note": "两处皆回扣第19章门廊长谈之夜——当时瑞特曾半真半假提议包养她做情妇而遭逐客；此刻死地临别，他一面自认真心爱她，一面又旧事重提把求欢当作送行彩头。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "长句主干：极简反问主句与延宕主语同位语",
+      "line_style": "solid",
+      "from_chapter": 22,
+      "from_pid": "c23-p189",
+      "from_exact": "Why had he gone",
+      "to_chapter": 22,
+      "to_pid": "c23-p189",
+      "to_exact": "Rhett who loved the pleasures of women and liquor",
+      "note": "句首主谓极短（`Why had he gone`），随后却借逗号后 `Rhett` 同位语拖出一连串 `who` 定语从句细数他平生声色犬马之好，语法延迟与心理困惑完美合一。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "General Steve Lee",
+      "entity_type": "Character",
+      "summary": "南军中将斯蒂芬·D·李（Stephen D. Lee），奉命率骑兵后卫部队在拉夫安德雷迪一带死守阻击，掩护主力沿着仅剩的麦克多诺公路撤出亚特兰大。",
+      "first_paragraph_id": "c23-p044"
+    },
+    {
+      "name": "Marietta Street",
+      "entity_type": "Location",
+      "summary": "亚特兰大城内西北方向通往铁道的关键主干道；大撤退之夜沿街货栈火势冲天，是瑞特驾车护送斯佳丽等人突围必须强冲的险地。",
+      "first_paragraph_id": "c23-p095"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 22,
+      "paragraph_id": "c23-p037",
+      "summary_zh": "末日火海夜盛装登场的骑士反讽",
+      "note": "全城炸响、人人抱头鼠窜之际，瑞特偏穿裁剪考究的白麻礼服、灰水波纹丝绸背心，歪戴巴拿马草帽，腰里插着两把象牙柄决斗手枪如赴盛宴——极度的风流仪态与外在毁灭相撞，凸显他把危机当兴奋剂的亡命气质。",
+      "tags": [
+        "人物出场",
+        "服装隐喻"
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "paragraph_id": "c23-p118",
+      "summary_zh": "击穿瑞特世故外壳的无言一幕",
+      "note": "十六岁未长胡须的少年兵瘫倒尘埃，高瘦黑须老兵二话不说接过两杆枪再一把将少年甩上肩头继续走；全段没有一句豪言，却比整部小说里所有政客演说更狠狠撞开了瑞特坚守多年的犬儒防线。",
+      "tags": [
+        "灵魂转折",
+        "群像高光"
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "paragraph_id": "c23-p189",
+      "summary_zh": "全章压轴的抒情反问与命运挽歌",
+      "note": "叙事者骤然拉开距离，用排比叩问与“漆皮靴踏入饥狼苦路”的惨烈意象凝视瑞特远去的背影，将这个贪恋享乐、嘲弄南方却偏在必败夜逆行赴死的复杂男人刻入悲剧高度。",
+      "tags": [
+        "收尾华彩",
+        "人物弧光"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 22,
+      "title": "第 23 章导读：亚特兰大焚城夜与荒野分道",
+      "note_type": "summary",
+      "content": "### 时代与场景坐标\n- **时间**：1864年9月1日深夜（亚特兰大陷落前夕大撤退之夜）。\n- **地点**：桃树街汉密尔顿宅邸 → 烈焰吞噬的玛丽埃塔街 → 城南通往拉夫安德雷迪的漆黑大道。\n\n### 本章三幕推进\n1. **城焚求援（p001–p036）**：饥肠辘辘的斯佳丽在闷热空屋里突然望见城东火光冲天、七十节弹药车皮接连炸响，惊恐几乎失控；普里西狂奔报信带回瑞特“就是挨枪子也要偷马过来”的承诺。\n2. **穿火突围（p037–p128）**：盛装持枪的瑞特驾着破马车与病马赶到，在斯佳丽泣不成声时温柔安抚如父兄，又用毒舌逼她硬起腰杆带走梅兰妮与婴儿。一行人抽鞭冲过火焰隧道般的玛丽埃塔街，中途被溃退残军拦停——老兵沉默背起十六岁少年兵的画面，悄然击中了瑞特。\n3. **荒野摊牌（p129–p190）**：刚驶上出城大路，瑞特竟冷然宣布要随南军出征、留下斯佳丽独自护送一车老弱闯过北军防区回塔拉。他坦白自己爱她只因两人同属自私叛逆之徒，并在黑暗中强吻了她；小韦德一声哭喊惊醒斯佳丽，一记耳光撕断温存。瑞特笑着向梅兰妮致意后独步走入黑夜，留她靠着病马脖颈痛哭。\n\n### 阅读小贴士\n本章节奏从幽闭惊悚急转为火焰狂飙，最后落入冰冷孤绝的荒野夜别。前段黑人方言密集（如 `terreckly`、`ary one`、`lak ter`），中后段则大量运用古英语诗歌倒装（如拉夫莱斯名句）与熟词僻义（`rent`、`shivered`、`sound`、`ground`），结合火光与阴影对比细读极具电影感。"
+    }
+  ]
+}

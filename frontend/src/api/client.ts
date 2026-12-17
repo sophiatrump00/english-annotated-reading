@@ -1,13 +1,20 @@
 import type {
+  AllNotesResponse,
   Annotation,
   AppSettingsData,
   Book,
+  BookNote,
+  DictionaryResult,
   GenerationMode,
   LegendCategory,
   LinkItem,
+  MergeStats,
+  ParagraphNote,
   SearchHit,
+  SrsSummary,
   StudyPack,
   TTSSynthesizeResponse,
+  VocabItem,
 } from "../types/api";
 
 async function request<T>(input: RequestInfo | URL, init?: RequestInit): Promise<T> {
@@ -34,7 +41,7 @@ export const api = {
     return request("/api/books/seed-samples", { method: "POST" });
   },
 
-  uploadBook(formData: FormData): Promise<{ book: Book; generation: Record<string, unknown> }> {
+  uploadBook(formData: FormData): Promise<{ book: Book; generation: MergeStats }> {
     return request("/api/books/upload", { method: "POST", body: formData });
   },
 
@@ -43,8 +50,22 @@ export const api = {
     title?: string;
     generation_mode: GenerationMode;
     auto_generate?: boolean;
-  }): Promise<{ book: Book; generation: Record<string, unknown> }> {
+  }): Promise<{ book: Book; generation: MergeStats }> {
     return request("/api/books/from-url", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+  },
+
+  createFromText(payload: {
+    title: string;
+    text: string;
+    author?: string;
+    generation_mode: GenerationMode;
+    auto_generate?: boolean;
+  }): Promise<{ book: Book; generation: MergeStats }> {
+    return request("/api/books/from-text", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
@@ -63,7 +84,7 @@ export const api = {
     });
   },
 
-  regenerate(bookId: string, generation_mode?: GenerationMode): Promise<{ generation: Record<string, unknown> }> {
+  regenerate(bookId: string, generation_mode?: GenerationMode): Promise<{ generation: MergeStats }> {
     return request(`/api/books/${bookId}/generate`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -141,6 +162,68 @@ export const api = {
     });
   },
 
+  upsertParagraphNote(
+    bookId: string,
+    payload: { chapter_index: number; paragraph_id: string; summary_zh?: string; note?: string; tags?: string[] }
+  ): Promise<ParagraphNote> {
+    return request<ParagraphNote>(`/api/books/${bookId}/paragraph-notes`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+  },
+
+  patchParagraphNote(
+    noteId: string,
+    payload: Partial<Pick<ParagraphNote, "summary_zh" | "note" | "tags">>
+  ): Promise<ParagraphNote> {
+    return request<ParagraphNote>(`/api/paragraph-notes/${noteId}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+  },
+
+  deleteParagraphNote(noteId: string): Promise<{ deleted: boolean }> {
+    return request(`/api/paragraph-notes/${noteId}`, { method: "DELETE" });
+  },
+
+  listBookNotes(bookId: string): Promise<BookNote[]> {
+    return request<BookNote[]>(`/api/books/${bookId}/notes`);
+  },
+
+  createBookNote(
+    bookId: string,
+    payload: {
+      scope: "chapter" | "book";
+      chapter_index?: number | null;
+      title: string;
+      content: string;
+      note_type: "summary" | "retelling" | "reflection";
+    }
+  ): Promise<BookNote> {
+    return request<BookNote>(`/api/books/${bookId}/notes`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+  },
+
+  patchBookNote(
+    noteId: string,
+    payload: Partial<Pick<BookNote, "title" | "content" | "note_type" | "chapter_index">>
+  ): Promise<BookNote> {
+    return request<BookNote>(`/api/book-notes/${noteId}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+  },
+
+  deleteBookNote(noteId: string): Promise<{ deleted: boolean }> {
+    return request(`/api/book-notes/${noteId}`, { method: "DELETE" });
+  },
+
   patchLegendCategory(
     bookId: string,
     categoryKey: string,
@@ -153,8 +236,8 @@ export const api = {
     });
   },
 
-  importAnnJson(bookId: string, jsonPayload: unknown): Promise<Record<string, unknown>> {
-    return request(`/api/books/${bookId}/import.ann.json`, {
+  importAnnJson(bookId: string, jsonPayload: unknown): Promise<MergeStats> {
+    return request<MergeStats>(`/api/books/${bookId}/import.ann.json`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(jsonPayload),
@@ -165,6 +248,63 @@ export const api = {
     const params = new URLSearchParams({ q: query });
     if (starredOnly) params.set("starred_only", "true");
     return request<SearchHit[]>(`/api/search?${params.toString()}`);
+  },
+
+  listVocab(params: {
+    tab?: "vocab" | "sentences" | "all";
+    book_id?: string;
+    tag?: string;
+    mastery?: number;
+    starred_only?: boolean;
+    due_only?: boolean;
+    q?: string;
+  }): Promise<VocabItem[]> {
+    const sp = new URLSearchParams();
+    if (params.tab) sp.set("tab", params.tab);
+    if (params.book_id) sp.set("book_id", params.book_id);
+    if (params.tag) sp.set("tag", params.tag);
+    if (params.mastery !== undefined) sp.set("mastery", String(params.mastery));
+    if (params.starred_only) sp.set("starred_only", "true");
+    if (params.due_only) sp.set("due_only", "true");
+    if (params.q) sp.set("q", params.q);
+    return request<VocabItem[]>(`/api/vocab?${sp.toString()}`);
+  },
+
+  getTermOccurrences(term: string): Promise<VocabItem[]> {
+    return request<VocabItem[]>(`/api/vocab/occurrences?term=${encodeURIComponent(term)}`);
+  },
+
+  listAllNotes(params?: { book_id?: string; q?: string }): Promise<AllNotesResponse> {
+    const sp = new URLSearchParams();
+    if (params?.book_id) sp.set("book_id", params.book_id);
+    if (params?.q) sp.set("q", params.q);
+    return request<AllNotesResponse>(`/api/notes?${sp.toString()}`);
+  },
+
+  getSrsSummary(bookId?: string): Promise<SrsSummary> {
+    const sp = new URLSearchParams();
+    if (bookId) sp.set("book_id", bookId);
+    const qs = sp.toString();
+    return request<SrsSummary>(`/api/srs/summary${qs ? `?${qs}` : ""}`);
+  },
+
+  getSrsQueue(bookId?: string, includeAll = false): Promise<VocabItem[]> {
+    const sp = new URLSearchParams();
+    if (bookId) sp.set("book_id", bookId);
+    if (includeAll) sp.set("include_all", "true");
+    return request<VocabItem[]>(`/api/srs/queue?${sp.toString()}`);
+  },
+
+  submitSrsReview(annId: string, rating: 1 | 2 | 3 | 4): Promise<VocabItem> {
+    return request<VocabItem>(`/api/srs/review/${annId}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ rating }),
+    });
+  },
+
+  lookupDictionary(word: string): Promise<DictionaryResult> {
+    return request<DictionaryResult>(`/api/dictionary/${encodeURIComponent(word)}`);
   },
 
   synthesizeTTS(payload: {

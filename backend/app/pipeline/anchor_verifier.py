@@ -101,6 +101,111 @@ def _score_context(haystack: str, start: int, end: int, prefix: str, suffix: str
     return score
 
 
+SENTENCE_BOUNDARY_RE = re.compile(r'[.!?]["\u201d\u2019)\]]*\s+')
+
+
+def _extract_containing_sentence(ptext: str, start: int, end: int) -> str:
+    """Extract the sentence slice within `ptext` containing character span [start, end]."""
+    if not ptext:
+        return ""
+    sent_start = 0
+    sent_end = len(ptext)
+    for m in SENTENCE_BOUNDARY_RE.finditer(ptext):
+        if m.end() <= start:
+            sent_start = m.end()
+        elif m.start() >= end:
+            sent_end = m.start() + len(m.group(0).rstrip())
+            break
+    extracted = ptext[sent_start:sent_end].strip()
+    return extracted or ptext.strip()
+
+
+def _build_chapter_index(
+    chapters: list[ParsedChapter],
+) -> tuple[dict[str, tuple[int, str]], dict[int, list[str]], list[str]]:
+    para_lookup: dict[str, tuple[int, str]] = {}
+    chapter_pids: dict[int, list[str]] = {}
+    all_pids: list[str] = []
+    for ch in chapters:
+        pids: list[str] = []
+        for p in ch.paragraphs:
+            para_lookup[p.pid] = (ch.index, p.text)
+            pids.append(p.pid)
+            all_pids.append(p.pid)
+        chapter_pids[ch.index] = pids
+    return para_lookup, chapter_pids, all_pids
+
+
+def _resolve_anchor_detailed(
+    chapters: list[ParsedChapter],
+    chapter_index: int | None,
+    paragraph_id: str | None,
+    exact: str,
+    prefix: str = "",
+    suffix: str = "",
+    _index: tuple[dict[str, tuple[int, str]], dict[int, list[str]], list[str]] | None = None,
+) -> tuple[int, str, str, str, str, bool, str, int, int] | None:
+    """
+    Resolve an anchor against canonical chapter text.
+    Returns (chapter_index, paragraph_id, exact, prefix, suffix, was_corrected, ptext, start, end)
+    or None if hallucinated.
+    """
+    exact_clean = (exact or "").strip()
+    if not exact_clean:
+        return None
+
+    para_lookup, chapter_pids, all_pids = _index if _index is not None else _build_chapter_index(chapters)
+
+    def _pick_best_in_pid(pid: str, is_exact_pid: int) -> tuple[int, int, str, int, int, str, int] | None:
+        ch_idx, ptext = para_lookup[pid]
+        hits = _find_all_occurrences(ptext, exact_clean)
+        if not hits:
+            return None
+        best_local: tuple[int, int, str, int, int, str, int] | None = None
+        for st, ed, matched_slice in hits:
+            ctx_score = _score_context(ptext, st, ed, prefix, suffix)
+            cand = (is_exact_pid, ctx_score, pid, ch_idx, st, matched_slice, ed)
+            if best_local is None or (cand[0], cand[1]) > (best_local[0], best_local[1]):
+                best_local = cand
+        return best_local
+
+    best: tuple[int, int, str, int, int, str, int] | None = None
+    # Fast O(1) path when hinted paragraph_id matches directly
+    if paragraph_id and paragraph_id in para_lookup:
+        best = _pick_best_in_pid(paragraph_id, 1)
+
+    if best is None:
+        seen: set[str] = set()
+        if paragraph_id:
+            seen.add(paragraph_id)
+        if chapter_index is not None:
+            for pid in chapter_pids.get(chapter_index, ()):
+                if pid in seen:
+                    continue
+                seen.add(pid)
+                cand = _pick_best_in_pid(pid, 0)
+                if cand is not None and (best is None or (cand[0], cand[1]) > (best[0], best[1])):
+                    best = cand
+        if best is None:
+            for pid in all_pids:
+                if pid in seen:
+                    continue
+                seen.add(pid)
+                cand = _pick_best_in_pid(pid, 0)
+                if cand is not None and (best is None or (cand[0], cand[1]) > (best[0], best[1])):
+                    best = cand
+
+    if best is None:
+        return None
+
+    _, _, pid, ch_idx, st, matched_slice, ed = best
+    _, ptext = para_lookup[pid]
+    real_prefix = ptext[max(0, st - 24) : st]
+    real_suffix = ptext[ed : min(len(ptext), ed + 24)]
+    corrected = (matched_slice != exact) or (pid != (paragraph_id or "")) or (ch_idx != (chapter_index or 0))
+    return ch_idx, pid, matched_slice, real_prefix, real_suffix, corrected, ptext, st, ed
+
+
 def resolve_anchor_in_chapters(
     chapters: list[ParsedChapter],
     chapter_index: int | None,
@@ -113,54 +218,17 @@ def resolve_anchor_in_chapters(
     Resolve an anchor against canonical chapter text.
     Returns (chapter_index, paragraph_id, exact, prefix, suffix, was_corrected) or None if hallucinated.
     """
-    exact_clean = (exact or "").strip()
-    if not exact_clean:
+    res = _resolve_anchor_detailed(
+        chapters=chapters,
+        chapter_index=chapter_index,
+        paragraph_id=paragraph_id,
+        exact=exact,
+        prefix=prefix,
+        suffix=suffix,
+    )
+    if res is None:
         return None
-
-    para_lookup: dict[str, tuple[int, str]] = {}
-    for ch in chapters:
-        for p in ch.paragraphs:
-            para_lookup[p.pid] = (ch.index, p.text)
-
-    candidate_pids: list[str] = []
-    if paragraph_id and paragraph_id in para_lookup:
-        candidate_pids.append(paragraph_id)
-
-    # Fallback: search within the hinted chapter, then all chapters
-    if chapter_index is not None:
-        for ch in chapters:
-            if ch.index == chapter_index:
-                for p in ch.paragraphs:
-                    if p.pid not in candidate_pids:
-                        candidate_pids.append(p.pid)
-    for ch in chapters:
-        for p in ch.paragraphs:
-            if p.pid not in candidate_pids:
-                candidate_pids.append(p.pid)
-
-    best: tuple[int, int, str, int, int, str] | None = None  # (priority, score, pid, ch_idx, start, exact_slice)
-    for pid in candidate_pids:
-        ch_idx, ptext = para_lookup[pid]
-        hits = _find_all_occurrences(ptext, exact_clean)
-        if not hits:
-            continue
-        is_exact_pid = 1 if pid == paragraph_id else 0
-        for st, ed, matched_slice in hits:
-            ctx_score = _score_context(ptext, st, ed, prefix, suffix)
-            cand = (is_exact_pid, ctx_score, pid, ch_idx, st, matched_slice, ed)
-            if best is None or (cand[0], cand[1]) > (best[0], best[1]):
-                best = cand  # type: ignore[assignment]
-        if is_exact_pid and hits:
-            break
-
-    if best is None:
-        return None
-
-    _, _, pid, ch_idx, st, matched_slice, ed = best  # type: ignore[misc]
-    _, ptext = para_lookup[pid]
-    real_prefix = ptext[max(0, st - 24) : st]
-    real_suffix = ptext[ed : min(len(ptext), ed + 24)]
-    corrected = (matched_slice != exact) or (pid != (paragraph_id or "")) or (ch_idx != (chapter_index or 0))
+    ch_idx, pid, matched_slice, real_prefix, real_suffix, corrected, _, _, _ = res
     return ch_idx, pid, matched_slice, real_prefix, real_suffix, corrected
 
 
@@ -172,6 +240,8 @@ class VerificationResult:
     verified_count: int = 0
     corrected_count: int = 0
     dropped_count: int = 0
+    dropped_items: list[dict[str, Any]] = field(default_factory=list)
+    per_chapter_counts: dict[str, int] = field(default_factory=dict)
 
     @property
     def pass_rate(self) -> float:
@@ -186,6 +256,8 @@ class VerificationResult:
             "corrected_count": self.corrected_count,
             "dropped_count": self.dropped_count,
             "pass_rate": self.pass_rate,
+            "dropped_items": self.dropped_items,
+            "per_chapter_counts": self.per_chapter_counts,
         }
 
 
@@ -195,25 +267,39 @@ def verify_annotations_and_links(
     raw_links: list[dict[str, Any]],
 ) -> VerificationResult:
     res = VerificationResult()
+    chapter_index_cache = _build_chapter_index(chapters)
 
     for ann in raw_annotations:
         res.total_raw += 1
-        resolved = resolve_anchor_in_chapters(
+        resolved = _resolve_anchor_detailed(
             chapters=chapters,
             chapter_index=ann.get("chapter_index"),
             paragraph_id=ann.get("paragraph_id"),
             exact=ann.get("exact", ""),
             prefix=ann.get("prefix", ""),
             suffix=ann.get("suffix", ""),
+            _index=chapter_index_cache,
         )
         if resolved is None:
             res.dropped_count += 1
+            if len(res.dropped_items) < 50:
+                res.dropped_items.append(
+                    {
+                        "kind": "annotation",
+                        "chapter_index": ann.get("chapter_index"),
+                        "paragraph_id": ann.get("paragraph_id"),
+                        "exact": (ann.get("exact") or "")[:120],
+                        "reason": "not_found_in_book",
+                    }
+                )
             continue
 
-        ch_idx, pid, exact_slice, real_pre, real_suf, corrected = resolved
+        ch_idx, pid, exact_slice, real_pre, real_suf, corrected, ptext, st, ed = resolved
         if corrected:
             res.corrected_count += 1
         res.verified_count += 1
+        ch_key = str(ch_idx)
+        res.per_chapter_counts[ch_key] = res.per_chapter_counts.get(ch_key, 0) + 1
 
         clean_ann = dict(ann)
         clean_ann["chapter_index"] = ch_idx
@@ -221,32 +307,46 @@ def verify_annotations_and_links(
         clean_ann["exact"] = exact_slice
         clean_ann["prefix"] = real_pre
         clean_ann["suffix"] = real_suf
+        if not (clean_ann.get("context_sentence") or "").strip():
+            clean_ann["context_sentence"] = _extract_containing_sentence(ptext, st, ed)
         res.annotations.append(clean_ann)
 
     for lnk in raw_links:
         res.total_raw += 1
-        from_res = resolve_anchor_in_chapters(
+        from_res = _resolve_anchor_detailed(
             chapters=chapters,
             chapter_index=lnk.get("from_chapter"),
             paragraph_id=lnk.get("from_pid"),
             exact=lnk.get("from_exact", ""),
             prefix=lnk.get("from_prefix", ""),
             suffix=lnk.get("from_suffix", ""),
+            _index=chapter_index_cache,
         )
-        to_res = resolve_anchor_in_chapters(
+        to_res = _resolve_anchor_detailed(
             chapters=chapters,
             chapter_index=lnk.get("to_chapter"),
             paragraph_id=lnk.get("to_pid"),
             exact=lnk.get("to_exact", ""),
             prefix=lnk.get("to_prefix", ""),
             suffix=lnk.get("to_suffix", ""),
+            _index=chapter_index_cache,
         )
         if from_res is None or to_res is None:
             res.dropped_count += 1
+            if len(res.dropped_items) < 50:
+                res.dropped_items.append(
+                    {
+                        "kind": "link",
+                        "chapter_index": lnk.get("from_chapter"),
+                        "paragraph_id": lnk.get("from_pid"),
+                        "exact": f"{(lnk.get('from_exact') or '')[:55]} -> {(lnk.get('to_exact') or '')[:55]}",
+                        "reason": "not_found_in_book",
+                    }
+                )
             continue
 
-        f_ch, f_pid, f_exact, f_pre, f_suf, f_corr = from_res
-        t_ch, t_pid, t_exact, t_pre, t_suf, t_corr = to_res
+        f_ch, f_pid, f_exact, f_pre, f_suf, f_corr, _, _, _ = from_res
+        t_ch, t_pid, t_exact, t_pre, t_suf, t_corr, _, _, _ = to_res
         if f_corr or t_corr:
             res.corrected_count += 1
         res.verified_count += 1

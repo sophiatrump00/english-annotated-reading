@@ -12,7 +12,7 @@ from sqlalchemy import text
 from app.config import settings
 from app.database import SessionLocal, engine
 from app.models import Base, seed_default_legend_categories
-from app.routers import books, settings as settings_router, study_pack, tts
+from app.routers import books, settings as settings_router, study_pack, tts, vocab
 from app.services.settings_service import load_runtime_settings
 
 
@@ -46,6 +46,7 @@ app.include_router(books.router)
 app.include_router(study_pack.router)
 app.include_router(tts.router)
 app.include_router(settings_router.router)
+app.include_router(vocab.router)
 
 
 @app.get("/api/health")

@@ -1,0 +1,1249 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p001",
+      "exact": "Indian summer",
+      "short_gloss": "n. 秋老虎；深秋回暖期",
+      "note": "北美文化词汇，指深秋或初冬霜降后出现的一段反常温暖晴朗天气，正契合本段十二月阳光和煦的反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p001",
+      "exact": "challis",
+      "short_gloss": "n. 查利轻柔毛织品",
+      "note": "19世纪女装常用的轻薄羊毛或丝毛混纺印花织物，质地垂顺，显示斯嘉丽终于摆脱战时粗衣的窘迫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p001",
+      "exact": "rickrack braid",
+      "short_gloss": "n. 锯齿形花边饰带",
+      "note": "一种呈“之”字形波浪状的织带镶边，常缝在裙摆或衣领作装饰，体现战后斯嘉丽重新考究起来的打扮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p001",
+      "exact": "becoming",
+      "short_gloss": "adj. 相称的；衬托容貌的",
+      "note": "熟词僻义：作形容词时不表“正在变成”，而指衣物、帽饰非常“适合、衬托”穿戴者的气质与面容。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p001",
+      "exact": "Dry red leaves still clung to the oak in Aunt Pitty's yard and a faint yellow green still persisted in the dying grass.",
+      "short_gloss": "修辞点睛：残叶与微绿的生机",
+      "note": "两个 still 勾勒出隆冬前夕短暂倔强的余温与残绿，暗合斯嘉丽劫后余生般的片刻安稳。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "景物反衬", "动词炼字"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["双句对称", "动词拟人化", "氛围铺垫"],
+          "plain_rewrite": "There were still some dead red leaves on the oak tree and a little pale green color left in the winter grass.",
+          "why_it_works": "用 clung（紧抓不放）写枯叶、用 persisted（顽强留存）写残绿，将冬日草木赋予斯嘉丽式的求生韧劲，同时为接下来暴雨骤至般的交锋铺设柔和反衬。",
+          "takeaway": "写环境过渡时，可用带有意志感的动词（如 cling、persist）替代静态的 there be 句型。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p003",
+      "exact": "ardently",
+      "short_gloss": "adv. 热切地；迫切地",
+      "note": "比 eagerly 情绪更强烈，常用于内心焦灼的愿望；此处写她迫切想躲开瑞特，反衬心虚之深。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p003",
+      "exact": "disinclined",
+      "short_gloss": "adj. 不情愿的；没心思的",
+      "note": "较正式的书面语，表示内心抗拒或不愿配合，与上句的 ardently 形成一正一反的心理张力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p005",
+      "exact": "cutlass",
+      "short_gloss": "n. 短弯刀（海盗佩刀）",
+      "note": "历史上水手和海盗常用的宽刃短弯刀，呼应斯嘉丽眼中瑞特那副玩世不恭的“海盗”做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p005",
+      "exact": "All he needs is earrings and a cutlass between his teeth",
+      "short_gloss": "修辞点睛：海盗肖像的视觉速写",
+      "note": "仅用耳环与口衔弯刀两个道具，瞬间把瑞特的危险魅力与叛逆气质定格在画面里。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "视觉速写", "暗喻幽默"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["白描道具刻画", "心理俏皮话"],
+          "plain_rewrite": "He looks so dangerous and dashing that he reminds me of a storybook pirate.",
+          "why_it_works": "不空谈“危险”或“潇洒”，直接用“只差一对耳环和一把咬在牙间的弯刀”给出电影特写镜头，既贴合韦德的冒险画册，又泄露了斯嘉丽紧张中带点雀跃的心情。",
+          "takeaway": "把人物比作某种典型形象时，点出两个标志性随身物件往往比直接下评语更有画面感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p009",
+      "exact": "accomplishments",
+      "short_gloss": "n. 才艺；特殊本领",
+      "note": "19世纪社交语境中多指淑女的琴棋书画等教养才艺，瑞特故意拿它来吹嘘“抱婴儿”，带着戏谑自嘲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p012",
+      "exact": "tartly",
+      "short_gloss": "adv. 尖刻地；辛辣地",
+      "note": "源自形容词 tart（酸涩的），形容说话带着火药味和酸溜溜的抵触情绪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p012",
+      "exact": "casting about",
+      "short_gloss": "phr. 苦苦搜寻；四处摸索",
+      "note": "常接 in one's mind 或 for something，形象描绘人在慌乱时在脑海里急切翻找借口或安全话题。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p014",
+      "exact": "shirt bosom",
+      "short_gloss": "n. 衬衫前胸浆硬布片",
+      "note": "19世纪绅士礼服衬衫胸前浆硬的那一块前襟，一被婴儿口水打湿就显得极为狼狈，故瑞特急着还娃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p018",
+      "exact": "impertinently",
+      "short_gloss": "adv. 放肆地；没大没小地",
+      "note": "指语言轻慢无礼、故意挑衅对方体面，但在此处是老熟人之间半真半假的娇嗔反击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p018",
+      "exact": "Carpetbaggers",
+      "short_gloss": "n. 提包客；北方投机政客",
+      "note": "美国重建时期南方人的贬称，指战争结束后拎着地毯布旅行包南下捞政治或经济油水的北方投机者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p021",
+      "exact": "ruffle",
+      "short_gloss": "v. 炸毛；动怒竖起羽毛",
+      "note": "熟词僻义：本义指吹皱水面或弄乱羽毛，作不及物动词生动表现人像母鸡一样顿时竖毛生气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p023",
+      "exact": "disconcerted",
+      "short_gloss": "adj. 慌乱失措的；尴尬的",
+      "note": "比 embarrassed 更强调计划被打乱或底细被突然戳穿时的惊愕失措。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p024",
+      "exact": "clearing house",
+      "short_gloss": "n. （流言情报的）集散中心",
+      "note": "原为银行界“票据清算所”，瑞特借商业术语戏称风月沙龙是全城八卦交换汇总的枢纽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p024",
+      "exact": "plugugly",
+      "short_gloss": "n. 凶恶打手；流氓恶棍",
+      "note": "19世纪美式俚语，原指巴尔的摩臭名昭著的街头帮派分子，后泛指面目可憎、下手狠毒的恶棍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p027",
+      "exact": "insinuate",
+      "short_gloss": "v. 含沙射影；暗讽",
+      "note": "指不直说而是拐弯抹角地把恶意猜测塞进话里，斯嘉丽对瑞特的讽刺立刻炸毛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p029",
+      "exact": "hateful",
+      "short_gloss": "adj. 刻薄讨厌的",
+      "note": "美国南方口语高频义项：不表示“充满仇恨的”，而指别人说话难听、冷嘲热讽、令人讨厌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p032",
+      "exact": "refrain from",
+      "short_gloss": "phr. 克制；忍住不做",
+      "note": "正式表达“勉强忍住某种冲动”，凸显斯嘉丽对瑞特婚事早已按捺不住的好奇心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p032",
+      "exact": "point-blank",
+      "short_gloss": "adj. 直截了当的",
+      "note": "原指火炮近距离直射，引申为提问或拒绝不绕任何弯子、直击要害。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p032",
+      "exact": "pang",
+      "short_gloss": "n. 一阵剧痛（嫉妒/内疚）",
+      "note": "常用于 a pang of jealousy/guilt，形容某种情绪像针扎一样猛地刺痛心头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p033",
+      "exact": "bland",
+      "short_gloss": "adj. 深藏不露的",
+      "note": "熟词僻义：不是食物“寡淡”，而是神情或眼神温和圆滑、喜怒不形于色，瞬间转alert更有压迫感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p035",
+      "exact": "primly",
+      "short_gloss": "adv. 一本正经地",
+      "note": "常带轻微讽刺意味，写女子刻意收起情绪、端出清高矜持的淑女架子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p035",
+      "exact": "disinterestedness",
+      "short_gloss": "n. 淡然超脱；故作不关心",
+      "note": "由 disinterested 派生，此处指她极力摆出“事不关己、纯属友情”的抽离姿态来掩饰醋意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p039",
+      "exact": "Now she was indeed confused and embarrassed, for she remembered the night on this very porch during the siege when he had said: \"I am not a marrying man\" and casually suggested that she become his mistress--remembered, too, the terrible day when he was in jail and was shamed by the memory.",
+      "short_gloss": "长原因状语+并列记忆定语从句",
+      "note": "for 引导原因状语从句，内部以破折号连接两组平行的 remembered 宾语（the night... 与 the terrible day...），各自再嵌套 when 引导的定语从句，让两段尴尬往事如潮水般同时涌回她心头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p040",
+      "exact": "pointed",
+      "short_gloss": "adj. 尖锐直白的",
+      "note": "形容提问或言辞“带刺、步步紧逼”，与前面斯嘉丽的 point-blank 形成呼应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p042",
+      "exact": "legal ward",
+      "short_gloss": "n. 法定被监护人",
+      "note": "法律术语，指因父母双亡或无力抚养而由法庭指定的监护人负责照管与教育的未成年人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p042",
+      "exact": "Yes, he is my legal ward and I am responsible for him. He's in school in New Orleans.",
+      "short_gloss": "关键揭秘：新奥尔良小男孩",
+      "note": "揭开瑞特屡次南下新奥尔良的真相——并非外室或婚约，而是一个在当地寄宿读书的法定被监护男童，显露瑞特玩世不恭背后极力隐藏的责任感与父性软肋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p048",
+      "exact": "hellion",
+      "short_gloss": "n. 小恶魔；顽劣捣蛋鬼",
+      "note": "19世纪美国民间口语（由 hell 衍生），多用来又爱又恼地称呼精力过剩、无法无天的顽皮孩子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p050",
+      "exact": "burning for",
+      "short_gloss": "phr. 急切渴望（打探）",
+      "note": "形容好奇心或渴望像火烧一样按捺不住，与她嘴上“loftily（高冷）”的态度形成喜剧反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p054",
+      "exact": "injured dignity",
+      "short_gloss": "phr. 尊严受损的委屈姿态",
+      "note": "文学常见搭配，指被冒犯后刻意端起架子、板起脸来维护面子的神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p061",
+      "exact": "any love lost between",
+      "short_gloss": "phr. 素来毫无情分",
+      "note": "经典英式反讽习语（never any love lost between），意为“两人之间本来就没半点情分、素来互相厌恶”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p061",
+      "exact": "pistol shot",
+      "short_gloss": "n. 手枪射手（枪法好的人）",
+      "note": "此处 shot 不指“枪声”，而指“射手”本身（a good pistol shot = 枪法精准之人），反讽旧南方的贵族绅士教育。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p061",
+      "exact": "He was so affronted at a Butler becoming a gambler that when I came home for the first time, he forbade my mother to see me.",
+      "short_gloss": "结果从句嵌套动名词复合结构",
+      "note": "so...that 结果状语从句中，affronted at 后接动名词复合结构 a Butler becoming a gambler（巴特勒家的人竟沦为赌徒），that 从句内又嵌入 when 时间状语从句，层层递进写出老父的暴怒与决绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p061",
+      "exact": "blockading",
+      "short_gloss": "v. 跑海上封锁线走私",
+      "note": "美国内战历史专指词：北方海军封锁南方港口期间，瑞特驾驶快船冒险突破封锁线偷运军火与奢侈品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p061",
+      "exact": "slip off",
+      "short_gloss": "phr. 悄悄溜走；偷跑出门",
+      "note": "口语动词短语，描绘瑞特母亲不得不背着固执的丈夫偷偷摸摸溜出家门去见儿子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p063",
+      "exact": "thick headed",
+      "short_gloss": "adj. 死脑筋的",
+      "note": "口语贬义词，字面“脑袋厚实不开窍”，指瑞特父亲对旧礼教盲从到底、毫无变通能力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p063",
+      "exact": "cut me off",
+      "short_gloss": "phr. 断绝关系剥权",
+      "note": "家族语境中尤指父亲将逆子逐出家门、取消其名下一切财产继承资格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p063",
+      "exact": "with a vengeance",
+      "short_gloss": "phr. 彻底地；变本加厉地",
+      "note": "习惯用语，不再实指“报仇”，而强调“做得极狠、比预期更猛烈”，此处与《圣经》挖眼典故形成双关。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p063",
+      "exact": "'If thy right eye offend thee, pluck it out.' I was his right eye, his oldest son, and he plucked me out with a vengeance.",
+      "short_gloss": "修辞点睛：圣经用典的冷峭双关",
+      "note": "引用《马太福音》典故后再用 with a vengeance 狠狠一刺，把父子决裂的悲凉化为讥诮。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "圣经用典", "反讽双关"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["经典引述翻新", "暗喻承接", "冷峻幽默"],
+          "plain_rewrite": "Just like the Bible verse says to remove anything that offends you, I was his oldest son and he disowned me completely.",
+          "why_it_works": "先借“右眼若叫你跌倒就剜出来”自喻“右眼”（长子本应最珍贵），再顺势把动词 pluck out 落回现实中的逐出家门，结尾 with a vengeance 既呼应老父的决绝，又暗讽所谓虔诚背后的无情。",
+          "takeaway": "引用格言或经典名句后，立刻把其中核心意象套用到自己身上并加一句短促反讽，讽刺力瞬间翻倍。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "exact": "destitute",
+      "short_gloss": "adj. 极度赤贫的",
+      "note": "考研高频高级词，程度比 poor 重得多，指连基本衣食住行都无以为继的穷途末路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "exact": "darkies",
+      "short_gloss": "n. 黑人（旧称贬）",
+      "note": "19世纪美国南方白人口语中对黑人的称呼，带有明显的时代种族偏见，阅读时需注意其历史语境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "exact": "tainted money",
+      "short_gloss": "phr. 肮脏钱；不义之财",
+      "note": "常指靠赌博、走私或投机得来、在旧派正统社会看来会玷污家族清誉的钱财。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "exact": "on the sly",
+      "short_gloss": "phr. 偷偷摸摸地；暗中",
+      "note": "口语习语，相当于 secretly，此处带出堂堂巴特勒船长竟要背着老父偷偷接济亲妹妹的荒诞屈辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "exact": "raised merry hell",
+      "short_gloss": "phr. 大发雷霆；闹翻天",
+      "note": "地道美式口语习语，比 raised hell 语气更夸张，形容老父发现女儿收钱后怒不可遏的暴跳场景。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "exact": "speculator's money",
+      "short_gloss": "n. 投机倒把赚来的钱",
+      "note": "南北战争后南方贵族最鄙夷的资金来源之一，指趁战乱囤积居奇、套汇炒卖赚取暴利所得。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p071",
+      "exact": "throw it in your face",
+      "short_gloss": "phr. 拿这事戳人痛处",
+      "note": "口语习语，意为故意把别人的窘境或自己施予的恩惠摆到台面上刺痛对方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p072",
+      "exact": "Genteel",
+      "short_gloss": "adj. 装体面的；假斯文的",
+      "note": "现多带讽刺意味，指落魄后仍死要面子、顾及上流做派；“体面地饿死”是瑞特对父亲最辛辣的墓志铭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p074",
+      "exact": "gave it out",
+      "short_gloss": "phr. 对外放风；宣称",
+      "note": "传统英语用法，相当于 announced/spread the story，常暗含所传消息是刻意编造体面说辞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p074",
+      "exact": "beggared himself",
+      "short_gloss": "phr. 把自己弄得倾家荡产",
+      "note": "动词化的 beggar，意为耗尽全部家财以致赤贫，此处指巴特勒家对外编造的老爷子“节衣缩食买保险”谎言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p074",
+      "exact": "turning in his grave",
+      "short_gloss": "phr. 在九泉之下气得翻身",
+      "note": "经典英语习语，用来想象死者在地下得知生前最痛恨的事竟然成真时气急败坏的样子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p078",
+      "exact": "took a new lease on life",
+      "short_gloss": "phr. 焕发新生；重现生机",
+      "note": "源自房屋“续租”隐喻，指老人或病弱之人突然精神矍铄、活出第二春。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p078",
+      "exact": "Home Guard",
+      "short_gloss": "n. 地方自卫队（老弱民兵）",
+      "note": "内战后期南方青壮年兵源枯竭，各州征召老人与少年组成留守民兵团防卫本地，老梅里韦瑟与亨利舅舅皆在其中。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p078",
+      "exact": "peppery",
+      "short_gloss": "adj. 脾气火爆的",
+      "note": "形容人像胡椒一样呛辣易怒却又生机勃勃，常用来描写精力充沛的老顽童长辈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p078",
+      "exact": "mule skinner",
+      "short_gloss": "n. 赶骡夫（美式俚语）",
+      "note": "19世纪美国民间词，原指驾驭骡车队的人，因赶骡时常爆粗口而出名，故“像军队赶骡夫一样骂马”极具画面感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p078",
+      "exact": "coddling",
+      "short_gloss": "n. 过度娇惯伺候",
+      "note": "动名词，指像照料病号或婴儿一样小心翼翼地关在屋里供养，反而让老梅里韦瑟觉得自己成了废人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p078",
+      "exact": "He told me he felt ten years younger since he escaped from the house and his daughter-in-law's coddling and took to driving the wagon.",
+      "short_gloss": "宾语从句套用复合时间状语",
+      "note": "told me 后接省略 that 的宾语从句，其内 since 引导时间/原因状语从句，并以 escaped from（逃离宅院与儿媳伺候）和 took to（爱上赶送货马车）两个并列动词构成反差鲜明的“出走”动作链。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p079",
+      "exact": "butter him down",
+      "short_gloss": "phr. 说好话哄消气",
+      "note": "即常见习语 butter someone up（灌迷魂汤/说甜言蜜语奉承）的美国南方口语变体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p082",
+      "exact": "hail",
+      "short_gloss": "v. 隔空呼唤；招手打招呼",
+      "note": "熟词僻义：不指“下冰雹”或“欢呼”，而作及物动词指老熟人在街上远远叫住路过骑马的人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p084",
+      "exact": "at the eleventh hour",
+      "short_gloss": "phr. 在最后关头",
+      "note": "源自《圣经》葡萄园做工的比喻（一天工作十二小时，第十一小时已近收工），指火烧眉毛的最后时刻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p085",
+      "exact": "fiddle-dee-dee",
+      "short_gloss": "int. 胡说八道；去你的",
+      "note": "全书斯嘉丽最经典的南方口头禅，用来轻蔑地打发掉她不爱听的话，最早正是由她带火的旧南方俏皮感叹词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p088",
+      "exact": "stipulation",
+      "short_gloss": "n. 明文约定的前提条件",
+      "note": "法律与契约常见词，特指双方立约时白纸黑字或口头郑重附加的限制条款，不可违背。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p088",
+      "exact": "When I lent you the money to buy that mill I made one stipulation, to which you agreed, and that was that it should not go to the support of Ashley Wilkes.",
+      "short_gloss": "核心冲突：违约引发断贷",
+      "note": "全章戏剧核心爆发点：瑞特当年借钱帮斯嘉丽买锯木厂的唯一底线就是“不许养着阿什利”；如今梅兰妮无意间泄露阿什利已成合伙人，瑞特彻底撕破温和伪装，正式封杀斯嘉丽日后的融资退路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p092",
+      "exact": "calling it in",
+      "short_gloss": "phr. 提前收回贷款",
+      "note": "金融术语 call in a loan，指债权人要求借款人立即全额归还本息，否则便要拍卖抵债。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p094",
+      "exact": "carried the warfare into the enemy's territory",
+      "short_gloss": "phr. 反客为主进攻",
+      "note": "军事化习语（常见形式 carry the war into the enemy's camp），形容理亏一方干脆先发制人、反咬对手一口以转移火力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p096",
+      "exact": "mortification",
+      "short_gloss": "n. 极度羞愧；颜面扫地",
+      "note": "源于 mortify（羞辱至死），比 embarrassment 强烈得多，写出她自以为是的反击反被瑞特当众笑破的窘迫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p097",
+      "exact": "belle",
+      "short_gloss": "n. 社交圈公认的绝色佳人",
+      "note": "法语借词（意为“美人”），在旧南方社交文化中专指舞会与郡县里最受男人追捧的头号名媛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p097",
+      "exact": "shoe leather",
+      "short_gloss": "phr. 世间红粉女子",
+      "note": "旧时美式幽默俗语，in shoe leather 相当于“活在世上、踩在地面上的（人）”，常带调侃夸赞口吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p097",
+      "exact": "expiring",
+      "short_gloss": "v. 断气；爱慕得快要咽气",
+      "note": "熟词僻义：除“证件到期”外，古典/喜剧修辞中常指“咽气”，此处极度讽刺斯嘉丽以为全城男人都为她魂断肠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p101",
+      "exact": "gobbler",
+      "short_gloss": "n. 雄火鸡（喻指发怒炸毛）",
+      "note": "美式口语指雄火鸡，因雄火鸡受刺激时会把脖颈胀得通红鼓起，瑞特拿它比喻斯嘉丽即将气鼓鼓发作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p101",
+      "exact": "presumptuous",
+      "short_gloss": "adj. 放肆僭越的",
+      "note": "考研核心形容词，指不自量力、越过身份界限去评判比自己高贵之人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p106",
+      "exact": "Dulce et decorum est",
+      "short_gloss": "phr. 为国死而荣",
+      "note": "拉丁名句（全句 Dulce et decorum est pro patria mori），源自古罗马诗人贺拉斯，常刻于纪念碑，瑞特用它讽刺对死亡的浪漫化粉饰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p106",
+      "exact": "epitaphs",
+      "short_gloss": "n. 墓志铭",
+      "note": "正式书面词，指刻在墓碑上的悼词或短铭，与前面 neat stones 共同构成一幅被体面安葬的讽刺图景。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p106",
+      "exact": "Dead with neat stones above them, saying: 'Here lies a soldier of the Confederacy, dead for the Southland' or 'Dulce et decorum est--' or any of the other popular epitaphs.",
+      "short_gloss": "修辞点睛：石碑铭文的反讽拆解",
+      "note": "把战争惨死简化成整齐石碑与流行套话，一针见血拆穿旧贵族“宁可体面死、不肯苟且活”的虚荣心。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "反讽揭露", "引语对比"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["具象细节反讽", "口语与拉丁古训并置"],
+          "plain_rewrite": "They would rather be dead with heroic inscriptions carved on their gravestones.",
+          "why_it_works": "用 neat（整齐体面）修饰冰冷墓碑，再把南部邦联烈士碑文与高蹈拉丁名句降格为 popular epitaphs（流行爆款墓志铭），辛辣点破阿什利这类人贪恋的是悲剧英雄的完美谢幕，而非面对战后烂摊子。",
+          "takeaway": "批判某种高调价值观时，可将其神圣口号罗列成“流行套话样本”，喜剧与批判感立刻拉满。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p113",
+      "exact": "niches",
+      "short_gloss": "n. 专属位置；安身之所",
+      "note": "原指教堂墙壁供奉雕像的壁龛，引申为旧社会秩序里预先为贵族子弟留好的体面席位。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p113",
+      "exact": "twenty for a penny",
+      "short_gloss": "phr. 贱如泥多如牛毛",
+      "note": "同现代常用习语 a dime a dozen，瑞特借此嘲讽战后落魄的“旧日绅士”满大街都是、毫无实用价值。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p113",
+      "exact": "They're like fish out of water or cats with wings. They were raised to be certain persons, to do certain things, to occupy certain niches.",
+      "short_gloss": "修辞点睛：离水之鱼与三叠排比",
+      "note": "先用两个荒诞动物比喻定调，再用三组不定式短语精准锁死旧制度对人的模具化塑造。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "奇喻", "三段排比"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["奇异比喻", "三叠不定式排比", "因果对照"],
+          "plain_rewrite": "They are completely out of place because their upbringing prepared them only for a rigid aristocratic life.",
+          "why_it_works": "fish out of water 写无所适从，cats with wings 写徒有其表却派不上用场；紧接着三个 certain... 排比把“定制培养”的窒息感推到极致，铺垫后文“世界已灭”的冷酷结论。",
+          "takeaway": "解释一个人为何无法适应新环境时，可以用“被塑造成特定模具”的排比句式强化宿命感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p117",
+      "exact": "bank",
+      "short_gloss": "v. 出资做金主",
+      "note": "熟词僻义：作及物动词时意为“替某人提供资金周转/做某人的银行后台”，常见于商业与博弈语境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p117",
+      "exact": "whistle for the money",
+      "short_gloss": "phr. 休想拿到一分钱",
+      "note": "经典英美习语（whistle for something = 只能对着风吹口哨干等、绝对盼不到），斩钉截铁宣布断贷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p122",
+      "exact": "play hell",
+      "short_gloss": "phr. 休想办到",
+      "note": "美式强语气口语习语，play hell doing something 意为“想做某事难如登天、门儿都没有”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p122",
+      "exact": "usurers",
+      "short_gloss": "n. 放高利贷者",
+      "note": "带强烈贬义的古雅词汇，指趁火打劫、收取掠夺性重利的放贷人，预示北方资本在战后南方的盘剥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "plump yourself down on",
+      "short_gloss": "phr. 赖在人身上吃",
+      "note": "极为形象的口语动词短语，写出像肥胖包袱一样沉甸甸压在男亲戚肩上哭穷哭旧日的懒惰姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "hustled",
+      "short_gloss": "v. 拼命奔走；精明钻营谋生",
+      "note": "美式英语高频词，既有“马不停蹄卖力苦干”的褒义韧劲，也暗含“为达目的不择手段”的江湖气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "You got out and hustled and now your fortunes are firmly planted on money stolen from a dead man's wallet and money stolen from the Confederacy.",
+      "short_gloss": "并列分句+双过去分词定语",
+      "note": "后半句用两个并列的 money stolen from... 结构作介词 on 的宾语，分别直指斯嘉丽枪杀北方逃兵搜身与私藏南军公款的两笔第一桶金，冷峻而不失精确。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "attempted fornication",
+      "short_gloss": "n. 委身私通未遂",
+      "note": "法律与宗教色彩浓重的正式用语（fornication 指未婚男女苟合），瑞特用它一本正经数落斯嘉丽当年去监狱色诱借钱的旧账，极尽调侃之能事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "chicanery",
+      "short_gloss": "n. 诡计；欺诈手段；耍花招",
+      "note": "考研/GRE 高级词汇，指用合法外衣或歪门邪道掩盖的精明欺瞒，精准概括斯嘉丽做生意的做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "Roman matron",
+      "short_gloss": "n. 古罗马刚毅主妇",
+      "note": "西洋古典文化喻体，借古罗马时代坚韧威严、在危难中支撑门户的贵妇形象盛赞梅里韦瑟太太。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p128",
+      "exact": "Creole",
+      "short_gloss": "n. 克里奥尔人",
+      "note": "特指美国路易斯安那等南部沿海地区早年法国或西班牙殖民者后裔（如雷内·皮卡德），常以慵懒浪漫著称。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p129",
+      "exact": "bore me to distraction",
+      "short_gloss": "phr. 烦得快发疯",
+      "note": "经典夸张习语，相当于 bore me to tears/death，意为令听者心神烦乱、忍无可忍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p129",
+      "exact": "take up the gauntlet",
+      "short_gloss": "phr. 拾手套接招应战",
+      "note": "源自中世纪骑士决斗习俗（掷下铁手套表示挑战，拾起即表示应战），此处指瑞特拒绝接斯嘉丽的激将法。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p130",
+      "exact": "at taw",
+      "short_gloss": "phr. 站在起跑线",
+      "note": "19世纪美式儿童游戏用语：taw 原指打弹珠时划定的开局起射线，“start again at taw”即输光重来、白手起家。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p130",
+      "exact": "scruple",
+      "short_gloss": "v. 因良心顾虑而迟疑不决",
+      "note": "注意此处作动词（scruple to do sth. = 顾忌道义体面而不敢下手），是极精准的文学动词用法。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p130",
+      "exact": "go under",
+      "short_gloss": "phr. 沉没；彻底垮掉破产",
+      "note": "原本指船只或游泳者被浪头吞没沉底，在商业和生存语境中指人被时代淘汰、彻底倾覆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p130",
+      "exact": "And when it does happen, everyone loses everything and everyone is equal. And then they all start again at taw, with nothing at all.",
+      "short_gloss": "修辞点睛：冷峻的乱世洗牌律",
+      "note": "连用 everyone、everything、nothing 等全称/否定代词对撞，像法官宣判般道出时代翻盘的无情平等。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "代词对撞", "哲理格言"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["极端词对仗", "短促断句节奏"],
+          "plain_rewrite": "During major social upheavals, nobody keeps their wealth and everyone has to restart from zero.",
+          "why_it_works": "everyone loses everything 压缩出覆巢之下无完卵的决绝，接上 at taw 与 with nothing at all 的押韵感短尾句，读来如同铁律，毫无温情余地。",
+          "takeaway": "陈述冷酷的普遍规律时，适度集中使用 all / everyone / everything / nothing 等绝对词，能制造极强的压迫感和说服力。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p132",
+      "exact": "Ishmael",
+      "short_gloss": "n. 以实玛利（孤子）",
+      "note": "《圣经·创世记》中亚伯拉罕庶子，被逐入旷野，“他的手要攻打人，人的手也要攻打他”，后世喻指被社会与家族抛弃的浪子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p133",
+      "exact": "Scallawags",
+      "short_gloss": "n. 附北南方无赖",
+      "note": "重建时期南方保皇派的又一政治贬称（多拼作 Scalawags），专指与北方占领军及提包客勾结分肥的本地南方白人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p136",
+      "exact": "shadily",
+      "short_gloss": "adv. 见不得光地",
+      "note": "由 shady（鬼祟可疑的）派生，与前词 honestly 构成赤裸裸的平行对比，凸显乱世发财不论黑白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p141",
+      "exact": "Gotterdammerung",
+      "short_gloss": "n. 诸神的黄昏",
+      "note": "德语 Götterdämmerung（瓦格纳《尼伯龙根的指环》终章歌剧），在文化史中指一个辉煌旧文明连同其信仰与秩序不可逆转地毁灭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p142",
+      "exact": "winnowed out",
+      "short_gloss": "phr. 被筛除淘汰",
+      "note": "源自农耕“扬谷”动作（借风力吹走空壳秕糠、留下饱满谷粒），在此冷酷喻指弱者被历史大风淘汰出局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p148",
+      "exact": "scamp",
+      "short_gloss": "n. 滑头；不地道的小流氓",
+      "note": "指不守规矩、贪小便宜或耍滑头的人（此处斯嘉丽用来指原锯木厂经理休·埃尔辛或之前的管事人，作为拉阿什利入伙的借口）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p150",
+      "exact": "smarting",
+      "short_gloss": "v. 火辣辣刺痛；受挫难受",
+      "note": "熟词僻义：不表示“聪明”，作动词指伤口被抽打般地刺痛，或自尊心遭打击后的窝火难堪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p151",
+      "exact": "coining cash",
+      "short_gloss": "phr. 像印钞一样大把捞钱",
+      "note": "等同于 coining money，以“自己开造币厂铸钱”喻指来钱速度惊人、利润滚滚而来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p152",
+      "exact": "rook",
+      "short_gloss": "v. 敲竹杠；坑骗",
+      "note": "口语动词（源自秃鼻乌鸦爱偷东西或国际象棋欺诈黑话），特指利用信息差欺骗毫无防备的弱者钱财。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p155",
+      "exact": "rogue",
+      "short_gloss": "n. 无赖；不择手段的滑头",
+      "note": "带半贬半诙谐色彩的词，在瑞特口中或许带三分赏识，却像一根刺扎中斯嘉丽心底仅存的“淑女梦”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p156",
+      "exact": "swish",
+      "short_gloss": "n. 窸窣作响（裙摆拂动声）",
+      "note": "拟声名词，细腻还原丝绸或硬衬裙摆轻拂过木地板时发出的温柔沙沙声，是艾伦留给女儿的感官记忆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p156",
+      "exact": "sachet",
+      "short_gloss": "n. 香囊；小香粉袋",
+      "note": "法语借词，19世纪南方贵妇常放在衣柜或衬裙里用来熏香的小布袋（如艾伦常用的柠檬马鞭草香囊）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p156",
+      "exact": "For a moment her mind went swiftly down the years and she saw her mother, moving with a sweet swish of skirts and a faint fragrance of sachet, her small busy hands tireless in the service of others, loved, respected, cherished.",
+      "short_gloss": "修辞点睛：声香交织忆母爱",
+      "note": "听觉的裙声、嗅觉的暗香与“忙碌却永不疲倦的双手”三重感官重叠，勾起斯嘉丽最深的愧疚与向往。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "通感意象", "尾韵三叠"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["多感官白描", "独立主格", "三过去分词收束"],
+          "plain_rewrite": "She briefly remembered how her gentle, hardworking mother used to be loved and respected by everyone.",
+          "why_it_works": "先以“裙摆窸窣甜声 + 淡淡香囊气息”定格旧日幽雅，再以独立主格 her small busy hands tireless... 转出无私奉献，最后 loved, respected, cherished 三个过去分词层层加温，反衬斯嘉丽此刻的冷酷孤独。",
+          "takeaway": "追忆已故或远去之人时，把“衣料声响+气味+手的动作”捆绑描写，最能瞬间唤醒怀旧感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p157",
+      "exact": "devil",
+      "short_gloss": "v. 折磨；存心戏弄捉弄",
+      "note": "熟词僻义：作及物动词（美式口语）相当于 torment/tease，指像魔鬼一样缠着某人找碴、折磨人心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p157",
+      "exact": "I've had so much trouble just trying to keep afloat that I couldn't be bothered about things that didn't matter, things I could part with easily and not miss, like good manners and--well, things like that.",
+      "short_gloss": "结果从句+同位语+双定语嵌套",
+      "note": "主干为 so much trouble... that I couldn't...；末尾 things 之后以同位语复指（things I could part with...）叠连两层定语从句，再用破折号模仿斯嘉丽急切辩解时欲言又止的口语停顿，真切动人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p158",
+      "exact": "enumerated",
+      "short_gloss": "v. 逐一列举；一条条清点",
+      "note": "较正式的动词，写出瑞特毫不留情把斯嘉丽笼统含糊的“things like that”一条条拆开点名的冷酷清晰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p158",
+      "exact": "silkily",
+      "short_gloss": "adv. 声音滑腻轻柔",
+      "note": "形容语调如丝绸般顺滑柔软，实则句句见血，反衬瑞特外柔内冷的压迫气场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p159",
+      "exact": "passel",
+      "short_gloss": "n. 一大帮（方言）",
+      "note": "美国南部方言词（由 parcel 音变而来），常带不屑口气指“一窝、一群傻瓜”（a passel of fools）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p159",
+      "exact": "Butter won't melt in my mouth",
+      "short_gloss": "phr. 假装温顺乖巧",
+      "note": "源自俗语 look as if butter wouldn't melt in one's mouth，讽刺某人表面文静无辜、其实城府极深；斯嘉丽拿来正话反说自己将来有钱后也能装回淑女。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p160",
+      "exact": "salvage",
+      "short_gloss": "v. 打捞抢救货物",
+      "note": "海事与商业高频词，承接前文斯嘉丽“暴风中行船”的比喻，追问落水之物还能否完好捞回。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p160",
+      "exact": "jettisoned",
+      "short_gloss": "adj. 抛弃入海的",
+      "note": "源自航海术语 jettison（遇险时将货物抛弃入海以保船只不沉），精准接住斯嘉丽的 dumped overboard。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p160",
+      "exact": "suffered a sea change",
+      "short_gloss": "phr. 经历海变质变",
+      "note": "化用莎士比亚《暴风雨》精灵咏叹“Nothing of him that doth fade, But doth suffer a sea-change Into something rich and strange”，瑞特反其意而用之，预言她抛弃的美德泡过海水只会腐烂变质。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p160",
+      "exact": "It's hard to salvage jettisoned cargo and, if it is retrieved, it's usually irreparably damaged. And I fear that when you can afford to fish up the honor and virtue and kindness you've thrown overboard, you'll find they have suffered a sea change and not, I fear, into something rich and strange.",
+      "short_gloss": "修辞点睛：沉船抛货与莎剧反用",
+      "note": "顺着斯嘉丽的“风浪行船”比喻往下深挖，并用《暴风雨》名句反讽代价不可逆，成为全章灵魂金句。",
+      "sentence_zh": "",
+      "tags": ["佳句赏析", "延伸隐喻", "文学化用"],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": ["接续延伸隐喻", "莎士比亚反讽用典", "悲剧预言"],
+          "plain_rewrite": "Once you throw away your honor and kindness to survive, you cannot recover them later because your character will already be permanently changed for the worse.",
+          "why_it_works": "不另起炉灶说教，而是接过对方自己的“狂风弃货保船”比喻（salvage / jettisoned / fish up），再用莎剧“sea change into something rich and strange”反转一刀，既体现瑞特的学识敏锐，也道破“等有钱再做回好人”只是自欺。",
+          "takeaway": "辩论或写作反驳对手时，沿用对方自己提出的比喻并顺理推演其悲观后果，远比另外讲道理更诛心。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 42,
+      "paragraph_id": "c43-p169",
+      "exact": "tell him if he wants to see his plans for his child work out, he'd better stay home at night more often than he's doing.",
+      "short_gloss": "关键伏笔：警告弗兰克夜间行踪",
+      "note": "瑞特临走前突然收起玩笑，正色托斯嘉丽转告弗兰克“夜里多待在家里”。斯嘉丽误以为是桃色绯闻而大骂，实则暗示老实怯懦的弗兰克可能已卷入危险的夜间秘密活动，为后文埋下重磅伏笔。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "心虚之事揭晓：违规启用阿什利",
+      "line_style": "solid",
+      "from_chapter": 42,
+      "from_pid": "c43-p003",
+      "from_exact": "A matter in which Ashley was concerned",
+      "to_chapter": 42,
+      "to_pid": "c43-p086",
+      "to_exact": "make Mr. Wilkes a partner in your mill",
+      "note": "开篇斯嘉丽远远看见瑞特便顿时心虚的那桩“涉及阿什利的事”，直到第86段才由瑞特借梅兰妮之口彻底挑明——斯嘉丽违背借款条件，把阿什利拉来合营锯木厂。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "塔拉旧言回响：诸神的黄昏",
+      "line_style": "solid",
+      "from_chapter": 42,
+      "from_pid": "c43-p104",
+      "from_exact": "a confused memory of having heard similar words",
+      "to_chapter": 42,
+      "to_pid": "c43-p141",
+      "to_exact": "Ah, the Gotterdammerung!",
+      "note": "瑞特断言阿什利“失去旧世界后理应死去”时，斯嘉丽隐约觉得耳熟；直到第141段她终于忆起阿什利曾在塔拉果园说过“诸神的黄昏”，两人对旧秩序覆灭的判断在此隔空合流。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "双重隐患预警：囚工与夜出",
+      "line_style": "dashed",
+      "from_chapter": 42,
+      "from_pid": "c43-p028",
+      "from_exact": "having trouble when the inspector comes around",
+      "to_chapter": 42,
+      "to_pid": "c43-p169",
+      "to_exact": "stay home at night more often than he's doing",
+      "note": "瑞特此行看似闲聊拌嘴，实则一头一尾发出两重严肃警告：先点出约翰尼·加拉赫虐待租借囚工早晚会招来巡视官麻烦，临别又暗示弗兰克夜间外出已埋下大祸，全被斯嘉丽置若罔闻。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rosemary",
+      "entity_type": "Character",
+      "summary": "瑞特·巴特勒留在查尔斯顿的妹妹。父亲死前一直因家族偏见拒绝瑞特接济，她只得随母亲住在破败两居室里苦苦支撑；父亲死后，瑞特才得以在海滨炮台街为母女俩置宅安置。",
+      "first_paragraph_id": "c43-p072"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 42,
+      "paragraph_id": "c43-p065",
+      "summary_zh": "瑞特罕见卸下面具：老派绅士的体面偏执与母女的赤贫苦难",
+      "note": "本段是全书少见的瑞特内心剖白时刻。他用平实却带刺的细节——稻田荒成沼泽、城宅因欠税充公、母女靠朋友救济度日——撕开“老派绅士”的虚伪光环，也解释了他为何对一切打着荣誉旗号拖累妻小的男性怀有刻骨敌意。",
+      "tags": ["人物深度", "瑞特身世"]
+    },
+    {
+      "chapter_index": 42,
+      "paragraph_id": "c43-p130",
+      "summary_zh": "乱世洗牌论：当世界翻盘时，“有教养的弱者”注定被淘汰",
+      "note": "瑞特在此提出全书极具社会达尔文色彩的核心世界观：文明倾覆并非第一次也不会是最后一次，一切头衔归零后，唯有靠头脑精明或双手强健的人才能熬过严冬。这既是在否定阿什利，也是在间接肯定斯嘉丽的生命力。",
+      "tags": ["主题核心", "生存哲学"]
+    },
+    {
+      "chapter_index": 42,
+      "paragraph_id": "c43-p160",
+      "summary_zh": "“海变”寓言：向风浪低头换来的生存，终将让人面目全非",
+      "note": "面对斯嘉丽“先捞够钱再回头做好人”的朴素算盘，瑞特回敬了全章最具悲剧预见性的寓言：被丢下船的荣誉、美德与善良浸泡在苦涩海水里，就算将来打捞起来也早已发生不可逆的质变。这一段几乎为斯嘉丽日后的情感与道德困局写下了注脚。",
+      "tags": ["人物弧光", "核心寓言"]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 42,
+      "title": "第 43 章导读：暗涌的质问与“诸神的黄昏”",
+      "note_type": "summary",
+      "content": "### 本章脉络\n十二月难得一见的“小阳春”里，刚生下艾拉·洛雷娜不久的斯嘉丽抱着婴儿在门廊晒太阳，却意外迎回久别数月的瑞特·巴特勒。两人表面延续着插科打诨的机锋，实则暗流汹涌：\n\n1. **两桩隐秘心事的试探**：斯嘉丽试探瑞特为何频赴新奥尔良，意外得知他在那里秘密供养着一名法定被监护男童；随后瑞特谈及查尔斯顿老父去世，罕见卸下面具，痛陈父亲如何宁可让母亲与妹妹**罗斯玛丽（Rosemary）**饥寒交迫也不肯收下他的“投机脏钱”。\n2. **锯木厂违约与生存哲学交锋**：瑞特随即亮出底牌——他在常春藤街偶遇梅兰妮，已得知斯嘉丽违背借款约定让阿什利入伙锯木厂，遂冷酷宣布断绝她未来一切银行借贷渠道。围绕阿什利的“无用”，瑞特以老梅里韦瑟和亨利舅舅的焕发新生作对比，道出“世界翻盘”与“诸神的黄昏”的冷峻判断。\n3. **“坏船抛货”寓言与临别警告**：面对瑞特“诚实的恶棍”这一称呼，斯嘉丽动容剖白自己只是暴风中怕沉船而不得已甩掉礼教的撑船人；瑞特则以“海变”寓言预言丢掉的美德再难完好捞回。临别时他突然提醒弗兰克“夜里少出门”，引发斯嘉丽误会，却在笑声背后留下沉重悬念。\n\n### 核心看点\n- **新人物与旧关系浮出水面**：新奥尔良的神秘男童与查尔斯顿的妹妹**罗斯玛丽**，共同拼出了瑞特浪荡外壳下隐秘而沉重的家庭责任。\n- **阿什利与斯嘉丽的本质分野**：阿什利自己早已看穿“诸神的黄昏”，却无力自救；斯嘉丽虽不懂哲学术语，却本能选择像野草一样活下来，代价则是不断被现实磨损掉母亲艾伦留给她的温柔体面。\n- **两处隐蔽伏笔**：开篇提及的**租借囚工与加拉赫**、结尾提及的**弗兰克夜间外出**，都在瑞特看似随口提点的笑谈中埋下了危险引线。"
+    }
+  ]
+}

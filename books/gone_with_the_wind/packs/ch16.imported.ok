@@ -1,0 +1,23 @@
+{
+  "inserted_annotations": 80,
+  "updated_annotations": 0,
+  "preserved_annotations": 0,
+  "inserted_links": 2,
+  "updated_links": 0,
+  "preserved_links": 0,
+  "inserted_entities": 8,
+  "inserted_paragraph_notes": 3,
+  "preserved_paragraph_notes": 0,
+  "inserted_book_notes": 1,
+  "verification": {
+    "total_raw": 82,
+    "verified_count": 82,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "15": 80
+    }
+  }
+}

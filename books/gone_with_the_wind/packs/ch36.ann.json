@@ -1,0 +1,2637 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p001",
+      "exact": "whirlwind courtship",
+      "short_gloss": "语义：旋风般的闪电求爱",
+      "note": "表面上被弗兰克的热情追得喘不过气，实则是斯佳丽为截胡税款而强行按下的快进键。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p001",
+      "exact": "ardor",
+      "short_gloss": "n. 炽烈爱意，热忱",
+      "note": "在弗兰克这里，所谓 `ardor` 其实是老光棍生平头一回尝到浪漫错觉时的笨拙亢奋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p001",
+      "exact": "She married Frank Kennedy two weeks later after a whirlwind courtship",
+      "short_gloss": "转折：闪电下嫁弗兰克保塔拉",
+      "note": "为赶在增税截止前凑齐三百美元，斯佳丽抢走妹妹苏埃伦的未婚夫并火速完婚，彻底将自己绑上实用主义战车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p002",
+      "exact": "laconic",
+      "short_gloss": "adj. 简短冷峻的，惜字如金的",
+      "note": "源自古希腊斯巴达地区名；威尔向来话少，短短几行信却字字敲在死限鼓点上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p002",
+      "exact": "threw him bodily",
+      "short_gloss": "短语：架起胳膊连人扔出去",
+      "note": "`bodily` 在此作副词“整个人地”，足见威尔和艾希礼把闹事的乔纳斯轰出庄园时毫不客气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p002",
+      "exact": "But there was always a chance, always a chance, she thought in the long night hours as she padded back and forth across the cold floor of her bedroom, with Ellen's faded shawl clutched about her nightdress.",
+      "short_gloss": "长句：反复语+时间从句+with伴随",
+      "note": "开篇叠用 `always a chance` 放大失眠恐惧；`as` 引导夜间踱步动作，句尾 `with Ellen's faded shawl clutched...` 独立主格收束出她披着亡母旧披肩取暖的孤绝背影。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p002",
+      "exact": "she wished she might grasp the hourglass in her hands and keep the sands from running.",
+      "short_gloss": "修辞点睛：徒手攥住流逝的沙漏",
+      "note": "把抽象的缴税死限具象成一只玻璃沙漏，想用双手生生捏住下坠的细沙，焦虑感扑面而来。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "时间隐喻",
+        "心理焦灼"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "具象化隐喻",
+            "动词张力"
+          ],
+          "plain_rewrite": "She wished she could stop time from passing so quickly.",
+          "why_it_works": "不说“她希望时间过得慢一点”，而用 `grasp the hourglass` 与 `keep the sands from running` 赋予紧迫感以触觉重量，写尽孤注一掷的倔强。",
+          "takeaway": "写时间紧迫时，可借助沙漏、钟摆或日影等物理器物，搭配强力动词 `grasp/hold back` 制造对抗感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p003",
+      "exact": "enact",
+      "short_gloss": "v. 扮演，装演出某角色",
+      "note": "相比 `play`，`enact` 更强调按剧本一板一眼演完全套戏码，凸显斯佳丽婚前极度清醒的伪装。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p003",
+      "exact": "balm",
+      "short_gloss": "n. 抚慰剂，止痛膏药",
+      "note": "斯佳丽全神贯注的崇拜眼神，刚好敷在弗兰克自以为被苏埃伦甩掉后的创口上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p003",
+      "exact": "defection",
+      "short_gloss": "n. 变节，背弃婚约",
+      "note": "本义多指政治叛变，此处半带戏谑地写出老实人弗兰克眼中苏埃伦“不告而别”的严重性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p003",
+      "exact": "upbraiding",
+      "short_gloss": "v. 严厉责备，数落",
+      "note": "他连写信质问旧爱一句都不敢，只能缩在自尊壳里隐忍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p003",
+      "exact": "merited",
+      "short_gloss": "v. 值得，应得",
+      "note": "嘴上一句不贬损妹妹，却巧妙暗示弗兰克“理应得到懂得珍惜他的好女人”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p003",
+      "exact": "His heart was sore and bewildered at Suellen's conduct and his vanity, the shy, touchy vanity of a middle-aged bachelor who knows himself to be unattractive to women, was deeply wounded.",
+      "short_gloss": "主从嵌套：同位语插注隔断主谓",
+      "note": "后半句主语 `his vanity` 与谓语 `was deeply wounded` 被超长同位语隔开；该同位语先界定中年老光棍的“羞怯而敏感的虚荣”，再用 `who knows himself to be...` 定语从句道破自卑底色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p004",
+      "exact": "bewitching",
+      "short_gloss": "adj. 迷魂的，令人神魂颠倒的",
+      "note": "洗净的绿裙配上淡香手帕，连见惯世面的绅士也要失神，何况久旱逢甘霖的弗兰克。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p004",
+      "exact": "concurred",
+      "short_gloss": "v. 暗自赞同，意见一致",
+      "note": "弗兰克心疼弱女子孤立无援，斯佳丽则在心里举双手赞同——正因世界太凶险，她才急需把他的钱抓进手里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p004",
+      "exact": "laughter as gay and sweet as the tinkling of tiny silver bells",
+      "short_gloss": "修辞点睛：暗藏机心的银铃娇笑",
+      "note": "表面是清脆动听的少女笑声，放在整段算计语境里却自带讽刺寒意，越甜越假。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "听觉明喻",
+        "反讽对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉通感",
+            "语境反讽"
+          ],
+          "plain_rewrite": "She laughed cheerfully and sweetly whenever he told small jokes.",
+          "why_it_works": "`tinkling of tiny silver bells` 极其轻巧悦耳，与前文深夜光脚咬牙踱步的斯佳丽形成强烈反差，让观众瞬间看穿这场演戏有多精致。",
+          "takeaway": "当人物在做戏时，越是用极纯洁、极悦耳的意象写她的外在表现，内里的算计对比就越显锋利。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p005",
+      "exact": "laced with",
+      "short_gloss": "短语：掺了烈酒的咖啡",
+      "note": "皮蒂姑妈往咖啡里加白兰地招待男客，是老派南方客厅里既体面又讨巧的待客小心思。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p005",
+      "exact": "hung on his every utterance",
+      "short_gloss": "短语：全神贯注倾听每句话",
+      "note": "从 `hang on every word` 化用而来，`utterance` 带出几分郑重其事，写出她把弗兰克捧上神坛的演技。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p006",
+      "exact": "fashioned",
+      "short_gloss": "v. 塑造，造就",
+      "note": "宗教感十足的用词——她竟让这个老气横秋的男人觉得自己是上帝亲手打造的伟岸护花使者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p007",
+      "exact": "heady",
+      "short_gloss": "adj. 令人晕眩沉醉的",
+      "note": "原指烈酒上头，这里指“老夫也能把娇妻抱入怀”的狂喜几乎让弗兰克飘起来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p008",
+      "exact": "stood up with",
+      "short_gloss": "短语：当伴郎伴娘站台见证",
+      "note": "南方婚礼习俗中站在新人身旁的亲友团，斯佳丽特意省去，只为防夜长梦多。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p009",
+      "exact": "elopement",
+      "short_gloss": "n. 私奔",
+      "note": "把冷清草率的街边拉人证婚包装成“浪漫私奔”，精准拿捏老男人残存的少年梦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p010",
+      "exact": "set such a store by",
+      "short_gloss": "短语：非常看重，极其珍视",
+      "note": "十九世纪常见习语，相当于 `value highly`，弗兰克用“女人总爱仪式感”替新娘反常找了台阶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p012",
+      "exact": "took on",
+      "short_gloss": "短语：激动得欢喜雀跃",
+      "note": "南方口语里的 `take on` 既可指大哭大闹，也可指像收到稀世珍宝般欢呼雀跃，把老光棍哄得心花怒放。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p013",
+      "exact": "Will wrote that the taxes had been paid",
+      "short_gloss": "转折：三百元税款缴清保住塔拉",
+      "note": "威尔的简短回信宣告塔拉暂时脱离被拍卖危机，乔纳斯只得干瞪眼；但斯佳丽心里立刻涌起对艾希礼看法的忐忑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p013",
+      "exact": "acted up",
+      "short_gloss": "短语：大闹一场，大发脾气",
+      "note": "南方口语，指乔纳斯得知税款居然被如期缴清后气急败坏地撒泼闹事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p013",
+      "exact": "qualified",
+      "short_gloss": "v. 限定，加保留条件",
+      "note": "熟词僻义：不是“具备资格”，而是“给祝愿加上保留或修饰”，说明威尔既不责备也不夸奖她的手段。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p016",
+      "exact": "point-blank",
+      "short_gloss": "短语：直截了当不留情面",
+      "note": "原指炮口零距离平射；梅里韦瑟太太当面质问弗兰克为何换姐妹结婚，火力极猛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p016",
+      "exact": "betrothed",
+      "short_gloss": "adj. 已订婚的，许配的",
+      "note": "旧时书面语，把“未婚妻”关系说得庄重无比，更显得弗兰克临阵换人有违礼教。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p016",
+      "exact": "doughty",
+      "short_gloss": "adj. 胆识过人的，悍勇顽强",
+      "note": "略带幽默的老派形容词，连这位向来横冲直撞的太太都不敢直接去撞斯佳丽的枪口。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p016",
+      "exact": "complacency",
+      "short_gloss": "n. 志得意满，沾沾自喜",
+      "note": "她眼底藏不住的那股“老娘办成了”的得意，让满城贵妇看着心里发堵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p016",
+      "exact": "carried a chip on her shoulder",
+      "short_gloss": "短语：浑身带刺，随时干架",
+      "note": "典出旧时男孩在肩头放块木片挑衅对手打落它的习俗，完美定格斯佳丽不好惹的防备姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p018",
+      "exact": "gentlefolk",
+      "short_gloss": "n. 体面人家，名门绅士",
+      "note": "老派南方人对体面阶层的统称；在他眼里，向熟人催债比丢钱更丢脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p019",
+      "exact": "good head for figures",
+      "short_gloss": "短语：极佳的算账天分",
+      "note": "弗兰克拿纸笔算三位数都费劲，斯佳丽心算长串数字一气呵成，让他震惊又心虚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p019",
+      "exact": "thunderstruck",
+      "short_gloss": "adj. 如遭雷击般震惊的",
+      "note": "仿佛晴天霹雳——娇滴滴的太太居然秒算分数加减。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p019",
+      "exact": "duplicity",
+      "short_gloss": "n. 口是心非，两面派作派",
+      "note": "婚前装成蠢笨小绵羊，婚后露出精明算盘，气得弗兰克暗骂女人全是骗子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p019",
+      "exact": "disillusionment",
+      "short_gloss": "n. 幻想破灭，大失所望",
+      "note": "最讽刺的幻灭莫过于发现原本以为“无脑可怜”的新娘其实智商碾压自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p019",
+      "exact": "he felt the usual masculine indignation at the duplicity of women. Added to it was the usual masculine disillusionment in discovering that a woman has a brain.",
+      "short_gloss": "修辞点睛：辛辣反讽“女人竟有脑子”",
+      "note": "连用两个 `the usual masculine` 把老派男人的可笑自尊剥得一丝不挂，冷幽默入木三分。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "性别反讽",
+        "冷峻幽默"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "排比递进",
+            "反讽叙事"
+          ],
+          "plain_rewrite": "He felt the common male anger at being fooled and disappointment at realizing his wife was intelligent.",
+          "why_it_works": "把“发现女人有头脑”写得像发现一桩丑闻般令人 `disillusionment`，以轻描淡写的叙事腔调狠狠戳穿“男尊女卑”文化下的荒诞逻辑。",
+          "takeaway": "揭露某种普遍却荒谬的社会偏见时，可以用 `the usual...` 把荒唐事写成“司空见惯的常理”，讽刺力反而翻倍。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p020",
+      "exact": "fancy free",
+      "short_gloss": "短语：未婚无牵挂、自由身",
+      "note": "托尼·方丹来亚特兰大时身边显然没有未婚妻影子，弗兰克大约就是那时猜到自己上了斯佳丽的当。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p020",
+      "exact": "writhed",
+      "short_gloss": "v. 痛苦扭动，内心煎熬",
+      "note": "一想到苏埃伦蒙在鼓里以为自己无情抛弃了她，弗兰克就觉得心口像虫噬一样难受。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p020",
+      "exact": "And he had no way of clearing himself, for a man couldn't go about saying he had lost his head about a woman--and a gentleman couldn't advertise the fact that his wife had entrapped him with a lie.",
+      "short_gloss": "长句：破折号并列绅士死穴",
+      "note": "`for` 引导原因句后，以破折号拆成两段平行禁律：`couldn't go about saying...` 与 `couldn't advertise the fact that...`，活画出老绅士哑巴吃黄连的双重困境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p021",
+      "exact": "to boot",
+      "short_gloss": "短语：外加，而且还",
+      "note": "年轻一半、漂亮外加聪明——弗兰克很清楚自己原本配不上这么耀眼的新娘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p022",
+      "exact": "tweaked",
+      "short_gloss": "v. 俏皮轻拧，揪弄",
+      "note": "坐在丈夫膝头揪他胡子逗他笑，活脱脱把老夫哄得不知今夕何夕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p022",
+      "exact": "gizzard",
+      "short_gloss": "n. 鸡胗，禽类砂囊",
+      "note": "记住他最爱吃鸡胗、咖啡放三勺糖——细节极小，却让缺爱的老光棍甘之如饴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p023",
+      "exact": "contracted",
+      "short_gloss": "v. 感染上，染患疾病",
+      "note": "熟词僻义：不是“签合同”，而是医学语境“染上重感冒”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p023",
+      "exact": "grippe",
+      "short_gloss": "n. 流行性感冒（旧称）",
+      "note": "十九世纪法语借词，指重感冒或流感；曾得过肺炎的弗兰克对此闻风丧胆，正好被按在床上灌药。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p025",
+      "exact": "in a fever",
+      "short_gloss": "短语：心急如焚，迫不及待",
+      "note": "她嘴上安慰生病的丈夫别急，自己心里早急着想翻开账本摸清家底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p026",
+      "exact": "awnings",
+      "short_gloss": "n. 遮阳棚，木质雨檐",
+      "note": "伸到街沿的木雨棚把冬日天光遮得严严实实，老铺子更显阴暗破败。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p026",
+      "exact": "loungers",
+      "short_gloss": "n. 闲逛消磨时间的人",
+      "note": "乡下小店总有一群围着火炉削木片吐烟汁的闲汉，弗兰克这店虽没闲汉，却同样死气沉沉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p026",
+      "exact": "dingy",
+      "short_gloss": "adj. 昏暗肮脏、陈旧发灰",
+      "note": "和 `dim` 连用，写透战后杂货店油腻灰暗、毫无朝气的卖相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p026",
+      "exact": "notions",
+      "short_gloss": "n. 针线小百货（纽扣等）",
+      "note": "熟词僻义：美式商业旧词，指纽扣、发夹、针线等零碎缝纫用品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p026",
+      "exact": "Wooden awnings covered the sidewalk to the edge of the street, and at the long iron bars connecting the uprights horses and mules were hitched, their heads bowed against the cold misty rain, their backs covered with torn blankets and quilts.",
+      "short_gloss": "修辞点睛：寒雨老铺的写实工笔画",
+      "note": "木檐、铁栓马桩、低头挨冻的骡马、背上的破毯，几笔白描便把战后亚特兰大老商业街的冷清萧瑟定格在雨雾中。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "环境白描",
+        "萧条质感"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "独立主格",
+            "视觉特写"
+          ],
+          "plain_rewrite": "There were wooden awnings over the sidewalk, and horses and mules wearing torn blankets stood tied to iron bars in the cold rain.",
+          "why_it_works": "句尾两个 `their heads bowed...` 与 `their backs covered...` 独立主格结构像摄影机慢摇特写，把牲畜挨冻的惨状融进木屋灰暗色调里，不着一字苦情却处处透着寒意。",
+          "takeaway": "描写衰败场景时，可聚焦雨中低头的牲畜、残破织物等边缘细节，用独立主格营造静止感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p027",
+      "exact": "brocade",
+      "short_gloss": "n. 锦缎，织花厚绸",
+      "note": "战前贵妇客厅里的高级锦缎沙发，如今蒙尘歪斜地挤在土坯后屋里，自带世事沧桑感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p027",
+      "exact": "incongruously",
+      "short_gloss": "adv. 格格不入地，不协调地",
+      "note": "发亮的名贵马鬃软垫配着破败土屋，就像旧南方的残影搁浅在寒酸泥地里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p027",
+      "exact": "China chambers",
+      "short_gloss": "语义：瓷制夜壶，便盆",
+      "note": "`chamber` 在此指 `chamber pot`（夜壶），与配套的洗脸水罐脸盆一起散落地上，足见后屋杂乱不堪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p027",
+      "exact": "Secondhand furniture, ranging from cheap gum to mahogany and rosewood, reared up in the gloom, and the rich but worn brocade and horsehair upholstery gleamed incongruously in the dingy surroundings.",
+      "short_gloss": "长句：分词定语+材料阶级隐喻",
+      "note": "主语 `Secondhand furniture` 后紧跟 `ranging from... to...` 画出旧货等级落差；后半句 `rich but worn` 与 `dingy surroundings` 构成光泽与灰暗的视觉对撞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p030",
+      "exact": "ledger",
+      "short_gloss": "n. 分类账簿，总账本",
+      "note": "那本脏兮兮的大账本，正是斯佳丽迫不及待想掀开的弗兰克家底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p030",
+      "exact": "split-bottomed",
+      "short_gloss": "adj. 劈条编织座面的（椅子）",
+      "note": "南方常见的用劈开的白橡木条或山核桃木条编成的朴素硬座农家椅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p031",
+      "exact": "narrowly",
+      "short_gloss": "adv. 仔细审视地，眯眼端详",
+      "note": "熟词僻义：不是“狭窄地”，而是像审贼一样紧盯着每一行账目细节看。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p031",
+      "exact": "copperplate hand",
+      "short_gloss": "语义：工整娟秀的铜版手写体",
+      "note": "弗兰克连记账都写着拘谨狭小的老派花体字，恰似他谨小慎微又算不清大账的性子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p031",
+      "exact": "deprecatory",
+      "short_gloss": "adj. 轻描淡写，含糊搪塞",
+      "note": "之前弗兰克轻飘飘提过一句“有人欠点小钱”，翻开账本才知竟然积欠了五百多美元巨款。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p033",
+      "exact": "God's nightgown!",
+      "short_gloss": "短语：我的老天爷啊！",
+      "note": "十九世纪美国南方略带俏皮的民间惊呼语，相当于 `Good Heavens!`，透着斯佳丽接地气的泼辣劲儿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p033",
+      "exact": "charitable institution",
+      "short_gloss": "语义：慈善救济院",
+      "note": "骂丈夫把杂货铺开成了“慈善施舍堂”，照这样干别说买木厂，治安官一个月内就得来贴封条。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p034",
+      "exact": "omniscient",
+      "short_gloss": "adj. 无所不知、全知全能的",
+      "note": "从小灌输给南方小姐的“男性全能神话”，在此刻当着脏账本彻底崩塌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p034",
+      "exact": "fiction",
+      "short_gloss": "n. 虚构骗局，甜蜜假话",
+      "note": "熟词僻义：不是“小说”，而是社会合力编造出来的“男强女弱”体面谎言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p034",
+      "exact": "A startling thought this, that a woman could handle business matters as well as or better than a man",
+      "short_gloss": "觉醒：打破男性全能神话",
+      "note": "斯佳丽在火炉旁捧着重账本豁然开朗——既然自己在塔拉做得了男人的活，经商照样能胜过男人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p034",
+      "exact": "Why, why, her mind stuttered, I believe women could manage everything in the world without men's help--except having babies, and God knows, no woman in her right mind would have babies if she could help it.",
+      "short_gloss": "修辞点睛：石破天惊的独立宣言",
+      "note": "先用 `her mind stuttered` 模拟思想撞破禁忌时的卡壳，接着直白甩出一句大逆不道的“除了生孩子，女人啥都能干——而正常女人压根不想生”，把她骨子里的叛逆写绝了。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "内心独白",
+        "反叛宣言"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "意识流口吃",
+            "口语反诘"
+          ],
+          "plain_rewrite": "She suddenly realized with surprise that women could do almost everything men did, except bearing children, which she thought no sensible woman wanted anyway.",
+          "why_it_works": "重复的 `Why, why` 与 `stuttered` 让大逆不道的念头显得像是顺理成章脱口而出，彻底撕碎温顺淑女的外壳，极具时代冲击力。",
+          "takeaway": "写人物打破长期思想钢印时，可先用“思维结巴”表现震动，再直接用斩钉截铁的独白下判断。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p036",
+      "exact": "make it hum",
+      "short_gloss": "短语：把生意干得热火朝天",
+      "note": "原指机器高速运转发出嗡嗡声，引申为把锯木厂盘活得日进斗金。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p038",
+      "exact": "thin skinned",
+      "short_gloss": "adj. 脸皮薄、禁不起非议",
+      "note": "宁可自己吃亏赔钱也不敢硬着头皮催账，与斯佳丽的厚脸皮形成鲜明两极。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p039",
+      "exact": "in lieu of",
+      "short_gloss": "短语：代替，用以抵偿",
+      "note": "法律与商业常用短语，她盘算着实在没现金就拿熟人藏着的银器珠宝和地契来抵债。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p040",
+      "exact": "broached",
+      "short_gloss": "v. 开口提起棘手话题",
+      "note": "一想到向弗兰克提议收缴朋友的首饰抵债，就能预见那位老实人会怎样哼哼唧唧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p040",
+      "exact": "gumption",
+      "short_gloss": "n. 魄力，精明果断的闯劲",
+      "note": "南方口语极爱用的词，正是老好人弗兰克最缺、而斯佳丽最不缺的狠辣行动力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p040",
+      "exact": "wear the pants in the family",
+      "short_gloss": "短语：在家里当家作主",
+      "note": "哪怕违背“夫唱妇随”的老规矩由她来当家拍板，也绝不能坐吃山空。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p042",
+      "exact": "resplendent",
+      "short_gloss": "adj. 光彩照人，衣冠楚楚",
+      "note": "在灰暗肮脏的破杂货铺里，瑞特一身新呢大衣与褶裥白衬衫显得格外刺眼夺目。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p042",
+      "exact": "raked",
+      "short_gloss": "v. 上下扫视，目光如炬打量",
+      "note": "熟词僻义：本义“用耙子耙”，转指大胆犀利的目光像探照灯般从头到脚扫过她。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p051",
+      "exact": "truce",
+      "short_gloss": "n. 休战，停火协议",
+      "note": "刚一碰面就剑拔弩张，瑞特偏偏笑着抛出“鸣号休战”，把尴尬消解在调侃里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p051",
+      "exact": "impudence",
+      "short_gloss": "n. 厚颜无耻，玩世不恭的放肆",
+      "note": "嘴角那抹明目张胆的无赖笑意里，既不为自己害羞，也不对她的手段说教。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p051",
+      "exact": "\"Shall we let the bugles sing truce?\"",
+      "short_gloss": "修辞点睛：军号休战调侃情场交锋",
+      "note": "用刚结束的南北战争“吹号停火”隐喻两人之间火星四溅的敌意与交锋，浪漫又带几分无赖气。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "战争隐喻",
+        "对白机锋"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人动词",
+            "借喻调侃"
+          ],
+          "plain_rewrite": "Shall we stop fighting and call a truce?",
+          "why_it_works": "动词 `sing` 赋予冰冷军号以歌咏之韵，既扣住刚过去的战乱背景，又把两人的剑拔弩张升格成势均力敌的体面博弈。",
+          "takeaway": "高手过招化解剑拔弩张时，可借用双方共同经历的大背景意象（如战争、棋局）来开一句轻巧的玩笑。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p053",
+      "exact": "ramrod",
+      "short_gloss": "n. 通条（旧步枪填弹直铁杆）",
+      "note": "`look like you'd swallowed a ramrod` 形容人吓得或气得脊背笔直僵硬，像生吞了一根枪通条。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p053",
+      "exact": "becoming",
+      "short_gloss": "adj. 衬人的，得体好看的",
+      "note": "熟词僻义：不是“正在变成”，而是“僵成一根铁棍这样可真不好看”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p060",
+      "exact": "wedlock",
+      "short_gloss": "n. 婚姻关系，已婚状态",
+      "note": "古风书面词；故意拿“跟老弗兰克守着婚姻礼教”与“跟我暗通款曲”做辛辣对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p060",
+      "exact": "illicit",
+      "short_gloss": "adj. 不合法的，私通苟且的",
+      "note": "故意拿“嫁给老弗兰克”与“做我的地下情人”对比，毫不留情戳她旧伤疤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p061",
+      "exact": "wrath",
+      "short_gloss": "n. 狂怒，盛怒",
+      "note": "比 `anger` 更强烈，每次总是在狂怒与忍不住想笑之间拉扯，说明她吃瑞特这一套。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p063",
+      "exact": "repugnance",
+      "short_gloss": "n. 极度厌恶，生理反感",
+      "note": "装模作样追问她连续嫁给两个根本不爱的男人时“难道一点淑女的厌恶感都没有吗”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p063",
+      "exact": "Did you have no womanly repugnance, no delicate shrinking from marrying not just one man but two for whom you had no love or even affection?",
+      "short_gloss": "长句：双否定递进+介词前置从句",
+      "note": "以 `no womanly repugnance, no delicate shrinking` 连环嘲讽南方闺秀的娇弱做派；`not just one man but two` 犀利点破她二嫁无爱之人的算计，末了以正式的 `for whom` 语调拉满反讽效果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p065",
+      "exact": "Continental code of etiquette",
+      "short_gloss": "语义：欧洲大陆贵族礼仪观",
+      "note": "讽刺英美清教徒式的“爱与婚姻合一”虚伪论，推崇法意贵族“结婚图利益、恋爱图欢愉”的现实主义。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p065",
+      "exact": "bad form",
+      "short_gloss": "短语：失礼，不合上流规矩",
+      "note": "欧陆贵圈规矩里，夫妻相爱反而被嘲笑“真没品味”，完美替斯佳丽的无爱婚姻开脱又刺她一刀。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p066",
+      "exact": "injured innocence",
+      "short_gloss": "语义：装出的无辜受屈腔调",
+      "note": "最想吼一句“我才不是为了图利才嫁！”，可偏偏理亏心虚，一辩解反而招来更毒的吐槽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p066",
+      "exact": "barbed",
+      "short_gloss": "adj. 带倒钩、尖酸刻薄的",
+      "note": "原指铁丝网上的倒刺，形容瑞特那一张嘴句句带刺、专往死穴上扎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p068",
+      "exact": "staunch",
+      "short_gloss": "adj. 坚定的，忠贞不渝的",
+      "note": "反讽拉满——所谓“坚贞的联邦爱国者”，战时照样偷偷卖军火和裙撑给南方叛军赚暴利。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p070",
+      "exact": "toils",
+      "short_gloss": "n. 罗网，法网陷阱",
+      "note": "多用复数，文雅古旧的法律喻体；既然已经跳出法网，瑞特索性痛快认罪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p070",
+      "exact": "guilty as Cain",
+      "short_gloss": "短语：罪孽深重如弑弟的该隐",
+      "note": "《圣经》典故：该隐因嫉妒杀害弟弟亚伯成为人类第一个凶手，瑞特拿来自嘲杀人案底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p070",
+      "exact": "uppity",
+      "short_gloss": "adj. 不知天高地厚、无礼的",
+      "note": "美国南方十九世纪白人口语中极具种族阶层色彩的词，专指黑人“不知分寸、冒犯白人”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p070",
+      "exact": "peccadillo",
+      "short_gloss": "n. 无伤大雅的小过失",
+      "note": "把酒吧里一枪崩死北军骑兵说成“微不足道的小差错”，冷血到令人发冷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p071",
+      "exact": "sit in judgment on",
+      "short_gloss": "短语：以道德法官自居审判",
+      "note": "手脚一样沾过血，她突然失去了居高临下批判瑞特的资格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p071",
+      "exact": "He had not been on her conscience any more than a roach upon which she might have stepped.",
+      "short_gloss": "修辞点睛：杀人如踩死蟑螂般冷",
+      "note": "想义正词严斥责瑞特冷血，话到嘴边却想起家里葡萄藤下自己亲手毙掉的北军散兵——原来自己良心上照样轻如鸿毛。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷血明喻",
+        "自我照镜"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "粗粝明喻",
+            "道德自我解构"
+          ],
+          "plain_rewrite": "She felt no more guilt about killing him than if she had stepped on a bug.",
+          "why_it_works": "`roach`（蟑螂）一词把敌人彻底非人化、害虫化，与前句差点脱口而出的 `moral indignation` 猛撞，瞬间揭示两人骨子里同属一类生存猛兽。",
+          "takeaway": "人物将要对他人做道德批判时，突然插入一个残酷粗粝的自身记忆比喻，能极快完成人物双面性与伪善的自我拆穿。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p072",
+      "exact": "making a clean breast of it",
+      "short_gloss": "短语：坦白交代，倒干心里话",
+      "note": "既然已无风险，他干脆向“最爱财的知音”亮出底牌——那笔巨款真在利物浦银行里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p074",
+      "exact": "unbosom my conscience",
+      "short_gloss": "短语：倾吐秘密，抖出内幕",
+      "note": "好听的说法叫“坦白良心不安”，实则威胁供出华盛顿爱国高官战时走私勾当，吓得对方火速放人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p076",
+      "exact": "salted away",
+      "short_gloss": "短语：秘密储存、藏匿钱财",
+      "note": "原指用盐腌肉以便长期保存，美式口语借指把巨额黄金悄悄存进海外稳妥户头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p077",
+      "exact": "piddling",
+      "short_gloss": "adj. 微不足道，寒酸琐碎",
+      "note": "一边是人家轻飘飘拿着五十万美金，一边是自己守着病老头和这间脏兮兮的小破铺子，落差扎心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p077",
+      "exact": "reprobate",
+      "short_gloss": "n. 放荡不羁的坏坯子",
+      "note": "骂瑞特是天理不容的坏蛋竟坐拥金山，自己苦苦硬扛却穷得叮当响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p079",
+      "exact": "How sour the grapes are today!",
+      "short_gloss": "短语：吃不到葡萄说葡萄酸！",
+      "note": "伊索寓言典故，一句俏皮话便把她那副义正词严的假面捅了个稀巴烂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p081",
+      "exact": "in good faith",
+      "short_gloss": "短语：出于诚意，真心托付",
+      "note": "辩解说当初邦联诚心交棉、自己诚心买货，谁知港口被封死，不能算私吞公款。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p083",
+      "exact": "one jump ahead of me",
+      "short_gloss": "短语：总比我快一步，先发制人",
+      "note": "论嘴皮子和逻辑，瑞特永远占尽先机，让人明知他狡辩却抓不住把柄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p086",
+      "exact": "the lion's share",
+      "short_gloss": "短语：最大的一份，绝大部分",
+      "note": "伊索寓言典故：狮子打猎分肉独占大头；他说“除非先把最大一份给你，不然你第一个尖叫抗议”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p088",
+      "exact": "to beat the band",
+      "short_gloss": "短语：拼命地，剧烈到极点",
+      "note": "十九世纪美国俗语，原指乐队敲锣打鼓震天响；“你的手心这会儿痒得跟什么似的”活画她的贪财相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p089",
+      "exact": "retorted",
+      "short_gloss": "v. 反唇相讥，顶撞回去",
+      "note": "气急败坏想掀开膝上沉重的大账本起身下逐客令，反被他大笑着一把按回座位。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p090",
+      "exact": "acquisitiveness",
+      "short_gloss": "n. 强烈占有欲，聚敛欲",
+      "note": "大词小用——瑞特诚心称赞“爱抓钱、爱聚敛”是个好品质，偏偏斯佳丽没太听懂这生僻词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p091",
+      "exact": "mollified",
+      "short_gloss": "adj. 怒气平息，被安抚缓和",
+      "note": "虽不明白那词啥意思，但一听是在夸自己，心里火气居然消了一半。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p092",
+      "exact": "larceny",
+      "short_gloss": "n. 盗窃罪，偷窃行为",
+      "note": "拿刑事法律术语来指代“从妹妹鼻子底下抢走未婚夫”，损得极有文化。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p097",
+      "exact": "gave her the lie",
+      "short_gloss": "短语：当场拆穿她的谎话",
+      "note": "眼神跳动着狡黠笑意，无声戳穿“苏埃伦什么都没说”这句鬼话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p099",
+      "exact": "Talking to Rhett was comparable only to one thing, the feeling of ease and comfort afforded by a pair of old slippers after dancing in a pair too tight.",
+      "short_gloss": "修辞点睛：脱掉紧鞋换旧拖鞋",
+      "note": "整个亚特兰大都在用淑女紧身胸衣和道德高跟鞋勒着她，唯独在瑞特面前不用装，这种释放感比什么浪漫誓言都真实。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "生活类比",
+        "关系定位"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "具象类比",
+            "身体触觉"
+          ],
+          "plain_rewrite": "Talking to Rhett made her feel completely relaxed because she could be honest with him.",
+          "why_it_works": "用舞会后“挤脚的新舞鞋”与“松快旧拖鞋”对照世俗礼教与瑞特的坦诚相处，既贴合她爱跳舞的少女过往，又把精神松弛感写到脚底板里。",
+          "takeaway": "表现复杂人物关系中罕见的“松弛与安全感”时，可选用身体从束缚中解放的日常触觉比喻（如松开衣领、脱下紧鞋）。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p100",
+      "exact": "the wolf is still at the door",
+      "short_gloss": "短语：穷困危机仍迫在眉睫",
+      "note": "瑞特声音突然一沉，收起玩笑，直接用这句老谚语确认塔拉是不是还在等钱救命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p101",
+      "exact": "She knew now that the real reason for his call was not to tease her but to make sure she had gotten the money for which she had been so desperate.",
+      "short_gloss": "长句：not...but...表语+介词前置",
+      "note": "以 `not to tease her but to make sure...` 瞬间翻转前文剑拔弩张的氛围，揭穿瑞特刚出狱便赶来的真正用心；`for which` 衔接她此前走投无路的窘迫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p101",
+      "exact": "perverse",
+      "short_gloss": "adj. 拧巴的，故意作对的",
+      "note": "明明刚出狱就急着来送救命钱，嘴上却还要把人欺负哭才肯罢休，真是叫人又恨又摸不透。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p103",
+      "exact": "warrant",
+      "short_gloss": "v. 敢打保票，担保",
+      "note": "口语常用，`I'll warrant` 相当于“我敢拿脑袋担保”，笑问她是不是熬得抓心挠肝才等到戴上婚戒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p104",
+      "exact": "summing up",
+      "short_gloss": "短语：一针见血的总结",
+      "note": "被他精准概括了自己这半个月忍气吞声演好妻子的行径，想板脸却先憋出酒窝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p104",
+      "exact": "dimpling",
+      "short_gloss": "v. 露出酒窝微笑",
+      "note": "努力板着脸，嘴角却还是不争气地陷进一对酒窝——在聪明人面前耍赖被一眼看破反倒轻松。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p104",
+      "exact": "sprawling",
+      "short_gloss": "v. 舒展四肢懒洋洋地坐",
+      "note": "在简陋小店椅子上大刺刺叉开长腿，一副毫不见外、全盘接管场面的姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p111",
+      "exact": "touch me for a loan",
+      "short_gloss": "短语：开口向我借钱",
+      "note": "十九世纪英美俚语，`touch sb. for...` 指伸手向某人开口筹款或借钱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p111",
+      "exact": "collateral",
+      "short_gloss": "n. 抵押品，担保物",
+      "note": "毫不遮掩地回提她在牢房那晚几乎献身的交易，把斯佳丽气得七窍生烟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p113",
+      "exact": "set your mind at ease",
+      "short_gloss": "短语：打消顾虑，彻底安心",
+      "note": "一本正经安慰她“别担心我还会逼你以身抵债，虽然你心里大概只有一点点发愁”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p113",
+      "exact": "breeches",
+      "short_gloss": "n. 马裤，男士及膝短裤",
+      "note": "精准刺中要害：“买裙子马车随你拿，要我出钱给艾希礼买裤子穿，免谈。”",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p115",
+      "exact": "I know that you have even put up with having his wife around, which must have been a strain on you.",
+      "short_gloss": "长句：动名词复合结构+非限从句",
+      "note": "`put up with` 后接 `having his wife around` 动名词复合结构，精准概括忍受情敌同住屋檐的难堪；句尾 `, which must have been...` 用情态动词表对过去煎熬的笃定揣测，绵里藏针。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p117",
+      "exact": "negligently",
+      "short_gloss": "adv. 漫不经心，随随便便",
+      "note": "懒懒摆手把“崇高的艾希礼”敷衍过去，立刻直刺他在十二橡树园的懦弱表现。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p117",
+      "exact": "sublime",
+      "short_gloss": "adj. 崇高超凡、神圣不可侵犯",
+      "note": "极尽讽刺地抬高艾希礼“超凡脱俗到我这俗人无法理解”，下一句便揭穿他连妻儿都养不活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p117",
+      "exact": "cut so sublime a figure",
+      "short_gloss": "短语：显出那么崇高的风采",
+      "note": "源自 `cut a fine figure`（出风头、显得气宇轩昂），瑞特偏说他在园子里和眼下的模样都窝囊透顶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p119",
+      "exact": "dare say",
+      "short_gloss": "短语：我敢说，想来准是",
+      "note": "阴阳怪气地捧一句“我敢说他金贵得很，倒腾粪肥一定是一把好手”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p119",
+      "exact": "manure",
+      "short_gloss": "n. 粪肥，农家肥",
+      "note": "故意拿脏臭的粪肥和细皮嫩肉的贵族艾希礼并置，嘲讽效果拉满。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p121",
+      "exact": "ornamental",
+      "short_gloss": "adj. 纯观赏性的，华而不实",
+      "note": "把威尔克斯家族一针见血定性为“纯摆设品种”，干不了任何实用农活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p121",
+      "exact": "hard headed",
+      "short_gloss": "adj. 精明冷酷，不讲空想",
+      "note": "连瑞特都佩服她头脑极度冷静实用，偏偏遇上艾希礼就智商归零。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p123",
+      "exact": "vixenish",
+      "short_gloss": "adj. 泼妇般的，母狐狸般易怒",
+      "note": "原指母狐狸 `vixen`；他说“你的厌恶、坏脾气、泼辣劲我都能忍，唯独不许骗我”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p124",
+      "exact": "swallowed her anger with poor grace",
+      "short_gloss": "短语：极其勉强地咽下怒火",
+      "note": "恨不得往他嘲弄的脸上吐口水，却被理智的冷手拽住袖子，只能硬把火气吞回肚子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p125",
+      "exact": "it's the sight of your mental struggles when a matter of principle is laid up against something practical like money.",
+      "short_gloss": "修辞点睛：原则与钞票天平之搏",
+      "note": "瑞特最爱看戏的，正是斯佳丽脑子里“淑女原则”与“真金白银”打架时永远由后者轻松KO的场面。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理戏剧化",
+        "冷眼旁观"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟剧化对比",
+            "犀利洞穿"
+          ],
+          "plain_rewrite": "I love watching you struggle between doing what is right and choosing money.",
+          "why_it_works": "`laid up against` 如把两件货放到台秤两侧掂量，把内心的道德挣扎写成了毫无悬念的利弊称重，彻底拆解她的精神体面。",
+          "takeaway": "当角色习惯以道德自我标榜却总向现实妥协时，旁观者可以用“天平称重/赛局观战”视角冷峻点破结局。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p126",
+      "exact": "But I want to buy a sawmill--and I think I can get it cheap.",
+      "short_gloss": "转折：决意借钱买厂入商界",
+      "note": "斯佳丽强咽屈辱向瑞特伸手借钱买锯木厂、骡子和马车，标志着她从“守家求生”正式转向“主动掠夺财富”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p128",
+      "exact": "halfinterest",
+      "short_gloss": "n. 一半产权，对半股份",
+      "note": "本书原印连写形式；还没借到钱就开始画大饼“咱们五五分成”，天生生意人做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p133",
+      "exact": "deceptively",
+      "short_gloss": "adv. 极具欺骗性、极具迷惑性",
+      "note": "全亚特兰大男人都被那张甜美无害的脸骗了，唯有瑞特看穿背后藏着一台精密算盘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p134",
+      "exact": "cash money",
+      "short_gloss": "语义：实打实的现钱、硬通货",
+      "note": "战后纸币信誉破产，卖家急需立刻兑现的现大洋，才肯把整座锯木厂贱卖出手。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p135",
+      "exact": "right out from under him",
+      "short_gloss": "短语：从他眼皮底下抢走",
+      "note": "瑞特一语点破这事有多荒唐：丈夫拿钱去救她娘家，她转头找野男人借钱截胡丈夫看中的工厂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p139",
+      "exact": "earbobs",
+      "short_gloss": "n. 耳坠，垂耳环（南方旧词）",
+      "note": "十九世纪南方常用方言词，指那对从塔拉枪杀的北军逃兵身上扒下来的钻石耳坠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p139",
+      "exact": "whatchucallit",
+      "short_gloss": "n. 口语缩略“那叫啥来着”",
+      "note": "把 `what you call it` 含糊吞音写成一串，精准还原她生吞活剥现学新金融词 `collateral` 的滑稽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p143",
+      "exact": "sprawled",
+      "short_gloss": "v. 四仰八叉地瘫倒",
+      "note": "一提耳环归属，记忆瞬间闪回塔拉午后闷热的门厅——那个躺倒在血泊里的蓝衣死尸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p147",
+      "exact": "refrain",
+      "short_gloss": "n. 副歌，萦绕心头的回声",
+      "note": "那句在废墟红土上刻进骨髓的誓言“我再也不挨饿了”，至今仍在她心底有节奏地叩击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p147",
+      "exact": "She remembered the hot sun, the soft red earth under her sick head, the niggery smell of the cabin behind the ruins of Twelve Oaks, remembered the refrain her heart had beaten: \"I'll never be hungry again. I'll never be hungry again.\"",
+      "short_gloss": "修辞点睛：感官记忆重燃饥饿誓言",
+      "note": "烈日、红土、焦墟后黑人木屋的气味，三重感官记忆瞬间炸开，直接把昔日发誓的副歌重新敲回胸腔，解释了她对金钱全部的执狂。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "感官回溯",
+        "主题回响"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "通感叠映",
+            "复沓重申"
+          ],
+          "plain_rewrite": "She remembered lying sick in the sun at Twelve Oaks when she swore she would never be hungry again.",
+          "why_it_works": "视觉（烈日红土）、触觉（病首下的松土）、嗅觉（木屋气味）层层包围，最后让心脏像敲鼓般重复两遍誓言，极具悲剧史诗感与性格必然性。",
+          "takeaway": "为人物当下的冷酷执念寻找心理支点时，可调动一段多感官交织的创伤记忆闪回，并用复沓原句作强收束。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p148",
+      "exact": "hominy",
+      "short_gloss": "n. 玉米糁，粗磨玉米粥",
+      "note": "战后南方穷人日日果腹的粗糙玉米糊和干豌豆，是斯佳丽发誓富贵后永不再碰的贫困符号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p148",
+      "exact": "dried peas",
+      "short_gloss": "语义：干豌豆（荒年穷苦粗粮）",
+      "note": "当年塔拉断粮全靠挖野萝卜啃干豌豆续命，吃够了苦的女人对精致生活的渴望近乎偏执。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p150",
+      "exact": "do without",
+      "short_gloss": "短语：没有……也能将就省去",
+      "note": "发誓儿子韦德这辈子绝不体会“因为买不起而只能将就缺着”的滋味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p150",
+      "exact": "hound",
+      "short_gloss": "n. 猎犬；冷酷自私鬼",
+      "note": "骂养尊处优的瑞特“你这种自私鬼根本不懂被人抄家夺田、饿断脊梁骨的滋味”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p154",
+      "exact": "knee deep in men",
+      "short_gloss": "短语：被男人围得水泄不通",
+      "note": "夸张至极的画面感，回忆初见时十二橡树烧烤会上她被一群追求者簇拥得插脚不下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p154",
+      "exact": "full of yourself",
+      "short_gloss": "短语：骄傲自满、飘飘然",
+      "note": "当年那个裙摆飞扬、不可一世的小公主，如今却满身铜臭和伤疤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p154",
+      "exact": "You had on a green dress and little green slippers, and you were knee deep in men and quite full of yourself.",
+      "short_gloss": "长句：初见旧景的轻快并列白描",
+      "note": "用 `had on` 与两个 `were` 并列定格往昔绿裙少女的神采飞扬；`knee deep in men` 与 `quite full of yourself` 亦庄亦谐，把昔日天真虚荣与今日狠厉精明对比得令人唏嘘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p155",
+      "exact": "jerked",
+      "short_gloss": "v. 猛地一抽，一把甩开",
+      "note": "一听他又把名字吐到 `Ash--`，刚被捏住的手瞬间像触电般甩开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p157",
+      "exact": "waive",
+      "short_gloss": "v. 自愿放弃（权利、要求）",
+      "note": "借钱可以不收利息，但“随便怎么议论艾希礼”这项权利绝不放弃——条件开得极其刁钻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p159",
+      "exact": "hold the purse strings",
+      "short_gloss": "短语：掌管钱袋，握住经济命脉",
+      "note": "赤裸裸点醒她金钱即权力：谁出钱谁定规矩，等你哪天发了财也能这样拿捏别人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p163",
+      "exact": "let that pass",
+      "short_gloss": "短语：姑且放过，暂不深究",
+      "note": "嘴上说“这茬先放一边”，转身立刻把更狠的刀子扎进她和梅兰妮的伤疤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p169",
+      "exact": "carnal lusts",
+      "short_gloss": "语义：肉欲，世俗情欲",
+      "note": "瑞特轻声接过指控，反手把她的“纯洁精神之爱”逼上手术台解剖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p171",
+      "exact": "hesitance",
+      "short_gloss": "n. 犹豫，踌躇顾忌",
+      "note": "自嘲脏手脏嘴怕玷污了那位圣人纯洁的爱情，反话说到极点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p171",
+      "exact": "besmirch",
+      "short_gloss": "v. 玷污，抹黑",
+      "note": "古典书面词，故意用庄严词汇来嘲弄她心中高不可攀的柏拉图童话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p177",
+      "exact": "give yourself away",
+      "short_gloss": "短语：露馅，不打自招",
+      "note": "一句“你要是以为艾希礼会那样——”立刻暴露出“苦苦守住底线的是艾希礼而不是她自己”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p180",
+      "exact": "chaste",
+      "short_gloss": "adj. 贞洁的，清心寡欲的",
+      "note": "把那段暗通款曲、强忍克制的暧昧调侃成“如此纯洁无瑕的田园牧歌”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p180",
+      "exact": "idyl",
+      "short_gloss": "n. 田园牧歌，诗意浪漫韵事",
+      "note": "亦拼作 `idyll`；在讽刺语境里用来反衬这段三角纠葛多么不合实际。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p181",
+      "exact": "they did not seem so beautiful when dragged to the light by Rhett, especially in that deceptively smooth voice that covered sarcasm.",
+      "short_gloss": "修辞点睛：强光下褪色的神圣幻梦",
+      "note": "秘密里的自欺总是散发珍珠微光，一旦被瑞特拎到冷白日光下用滑腻冷嘲一照，立刻显出尴尬又廉价的底色。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理剥离",
+        "光影隐喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "具象隐喻",
+            "声色反衬"
+          ],
+          "plain_rewrite": "Her feelings about Ashley seemed less romantic when Rhett talked about them sarcastically.",
+          "why_it_works": "`dragged to the light` 带有粗暴扯出阴暗角落的强制感，而 `deceptively smooth voice` 像裹着绸缎的剃刀，将她苦心供奉的幻象剃得干干净净。",
+          "takeaway": "写幻想破灭时，可把隐秘幻想比作“怕见光的暗室之物”，用刺眼白昼或冷滑声音去突击它。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p182",
+      "exact": "allurement",
+      "short_gloss": "n. 诱惑力，媚态",
+      "note": "一连串点出白皮肤、绿眼睛、摇曳腰肢与红唇，直接揭穿艾希礼抗拒的明明是肉体诱惑而非灵魂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p182",
+      "exact": "obtrude",
+      "short_gloss": "v. 唐突冒犯，强行闯入",
+      "note": "假惺惺说“我可不能让自己的粗鄙肉欲冒犯了这场谈话”，字字却全是挑逗与解剖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p183",
+      "exact": "not lost on",
+      "short_gloss": "短语：没逃过眼睛，被敏锐察觉",
+      "note": "一想到果园里艾希礼颤抖的手臂和滚烫嘴唇，她脸一红便已被瑞特尽收眼底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p184",
+      "exact": "vibrant",
+      "short_gloss": "adj. 震颤的，饱含激荡情绪",
+      "note": "看到她因回忆果园热吻而涨红脸，瑞特声音里骤然透出一丝压不住的怒意震颤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p185",
+      "exact": "pry",
+      "short_gloss": "v. 窥探，强行撬开隐私",
+      "note": "觉得瑞特像用脏手指生生撬开她最珍视的神圣匣子，偏偏自己防线已溃不成军。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p185",
+      "exact": "forthcoming",
+      "short_gloss": "adj. 即将吐露、呼之欲出的",
+      "note": "她心底最后一点遮羞布正在被步步紧逼地扯掉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p186",
+      "exact": "pushing back",
+      "short_gloss": "短语：强压下去，硬把念头挤开",
+      "note": "她一边硬把艾希礼唇边的记忆往脑后推，一边赌气大喊“他就是爱我的灵魂！”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p187",
+      "exact": "reconcile",
+      "short_gloss": "v. 使和解，使两者兼顾",
+      "note": "一针见血：“如果只爱灵魂，根本不耽误他做忠贞绅士；难就难在既要家族体面又垂涎你的身子。”",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p187",
+      "exact": "coveting",
+      "short_gloss": "v. 垂涎，贪婪觊觎",
+      "note": "出自十诫“不可贪恋他人妻子”，直白到刺耳的字眼砸碎所有精神恋爱滤镜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p191",
+      "exact": "passes",
+      "short_gloss": "语义：被人姑且当成……看待",
+      "note": "`what passes in these parts as honor` 辛辣嘲弄南方所谓“绅士荣誉”不过是当地人自欺的虚名。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p193",
+      "exact": "gutter",
+      "short_gloss": "n. 街头阴沟，臭水沟",
+      "note": "瑞特怒极反笑：“回答我这最后一个问题，钱你拿去扔进臭水沟我都懒得管。”",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p194",
+      "exact": "spittoon",
+      "short_gloss": "n. 痰盂",
+      "note": "十九世纪商店里常见的金属或陶瓷容器，他把抽了一半的雪茄干脆掷进去，压抑的火气一触即发。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p194",
+      "exact": "sinister",
+      "short_gloss": "adj. 阴森险恶，令人胆寒",
+      "note": "那夜亚特兰大陷落时她就见过他这副危险的狠劲，如今在破小店里再度扑面而来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p194",
+      "exact": "There was about his movements the same pagan freedom and leashed power Scarlett had noted that night Atlanta fell, something sinister and a little frightening.",
+      "short_gloss": "修辞点睛：暗夜猛兽的收缰之力",
+      "note": "瑞特暴起站定，把彬彬有礼的绅士面具一把扯下，露出那股近乎异教神祇般危险、原始却强自按捺的野性。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人物气场",
+        "前呼后应"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "野性意象",
+            "矛盾修饰"
+          ],
+          "plain_rewrite": "His movements showed the same wild, dangerous strength she had seen the night Atlanta fell.",
+          "why_it_works": "`pagan freedom`（不受礼教驯化的野性自由）与 `leashed power`（被皮带死死勒住的爆发力）形成极大张力，既吓人又令她无法移开视线。",
+          "takeaway": "刻画平时笑嘻嘻的危险人物突然动真格时，不要让他直接咆哮，而要写“强按住没有挥出的一击”——`leashed power` 比挥拳更有压迫感。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p196",
+      "exact": "occur to",
+      "short_gloss": "短语：浮上心头，想到",
+      "note": "怒吼“难道他连猜都没猜到你会走绝路？”，震得斯佳丽心里猛地一空。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p196",
+      "exact": "barely suppressed",
+      "short_gloss": "语义：几乎按捺不住的",
+      "note": "那股几乎要炸开的凶狠，只因心疼她当初居然孤身进城找自己做交易而艾希礼毫无察觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p199",
+      "exact": "mind reader",
+      "short_gloss": "n. 读心者，肚里蛔虫",
+      "note": "刚开始她还嘴硬替艾希礼辩护“他又不是会读心术”，下一秒却瞬间心凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p199",
+      "exact": "caress",
+      "short_gloss": "n. 爱抚，温柔一触",
+      "note": "连上火车临别时一个温存轻抚都没有，满嘴只有大义凛然的“荣誉”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p199",
+      "exact": "tear down",
+      "short_gloss": "短语：拆毁，摧毁心中的神坛",
+      "note": "赶紧把这“不忠的念头”摁回去，反咬一口说瑞特居心叵测想毁掉她最珍贵的爱情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p199",
+      "exact": "A word of tenderness, even a parting caress when she was getting on the train, would have held her back. But he had only talked of honor.",
+      "short_gloss": "转折：刺破艾希礼的空洞荣誉",
+      "note": "瑞特的一声怒吼让斯佳丽在心里闪过一瞬清醒：只要艾希礼在果园或站台多给一句柔软承诺，她何至于沦落至此；可信仰坍塌太疼，她立刻强迫自己把念头摁灭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p203",
+      "exact": "impersonal",
+      "short_gloss": "adj. 不带私情，客观超然",
+      "note": "嘴硬不认动心，偏把对她的关切包装成“纯粹客观地欣赏你的耐力”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p203",
+      "exact": "endurance",
+      "short_gloss": "n. 吃苦耐劳的韧劲",
+      "note": "真正打动这个孤傲浪子的，恰是她那股打不死、压不垮的惊人韧性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p203",
+      "exact": "millstones",
+      "short_gloss": "n. 沉重磨盘（比喻重负）",
+      "note": "肩上已经压着塔拉、疯老爸、妹妹黑奴和老丈夫，绝不能再背个废物艾希礼一家。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p206",
+      "exact": "Vituperative",
+      "short_gloss": "adj. 破口大骂的，恶言相向的",
+      "note": "气到极点一肚子恶毒骂人的话涌上喉头，却又硬生生卡住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p206",
+      "exact": "trampling on",
+      "short_gloss": "短语：践踏，肆意踩碎",
+      "note": "觉得心头圣坛已被他踩成稀泥，他还敢轻飘飘问“要多少钱”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p208",
+      "exact": "go to Halifax",
+      "short_gloss": "短语：滚蛋，见鬼去吧",
+      "note": "当年斯佳丽最爱用的含蓄骂人话，比直接骂下地狱礼貌一丁点，心里盘算着有钱那天头一个让瑞特滚蛋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p209",
+      "exact": "sparkle",
+      "short_gloss": "n. 灵动亮光，狡黠神采",
+      "note": "一幻想未来富可敌国把所有人踩在脚下，绿眸里立刻重新燃起亮晶晶的斗志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p210",
+      "exact": "meditating",
+      "short_gloss": "v. 酝酿，暗暗盘算",
+      "note": "熟词僻义：不是打坐冥想，而是“心里正打着什么坏主意”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p210",
+      "exact": "devilment",
+      "short_gloss": "n. 恶作剧，坏点子，捉弄",
+      "note": "一见她眼中突然闪起算计的光和坏笑，瑞特立刻认出这只小狐狸又在琢磨整人的美梦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p210",
+      "exact": "baker's dozen",
+      "short_gloss": "短语：十三个（多送一个的一打）",
+      "note": "旧时面包师为防缺斤少两被罚而在十二个外多添一个；瑞特笑着说“冲你这酒窝，你要十三头骡子我都给买”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p211",
+      "exact": "quill",
+      "short_gloss": "n. 羽毛管牙签",
+      "note": "小店伙计饭后叼着根羽管牙签溜达回来，拉回现实生活节奏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p217",
+      "exact": "started",
+      "short_gloss": "v. 吓得浑身一抖，惊跳",
+      "note": "熟词僻义：瑞特爆发出的狂笑声大得把柜台后面的小伙计吓了一激灵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p219",
+      "exact": "slow poke",
+      "short_gloss": "短语：慢吞吞的家伙，磨蹭鬼",
+      "note": "口语俏皮称呼；什么流言名声全抛脑后，催着“恶名昭彰的巴特勒”顶着雨立刻出发买厂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p221",
+      "exact": "humor",
+      "short_gloss": "v. 迁就顺从，哄着小脾气",
+      "note": "熟词僻义：弗兰克其实很乐意顺着柔弱娇妻的小任性买点花哨玩意，唯独这种大事实在忍不了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p221",
+      "exact": "extravagance",
+      "short_gloss": "n. 铺张浪费，任性花钱",
+      "note": "旧式好丈夫理想中的日常，就是宠着傻老婆多花点冤枉钱买缎带，然后笑着责怪几句“小笨蛋”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p222",
+      "exact": "she told him with a sweet smile, in answer to his questions, that she intended to run it herself.",
+      "short_gloss": "转折：甜笑宣布亲自跑锯木厂",
+      "note": "顶着甜美微笑宣告“我要亲自下海做木材生意”，彻底踏碎战后南方淑女只许在家烘焙刺绣的体面红线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p222",
+      "exact": "rubbing shoulders with",
+      "short_gloss": "短语：摩肩接踵，跟粗人混迹",
+      "note": "原指人群拥挤碰肩，此处饱含旧礼教对良家妇女竟和商贩苦力打交道的深深惊骇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p222",
+      "exact": "But for a woman to leave the protection of her home and venture out into the rough world of men, competing with them in business, rubbing shoulders with them, being exposed to insult and gossip. . . . Especially when she wasn't forced to do it, when she had a husband amply able to provide for her!",
+      "short_gloss": "长句：悬置不定式+三重分词怒问",
+      "note": "前半句以 `for a woman to leave... and venture out...` 搭起惊世骇俗的主语架子，后接 `competing / rubbing / being exposed` 三层现在分词，却在省略号处戛然而止，活现弗兰克惊骇到语塞；结尾双 `when` 从句彻底道破男子自尊被踩碎的屈辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p223",
+      "exact": "disapproving",
+      "short_gloss": "adj. 满脸不赞成、直摇头的",
+      "note": "连家里黑人老仆彼得伯伯都一路板着脸不赞成女主人这般抛头露面，她照样独自赶车出城。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p223",
+      "exact": "riffraff",
+      "short_gloss": "n. 乌合之众，地痞流氓",
+      "note": "城外林子里尽是无业游民与北军散兵，她居然只带个老彼得就天天驱车往返。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p223",
+      "exact": "scamp",
+      "short_gloss": "n. 狡猾小滑头，赖皮鬼",
+      "note": "指卖厂并留任管理的约翰逊；斯佳丽一眼看穿这滑头没人盯着就敢偷卖木料中饱私囊。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p224",
+      "exact": "peddle",
+      "short_gloss": "v. 沿街兜售，挨家叫卖",
+      "note": "原指背着货箱走街串巷的小贩；听到太太亲自去工地揽买卖，弗兰克羞得想钻进商店后屋土坑里躲起来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p225",
+      "exact": "took pains",
+      "short_gloss": "短语：煞费苦心，刻意专门",
+      "note": "全城熟人都唯恐弗兰克漏听一条八卦似的特意跑进商店汇报“我刚看见您太太在……”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p225",
+      "exact": "meekly",
+      "short_gloss": "adv. 温顺乖巧地，低眉顺眼",
+      "note": "抢完单还不老实乖乖撤退，反而留在工地和恶名远扬的爱尔兰工头闲聊拉关系。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p225",
+      "exact": "idled about",
+      "short_gloss": "短语：闲逛磨蹭，没急着走",
+      "note": "生意做成不但不羞答答赶紧坐车离开，反而大大咧咧留在工地和包工头套近乎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p225",
+      "exact": "hard-bitten",
+      "short_gloss": "语义：饱经风霜、冷酷难缠的",
+      "note": "原指咬住不放的猎犬；加拉赫这种滚刀肉工头全城人躲着走，斯佳丽却跟他聊得火热。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p225",
+      "exact": "gnome",
+      "short_gloss": "n. 地精，矮小精悍老头",
+      "note": "形容小爱尔兰工头约翰尼·加拉赫——又矮又硬、精明难缠，满城名声极坏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p228",
+      "exact": "teetotaler",
+      "short_gloss": "n. 绝对戒酒主义者",
+      "note": "十九世纪禁酒运动催生词（由强调 `T-total` 拼读而来）；弗兰克自己不戒酒，却认为良家妇女跑去买地开酒吧简直伤风败俗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p228",
+      "exact": "saloon",
+      "short_gloss": "n. 酒吧，酒馆",
+      "note": "连想在烧毁货栈旧址盖个酒吧出租都惹得弗兰克跳脚，认为几乎跟开妓院一样晦气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p228",
+      "exact": "lame",
+      "short_gloss": "adj. 站不住脚的，牵强苍白",
+      "note": "熟词僻义：说不清道理只能干巴巴阻拦，难怪被她一句 `Fiddle-dee-dee!` 直接顶回。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p231",
+      "exact": "emancipation",
+      "short_gloss": "n. 黑奴解放",
+      "note": "站在旧种植园主立场上，她对解放令咬牙切齿，抱怨彻底毁了劳动力秩序。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p231",
+      "exact": "lay off",
+      "short_gloss": "短语：歇工停干，躺平休息",
+      "note": "美式口语；工人干一两天攒够喝酒饭钱就集体窝工躺平，工期根本没法指望。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p231",
+      "exact": "shiftless",
+      "short_gloss": "adj. 懒散无能、混日子的",
+      "note": "指战后失序中一部分游手好闲的自由黑工，干两天拿了钱就集体歇工跑掉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p231",
+      "exact": "licks",
+      "short_gloss": "n. 几下鞭打、几记重击",
+      "note": "美国南方口语，“稍微骂两句更别说抽几鞭子治治懒病”——暴露出斯佳丽毫不掩饰的奴隶主冷酷心肠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p231",
+      "exact": "like a duck on a June bug",
+      "short_gloss": "短语：像鸭子扑金龟子般猛扑",
+      "note": "极其生动的美国南方乡土谚语，形容“自由民局”的北方官员盯得极死，动不动就重罚雇主。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p235",
+      "exact": "rub down",
+      "short_gloss": "短语：替马擦洗刷毛",
+      "note": "提及老父杰拉尔德生平唯一打过一回黑仆，还是因为马夫偷懒没照料猎马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p236",
+      "exact": "brisk",
+      "short_gloss": "adj. 利落干脆，爽快果断",
+      "note": "声音干脆利落，做决定绝不拖泥带水，彻底丢掉了南方淑女的温柔拖腔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p236",
+      "exact": "shillyshallying",
+      "short_gloss": "n. 犹豫不决，扭扭捏捏",
+      "note": "即 `shilly-shally` 连写；形容昔日淑女做决定前的矫情推诿，如今的她直奔目的、一步到位。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p236",
+      "exact": "circuitous",
+      "short_gloss": "adj. 迂回曲折，绕圈子的",
+      "note": "传统南方的女性手腕讲究柔中带刚、绕着弯子达目的，斯佳丽偏偏直来直去像匹冲锋公牛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p237",
+      "exact": "dowagers",
+      "short_gloss": "n. 威严的贵妇，老封君",
+      "note": "指梅里韦瑟、埃尔辛等在社交界说一不二的资深老太太。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p237",
+      "exact": "imperious",
+      "short_gloss": "adj. 专横傲慢，发号施令",
+      "note": "老太太们再专横，当着男人的面也懂得把话绕成“全听您拿主意”的礼貌戏法。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p237",
+      "exact": "artful",
+      "short_gloss": "adj. 老练巧妙，工于心计",
+      "note": "白发温声的怀廷太太深谙此道，既把男人哄得舒服，又稳稳拿到自己想要的结果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p240",
+      "exact": "Ostensibly",
+      "short_gloss": "adv. 表面上，佯装地",
+      "note": "表面上说是来拜望傻姑妈皮蒂，还把老太太哄得洋洋得意，可谁都知道他真正来看的是谁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p240",
+      "exact": "squired",
+      "short_gloss": "v. 男子殷勤陪护女伴社交",
+      "note": "由封建侍从 `squire` 动词化；瑞特战时就曾大张旗鼓陪她出入舞会，如今再频繁登门更惹人闲话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p240",
+      "exact": "keenly",
+      "short_gloss": "adv. 敏锐深切地，刺骨地",
+      "note": "斯佳丽忙得根本不在乎别人请不请吃饭，只有极爱面子的弗兰克每次被冷落都痛到骨子里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p241",
+      "exact": "proprieties",
+      "short_gloss": "n. 社交礼节，规矩体统",
+      "note": "弗兰克一辈子活在“邻居怎么看”的紧箍咒里，斯佳丽偏偏拿脚踩碎每一条体统。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p241",
+      "exact": "unsex",
+      "short_gloss": "v. 丧失女性特质，像男人婆",
+      "note": "借用《麦克白》典故，旧社会给不守妇道、抛头露面赚钱的女强人扣上的最重一顶帽子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p243",
+      "exact": "tempest",
+      "short_gloss": "n. 暴风雨，大发雷霆",
+      "note": "只要弗兰克刚开口劝一句“甜心如果是我，我就不会……”，晴朗居家画面一秒变狂风暴雨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p244",
+      "exact": "cowered",
+      "short_gloss": "v. 畏缩，吓得往后躲",
+      "note": "她一皱紧黑眉，老实丈夫几乎肉眼可见地缩成一团。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p244",
+      "exact": "Her black brows rushed together to meet in a sharp angle over her nose and Frank cowered, almost visibly. She had the temper of a Tartar and the rages of a wild cat",
+      "short_gloss": "修辞点睛：双眉逼近与野猫脾气",
+      "note": "两条黑眉像两支箭镞般在鼻梁上锐角相撞，紧接着用“鞑靼骑兵”和“野猫”双重猛兽意象画出她翻脸时的摧枯拉朽。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动作特写",
+        "暴怒比喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动态比喻",
+            "文化典故"
+          ],
+          "plain_rewrite": "She frowned sharply and Frank shrank back in fear because she had a terrible temper.",
+          "why_it_works": "`rushed together to meet in a sharp angle` 把静态的“皱眉”拍成了慢镜头碰撞特效，再叠上中世纪欧洲对游牧悍族 `Tartar` 的恐惧记忆与 `wild cat` 的利爪，压迫感拉满。",
+          "takeaway": "描写暴躁之人翻脸前的征兆，可把五官的细微位移写得像武器合拢（如双眉锐角相撞），再配异域或野兽比喻收尾。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p244",
+      "exact": "forebore",
+      "short_gloss": "v. 强忍住不做，克制住",
+      "note": "`forbear` 的过去式；连最爱在厨房高声赞美主的黑厨娘都吓得闭紧嘴巴不敢哼歌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p244",
+      "exact": "equanimity",
+      "short_gloss": "n. 泰然自若，镇定自持",
+      "note": "全家吓得鸡飞狗跳躲进屋子或马车棚，唯独嬷嬷面不改色——毕竟伺候过老奥哈拉半辈子大风大浪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p245",
+      "exact": "breaking point",
+      "short_gloss": "短语：忍耐极限，爆发临界点",
+      "note": "并不是刻意想做母老虎，实在是丈夫窝囊的性子总一次次把她的耐心磨到崩断边缘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p246",
+      "exact": "run over",
+      "short_gloss": "短语：欺压踩在头上，任人摆布",
+      "note": "越是老实好欺负、任由妻子骑到脖子上的男人，越遭精明悍妇从心底里看不起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p246",
+      "exact": "exasperation",
+      "short_gloss": "n. 恼火抓狂，忍无可忍的烦躁",
+      "note": "其实原本能忍住他怯懦的毛病，偏偏这人在生意上既无能又天天嫌东嫌西，才令她彻底抓狂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p247",
+      "exact": "prodded",
+      "short_gloss": "v. 反复催促，捅着往前赶",
+      "note": "直到妻子用棍子在后面推着赶着，他才肯赔着笑脸去向欠账老友低声下气要债。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p247",
+      "exact": "dawdle",
+      "short_gloss": "v. 慢悠悠混日子，虚度光阴",
+      "note": "在斯佳丽眼里，守着老破店按老规矩混日子的弗兰克，迟早要被新时代吞得骨头都不剩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p247",
+      "exact": "fingerhold",
+      "short_gloss": "语义：仅凭手指抠住的一线抓手",
+      "note": "`slender fingerhold` 极具悬崖峭壁感——她深知眼下这点安稳全靠几根手指抠着岩缝，随时会跌进灾祸深渊。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p247",
+      "exact": "troublous",
+      "short_gloss": "adj. 动荡多难的，乱世的",
+      "note": "略带古风的词，精确还原战后重建期随时可能抄家、加税的动荡惶恐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p249",
+      "exact": "finding fault with",
+      "short_gloss": "短语：挑毛病，吹毛求疵指责",
+      "note": "自己缩在店里不敢出门闯，倒天天对拼死拉订单赚钱的老婆挑三拣四，换谁都火大。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p250",
+      "exact": "conscientiously",
+      "short_gloss": "adv. 尽职尽责，兢兢业业",
+      "note": "战争磨干了他的健康与家财，可这位忠诚老兵无怨无悔，只盼余生有人温声软语相伴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p250",
+      "exact": "snuggling",
+      "short_gloss": "v. 舒舒服服地依偎蜷缩",
+      "note": "夜里暖被窝里一颗带着倦意的小脑袋乖乖窝进他肩窝，甜得令人不舍拆穿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p250",
+      "exact": "drowsily",
+      "short_gloss": "adv. 睡意朦胧、昏昏欲睡地",
+      "note": "难得卸下一天精疲力竭的凶悍，像只小猫般困倦地贴在丈夫肩头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p250",
+      "exact": "Sometimes, he thought it was worth it to have her smiling when she opened the front door in the cold twilights, kissing him on the ear or the nose or some other inappropriate place, to feel her head snuggling drowsily on his shoulder at night under warm quilts.",
+      "short_gloss": "长句：形式宾语+冷暖感官并列",
+      "note": "`it was worth it` 先立形式宾语，随后用 `to have her smiling...` 与 `to feel her head snuggling...` 两个长不定式拉出真正原因；寒暮开门的亲吻与暖被依偎交织，越温馨越反衬出后续“空心和平”的悲凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p251",
+      "exact": "gadding",
+      "short_gloss": "v. 闲逛，东跑西颠（贬义）",
+      "note": "老派眼里女人整天在外抛头露面跑业务就叫 `gadding about`，不正经在家待着。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p252",
+      "exact": "tend",
+      "short_gloss": "v. 照料，看顾（孩童家人）",
+      "note": "熟词僻义：不是“倾向于”，而是传统男权幻想里女人待在家里带娃守炉灶的本分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p253",
+      "exact": "muffled",
+      "short_gloss": "adj. 被捂住闷住、低沉模糊",
+      "note": "深夜醒来听见娇妻把脸埋在枕头里暗自抽泣，才知这位铁娘子夜里也崩不住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p253",
+      "exact": "rebuked",
+      "short_gloss": "v. 严厉斥责，顶撞回去",
+      "note": "老好人关切一问“甜心怎么了”，换来的却是黑暗中一句带刺的“别管我！”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p254",
+      "exact": "wren",
+      "short_gloss": "n. 鹪鹩（朴素小褐鸟）",
+      "note": "全章绝妙收束——原本只想讨只安分顾家的小褐雀，结果网兜里扑棱着一团谁也关不住的烈焰热带鸟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 35,
+      "paragraph_id": "c36-p254",
+      "exact": "Sometimes Frank sighed, thinking he had caught a tropic bird, all flame and jewel color, when a wren would have served him just as well. In fact, much better.",
+      "short_gloss": "修辞点睛：热带鸟与鹪鹩之错位",
+      "note": "整章收束在弗兰克一声悠长叹息里——他拿捕小麻雀的笼子误套住了一只光芒灼眼的火鸟，既驯服不了，也不敢撒手，终究彼此消耗。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "禽鸟双喻",
+        "章节收尾"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动物比喻",
+            "短句补刀"
+          ],
+          "plain_rewrite": "Sometimes Frank sighed, wishing he had married a simple, quiet woman instead of someone so flashy and difficult.",
+          "why_it_works": "`all flame and jewel color` 尽显斯佳丽致命的艳丽与炽烈危险，对比灰扑扑却顾家的 `wren`，已够扎心；最后单独切出一句 `In fact, much better.` 补刀，将老老实实过日子的无奈叹息留在读者耳畔久久不散。",
+          "takeaway": "章节结尾想一笔写尽错位婚姻的荒诞与悲哀，可用两组反差极强的意象对撞，再用一句短促的自我修正收尾。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "syntax_sv",
+      "label": "主谓拆解：同位语隔开的玻璃心自尊",
+      "line_style": "solid",
+      "from_chapter": 35,
+      "from_pid": "c36-p003",
+      "from_exact": "his vanity",
+      "to_chapter": 35,
+      "to_pid": "c36-p003",
+      "to_exact": "was deeply wounded.",
+      "note": "中间插入长达十六词的同位语 `the shy, touchy vanity of a middle-aged bachelor who knows himself to be unattractive to women`，先替读者剖开老光棍敏感脆弱的心理底色，再让谓语 `was deeply wounded` 落下。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "锯木厂执念：从暗自盘算到甩开丈夫抢购",
+      "line_style": "dashed",
+      "from_chapter": 35,
+      "from_pid": "c36-p017",
+      "from_exact": "buy that mill before some one else snapped it up.",
+      "to_chapter": 35,
+      "to_pid": "c36-p220",
+      "to_exact": "buy the mill without even consulting her own husband about it",
+      "note": "第17段她还在心里发急盘算如何哄着弗兰克攒钱买下锯木厂；第220段她索性绕开丈夫向瑞特借钱直接下手，把弗兰克连带他的旧派夫权一并甩在身后。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "婚姻底色伏笔：“顺着她就甜”到“空壳和平”",
+      "line_style": "solid",
+      "from_chapter": 35,
+      "from_pid": "c36-p022",
+      "from_exact": "life was very sweet and cozy with Scarlett--as long as she had her own way.",
+      "to_chapter": 35,
+      "to_pid": "c36-p250",
+      "to_exact": "he bought peace at her own terms.",
+      "note": "新婚两周弗兰克就尝到“顺着她就蜜里调油”的甜头；到了章末第250段，这条甜头终于露出了全部代价——老绅士拿自己全部做人原则去换回一段空洞虚假的居家安宁。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "两条隐秘金脉：利物浦黄金与染血耳坠",
+      "line_style": "dashed",
+      "from_chapter": 35,
+      "from_pid": "c36-p072",
+      "from_exact": "I did have the money, safe in a bank in Liverpool.",
+      "to_chapter": 35,
+      "to_pid": "c36-p144",
+      "to_exact": "Take them. I don't want them. I'd rather have the money for them.",
+      "note": "一头是瑞特凭走私与权谋死守在英国银行的邦联黄金，一头是斯佳丽从塔拉死去的北军散兵身上搜来的钻石耳坠——两个同样不讲旧道义的幸存者，借这两笔灰色横财正式结成商业同盟。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "揭破滤镜：从嘲讽软饭到怒斥麻木",
+      "line_style": "solid",
+      "from_chapter": 35,
+      "from_pid": "c36-p117",
+      "from_exact": "I don't intend to lend you a cent for Tara to help support him.",
+      "to_chapter": 35,
+      "to_pid": "c36-p196",
+      "to_exact": "He should have killed you rather than let you come up here--and to me, of all people!",
+      "note": "瑞特借贷前先把艾希礼定性为靠女人养的废柴，接着一步步剥光她那套“纯洁柏拉图之爱”的自我安慰，直到最后一声怒吼彻底戳穿艾希礼在生死关头的怯懦与自私。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "暴富心态与婚姻裂痕：只顺己意与轻视柔弱",
+      "line_style": "solid",
+      "from_chapter": 35,
+      "from_pid": "c36-p207",
+      "from_exact": "when she was rich, she wouldn't stand anything she didn't like, do without anything she desired or even be polite to people unless they pleased her.",
+      "to_chapter": 35,
+      "to_pid": "c36-p246",
+      "to_exact": "She could never respect a man who let her run over him",
+      "note": "第207段她在受辱后暗自发下的“有钱就绝不委屈自己、绝不看人脸色”毒誓，在章末立刻反噬到弗兰克头上——越是顺着她、任她骑在头上的老实丈夫，越被她从心底鄙夷。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bullard's store",
+      "entity_type": "Location",
+      "summary": "琼斯伯勒的一家乡村杂货铺，店门口常聚集烤火削木片的闲汉；弗兰克在亚特兰大五角广场附近的店铺与它颇为相似，却更阴暗杂乱。",
+      "first_paragraph_id": "c36-p026"
+    },
+    {
+      "name": "Johnnie Gallegher",
+      "entity_type": "Character",
+      "summary": "在亚特兰大新旅馆工地带领爱尔兰石匠的包工头，身材矮小精悍、名声不佳，斯佳丽抢下汤米·韦尔伯恩的木材大单后仍留下来与他热络交谈。",
+      "first_paragraph_id": "c36-p225"
+    },
+    {
+      "name": "Admiral Bulloch",
+      "entity_type": "Character",
+      "summary": "真实历史人物詹姆斯·邓伍迪·布洛克（邦联驻欧海军与财务代理人）；战后同其他诚信派一道将经手的剩余邦联公款上交联邦国库，被弗兰克拿来与私吞黄金的瑞特作比。",
+      "first_paragraph_id": "c36-p239"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 35,
+      "paragraph_id": "c36-p034",
+      "summary_zh": "脏乱杂货铺里的女性独立顿悟：打破“男性全能”童年驯化",
+      "note": "全章前半段的精神高潮。翻开弗兰克漏洞百出的赊账簿后，斯佳丽在火炉旁第一次清醒意识到自己在塔拉干完了男人活，做生意也照样比男人精明——这一念头彻底松动了她骨子里的从属枷锁，直接催生了买锯木厂的野心。",
+      "tags": [
+        "人物觉醒",
+        "性别观念转折"
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "paragraph_id": "c36-p199",
+      "summary_zh": "理想主义幻象的第一道裂纹：瑞特戳穿艾希礼的“空洞荣誉”",
+      "note": "这是斯佳丽与艾希礼精神神话之间极其罕见的一瞬清醒。瑞特怒斥“他若真爱你，宁可杀了你也不会放任你孤身来找我借钱”，令她突然记起站台临别时对方除了谈荣誉连一句温柔安抚都没给——可惜真相太痛，她仍强行把怀疑压了回去。",
+      "tags": [
+        "心理震荡",
+        "感情线照镜"
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "paragraph_id": "c36-p254",
+      "summary_zh": "热带火焰鸟与鹪鹩：错位战后婚姻的无解哀叹",
+      "note": "全章视角自然落回疲惫善良的弗兰克身上。经历了四年战火的他只求一屋安宁和顺从的“小褐雀”，却不知自己网住的是一只被饥饿与野心点燃、浑身宝石火焰色的猛禽；两人并无恶人，却注定被彼此的需求慢慢耗干。",
+      "tags": [
+        "章节收束",
+        "人物悲剧"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 35,
+      "title": "第 36 章导读：闪电婚约、锯木厂与失衡的屋檐",
+      "note_type": "summary",
+      "content": "### 时代与场景坐标\n- **时间**：1866年冬至春初（婚后两周突访杂货铺直至正式接手锯木厂经营数月后）。\n- **地点**：亚特兰大皮蒂姑妈家、五角广场旁弗兰克昏暗杂乱的杂货店，以及桃树路沿线的锯木厂与新旅馆工地。\n\n### 本章三幕推进\n1. **闪电成婚与账本觉醒（p001–p040）**：为赶在乔纳斯收缴加税前拿到三百美元，斯佳丽用甜言蜜语和眼泪在两周内截胡了苏埃伦的未婚夫弗兰克，派嬷嬷送钱保住塔拉。借着丈夫染上重感冒卧床的机会，她接管杂货店翻开账本，震惊于五百余元熟人烂账，也猛然醒悟女人做生意远胜于男人的天分，萌生买下锯木厂独自挣钱的野心。\n2. **杂货铺交锋：黄金、钻石与幻灭（p041–p219）**：靠敲诈华盛顿高官刚出狱的瑞特突然现身，先证实了利物浦银行确实躺着近五十万美金，随后又转回温和关切确认塔拉是否安全。面对斯佳丽以死去北军散兵钻石耳坠作押、借钱买锯木厂的请求，瑞特免去利息，却强行换走“当面解剖艾希礼”的权利——他步步剥去艾希礼“柏拉图圣洁之爱”的滤镜，连声质问一度刺痛斯佳丽心底，可她最终仍强咽屈辱拉着瑞特冒雨奔向锯木厂。\n3. **商界铁娘子与错位婚姻（p220–p254）**：斯佳丽无视满城唾沫与丈夫颜面，亲自驱车跑工厂、进工地心算抢单、用次等木料算计出租酒吧、严词斥责自由黑工散漫，生意越做越红火。然而老实、爱面子又只求劫后安宁的弗兰克只能在顺从里买来虚空的居家和平，在深夜听着妻子埋首枕中的压抑哭声，暗叹自己误捕了一只烈焰般的热带鸟，而他原本要的不过是一只安分守家的鹪鹩。\n\n### 阅读小贴士\n本章是斯佳丽从“战乱求生的女农场主”正式蜕变为“重建期冷酷女商人”的分水岭。阅读时可重点对照两场心理冲突：一是她面对脏账本时的自我赋权（p034），二是弗兰克与瑞特对她截然相反的态度——前者想用传统婴儿摇篮把她关回内室，后者则一边拆穿她的虚伪一边递给她开拓疆域的本钱。"
+    }
+  ]
+}

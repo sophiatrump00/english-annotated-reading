@@ -1,12 +1,17 @@
 from __future__ import annotations
 
+import re
+from datetime import datetime
+from pathlib import Path
 from typing import Any
 from uuid import UUID
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.models import Annotation, Book, Entity, LegendCategory, Link
+from app.models import Annotation, Book, BookNote, Entity, LegendCategory, Link, ParagraphNote
+from app.pipeline.anchor_verifier import verify_annotations_and_links
+from app.pipeline.epub_compiler import extract_chapters_from_epub
 
 
 def smart_merge_study_pack(
@@ -45,14 +50,29 @@ def smart_merge_study_pack(
             if existing.origin == "user" or existing.state in ("edited", "deleted"):
                 preserved_annotations += 1
                 continue
-            # Untouched external active record: refresh text explanation only
+            # Untouched external active record: refresh text explanation & metadata
             existing.short_gloss = item.get("short_gloss", existing.short_gloss)
             existing.note = item.get("note", existing.note)
             existing.sentence_zh = item.get("sentence_zh", existing.sentence_zh)
+            if item.get("context_sentence"):
+                existing.context_sentence = item["context_sentence"]
             if item.get("style"):
                 existing.style = item["style"]
+            if item.get("tags") is not None:
+                existing.tags = list(item["tags"])
+            if item.get("extra_data"):
+                merged_extra = dict(existing.extra_data or {})
+                merged_extra.update(item["extra_data"])
+                existing.extra_data = merged_extra
             updated_annotations += 1
         else:
+            next_review_raw = item.get("next_review_at")
+            next_review_dt = None
+            if isinstance(next_review_raw, str) and next_review_raw:
+                try:
+                    next_review_dt = datetime.fromisoformat(next_review_raw)
+                except ValueError:
+                    next_review_dt = None
             new_ann = Annotation(
                 book_id=book_id,
                 category_key=cat_key,
@@ -66,6 +86,14 @@ def smart_merge_study_pack(
                 short_gloss=item.get("short_gloss", ""),
                 note=item.get("note", ""),
                 sentence_zh=item.get("sentence_zh", ""),
+                context_sentence=item.get("context_sentence", ""),
+                tags=list(item.get("tags") or []),
+                extra_data=dict(item.get("extra_data") or {}),
+                mastery_level=int(item.get("mastery_level", 0) or 0),
+                ease_factor=float(item.get("ease_factor", 2.5) or 2.5),
+                interval_days=int(item.get("interval_days", 0) or 0),
+                review_count=int(item.get("review_count", 0) or 0),
+                next_review_at=next_review_dt,
                 starred=bool(item.get("starred", False)),
                 origin=origin_for_new if item.get("origin") != "user" else "user",
                 state="active",
@@ -163,6 +191,72 @@ def smart_merge_study_pack(
         existing_entities[name] = new_ent
         inserted_entities += 1
 
+    # Paragraph notes (layer 3) smart merge
+    existing_pnotes = {
+        (pn.chapter_index, pn.paragraph_id): pn
+        for pn in db.scalars(select(ParagraphNote).where(ParagraphNote.book_id == book_id)).all()
+    }
+    inserted_paragraph_notes = 0
+    preserved_paragraph_notes = 0
+    for pn_item in payload.get("paragraph_notes", []):
+        ch_idx = int(pn_item.get("chapter_index", 0))
+        pid = str(pn_item.get("paragraph_id", "")).strip()
+        if not pid:
+            continue
+        existing_pn = existing_pnotes.get((ch_idx, pid))
+        if existing_pn is not None:
+            if existing_pn.origin == "user" or existing_pn.state in ("edited", "deleted"):
+                preserved_paragraph_notes += 1
+                continue
+            existing_pn.summary_zh = pn_item.get("summary_zh", existing_pn.summary_zh)
+            existing_pn.note = pn_item.get("note", existing_pn.note)
+            if pn_item.get("tags") is not None:
+                existing_pn.tags = list(pn_item["tags"])
+        else:
+            new_pn = ParagraphNote(
+                book_id=book_id,
+                chapter_index=ch_idx,
+                paragraph_id=pid,
+                summary_zh=pn_item.get("summary_zh", ""),
+                note=pn_item.get("note", ""),
+                tags=list(pn_item.get("tags") or []),
+                origin="user" if pn_item.get("origin") == "user" else origin_for_new,
+                state="active",
+            )
+            db.add(new_pn)
+            existing_pnotes[(ch_idx, pid)] = new_pn
+            inserted_paragraph_notes += 1
+
+    # Book / chapter notes (layer 4) merge without duplicating identical scope+chapter+title
+    existing_bnotes = {
+        (bn.scope, bn.chapter_index, bn.title, bn.note_type)
+        for bn in db.scalars(select(BookNote).where(BookNote.book_id == book_id)).all()
+    }
+    inserted_book_notes = 0
+    for bn_item in payload.get("book_notes", []):
+        scope = bn_item.get("scope", "chapter")
+        ch_idx = bn_item.get("chapter_index")
+        title = (bn_item.get("title") or "").strip()
+        note_type = bn_item.get("note_type", "summary")
+        content = bn_item.get("content", "")
+        if not content and not title:
+            continue
+        key = (scope, ch_idx, title, note_type)
+        if key in existing_bnotes:
+            continue
+        db.add(
+            BookNote(
+                book_id=book_id,
+                scope=scope,
+                chapter_index=ch_idx,
+                title=title,
+                content=content,
+                note_type=note_type,
+            )
+        )
+        existing_bnotes.add(key)
+        inserted_book_notes += 1
+
     db.commit()
     return {
         "inserted_annotations": inserted_annotations,
@@ -172,6 +266,9 @@ def smart_merge_study_pack(
         "updated_links": updated_links,
         "preserved_links": preserved_links,
         "inserted_entities": inserted_entities,
+        "inserted_paragraph_notes": inserted_paragraph_notes,
+        "preserved_paragraph_notes": preserved_paragraph_notes,
+        "inserted_book_notes": inserted_book_notes,
         "verification": payload.get("verification", {}),
     }
 
@@ -221,6 +318,20 @@ def export_book_study_pack(db: Session, book: Book) -> dict[str, Any]:
     entities = list(
         db.scalars(select(Entity).where(Entity.book_id == book.id)).all()
     )
+    paragraph_notes = list(
+        db.scalars(
+            select(ParagraphNote)
+            .where(ParagraphNote.book_id == book.id, ParagraphNote.state != "deleted")
+            .order_by(ParagraphNote.chapter_index, ParagraphNote.paragraph_id)
+        ).all()
+    )
+    book_notes = list(
+        db.scalars(
+            select(BookNote)
+            .where(BookNote.book_id == book.id)
+            .order_by(BookNote.scope, BookNote.chapter_index, BookNote.updated_at.desc())
+        ).all()
+    )
 
     return {
         "format": "english-annotated-reading.ann.v2",
@@ -258,6 +369,14 @@ def export_book_study_pack(db: Session, book: Book) -> dict[str, Any]:
                 "short_gloss": a.short_gloss,
                 "note": a.note,
                 "sentence_zh": a.sentence_zh,
+                "context_sentence": a.context_sentence,
+                "tags": a.tags or [],
+                "extra_data": a.extra_data or {},
+                "mastery_level": a.mastery_level,
+                "ease_factor": a.ease_factor,
+                "interval_days": a.interval_days,
+                "review_count": a.review_count,
+                "next_review_at": a.next_review_at.isoformat() if a.next_review_at else None,
                 "starred": a.starred,
                 "origin": a.origin,
                 "state": a.state,
@@ -297,6 +416,28 @@ def export_book_study_pack(db: Session, book: Book) -> dict[str, Any]:
             }
             for e in entities
         ],
+        "paragraph_notes": [
+            {
+                "chapter_index": pn.chapter_index,
+                "paragraph_id": pn.paragraph_id,
+                "summary_zh": pn.summary_zh,
+                "note": pn.note,
+                "tags": pn.tags or [],
+                "origin": pn.origin,
+                "state": pn.state,
+            }
+            for pn in paragraph_notes
+        ],
+        "book_notes": [
+            {
+                "scope": bn.scope,
+                "chapter_index": bn.chapter_index,
+                "title": bn.title,
+                "content": bn.content,
+                "note_type": bn.note_type,
+            }
+            for bn in book_notes
+        ],
     }
 
 
@@ -328,3 +469,217 @@ def export_review_markdown(db: Session, book_id: UUID | None = None) -> str:
         if ann.sentence_zh:
             lines.append(f"  - 译文：{ann.sentence_zh}")
     return "\n".join(lines) + "\n"
+
+
+def verify_and_merge_study_pack(
+    db: Session,
+    book: Book,
+    payload: dict[str, Any],
+    *,
+    verify_anchors: bool = True,
+    origin_for_new: str = "external",
+) -> dict[str, Any]:
+    """
+    Verify incoming external annotations/links against the canonical EPUB chapters
+    before running smart-merge into PostgreSQL.
+    """
+    merged_payload = dict(payload)
+    if verify_anchors:
+        epub_path = Path(book.epub_path) if book.epub_path else None
+        if epub_path and epub_path.is_file():
+            chapters = extract_chapters_from_epub(epub_path)
+            ver = verify_annotations_and_links(
+                chapters,
+                list(merged_payload.get("annotations") or []),
+                list(merged_payload.get("links") or []),
+            )
+            merged_payload["annotations"] = ver.annotations
+            merged_payload["links"] = ver.links
+            merged_payload["verification"] = ver.summary()
+        else:
+            merged_payload["verification"] = {"skipped": True, "reason": "epub_missing"}
+
+    return smart_merge_study_pack(
+        db=db,
+        book_id=book.id,
+        payload=merged_payload,
+        origin_for_new=origin_for_new,
+    )
+
+
+def build_book_calibration_report(
+    db: Session,
+    book: Book,
+    chapter_index: int | None = None,
+) -> dict[str, Any]:
+    """
+    Compute user calibration feedback (precision/recall + deleted/edited/user-added items)
+    for a book or a specific chapter.
+    """
+    stmt = (
+        select(Annotation)
+        .where(Annotation.book_id == book.id)
+        .order_by(Annotation.chapter_index, Annotation.paragraph_id)
+    )
+    if chapter_index is not None:
+        stmt = stmt.where(Annotation.chapter_index == chapter_index)
+    rows = list(db.scalars(stmt).all())
+
+    external_kept: list[Annotation] = []
+    external_edited: list[Annotation] = []
+    external_deleted: list[Annotation] = []
+    user_added: list[Annotation] = []
+
+    by_category: dict[str, dict[str, int]] = {}
+
+    def _cat_bucket(cat: str) -> dict[str, int]:
+        if cat not in by_category:
+            by_category[cat] = {"kept": 0, "edited": 0, "deleted": 0, "user_added": 0}
+        return by_category[cat]
+
+    for ann in rows:
+        bucket = _cat_bucket(ann.category_key)
+        if ann.origin == "external":
+            if ann.state == "active":
+                external_kept.append(ann)
+                bucket["kept"] += 1
+            elif ann.state == "edited":
+                external_edited.append(ann)
+                bucket["edited"] += 1
+            elif ann.state == "deleted":
+                external_deleted.append(ann)
+                bucket["deleted"] += 1
+        elif ann.origin == "user" and ann.state != "deleted":
+            user_added.append(ann)
+            bucket["user_added"] += 1
+
+    external_total = len(external_kept) + len(external_edited) + len(external_deleted)
+    accepted = len(external_kept) + len(external_edited)
+    precision = round(accepted / external_total, 4) if external_total > 0 else None
+    recall = (
+        round(accepted / (accepted + len(user_added)), 4)
+        if (accepted + len(user_added)) > 0
+        else None
+    )
+
+    return {
+        "book_id": str(book.id),
+        "book_title": book.title,
+        "chapter_index": chapter_index,
+        "summary": {
+            "external_total": external_total,
+            "kept": len(external_kept),
+            "edited": len(external_edited),
+            "deleted": len(external_deleted),
+            "user_added": len(user_added),
+            "precision": precision,
+            "recall": recall,
+        },
+        "by_category": by_category,
+        "deleted_items": [
+            {
+                "exact": a.exact,
+                "category_key": a.category_key,
+                "chapter_index": a.chapter_index,
+                "paragraph_id": a.paragraph_id,
+                "short_gloss": a.short_gloss,
+            }
+            for a in external_deleted
+        ],
+        "edited_items": [
+            {
+                "exact": a.exact,
+                "category_key": a.category_key,
+                "chapter_index": a.chapter_index,
+                "paragraph_id": a.paragraph_id,
+                "short_gloss": a.short_gloss,
+                "note": a.note,
+            }
+            for a in external_edited
+        ],
+        "user_added_items": [
+            {
+                "exact": a.exact,
+                "category_key": a.category_key,
+                "chapter_index": a.chapter_index,
+                "paragraph_id": a.paragraph_id,
+                "short_gloss": a.short_gloss,
+                "note": a.note,
+                "context_sentence": a.context_sentence,
+            }
+            for a in user_added
+        ],
+    }
+
+
+def build_personal_lexicon(db: Session) -> dict[str, Any]:
+    """
+    Aggregate personal vocabulary profile across all books:
+    mastered terms, dismissed external terms, active learning terms, and user-preferred categories.
+    """
+    rows = list(db.scalars(select(Annotation)).all())
+
+    mastered_set: set[str] = set()
+    dismissed_map: dict[str, dict[str, Any]] = {}
+    learning_map: dict[str, dict[str, Any]] = {}
+    user_pref_cats: dict[str, int] = {}
+
+    for ann in rows:
+        term = re.sub(r"\s+", " ", (ann.exact or "").strip()).lower()
+        if not term:
+            continue
+
+        if ann.origin == "user" and ann.state != "deleted":
+            user_pref_cats[ann.category_key] = user_pref_cats.get(ann.category_key, 0) + 1
+
+        if ann.state != "deleted" and ann.mastery_level >= 3:
+            mastered_set.add(term)
+        elif ann.origin == "external" and ann.state == "deleted":
+            entry = dismissed_map.get(term)
+            if entry is None:
+                dismissed_map[term] = {
+                    "term": term,
+                    "count": 1,
+                    "categories": [ann.category_key],
+                }
+            else:
+                entry["count"] += 1
+                if ann.category_key not in entry["categories"]:
+                    entry["categories"].append(ann.category_key)
+        elif (
+            ann.state != "deleted"
+            and ann.mastery_level < 3
+            and ann.category_key in ("vocab", "idiom", "nuance")
+        ):
+            existing_l = learning_map.get(term)
+            if existing_l is None or ann.starred or ann.mastery_level > existing_l["mastery_level"]:
+                learning_map[term] = {
+                    "term": term,
+                    "mastery_level": ann.mastery_level,
+                    "starred": ann.starred,
+                    "category_key": ann.category_key,
+                    "short_gloss": ann.short_gloss,
+                }
+
+    mastered_terms = sorted(mastered_set)
+    dismissed_terms = sorted(
+        dismissed_map.values(),
+        key=lambda x: (-x["count"], x["term"]),
+    )
+    learning_terms = sorted(
+        learning_map.values(),
+        key=lambda x: (not x["starred"], x["term"]),
+    )
+
+    return {
+        "summary": {
+            "mastered_count": len(mastered_terms),
+            "dismissed_count": len(dismissed_terms),
+            "learning_count": len(learning_terms),
+            "user_added_total": sum(user_pref_cats.values()),
+        },
+        "mastered_terms": mastered_terms,
+        "dismissed_terms": dismissed_terms,
+        "learning_terms": learning_terms,
+        "user_preferred_categories": user_pref_cats,
+    }

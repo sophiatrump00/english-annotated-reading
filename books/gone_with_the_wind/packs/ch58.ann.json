@@ -1,0 +1,698 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "syntax",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p001",
+      "exact": "She realized now that though he had infuriated her with his malicious comments and roused her to heated rejoinders, he had done it because he cared what she did and said.",
+      "short_gloss": "多层嵌套宾语与让步原因句",
+      "note": "realized 后由 that 引导长宾语从句，内部先嵌 though 让步从句（包含 infuriated... and roused... 双谓语），再接主句 he had done it 与 because 原因从句，原因从句里又套 what 名词性从句，层层推进写出斯嘉丽幡然悟出“爱之深方才毒舌挑衅”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p001",
+      "exact": "convalescence",
+      "short_gloss": "n. 康复期，病愈静养期",
+      "note": "偏正式医疗与文学词汇，特指大病或重创后逐渐恢复元气的阶段（此处指斯嘉丽流产重病后的调养期）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p001",
+      "exact": "rejoinders",
+      "short_gloss": "n. 顶嘴，机敏的反驳",
+      "note": "正式文学用词，常指面对挑衅时脱口而出的锋利回嘴，生动还原二人从前针锋相对的互动张力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p001",
+      "exact": "let well enough alone",
+      "short_gloss": "安于现状，免生事端",
+      "note": "地道英文谚语，意为“只要表面还过得去，就别去折腾捅破”，透露斯嘉丽对婚姻裂痕的刻意回避。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p001",
+      "exact": "disinterested",
+      "short_gloss": "adj. 漠然冷淡的（口语用法）",
+      "note": "用法辨析：规范书面语中 disinterested 多指“公正无私、不谋私利”（区别于 uninterested），但米切尔在此顺应口语用作“毫不上心、冷漠疏离”，与后文 missed his interest 直接对立。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p002",
+      "exact": "lavished",
+      "short_gloss": "v. 慷慨倾注，极尽宠爱",
+      "note": "常构成 lavish sth. on sb. 搭配，形容像流水般毫不吝惜地把时间与温柔倾泻在邦妮一人身上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p002",
+      "exact": "idolizes",
+      "short_gloss": "v. 溺爱，视若偶像般崇拜",
+      "note": "由 idol 派生的动词，借外人之口点出瑞德对女儿近乎盲目而虔诚的偏爱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p002",
+      "exact": "It was as though the swift flood of his life had been diverted into one narrow channel.",
+      "short_gloss": "修辞点睛：急流改道入窄渠",
+      "note": "把瑞德昔日奔涌狂放的生命激情比作改道汇入一条狭窄河渠的急流，精准写出他将全部爱意收束于邦妮一人。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "隐喻",
+        "情感聚焦"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "自然水系隐喻",
+            "宽窄对比"
+          ],
+          "plain_rewrite": "It seemed as if all the energy and passion of his life were now focused only on Bonnie.",
+          "why_it_works": "swift flood（奔腾急流）对应瑞德原本漫溢而出、难以驯服的生命力与对斯嘉丽的爱恨，diverted（改道）与 one narrow channel（唯一窄渠）瞬间完成情绪转向，既显深情之专一，又暗含被排斥在外的斯嘉丽感到的冷落。",
+          "takeaway": "写人物情感重心突然转移时，可用“大水改道入窄渠”一类的物理落差意象，比直写“他只爱女儿”更有冲击力。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p003",
+      "exact": "Carpetbaggers",
+      "short_gloss": "n. 提包客（南下投机北方佬）",
+      "note": "美国重建史核心专词：内战后大批北方政客与投机商拎着廉价地毯布旅行袋南下掌权敛财，故被南方人蔑称为“提包客”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p003",
+      "exact": "Scallawags",
+      "short_gloss": "n. 投靠北方的南方叛徒",
+      "note": "美国南方重建时期政治贬称（亦作 scalawags），专指战后倒向共和党、与北方占领军勾结分肥的南方本土白人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p003",
+      "exact": "thought hanging too good for",
+      "short_gloss": "觉得绞死他都算便宜了",
+      "note": "英语经典反讽习语，用以形容深恶痛绝——当年这些南方绅士恨不得将瑞德千刀万剐，如今竟肯登门夜谈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p004",
+      "exact": "foray",
+      "short_gloss": "n. 夜袭，突袭行动",
+      "note": "军事与历史常见词，此处指当年三K党针对贫民窟的那场夜间复仇行动，弗兰克正是在那次突袭中丧命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p005",
+      "exact": "rasp",
+      "short_gloss": "n. 刺耳刮擦声",
+      "note": "质感极强的拟声名词，原指粗锉刀刮擦，这里准确摹写深夜钥匙拧开大门锁芯的微弱金属摩擦声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p005",
+      "exact": "wrapper",
+      "short_gloss": "n. 女式居家晨衣，长袍",
+      "note": "19世纪美式家居服专称，类似现代的居家睡袍或晨衣，夜间在宅内走动时随手披上即可。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p007",
+      "exact": "incuriously",
+      "short_gloss": "adv. 毫无兴趣地，淡漠地",
+      "note": "由 in-（不）+ curious（好奇）构成，精确刻画瑞德在摇曳煤气灯下迎向妻子时那份礼貌却疏离的目光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p008",
+      "exact": "outrage",
+      "short_gloss": "n. 骇人暴行，恶性事件",
+      "note": "熟词僻义：并非现代常用的“义愤情绪”，而是19世纪新闻与政治话语中对暴乱、私刑、谋杀等恶性暴行的统称。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p010",
+      "exact": "furnished more grist for",
+      "short_gloss": "为……添油加醋、送把柄",
+      "note": "化用英语谚语 grist for the mill（送进磨坊的谷物），指三K党的暴力举动正好成了布洛克抹黑机器现成的宣传原料。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p010",
+      "exact": "lynched",
+      "short_gloss": "v. 动私刑处死（常指绞杀）",
+      "note": "美国南方沉重历史专词，源自私刑法官 Lynch 之名，特指暴民绕开司法审判对受害者（多为黑人）动用私刑绞杀。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p010",
+      "exact": "apprehensions",
+      "short_gloss": "n. 忧虑，隐忧",
+      "note": "熟词僻义：此处不是“理解”或“拘捕”，而是指对可能降临的不幸心怀忐忑；瑞德以此轻巧带过妻子的焦急追问。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p011",
+      "exact": "went in one ear and out the other",
+      "short_gloss": "左耳进右耳出，全不入心",
+      "note": "浅白传神的口语习语，精准概括斯嘉丽对州政党争的漠不关心——她只在乎瑞德别像弗兰克那样送命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p011",
+      "exact": "Old Guard",
+      "short_gloss": "传统旧派，老南方名门阶层",
+      "note": "典出拿破仑的“老近卫军”，在亚特兰大语境里专指战前根基深厚、视体面如生命的保守老派绅士群体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p016",
+      "exact": "platitudinously",
+      "short_gloss": "adv. 老生常谈地，陈腐地",
+      "note": "由 platitude（陈词滥调）派生，瑞德借此自嘲接下来引用的政坛俗语虽烂俗却再贴切不过。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p016",
+      "exact": "strange bedfellows",
+      "short_gloss": "奇特的同盟，意想不到的搭档",
+      "note": "典出莎士比亚《暴风雨》，常用谚语 politics make strange bedfellows 指政局利益会把两个水火不容的人凑到一处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p016",
+      "exact": "till Kingdom Come",
+      "short_gloss": "直到世界末日，永无尽头",
+      "note": "典出基督教《主祷文》“愿你的国降临”，在口语中强调旷日持久，“让北方军永远骑在我们脖子上”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p016",
+      "exact": "And between Ashley and me, we convinced the hot heads that watching, waiting and working would get us further than nightshirts and fiery crosses.",
+      "short_gloss": "修辞点睛：头韵实干压过空洞恐怖",
+      "note": "以“观察、等待与实干”的三个 w- 头韵动名词，对抗“白袍与燃烧十字架”两个三K党具象符号，写出务实理性的胜出。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "头韵",
+        "具象借代"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "w-头韵三连动名词",
+            "具体物象借代"
+          ],
+          "plain_rewrite": "Together, Ashley and I persuaded the hot-headed men that patient political work was better than secret Klan violence.",
+          "why_it_works": "watching, waiting and working 连续三个 w 音节拍沉稳克制，像一步步扎实的耕耘；nightshirts and fiery crosses（夜行白袍与火十字架）则以三K党最具戏剧化的装束借代盲动暴力，两者对比立刻显出后者有多荒唐幼稚。",
+          "takeaway": "让人物说服他人放弃冲动时，用一组同音素、重实效的动作词去对撞对方外在的装腔作势之物，说服力极强。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p018",
+      "exact": "consorter",
+      "short_gloss": "n. 厮混勾结者，同流合污者",
+      "note": "源自动词 consort（结交、为伍），常带贬义，瑞德毫不留情地用它替自己昔日与北方佬混迹的旧账定性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p018",
+      "exact": "in good standing",
+      "short_gloss": "名声清白，合乎正式资格的",
+      "note": "美式政党与社团常见固定短语，瑞德正经八百地自称“资格清白的民主党党员”，反讽腔调十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p018",
+      "exact": "rapacious",
+      "short_gloss": "adj. 贪得无厌的，巧取豪夺的",
+      "note": "高阶形容词，与“掠夺者”同源，指那帮共和党政客近来吃相太贪婪、太明目张胆，连自家人都护不住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p021",
+      "exact": "redound to my credit",
+      "short_gloss": "算到我头上并大增声望",
+      "note": "古雅正式短语 redound to（最终归功或有益于），瑞德算准反手揭发旧日同伙贪腐将让自己赢得满堂喝彩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p022",
+      "exact": "For too many years Scarlett had seen the Republicans, backed up by the force of the Yankee Army, in power in Georgia to believe Rhett's light words.",
+      "short_gloss": "分隔式 too...to... 插入句",
+      "note": "骨架是 too many years ... to believe（太多年……以至于根本不信），中间 see + 宾语（the Republicans）后嵌入过去分词短语 backed up by... 作定语，再接介词短语 in power in Georgia 作宾补，把“北方武力撑腰”的漫长心理阴影拉得沉重无比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p022",
+      "exact": "entrenched",
+      "short_gloss": "adj. 根深蒂固的，稳固盘踞的",
+      "note": "原指士兵挖掘战壕固守阵地，此处形容布洛克州长在佐治亚权势盘根错节、看似牢不可破。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p023",
+      "exact": "How you do run on",
+      "short_gloss": "你可真能信口胡扯",
+      "note": "南方日常口语感叹句，用助动词 do 加强语气，run on 指没完没了地胡言乱语或异想天开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p026",
+      "exact": "Confederate gold",
+      "short_gloss": "南部邦联黄金（战败国库遗金）",
+      "note": "历史典故：内战末期邦联政府大批黄金下落不明，全城传言被做封锁线走私的瑞德私吞，斯嘉丽早年在弗兰克店里便曾当面斥责过他。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p027",
+      "exact": "pouring money down a rat hole",
+      "short_gloss": "把钱丢进无底洞打水漂",
+      "note": "极接地气的美式俚语，精明现实的斯嘉丽眼里投身民主党竞选纯属血本无归的蠢行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p028",
+      "exact": "\"It doesn't matter a damn to me who wins this election. What does matter is that everyone knows I've worked for it and that I've spent money on it. And that'll be remembered in Bonnie's favor in years to come.\"",
+      "short_gloss": "关键动机：瑞德转阵营全为邦妮",
+      "note": "道破全章最大的悬念：瑞德并非真心悔改或信奉民主党，而是用昔日的邦联黄金为两岁多的邦妮买一张未来在亚特兰大昂首挺胸的社会通行证。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p029",
+      "exact": "pious",
+      "short_gloss": "adj. 虔诚的，故作正经的",
+      "note": "此处带辛辣讽刺，斯嘉丽听出瑞德口中的“效忠爱国”全是演给旁人看的假虔诚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p030",
+      "exact": "change of hide",
+      "short_gloss": "换层皮囊（表面改头换面）",
+      "note": "与前句 change of heart（洗心革面）构成冷峭对仗，hide 指野兽的外皮，意谓“不过换了身外衣，骨子里还是原来的我”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p030",
+      "exact": "Not a change of heart at all. Merely a change of hide. You might possibly sponge the spots off a leopard but he'd remain a leopard, just the same.",
+      "short_gloss": "修辞点睛：拭去豹斑仍是豹",
+      "note": "先以短句冷对“换心/换皮”，再化用《圣经·耶利米书》“豹岂能改变斑点”的典故，冷静坦白自己天性凉薄投机的本色。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "典故化用",
+        "短句对仗"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "句首省略对仗",
+            "《圣经》动物喻"
+          ],
+          "plain_rewrite": "I haven't changed my true character at all, only my outward behavior. A bad man stays the same underneath.",
+          "why_it_works": "Not a change of heart / Merely a change of hide 省去主谓，斩钉截铁把伪装撕开；随后的 sponge the spots off a leopard 用日常动作“海绵擦洗”去挑战铁一般的生物本能，极具瑞德式的自嘲与通透。",
+          "takeaway": "写反英雄人物坦陈“江山易改本性难移”时，用一组“心/皮”对仗短句加经典寓言变奏，比长篇表白更凛冽迷人。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p032",
+      "exact": "doesn't look well",
+      "short_gloss": "显得不成体统，观瞻不雅",
+      "note": "熟词僻义：look well 在此并非“气色健康”，而是礼教语境下的“合乎体统、体面大方”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p034",
+      "exact": "read wrong in",
+      "short_gloss": "从……中看出不对、往坏处想",
+      "note": "简练的南方文学表达，意为将天真无邪的父女相伴硬生生曲解成有失观瞻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p034",
+      "exact": "Demiquats",
+      "short_gloss": "（幼童奶音）民主党人",
+      "note": "作者摹写两岁多幼童口齿不清的拼写，把 Democrats 念作 Demiquats，既添天真笑果，又透出瑞德悉心调教女儿博取全城好感的心思。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p037",
+      "exact": "edifice",
+      "short_gloss": "n. 宏伟建筑，庞大权力体系",
+      "note": "书面大词，常比喻结构庞大的政权或组织，与后文 toppling of its own weight（因自身重量崩塌）无缝衔接。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p037",
+      "exact": "decamped",
+      "short_gloss": "v. 仓皇潜逃，秘密开溜",
+      "note": "原指军队拔营撤离，现代多带戏谑或鄙夷意味指政客、欠债者卷铺盖逃跑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p038",
+      "exact": "jubilant",
+      "short_gloss": "adj. 欢欣鼓舞的，狂喜的",
+      "note": "高阶情感词，特指胜利或重获自由后的沸腾喜悦，与街头孩子燃放篝火的画面共振。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p038",
+      "exact": "People thronged the streets, men laughing and shaking hands in congratulation, ladies kissing each other and crying.",
+      "short_gloss": "修辞点睛：双独立主格街头群像",
+      "note": "主句写人潮涌街后，紧跟男、女两组独立主格分镜并行，将全城积郁多年的狂喜同时定格。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "独立主格",
+        "群像特写"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "双独立主格分镜",
+            "性别动作对照"
+          ],
+          "plain_rewrite": "Crowds filled the streets as men congratulated each other and women wept with joy.",
+          "why_it_works": "主句 People thronged the streets 如同摇摄全景，随即拆成 men laughing and shaking hands 与 ladies kissing each other and crying 两个同步推进的近景，刚性握手与感性相拥泣下相互映衬，瞬间充满电影声音与温度。",
+          "takeaway": "描写盛大群像欢庆时，先用总括句铺底，再跟两组“名词 + 现在分词”独立主格切出不同人群的微动作，画面立刻活起来。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p039",
+      "exact": "out of the woods",
+      "short_gloss": "脱离险境，熬出苦海",
+      "note": "经典英语习语，喻指走出幽暗迷途的森林——佐治亚人欢呼持续数年的重建军管终于走到尽头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p040",
+      "exact": "took to his heels",
+      "short_gloss": "拔腿就逃，狼狈鼠窜",
+      "note": "极具动作喜剧感的习语，只露出慌不择路的脚后跟，将布洛克州长仓皇北逃的狼狈刻画殆尽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p040",
+      "exact": "deliverance",
+      "short_gloss": "n. 解救，重获新生",
+      "note": "带浓厚宗教色彩的庄重词汇，常见于《圣经》中“神救赎子民脱离苦役”，契合全城教堂齐声感恩的肃穆氛围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p041",
+      "exact": "conquered province",
+      "short_gloss": "被征服的沦陷行省",
+      "note": "美国重建史视角：当时华盛顿国会激进派通过多道《重建法案》，废除前邦联州自治权，视同战败行省加以军管。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p041",
+      "exact": "frolicked",
+      "short_gloss": "v. 嬉闹胡闹，撒欢作乐",
+      "note": "带有1930年代南方白人叙事偏见的讽刺动词，原指动物或孩童嬉戏，作者借之讥讽缺乏经验的黑人议员把州议会当闹剧场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p041",
+      "exact": "grasping",
+      "short_gloss": "adj. 贪婪攫取的，唯利是图的",
+      "note": "熟词僻义：并非“理解领会”，而是保留“伸手死死抓钱”的贪婪本义，与后文 aliens（外来北方官僚）连用极具厌恶感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p041",
+      "exact": "Georgia had been helpless, tormented, abused, hammered down.",
+      "short_gloss": "修辞点睛：四连锤击式被动收束",
+      "note": "一个拟人化地名配四个层层加重、由虚入实的过去分词，像四记重锤狠狠砸下，写尽战后十年的屈辱重压。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比递进",
+        "无连词并列"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "无连词四连被动",
+            "力度递进"
+          ],
+          "plain_rewrite": "Georgia had been powerless and had suffered terrible mistreatment for years.",
+          "why_it_works": "去掉并列连词 and 后，四个形容词/分词毫无缓冲地连续落拍：从无可奈何（helpless）、煎熬受虐（tormented, abused）直推至物理砸扁的 hammered down，读来节拍急促沉痛，令下一句的翻转（But now...）更有扬眉吐气的爆破感。",
+          "takeaway": "总结漫长压迫史以蓄势反转时，可用三至四个无连词并列的过去分词从抽象心理递进到刚性动作，力度惊人。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p042",
+      "exact": "consternation",
+      "short_gloss": "n. 惊惶失措，大惊失色",
+      "note": "正式书面情绪词，形容突遇权力塌方时那种心神俱裂、不知如何收场的恐慌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p042",
+      "exact": "apprised",
+      "short_gloss": "v. 事前知会，告知内情",
+      "note": "官场与书面常见词（常配 of），点破盖勒特与亨顿两家消息灵通，在丑闻公开前就得了风声连夜遁逃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p044",
+      "exact": "confiscate",
+      "short_gloss": "v. 没收，充公",
+      "note": "核心及物动词，直指斯嘉丽当年孤注一掷结交北方政客的真正心病——生怕军管政府一纸命令抄没她的厂子与现钱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p044",
+      "exact": "She had gambled on the continuance of the Bullock regime and she had lost.",
+      "short_gloss": "命运反转：政商赌局满盘皆输",
+      "note": "一针见血的章节转折判词：斯嘉丽为了绝对安全押注北方占领者而疏远故旧，结果昔日她最不信会倒的政权一夕倾覆，反倒把自己逼成全城的孤家寡人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p045",
+      "exact": "disquieted",
+      "short_gloss": "adj. 心神不宁的，隐隐不安的",
+      "note": "比 worried 更显阴郁绵长，在全州十年来最欢乐的圣诞节背景中，唯独斯嘉丽内心隐隐生寒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p045",
+      "exact": "execrated",
+      "short_gloss": "v. 遭人痛恨咒骂，被唾弃",
+      "note": "极高阶的文学重词，原带宗教“诅咒”色彩，回顾瑞德昔日在亚特兰大人人喊打的地位，与眼下反转形成天渊之别。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p045",
+      "exact": "recanted",
+      "short_gloss": "v. 公开悔过，撤回旧立场",
+      "note": "源自宗教异端审讯词汇，与下文 heresies（异端邪说）呼应，把瑞德改投民主党戏谑地比作“异端分子公开悔过自新”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 57,
+      "paragraph_id": "c58-p045",
+      "exact": "When he rode down the streets, smiling, tipping his hat, the small blue bundle that was Bonnie perched before him on his saddle, everyone smiled back, spoke with enthusiasm and looked with affection on the little girl.",
+      "short_gloss": "分词伴随 + 独立主格嵌套定语从句",
+      "note": "When 时间从句内部信息极丰：主谓 rode down 后连带 smiling, tipping his hat 两项现在分词伴随动作，再插入独立主格 the small blue bundle (that was Bonnie) perched before him...；主句 everyone 后则以 smiled back, spoke... and looked... 三重谓语构成全城众星捧月的盛景，反衬末尾孤悬的 Whereas, she, Scarlett--。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "随口预警应验为连夜遁逃",
+      "line_style": "solid",
+      "from_chapter": 57,
+      "from_pid": "c58-p021",
+      "from_exact": "Better tell your good friends the Gelerts and the Hundons to be ready to leave town on a minute's notice, because if they can nab the governor, they'll nab them too.",
+      "to_chapter": 57,
+      "to_pid": "c58-p042",
+      "to_exact": "The Gelerts and Hundons, evidently apprised of Bullock's departure before his resignation became public, left town abruptly, disappearing into that oblivion from which they had come.",
+      "note": "瑞德在二楼过道看似轻佻的提醒，在短短数周后精准应验：布洛克刚仓皇辞职，昔日煊赫一时的盖勒特与亨顿两家果然闻风瞬间蒸发，印证瑞德对政治风向的敏锐嗅觉，也反衬斯嘉丽的短视误判。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "开篇隐妒照进章末街头冷暖",
+      "line_style": "dashed",
+      "from_chapter": 57,
+      "from_pid": "c58-p002",
+      "from_exact": "Scarlett always wanted to be first in the hearts of those around her and it was obvious now that Rhett and Bonnie would always be first with each other.",
+      "to_chapter": 57,
+      "to_pid": "c58-p045",
+      "to_exact": "When he rode down the streets, smiling, tipping his hat, the small blue bundle that was Bonnie perched before him on his saddle, everyone smiled back, spoke with enthusiasm and looked with affection on the little girl. Whereas, she, Scarlett--",
+      "note": "章首斯嘉丽仅仅是在家里妒忌父女俩互为“心中第一”；到了章末1871年圣诞街头，瑞德携着那团蓝色小宝贝赢得全城春风般的拥戴，而错押占领者阵营的斯嘉丽却连同自己“天下第一”的骄傲一并被抛在众人笑脸之外。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 57,
+      "paragraph_id": "c58-p001",
+      "summary_zh": "冷淡的礼貌比毒舌刺痛更可怕",
+      "note": "斯嘉丽直到失去才懂，瑞德从前的讥讽拌嘴恰恰证明他在乎她的一举一动；如今他温和体面得像个客套外人，意味着婚姻里最后那点热气已悄悄散尽。",
+      "tags": [
+        "婚姻裂痕",
+        "心理反差"
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "paragraph_id": "c58-p028",
+      "summary_zh": "冷血投机客最柔软也最清醒的父亲算计",
+      "note": "瑞德毫不掩饰自己对党派胜负毫无忠诚可言，他投入全部人脉与邦联黄金，只是为女儿提前挣得“爱国功臣之后”的金字招牌——这与斯嘉丽当年为钱投靠北方佬形成了绝妙的镜像对照。",
+      "tags": [
+        "人物动机",
+        "父爱算计"
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "paragraph_id": "c58-p044",
+      "summary_zh": "押错筹码的现实主义者沦为局外人",
+      "note": "本段冷峻回溯斯嘉丽半生行事的逻辑：她绝非亲近北方佬，只是被早年怕抄家穷死的恐惧驱使而依附强者；讽刺的是，当北方强者塌台、旧友欢庆解放时，她竟成了比真正投机客更尴尬的孤立者。",
+      "tags": [
+        "命运反讽",
+        "性格悲剧"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 57,
+      "title": "第 58 章导读：换皮不换心的转向与孤注一掷的失算",
+      "note_type": "summary",
+      "content": "### 本章脉络\n大病初愈后，斯嘉丽察觉瑞德变了一个人：他收起昔日刺人的讥讽，对她客气而疏离，把全部目光与宠溺倾注在邦妮身上；夜里则频频与休·埃尔辛、梅里韦瑟老爷爷、米德医生等昔日恨死他的“旧南方名流”在餐厅密谈。\n\n深夜楼梯口一场追问揭开谜底：瑞德早已同阿什利联手劝散了只会招来镇压的三K党，摇身变为“根正苗红的民主党人”，不仅出力整垮共和党州长布洛克，还散尽昔日众人诟病的“邦联黄金”资助竞选——一切不为政见信仰，只为将来全城记得他带在膝头的小邦妮。数周后，布洛克果然因贪腐败露连夜潜逃，民主党在1871年冬天重新执掌佐治亚，全城欢庆“光复”。\n\n### 核心看点\n- **“客气的冷漠”与婚姻降温**：瑞德不再恶语相向，反而令斯嘉丽恍然失落——当嘲弄变成纯然的礼貌，意味着他在情感上已彻底抽身。\n- **一对夫妻的逆向赌局**：瑞德和斯嘉丽同样只信实力、不论道义，但瑞德在风向将变前果断抽身洗白，为邦妮换回满城敬意；斯嘉丽却押注布洛克政权长存不倒，待新天降临，反倒独自被抛在1871年最热闹的圣诞狂欢之外。"
+    }
+  ]
+}

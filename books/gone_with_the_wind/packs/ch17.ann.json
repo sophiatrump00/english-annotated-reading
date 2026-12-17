@@ -1,0 +1,2118 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p001",
+      "exact": "massing",
+      "short_gloss": "v. 集结兵力，大军压境",
+      "note": "军事语境高频动词，指调遣重兵在战略咽喉集结，营造山雨欲来的压迫感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p001",
+      "exact": "May of 1864 came--a hot dry May that wilted the flowers in the buds--and the Yankees under General Sherman were in Georgia again, above Dalton, one hundred miles northwest of Atlanta.",
+      "short_gloss": "修辞点睛：旱热蔫蕾定调战火将至",
+      "note": "全章开篇不急于交代战况，先以破折号插入“花未开先蔫”的燥热五月，用自然枯萎隐喻即将席卷佐治亚的血火征程。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "景物起兴",
+        "历史定调"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "破折号插叙",
+            "环境隐喻",
+            "双线并置"
+          ],
+          "plain_rewrite": "In the hot, dry May of 1864, General Sherman's Union army entered Georgia north of Dalton, a hundred miles from Atlanta.",
+          "why_it_works": "原句将自然界的干热枯萎与北军压境的精确里程并置，让“未开先凋的花蕾”暗合亚特兰大即将迎来的残酷盛夏，节制却沉郁。",
+          "takeaway": "重大事件开篇可先用一句带季节痛感的自然特写定调，再顺势切入精确的时间与空间坐标。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p003",
+      "exact": "unravaged",
+      "short_gloss": "adj. 未遭战火蹂躏的",
+      "note": "ravage（洗劫、破坏）加否定前缀 un-。内战前三年战火多在弗吉尼亚与田纳西，佐治亚尚存完好工农业体系。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p003",
+      "exact": "granary",
+      "short_gloss": "n. 粮仓，谷仓",
+      "note": "喻指佐治亚丰沛的粮食产区，与后文“机器工坊和军需仓库”并列，点明此州对邦联生死攸关的战略价值。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p003",
+      "exact": "foundry",
+      "short_gloss": "n. 铸造厂，翻砂厂",
+      "note": "cannon foundry 即火炮铸造厂；19世纪工业词汇，体现罗马等佐治亚小城支撑南军军火供应的重工业实力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p003",
+      "exact": "rolling mills",
+      "short_gloss": "专指：轧钢厂",
+      "note": "工业史词汇，将金属锭轧制成铁轨与钢板的重型工厂，凸显亚特兰大不仅是交通枢纽更是军工心脏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p003",
+      "exact": "And, in Atlanta, were not only the factories for making pistols and saddles, tents and ammunition, but also the most extensive rolling mills in the South, the shops of the principal railroads and the enormous hospitals.",
+      "short_gloss": "长句：地点倒装 + 并列清单",
+      "note": "地点状语 in Atlanta 置于句首引起完全倒装，主语实为后方由 not only... but also... 串联的庞大军工与医疗机构清单，尽显亚特兰大命脉之重。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p003",
+      "exact": "The unravaged state was a vast granary, machine shop and storehouse for the Confederacy.",
+      "short_gloss": "核心背景：佐治亚乃邦联命脉",
+      "note": "开篇即点明全章战役的底层赌注：一旦佐治亚与亚特兰大四条铁路交汇点失守，南方邦联的粮草与军工将彻底断绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p005",
+      "exact": "rampart",
+      "short_gloss": "n. 壁垒，防御土墙",
+      "note": "军事防御词，米德医生炫耀般将约翰斯顿将军比作屹立山间的“铜墙铁壁”，成为后文战局急转直下的讽刺对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p005",
+      "exact": "hollow eyed",
+      "short_gloss": "adj. 眼窝深陷的",
+      "note": "形容范妮·埃尔辛经历丧爱之痛后长期失眠憔悴的面容，仅二字便勾勒出战时寡女的枯槁神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p005",
+      "exact": "jolting",
+      "short_gloss": "adj. 颠簸摇晃的",
+      "note": "指牛车在雨夜泥路上剧烈颠簸，将未婚夫达拉斯垂死撤退的画面刻进范妮脑海，痛感直抵骨髓。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p005",
+      "exact": "His audience heard him with varying emotions, for all who sat there rocking quietly in the fading twilight, watching the first fireflies of the season moving magically through the dusk, had weighty matters on their minds.",
+      "short_gloss": "修辞点睛：萤火反衬众人深沉忧思",
+      "note": "在摇椅轻晃、初夏萤火虫穿梭暮色的恬静南方夜色下，作者轻描淡写点出“人人各有心事”，形成柔美表象与沉重心境的张力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "反衬手法",
+        "南方夜色"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视听静谧感",
+            "长定语留白",
+            "表里反差"
+          ],
+          "plain_rewrite": "Everyone listened to him with different feelings because they were all worried while sitting on the porch at dusk.",
+          "why_it_works": "rocking quietly 与 moving magically 铺陈出梦境般的南方夏夜，直到句末才以 weighty matters on their minds 收束，让后文各人的苦痛显得格外静水深流。",
+          "takeaway": "写群体各怀心事时，不妨先共绘一幅安宁的共有画面，再用一个概括词在句尾揭开平静下的暗流。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p006",
+      "exact": "stemming the tide",
+      "short_gloss": "短语：遏制狂潮，强压恐惧",
+      "note": "stem 作动词表“堵住、阻止”，写梅兰妮一遍遍用坚信之力筑堤，死死拦住心中认定阿什利已死的恐惧狂潮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p006",
+      "exact": "lounged",
+      "short_gloss": "v. 懒洋洋地倚靠",
+      "note": "生动刻画瑞德在阴影中放松舒展的姿态，与门廊上人人紧绷焦虑的氛围形成鲜明对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p006",
+      "exact": "negligently",
+      "short_gloss": "adv. 漫不经心地，潇洒地",
+      "note": "并非“疏忽”，而是形容瑞德翘腿而坐时那种毫不把世俗礼法放在眼里的散漫松弛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p006",
+      "exact": "wishbone",
+      "short_gloss": "n. 禽类叉骨，许愿骨",
+      "note": "吃鸡后两人各扯一端许愿的叉骨，小韦德手里攥着啃净的叉骨安睡在瑞德怀中，细节温暖又微妙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p006",
+      "exact": "stifle a belch",
+      "short_gloss": "短语：强忍住一个饱嗝",
+      "note": "高雅词 stifle（窒息、抑制）搭配粗鄙词 belch（打嗝），用极度接地气的生理窘态一笔刺破皮蒂姑妈的老派体面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p006",
+      "exact": "Scarlett and Melanie both were thinking of Ashley, as they always did when urgent tasks or the necessity of carrying on a conversation did not divert them.",
+      "short_gloss": "长句：代动词 + 否定时间条件",
+      "note": "as 引导方式状语从句，其中 did 替代前文的 were thinking of Ashley；when 从句用两个抽象名词并列主语，精准写出思念如背景底噪般挥之不去。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "patriarch",
+      "short_gloss": "n. 族长，老祖宗",
+      "note": "作者戏谑借用宗教与家族宗长词指代鸡棚里最后那只老掉牙的公鸡，尽显战时捉襟见肘的黑色幽默。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "harem",
+      "short_gloss": "n. 后宫，妻妾群",
+      "note": "原指东方宫廷后宫，此处幽默代指公鸡原先统领的母鸡群，与 patriarch 构成一对讽喻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "dispirited",
+      "short_gloss": "adj. 垂头丧气的，萎靡的",
+      "note": "由 dis-（失去）+ spirit 构成，形容连打鸣都懒得打的衰老公鸡，逗趣贴切。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "wrung his neck",
+      "short_gloss": "短语：拧断了它的脖子",
+      "note": "wring（拧、绞）的过去式，农家宰杀家禽的标准动作，由老仆彼得动手执行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "beset by conscience",
+      "short_gloss": "短语：深受良心自责煎熬",
+      "note": "beset 意为“困扰、包围”，写皮蒂姑妈一想到邻里几周没沾荤腥却自家独吞老鸡便坐立难安。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "en famille",
+      "short_gloss": "外来语：自家人一起用饭",
+      "note": "法语短语，19世纪受过教育的南方淑女对话中常夹杂法语词以示教养。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p007",
+      "exact": "hoop",
+      "short_gloss": "专指：撑裙铁箍，裙撑骨架",
+      "note": "内战时期南方女性穿多层铁箍撑起宽大裙摆，把最上面一道铁箍往上提即可巧妙遮掩孕肚，时代细节极为考究。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p012",
+      "exact": "two-edged compliments",
+      "short_gloss": "隐喻：双刃恭维，绵里藏针",
+      "note": "表面听来奉承，实则暗带机锋调侃，精准概括瑞德那套让皮蒂姑妈既受用又提防的说话之道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p012",
+      "exact": "Neither the Meades nor the Elsings would have spoken to him on the street, but in a friend's home they would, of course, have to be polite to him.",
+      "short_gloss": "长句：虚拟语气映照社交虚实",
+      "note": "前半句用 would have spoken 表街头的决绝排斥，后半句以插入语 of course 缓冲，道出旧南方客厅礼仪压倒一切政治立场的铁律。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p013",
+      "exact": "on his best behavior",
+      "short_gloss": "短语：举止规矩得体，分外乖巧",
+      "note": "指瑞德一反常态收敛锋芒、体面周全，让提心吊胆的皮蒂姑妈总算松了口气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p013",
+      "exact": "deference",
+      "short_gloss": "n. 敬重，体恤顺从",
+      "note": "瑞德对哀伤的范妮展现“富有同情心的敬重”，足见他并非只会冷嘲热讽，必要时极懂安抚人心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p013",
+      "exact": "princely",
+      "short_gloss": "adj. 帝王般的，丰盛无比的",
+      "note": "此处为反讽笔法：一锅老鸡、玉米糊配稀肉汁，在1864年物资枯竭的亚特兰大却已堪比“御膳盛宴”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p013",
+      "exact": "Lucullan banquet",
+      "short_gloss": "典故：卢库鲁斯式盛宴",
+      "note": "源自以豪奢宴饮著称的古罗马将军卢库鲁斯（Lucullus）；作者用古典雅词形容那顿掺了烟丝茶与老母鸡的寒酸饭局，辛辣反讽战时穷困。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p015",
+      "exact": "beau them about",
+      "short_gloss": "美南旧词：当护花使者陪姑娘",
+      "note": "名词 beau（情郎、男伴）活用为及物动词，尽显南部淑女娇嗔撒娇的惯用腔调。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p015",
+      "exact": "the ladies kissed his stiffened arm with their eyes and covered their emotions of pride by declaring he couldn't go, for then who would beau them about?",
+      "short_gloss": "修辞点睛：以目光轻吻残臂的深情",
+      "note": "“用眼睛亲吻他僵直的手臂”堪称全章最动人的通感隐喻——维多利亚淑女无法当众拥抱伤残军官，遂将敬意与怜惜全数凝进目光，嘴上却故意嗔怪挽留。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感隐喻",
+        "礼教含蓄"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视觉代触觉",
+            "反话掩深情",
+            "时代风貌"
+          ],
+          "plain_rewrite": "The ladies looked fondly at his injured arm and hid their pride by joking that they needed him as an escort.",
+          "why_it_works": "kissed... with their eyes 打破感官界限，既合乎男女授受不亲的社交礼法，又传递出比肢体接触更滚烫的崇敬与心疼；随后立刻用轻快玩笑掩饰激荡情绪，含蓄至极。",
+          "takeaway": "表现压抑时代的深情时，可让目光代行“亲吻/抚摸”等亲密动作，再用一句世俗玩笑轻轻岔开情绪。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p017",
+      "exact": "skirmish",
+      "short_gloss": "n. 小规模前哨战",
+      "note": "米德医生把一触即发的十万大军会战轻描淡写成“短暂小冲突”，暴露出后方平民的无知盲从。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p017",
+      "exact": "skedaddle",
+      "short_gloss": "俚语：仓皇逃窜，抱头鼠窜",
+      "note": "南北战争时期爆红的美式俚语，多用于嘲讽敌军狼狈溃逃，口语嘲弄感极强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p017",
+      "exact": "proximity",
+      "short_gloss": "n. 邻近，距离逼近",
+      "note": "正式书面语，米德医生刻意用文绉绉的词淡化“敌军逼近”的紧迫感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p017",
+      "exact": "relishing",
+      "short_gloss": "v. 津津有味地品味",
+      "note": "原指品尝美食，此处写米德医生对自己发明的“铁壁”比喻陶醉不已、反复咀嚼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p017",
+      "exact": "dislodge",
+      "short_gloss": "v. 逐出，驱离阵地",
+      "note": "军事高频词，由 dis- + lodge（驻扎）构成，指把依托山地设防的军队强行撬动驱离。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p018",
+      "exact": "incontrovertible",
+      "short_gloss": "adj. 不容置疑的，铁案如山的",
+      "note": "由 in- + controvert（反驳）+ -ible 构成，反讽南部妇女对男性“军事权威”的盲目迷信。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p018",
+      "exact": "down-twisted mouth",
+      "short_gloss": "神态：嘴角下撇、冷笑不屑",
+      "note": "精准捕捉瑞德在黑暗中一边怀抱睡熟的韦德、一边冷眼旁听众人空谈战局的复杂神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p020",
+      "exact": "answered him shortly",
+      "short_gloss": "短语：冷淡生硬地简短应答",
+      "note": "shortly 在此并非“不久”，而是熟词僻义“言辞简短生硬地”，透出医生压抑不住的厌恶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p022",
+      "exact": "come back to the colors",
+      "short_gloss": "军事习语：归队，重返军旗下",
+      "note": "colors 专指军旗，瑞德故意点出“奇卡莫加胜仗后勉强归队的逃兵”，直接戳破南军兵源枯竭的真相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p024",
+      "exact": "mock humility",
+      "short_gloss": "神态：假装恭顺，反讽式谦卑",
+      "note": "瑞德最擅长的社交武器——口头赔礼认错，言辞却比正面顶撞更辛辣犀利。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p024",
+      "exact": "furlough",
+      "short_gloss": "n. 军中休假，探亲假",
+      "note": "军事核心词（读作 /ˈfɜːrloʊ/），指士兵获准离队返乡的假期；瑞德借此委婉调侃名义“休假实则滞留在家”的半逃兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "in a huff",
+      "short_gloss": "短语：气呼呼地，恼羞成怒地",
+      "note": "形象描绘米德太太被抓到把柄又无言以对时咬嘴唇闷气的窘相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "discomfiture",
+      "short_gloss": "n. 窘迫，狼狈难堪",
+      "note": "注意与 discomfort（身体不适）区分，discomfiture 专指当众出丑或计划受挫时的尴尬沮丧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "skulking",
+      "short_gloss": "v. 鬼祟躲藏，蛰伏避险",
+      "note": "专指真正惧战的逃兵躲进沼泽深山，逃避军法队搜捕的猥琐状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "provost guard",
+      "short_gloss": "军事词：军法纠察队，宪兵队",
+      "note": "内战期间专职维持军纪、抓捕逃兵的武装宪兵；前文“穷人的拼命，富人的战争”正是逃兵反抗征兵的怒吼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "commissary",
+      "short_gloss": "n. 军需官，征粮征用处",
+      "note": "既指军中粮秣补给部门，也指下乡强征农家牲畜粮食的邦联军需人员。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "shoats",
+      "short_gloss": "美南乡土词：断奶小猪，仔猪",
+      "note": "农村方言词，贫困农妇来信哭诉“军需官抢走了小猪”，平实白描中尽显后方底层家庭的绝境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "exact": "They were the ones who had waited three years in vain for furloughs and while they waited received ill-spelled letters from home: \"We air hungry\" \"There won't be no crop this year--there ain't nobody to plow.\"",
+      "short_gloss": "句法框：定语嵌套 + 书信引语",
+      "note": "who 引导的定语从句内部由 and 连接两个谓语（had waited 与 received），中间插入 while they waited 时间状语；冒号后直接嵌入拼写错漏、双重否定的乡下家书，瞬间令枯燥军史化作血肉呼号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p026",
+      "exact": "held at bay",
+      "short_gloss": "短语：暂时逼退，勉强抵挡住",
+      "note": "原指猎犬将猎物围困在绝境；此处指士兵回家春耕、让家中的饥荒勉强退后几个月，苦涩而心酸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p026",
+      "exact": "\"Plow furloughs\"",
+      "short_gloss": "历史词：“春耕假”（半默许脱队）",
+      "note": "指基层农兵未经批准自发回家抢种粮食后再自行归队，连团长官也睁一只眼闭一只眼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p026",
+      "exact": "Always the rising chorus swelled: \"We are hungry, your wife, your babies, your parents. When will it be over? When will you come home? We are hungry, hungry.\"",
+      "short_gloss": "修辞点睛：散落家书汇成悲怆合唱",
+      "note": "作者将千百封农家家书抽象为一句句愈演愈烈的“合唱（chorus）”，以排比同位语“你的妻、你的儿女、你的双亲”与首尾叠词“We are hungry, hungry”撞击读者耳膜。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "复沓叠唱",
+        "悲剧合唱"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉意象",
+            "排比称谓",
+            "首尾回环"
+          ],
+          "plain_rewrite": "More and more letters arrived from starving wives, children, and parents begging the soldiers to come home.",
+          "why_it_works": "用音乐性的 rising chorus swelled 赋予零碎信件排山倒海的集体悲声，两个迫切反问夹在“饥饿”呼喊之间，道尽普通南方士兵在忠义与亲情间的撕裂。",
+          "takeaway": "表现群体共有的苦难时，可把分散在各地的私密诉求拧成一道渐强的“合唱”，用简短呼号与反问直击人心。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p027",
+      "exact": "bridged over",
+      "short_gloss": "短语：巧妙弥合，化解冷场",
+      "note": "像架桥般跨越尴尬的沉默停顿，显示米德医生虽固执却老练圆滑的客厅掌控力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p030",
+      "exact": "specious",
+      "short_gloss": "adj. 似是而非的，假仁假义的",
+      "note": "形容瑞德的“谦卑”表面滴水不漏、实则居心挑衅，极其精准。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p030",
+      "exact": "stumping on wooden pegs",
+      "short_gloss": "短语：拄着木假腿一瘸一拐地走",
+      "note": "stump 拟声兼象形，写出失去双脚或小腿、装上木桩假肢的伤残老兵硬撑着走回战场的悲壮景象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p030",
+      "exact": "commissariat",
+      "short_gloss": "n. 军需后勤部门",
+      "note": "与前文 commissary（军需官）同源，专指军队的粮秣补给系统；前线吃紧，连后方机关伤兵都纷纷请战。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p030",
+      "exact": "The reason he had applied for transfer to the front, despite his useless arm, was that he realized, as the civilian population did not, the seriousness of the situation.",
+      "short_gloss": "转折伏笔：前线军人洞悉危局",
+      "note": "全章首次揭示后方盲目狂热与前线军官清醒绝望之间的巨大断层：凯里并非好战，而是深知老乔急需每一个能扣扳机的活人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p031",
+      "exact": "fastnesses",
+      "short_gloss": "n. 险要堡垒，深山要塞",
+      "note": "书面雅词，常作 mountain fastnesses，指易守难攻的崇山峻岭天然防线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p031",
+      "exact": "Thermopylae",
+      "short_gloss": "典故：温泉关战役（死战典范）",
+      "note": "公元前480年斯巴达王列奥尼达率三百勇士在温泉关死守波斯大军直至全军覆没；米德医生搬出古典豪言壮语，却忘了此战结局正是“全员阵亡”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p037",
+      "exact": "getting into deep and stormy water",
+      "short_gloss": "短语：话题驶入险境，场面要失控",
+      "note": "航海暗喻，皮蒂姑妈敏锐察觉餐桌争论即将演变成公开羞辱与决裂，急忙唤思嘉弹琴救场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p038",
+      "exact": "invincibility",
+      "short_gloss": "n. 战无不胜，不可摧毁之势",
+      "note": "in- + vincible（可征服）+ -ity，写南军平民把“我军必胜”当成宗教教条般的神圣信条。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p038",
+      "exact": "traitorous",
+      "short_gloss": "adj. 叛国通敌的，大逆不道的",
+      "note": "暴露战时极端的舆论压迫：仅仅怀疑将领能否守住阵地，在邻居眼里便是不可饶恕的叛逆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p042",
+      "exact": "Matted",
+      "short_gloss": "adj. 纠结黏成一绺一绺的",
+      "note": "形容临死少年金发被汗水鲜血黏成一团的惨状，一下子戳痛刚刚丧爱的范妮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p042",
+      "exact": "faulty soprano",
+      "short_gloss": "微讽：音准欠佳的女高音",
+      "note": "作者毫不留情点破思嘉歌艺平平，甚至略显跑调，冲破传统浪漫女主“才貌双全”的套路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p042",
+      "exact": "strangled",
+      "short_gloss": "adj. 哽咽窒息般的",
+      "note": "范妮眼前闪回达拉斯惨死牛车的梦魇，悲痛卡在喉间几乎窒息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p043",
+      "exact": "blundered into",
+      "short_gloss": "短语：慌乱失措地误弹起",
+      "note": "blunder 本义“犯愚蠢大错”，写出思嘉手忙脚乱胡乱按响另一首曲子、结果越描越黑的窘态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p043",
+      "exact": "discord",
+      "short_gloss": "n. 刺耳的不和谐音，走调杂音",
+      "note": "思嘉突然想起《灰色军装》也是哀歌，手指一僵砸出刺耳错音，琴声戛然而止。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p043",
+      "exact": "heartrending",
+      "short_gloss": "adj. 撕心裂肺的，催人泪下的",
+      "note": "rend 为“撕裂”的书面古词，形容战争年代所有流行歌谣无不字字催泪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p043",
+      "exact": "at a loss",
+      "short_gloss": "短语：茫然失措，不知如何是好",
+      "note": "此时思嘉搜遍曲库竟找不出一首不涉生离死别的歌，侧面折射战争已浸透日常娱乐的每个角落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p045",
+      "exact": "plunged into",
+      "short_gloss": "短语：迫不及待地投入弹唱",
+      "note": "写出思嘉抓到瑞德递来的救命稻草般立刻接过话茬、猛弹琴键的慌张解脱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p046",
+      "exact": "tote",
+      "short_gloss": "美南口语/方言：背负，扛着",
+      "note": "史蒂芬·福斯特名曲《我的肯塔基老家》模仿黑人奴隶口吻所写歌词，“再扛几天疲惫重担”，看似轻快怀旧，实则暗含末日将至的悲凉预兆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p047",
+      "exact": "took counsel with themselves",
+      "short_gloss": "短语：暗自商议筹谋，审慎权衡",
+      "note": "圣经与古典史诗风格的书面表达，指北军正面强攻受挫后另谋包抄奇计。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p047",
+      "exact": "So firmly did he stand and so bitterly did he contest Sherman's desire to pass down the valley toward Atlanta that finally the Yankees drew back and took counsel with themselves.",
+      "short_gloss": "句法框：双倒装结构强化守势",
+      "note": "两个由 So + 副词开头的倒装分句（did he stand / did he contest）强力前置强调南军死守之坚韧，最后以 that 引导结果状语从句收束，节奏凌厉紧凑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p048",
+      "exact": "rifle pits",
+      "short_gloss": "军事词：散兵壕，单兵掩体坑",
+      "note": "19世纪野战临时挖掘的浅壕掩体，供步枪手半蹲隐蔽射击，本是后方大萨姆等人将要连夜赶挖的同类工事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p048",
+      "exact": "entrenched",
+      "short_gloss": "v. 掘壕固守，扎下防线",
+      "note": "en- + trench（战壕），描绘南军抢先一步抵达雷萨卡、筑起工事严阵以待的顽强作风。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p048",
+      "exact": "breastworks",
+      "short_gloss": "军事词：胸墙（齐胸高土石掩体）",
+      "note": "顾名思义，高度齐士兵胸口（breast），既能挡弹又便于架枪射击的野战壁垒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p048",
+      "exact": "batteries planted",
+      "short_gloss": "军事短语：炮兵阵地架设就位",
+      "note": "battery 在军事上指一组协同作战的火炮连队；plant 作动词熟词僻义表“牢牢架设部署”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p049",
+      "exact": "garbled",
+      "short_gloss": "adj. 残缺走样的，被传歪的",
+      "note": "指伤兵口中支离破碎、真假难辨的前线退兵流言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p050",
+      "exact": "repulsed",
+      "short_gloss": "v. 狠狠击退，打垮敌军冲锋",
+      "note": "军事常用词，强调来犯之敌被打得狼狈退回，凸显南军并非“吃败仗”而是被人数压垮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p050",
+      "exact": "flanking movement",
+      "short_gloss": "n. 侧翼迂回包抄战术",
+      "note": "谢尔曼反复上演的“拿手好戏”——正面佯攻牵制，主力大弧线绕后切断铁路补给线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p050",
+      "exact": "lay on their arms",
+      "short_gloss": "军事习语：枕戈待旦，持枪而卧",
+      "note": "arms 在此指枪支武器，形容士兵筋疲力尽却不敢卸甲，枪不离手随时准备迎战。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p050",
+      "exact": "respite",
+      "short_gloss": "n. 暂息之机，短暂喘息",
+      "note": "书面高频词（读作 /ˈrespɪt/），指苦战间隙求之不得的片刻安宁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p050",
+      "exact": "inexorably",
+      "short_gloss": "adv. 铁面无情地，不可阻挡地",
+      "note": "源自拉丁语“无法祈求怜悯的”，极好地写出了谢尔曼十万大军如机器般冷酷推进的窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p051",
+      "exact": "in masterly fashion",
+      "short_gloss": "短语：以大师般老练精湛的水准",
+      "note": "masterly 自身已是形容词（精湛的），注意切勿误加 -ly；客观评价约翰斯顿堪称教科书级的机动撤退。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p051",
+      "exact": "He had conducted the retreat in masterly fashion, for they had lost few men and the Yankees killed and captured ran high.",
+      "short_gloss": "长句：后置定语 + ran high",
+      "note": "for 引导原因并列句解释何谓“大师级撤退”；killed and captured 为过去分词后置修饰 the Yankees，ran high 意为“数字飙升、伤亡惨重”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p052",
+      "exact": "Men lay down to die, and the last sight that met their puzzled eyes was the rails shining in the merciless sun, heat shimmering along them.",
+      "short_gloss": "修辞点睛：垂死双眸与无情铁轨",
+      "note": "全段把抽象的“补给线保卫战”凝缩为一幅极冷峻的电影特写：将死士兵迷茫的目光最后看到的，不是家园也不是凯旋，而是烈日下热浪扭曲的冰冷铁轨。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "电影特写",
+        "冷峻对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人化太阳",
+            "视觉留白",
+            "残酷物象"
+          ],
+          "plain_rewrite": "Dying soldiers saw the hot railroad tracks shining in the bright sun before they closed their eyes.",
+          "why_it_works": "puzzled eyes 刺穿了所有战前英雄幻梦——连死都弄不明白为何一路后退；merciless sun 与 heat shimmering 将钢铁与骄阳写得毫无怜悯，反衬出战争机器对个体生命的漠视。",
+          "takeaway": "刻画战争宏大叙事下的个体牺牲时，可让垂死者的视线落在冰冷具体的战略物象上，不着一字悲号而哀痛自现。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p053",
+      "exact": "Crackers",
+      "short_gloss": "美南历史词：佐治亚白人贫农",
+      "note": "19世纪南部俚语（带些许阶层居高临下意味），指不蓄奴或仅有薄田的贫苦白人自耕农，此刻与大种植园主一同沦为难民。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p053",
+      "exact": "far gone in pregnancy",
+      "short_gloss": "短语：已怀身孕多月，临盆在即",
+      "note": "far gone 表“程度极深”，写出连挺着大肚子的临产妇也不得不颠沛流离的乱世惨状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p053",
+      "exact": "parching",
+      "short_gloss": "adj. 焦枯干裂的",
+      "note": "烈日暴晒下无人照料的庄稼在田里干枯，预示来年饥荒已成定局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p054",
+      "exact": "dug in",
+      "short_gloss": "短语：挖壕驻防，死守阵地",
+      "note": "军事动作词，在新希望教堂一带南军终于决定不再只顾奔走，而是深挖掩体血战到底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p054",
+      "exact": "On came the blue lines, relentlessly, like a monster serpent, coiling, striking venomously, drawing its injured lengths back, but always striking again.",
+      "short_gloss": "修辞点睛：巨蟒噬咬喻北军紧逼",
+      "note": "以“巨蟒”比喻十万蓝军战线，接连抛出 coiling（盘绕）、striking venomously（毒牙噬咬）、drawing... back（缩回受伤躯体再扑）一组动态分词，令人不寒而栗。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动物暗喻",
+        "分词连动"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "倒装起势",
+            "拟兽态动词",
+            "节奏紧迫"
+          ],
+          "plain_rewrite": "The Union army kept attacking fiercely, pulling back when hurt, and attacking again without stopping.",
+          "why_it_works": "On came 倒装起势如重兵压顶；长蛇即便七寸受创也绝不退散，反而愈挫愈狠的嗜血韧劲，精准传达出南军面对十万大军时深深的无力感。",
+          "takeaway": "描写敌方反复试探、不断消耗我方的压迫感时，可借蛇类“盘绕—出击—回缩—再咬”的生理习性作连续分词铺排。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p055",
+      "exact": "delicate condition",
+      "short_gloss": "维多利亚委婉语：身怀六甲",
+      "note": "19世纪淑女社交绝口不提“pregnant”，一律雅称为“处于娇弱敏感状态”，连伤员满屋都要担忧吓出早产。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p055",
+      "exact": "gruesome",
+      "short_gloss": "adj. 血腥可怖的，令人发毛的",
+      "note": "特指肢体残缺、脓血淋漓的惨象，考验阅读耐受度的高频文学词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p055",
+      "exact": "reefed up",
+      "short_gloss": "熟词僻义：把……往上卷收提起",
+      "note": "原为航海术语“把船帆收卷捆短以防狂风”，作者妙用在此指梅兰妮把裙撑顶箍往上收高，藏住五个月孕肚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p055",
+      "exact": "picking lint",
+      "short_gloss": "内战救护史词：刮制亚麻绒毛敷料",
+      "note": "战时药棉与绷带极度匮乏，后方女眷日夜把旧亚麻床单拆散刮成蓬松绒絮，用来填充吸收伤口脓血。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p055",
+      "exact": "babbling delirium",
+      "short_gloss": "n. 高烧错乱的谵语呓语",
+      "note": "babble 拟声“含糊咕哝”，delirium 指感染或高热引发的意识错乱狂躁，写尽宅邸夜夜不得安眠的煎熬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p056",
+      "exact": "backwash",
+      "short_gloss": "n. 回流浪潮，恶果余波",
+      "note": "原指船尾或拍岸浪退回时卷起的浑浊涡流，此处精准喻指败退前线倒灌回亚特兰大的伤兵洪流。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p056",
+      "exact": "The small cloud on the horizon had blown up swiftly into a large, sullen storm cloud and it was as though a faint, chilling wind blew from it.",
+      "short_gloss": "修辞点睛：阴云蔽日隐喻城中惊惶",
+      "note": "呼应第49段“西北天边初现的小乌云”，短短数周已膨胀成阴沉逼人的暴风雨云团，一缕森冷寒风率先吹拂过曾盲目自信的亚特兰大。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "气象呼应",
+        "悬念递进"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "首尾气象照应",
+            "触觉通感",
+            "氛围转折"
+          ],
+          "plain_rewrite": "The small worry from earlier had quickly turned into serious fear across the whole town.",
+          "why_it_works": "借助暴风雨来临前气温骤降的真实体感（faint, chilling wind），把抽象的社会恐慌转化为皮肤可感的寒意，承上启下极为丝滑。",
+          "takeaway": "追踪群体情绪从麻木到恐慌的演变，可设定一个具体的气象意象贯穿前后，按“微云—乌云—寒风”逐步加码。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p057",
+      "exact": "Graybeards",
+      "short_gloss": "n. 白胡子老头（带嘲讽义）",
+      "note": "字面为“灰白胡须”，作者用它讽刺躲在安全后方纸上谈兵、自诩比约翰斯顿更懂行军打仗的民兵老头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p057",
+      "exact": "accede to",
+      "short_gloss": "v. 应允，屈从于（请求）",
+      "note": "书面正式动词（勿与 exceed 混淆），揭示佐治亚州权至上、不听邦联总统戴维斯也不愿支援前线的内耗痼疾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p058",
+      "exact": "rutted",
+      "short_gloss": "adj. 车辙深陷崎岖的",
+      "note": "rut 指车轮轧出的深沟，配合前面“tramp-tramp”“slop-slop”，把南方红土路在暴雨与大军踩踏下的泥泞刻画得触目惊心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p058",
+      "exact": "sinister",
+      "short_gloss": "adj. 凶险不祥的，透着邪气的",
+      "note": "形容蓝军一次次向东南方画弧包抄、直插生命线铁路与亚特兰大的致命轨迹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p058",
+      "exact": "New Hope Church was behind the gray troops now, a memory in a mad haze of like memories, heat, dust, hunger, weariness, tramp-tramp on the red rutted roads, slop-slop through the red mud, retreat, entrench, fight--retreat, entrench, fight.",
+      "short_gloss": "修辞点睛：拟声复沓再现血战循环",
+      "note": "全句没有多余连词，用高烧幻觉般的名词群（酷热、尘土、饥饿、倦怠）、脚步拟声词（踏踏踩过车辙、啪唧踩进红泥）与破折号反复的“撤退、掘壕、血战”，令读者仿佛亲历那场永无止境的行军噩梦。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟声叠韵",
+        "节奏蒙太奇"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "无连词积叠",
+            "双拟声词对比",
+            "动词循环链"
+          ],
+          "plain_rewrite": "They had marched through heat, dust, and mud past New Hope Church, repeatedly retreating, digging trenches, and fighting.",
+          "why_it_works": "tramp-tramp 写晴日干路之沉重，slop-slop 写雨后红泥之粘腻，末尾两个相同的三字动词链以破折号冷酷锁死，精准复现士兵精疲力竭到失去时间感的麻木状态。",
+          "takeaway": "表现枯燥而残酷的重复劳动或行军时，可砍掉过渡连词，用“拟声词+三动词循环”打出鼓点般的窒息节奏。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p059",
+      "exact": "precipitous",
+      "short_gloss": "adj. 陡峭如绝壁的，险峻的",
+      "note": "源自 precipice（悬崖），连骡马都爬不上去，全靠士兵骂骂咧咧、汗流浃背徒手把沉重加农炮拽上山巅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p059",
+      "exact": "impregnable",
+      "short_gloss": "adj. 坚不可摧的，固若金汤的",
+      "note": "注意词根与“怀孕”无关，而是源自法语“不可攻取的（im- + prenable）”，专指肯尼索山高地炮台看似绝无可能被正面攻破。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p059",
+      "exact": "commanded",
+      "short_gloss": "v. 熟词僻义：居高控制火力",
+      "note": "军事地形高频义，山顶炮台视野与射程“统治”了方圆数英里的每一条公路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p060",
+      "exact": "But Kennesaw Mountain was only twenty-two miles away!",
+      "short_gloss": "战局警钟：前线距城仅二十二英里",
+      "note": "全段独立成行并附惊叹号：昔日远在天边的战事已退无可退地压到家门口，短暂侥幸的喘息瞬间化作刺骨寒意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p061",
+      "exact": "box",
+      "short_gloss": "n. 熟词僻义：马车夫高座",
+      "note": "19世纪马车词汇，仆人或车夫坐的木箱高座，与后座的年轻小姐们分隔上下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p061",
+      "exact": "indefatigable",
+      "short_gloss": "adj. 不知疲倦的，精力惊人的",
+      "note": "由 in- + de- + fatigue（疲劳）构成，思嘉在心里咬牙切齿诅咒精力过剩、早起逼人干活的梅里韦瑟太太。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p061",
+      "exact": "calico frock",
+      "short_gloss": "n. 粗印花棉布连衣裙",
+      "note": "calico 为廉价平纹印花棉布，思嘉故意挑出最破旧的一件用来应付满是脓血污物的医院苦差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p061",
+      "exact": "parched corn",
+      "short_gloss": "历史代用品：烤焦玉米假咖啡",
+      "note": "北方封锁切断进口咖啡后，南方平民只得将玉米粒和甘薯干炒焦研磨冲泡，苦涩难咽却只能权充提神咖啡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p063",
+      "exact": "go to Halifax",
+      "short_gloss": "美南委婉语：滚去见鬼，少管闲事",
+      "note": "19世纪正派淑女绝不允许在心中或口头说“go to hell”，于是借音近的地名 Halifax 代替 hell 过一把骂人瘾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p064",
+      "exact": "gangrene",
+      "short_gloss": "n. 坏疽，伤口腐烂坏死",
+      "note": "无菌医疗尚未普及的内战时期，弹片伤口极易感染并发坏疽，唯一救命法往往只能是锯掉肢体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p064",
+      "exact": "Moreover, many of them were dying, dying swiftly, silently, having little strength left to combat the blood poisoning, gangrene, typhoid and pneumonia which had set in before they could reach Atlanta and a doctor.",
+      "short_gloss": "句法框：复沓分词 + 嵌套从句",
+      "note": "dying, dying swiftly, silently 以渐弱节奏摹写生命飞逝；having little strength left 作原因伴随；结尾由 which 定语从句套 before 时间从句，把致命感染与延误救治的因果链一次压紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p065",
+      "exact": "The day was hot and the flies came in the open windows in swarms, fat lazy flies that broke the spirits of the men as pain could not. The tide of smells and pain rose and rose about her.",
+      "short_gloss": "修辞点睛：肥懒苍蝇击垮钢铁意志",
+      "note": "作者用“又肥又懒的苍蝇”写出伤兵连疼痛都咬牙扛住、却被无休止骚扰折磨到崩溃的真实生理细节，随即用“气味与痛苦的潮水节节上涨”把思嘉淹没在窒息感中。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "生理写实",
+        "潮水隐喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差修饰",
+            "心理防线崩溃",
+            "压迫感上涨"
+          ],
+          "plain_rewrite": "On that hot day, swarms of flies entered through the windows and discouraged the soldiers even more than their physical pain.",
+          "why_it_works": "fat lazy flies 一语既暗示腐肉血污喂饱了蝇群，又衬出重伤员无力挥手的惨状；as pain could not 精准翻出精神崩溃的隐秘原因，比千言万语哭喊更有穿透力。",
+          "takeaway": "想写出极限困境有多绝望时，有时不必放大主要灾难（剧痛），反而可去抓一个卑微却赶不走的日常骚扰（苍蝇）来击垮人物神经。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p066",
+      "exact": "mortifying flesh",
+      "short_gloss": "医学旧义：坏死腐烂的皮肉",
+      "note": "mortify 今日多指“使羞愧”，此处保留拉丁词根“死亡（mort）”本义，即医生利刃下割除的腐肉，令思嘉胃里翻江倒海。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p066",
+      "exact": "amputations",
+      "short_gloss": "n. 截肢手术",
+      "note": "源于 amputate（截肢），隔壁手术室传来的凄厉惨叫正是没有足够麻药下的生锯骨肉之痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p066",
+      "exact": "mangled",
+      "short_gloss": "adj. 血肉模糊、支离破碎的",
+      "note": "写候诊区里肢体残破、脸色煞白的伤兵听着里屋惨叫排队等死的可怖场景。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p067",
+      "exact": "Chloroform",
+      "short_gloss": "历史医学词：氯仿（吸入麻醉剂）",
+      "note": "19世纪中叶最重要的外科麻醉剂；此时南方药品紧缺到只够用在最惨烈的截肢手术，连鸦片也只留给弥留之人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p068",
+      "exact": "gangling",
+      "short_gloss": "adj. 瘦长笨拙的，竹竿似的",
+      "note": "形容来自山区的农家大兵身材细长局促，反衬他连字都不识、只能请太太代笔写家书的质朴可怜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p068",
+      "exact": "imposition",
+      "short_gloss": "n. 无理摊派，强加的苦差",
+      "note": "自我中心的思嘉一逃出医院便满腹牢骚，认定这些救死扶伤的苦活全是对她的“不公摊派”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p069",
+      "exact": "unfouled",
+      "short_gloss": "adj. 未被恶臭污浊污染的",
+      "note": "与第64段 foul smells 呼应，形容思嘉逃到桃树街后紧勒胸衣大口呼吸新鲜空气的如释重负。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p070",
+      "exact": "ragpicker's child",
+      "short_gloss": "比喻：拾荒者的穷酸娃",
+      "note": "瑞德一眼扫过思嘉满身汗渍、水渍与补丁的旧棉布裙，毒舌调侃她狼狈得像街头拾荒女童，瞬间点燃思嘉羞恼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p073",
+      "exact": "The pot's calling the kettle black",
+      "short_gloss": "谚语：五十步笑百步",
+      "note": "瑞德嘲讽她当逃兵背叛“光荣事业”，思嘉立刻嘴硬回敬“你一个发国难财的非战斗人员凭什么说我”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p075",
+      "exact": "rippled",
+      "short_gloss": "v. 如水波般起伏涌动",
+      "note": "用波纹起伏描绘瑞德合体西装下暗藏的肌肉力量，与城里缺臂少腿的枯瘦伤兵形成震撼视觉对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p075",
+      "exact": "His was such an easy, graceful strength, lazy as a panther stretching in the sun, alert as a panther to spring and strike.",
+      "short_gloss": "修辞点睛：双黑豹明喻写尽男色",
+      "note": "作者连用两个结构对称的 panther 明喻——一面是在阳光下慵懒伸展的从容野性，一面是随时暴起致命一击的警觉凶悍——把瑞德的危险魅力雕琢得锋芒毕露。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对称明喻",
+        "力量美学"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "平行结构",
+            "猫科意象",
+            "动静反差"
+          ],
+          "plain_rewrite": "He had an effortless physical power that looked relaxed on the surface but was always ready for sudden action.",
+          "why_it_works": "His was 倒装省略 strength 突出属格质感；同一只黑豹兼顾 lazy 与 alert 两种矛盾气质，恰好照应思嘉心中“又着迷又害怕”的战栗感。",
+          "takeaway": "塑造兼具优雅与侵略性的危险人物时，可用同一猛兽的“慵懒休眠”与“蓄势暴起”构成对称双喻。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p076",
+      "exact": "decamp",
+      "short_gloss": "v. 仓皇溜走，拔营开溜",
+      "note": "原为军事词“拔营撤离”（de- + camp），瑞德故意用军语调侃思嘉一见虱子伤口就当了“逃兵”，讽刺意味拉满。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p078",
+      "exact": "litter bearers",
+      "short_gloss": "军事词：担架兵",
+      "note": "litter 在此不是“垃圾”，而是熟词僻义“救护担架”，指在烈日下从火车往外抢运重伤员的士兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p078",
+      "exact": "ordnance wagons",
+      "short_gloss": "军事词：军械弹药马车",
+      "note": "战时救护车早已不够用，只得临时征调原本运炮弹火药的蓬盖军械车来装运伤员。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p082",
+      "exact": "gallant laddies",
+      "short_gloss": "n. 英勇的小伙子们",
+      "note": "laddy 为苏格兰/口语对男儿的亲昵称呼，瑞德用在这语境中饱含对南方盲目崇拜英雄主义的冷嘲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p084",
+      "exact": "smell powder",
+      "short_gloss": "短语：闻到火药味，亲历实战",
+      "note": "瑞德幸灾乐祸地打趣“布朗州长的宝贝疙瘩们”这回终于要上阵见真章，打破逃避兵役的美梦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p084",
+      "exact": "bomb proofs",
+      "short_gloss": "内战俚语：防弹掩体（避战肥缺）",
+      "note": "本指防炮弹地下堡垒，内战士兵广泛用它嘲讽那些借地方公职或民兵身份躲在大后方享清福的少爷兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p084",
+      "exact": "stood up to",
+      "short_gloss": "短语：敢于硬刚顶撞，拒绝屈服",
+      "note": "指佐治亚州长约瑟夫·布朗屡次顶回邦联总统戴维斯的调兵命令，坚决不肯把本州民兵派往弗吉尼亚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p088",
+      "exact": "mark my words",
+      "short_gloss": "短语：记住我的话，走着瞧",
+      "note": "说话人笃定预言即将应验时的典型口头警示语，凸显瑞德洞察战局的冷酷先见。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p088",
+      "exact": "butchered",
+      "short_gloss": "v. 惨遭屠戮，被包饺子歼灭",
+      "note": "瑞德毫不用婉词，直白用“屠宰”预言南军一旦被赶出山地防线进入平川将面临的毁灭结局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p088",
+      "exact": "But he'll have to keep falling back if he wants to protect the railroad; and mark my words, when they push him out of the mountains and onto the flatter land around here, he's going to be butchered.",
+      "short_gloss": "战略预言：出山之后必遭重创",
+      "note": "瑞德站在西点军校出身的理性视角拆穿后方所有幻想：约翰斯顿已是绝顶战术家，但兵力悬殊注定山地一丢便无险可守。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p092",
+      "exact": "deep throated",
+      "short_gloss": "adj. 喉音低沉浑厚的",
+      "note": "描绘上百名非裔劳工并肩行进、迎着红尘齐唱圣歌时宽广浑厚的和声震撼力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p092",
+      "exact": "insignia",
+      "short_gloss": "n. 军种徽章，肩章标志",
+      "note": "拉丁复数形式常用作单/复数，指佩戴工兵部队徽记的官兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p094",
+      "exact": "ebony",
+      "short_gloss": "adj. 乌木般漆黑发亮的",
+      "note": "褒义材质词，凸显大萨姆强健如雕塑般乌黑发亮的皮肤光泽与体魄之美。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p094",
+      "exact": "lithe",
+      "short_gloss": "adj. 矫健敏捷的，修长柔韧的",
+      "note": "与高大身形（近六英尺半）并置，写出大萨姆步态蕴含的原始兽类般轻盈爆发力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p094",
+      "exact": "He stood nearly six and a half feet tall, a giant of a man, ebony black, stepping along with the lithe grace of a powerful animal, his white teeth flashing as he led the gang in \"Go Down, Moses.\"",
+      "short_gloss": "修辞点睛：黑奴高唱摩西圣歌的反讽",
+      "note": "人物肖像雕塑感极强——乌黑体魄、野兽般矫健步姿与闪亮白牙瞬间抓人眼球，而他领唱的恰恰是恳求法老“释放我族自由”的《去吧，摩西》，令战争铁幕下的奴隶处境平添苍凉深意。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "群像特写",
+        "曲目反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视觉色彩撞击",
+            "体态反差",
+            "圣歌隐喻"
+          ],
+          "plain_rewrite": "He was a very tall, muscular black man who walked gracefully and smiled while leading the others in singing 'Go Down, Moses.'",
+          "why_it_works": "ebony black 与 white teeth flashing 形成强烈的明暗视觉反差；更妙在曲目选择——被南方奴隶主征召挖坑护城的黑奴们，一路高唱摩西带领希伯来奴隶逃出埃及的圣诗，历史反讽力透纸背。",
+          "takeaway": "刻画大场面下小人物的命运反讽时，不妨给他们配一首含义与当下处境恰好截然相反的歌谣。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p096",
+      "exact": "harried",
+      "short_gloss": "adj. 疲惫不堪、焦头烂额的",
+      "note": "由 harry（不断骚扰、折腾）演化而来，写年轻工兵军官一路管不住这群精力旺盛的黑人壮汉，忙得焦躁冒火。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p097",
+      "exact": "inciting mutiny",
+      "short_gloss": "短语：煽动兵变",
+      "note": "军官认出思嘉后立刻收起怒容、改口半开玩笑打趣“莫非太太想煽动兵变”，迅速切回南部绅士礼节。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p097",
+      "exact": "insubordination",
+      "short_gloss": "n. 抗命不遵，不服管教",
+      "note": "与 mutiny 并列，正式军法罪名在此化作轻松寒暄，既保住军官威严又卖了熟人面子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p100",
+      "exact": "I'll be bound",
+      "short_gloss": "美南口语：我敢担保，准没错",
+      "note": "思嘉故意逗老熟人们“你们肯定是逃跑出来的吧”，亲昵玩笑瞬间拉近主仆乡情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p100",
+      "exact": "patterollers",
+      "short_gloss": "美南奴隶制方言：抓逃奴巡逻队",
+      "note": "patrollers（巡逻队）的南方口语变体，南北战争前专门盘查无主人通行证外出的黑奴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p101",
+      "exact": "badinage",
+      "short_gloss": "n. 善意打趣，轻松斗嘴",
+      "note": "法语借词，用于形容这种充满乡土温情的玩笑，格调雅致与粗糙笑声相映成趣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p102",
+      "exact": "sont an' tuck us",
+      "short_gloss": "黑人方言：派人把我们征调了",
+      "note": "相当于 sent and took us；作者细腻还原19世纪佐治亚黑奴英语发音习惯，连同后文 kase（because）、fo'（four）构成生动的方言群像。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p108",
+      "exact": "impressing",
+      "short_gloss": "v. 熟词僻义：依法强征劳力",
+      "note": "此处绝非“给……留下深刻印象”，而是战争法规术语，指政府征用民间奴隶或马匹投入国防修筑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p110",
+      "exact": "redoubts",
+      "short_gloss": "军事专指：多面堡，独立土垒",
+      "note": "读作 /rɪˈdaʊts/（b 不发音），指环绕亚特兰大城外一英里处构筑、带有炮位的庞大土石要塞群。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p110",
+      "exact": "emplacements",
+      "short_gloss": "n. 炮位，火炮阵地工事",
+      "note": "由 em- + place 构成，专指固定安置重型火炮的防御平台与掩体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p115",
+      "exact": "drop his eyes",
+      "short_gloss": "短语：眼神闪躲垂落，不敢对视",
+      "note": "兰德尔上尉嘴上安慰思嘉“肯尼索山绝对守得住”，目光却在瑞德懒散洞悉一切的注视下慌忙避开，无声招供了真相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p118",
+      "exact": "reticule",
+      "short_gloss": "n. 女士束口小手提袋",
+      "note": "19世纪女士挂在腕间装手帕、零钱与香瓶的织物或丝绒小袋，相当于现代手包。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p118",
+      "exact": "shinplasters",
+      "short_gloss": "美南俚语：贬值的小面额纸币",
+      "note": "原指内战时期不值钱、小得可怜的纸币（戏称只能拿来糊小腿擦伤“shin plaster”），凸显思嘉随手赏钱的做派与通胀乱世。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p119",
+      "exact": "straggling",
+      "short_gloss": "adj. 队列散乱、拖拖拉拉的",
+      "note": "既写黑奴劳工松散随意的行军队列，也照应前文“非正规军”的散漫气息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p123",
+      "exact": "The General is preparing to make his final stand here.",
+      "short_gloss": "危机落地：亚特兰大将迎终极围城",
+      "note": "瑞德一句话戳破男人们粉饰太平的温柔谎言：征召黑奴挖外壕并非预防万一，而是老乔已在为“最后背水一战”修筑坟墓般的城防。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p128",
+      "exact": "Drogheda",
+      "short_gloss": "历史典故：1649年德罗赫达屠城",
+      "note": "爱尔兰重镇德罗赫达遭克伦威尔围攻城破后惨遭屠城，成为杰拉尔德世代相传的民族梦魇；思嘉把祖先的围城饥荒惨剧直接套到自己头上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p129",
+      "exact": "barbarously",
+      "short_gloss": "adv. 粗野无知地，骇人地",
+      "note": "瑞德哭笑不得地吐槽思嘉连年代都能差出两百年，既讽刺她的历史盲区，又暗带一丝受她天真逗乐的宠溺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p131",
+      "exact": "exotic viands",
+      "short_gloss": "雅词反讽：异域珍馐美馔",
+      "note": "viands 意为“佳肴珍品”；瑞德故意端出极高雅的法源古词指代猫肉、老鼠与蟑螂，再用旅馆劣质饭菜顺带一并踩扁，毒舌功夫炉火纯青。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p131",
+      "exact": "victuals",
+      "short_gloss": "n. 食物，日常口粮",
+      "note": "注意古典拼读分离词（读作 /ˈvɪtəlz/，c 不发音），常指军粮或粗茶淡饭，与前面的雅词 viands 形成搞笑落差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p132",
+      "exact": "trepidation",
+      "short_gloss": "n. 惶恐颤抖，心惊胆战",
+      "note": "书面高频词，思嘉最恨在瑞德面前露怯，一旦被他眼神嘲弄立刻由惊恐转为羞恼回击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p133",
+      "exact": "beleaguered",
+      "short_gloss": "adj. 被重兵围困的，四面楚歌的",
+      "note": "词根 leaguer 本义“围城营盘”，比 surrounded 更具历史兵临城下的沉重肃杀感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p135",
+      "exact": "maiden in distress",
+      "short_gloss": "典故：等待搭救的落难少女",
+      "note": "中世纪骑士浪漫传奇的经典母题，瑞德把“围城中救思嘉”戏谑说成“从未尝试过的新鲜体验”，偏偏话里有真意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p139",
+      "exact": "How you do run on",
+      "short_gloss": "美南口语：瞧你越扯越没边",
+      "note": "南方女性被人戳到痛处却又要维持端庄时的标准回绝套话（其中助动词 do 用于加强感叹语气）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p141",
+      "exact": "construed",
+      "short_gloss": "v. 解释为，理解为",
+      "note": "正式动词（常作 be construed as），写瑞德近一年来一直克制分寸，从未越过那条可被视作“求爱”的暧昧红线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p141",
+      "exact": "angling",
+      "short_gloss": "v. 熟词僻义：抛饵试探，套话",
+      "note": "由“钓鱼（angle）”引申为情场试探与钓胃口，极具画面感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p143",
+      "exact": "no accounting for tastes",
+      "short_gloss": "谚语：萝卜青菜各有所爱",
+      "note": "思嘉嘴硬说“宁可亲猪也不亲你”，瑞德立刻接梗讽刺爱尔兰乡巴佬向来喜欢把猪养在床底下，唇枪舌剑毫不相让。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p143",
+      "exact": "do right by you",
+      "short_gloss": "短语：好好待你，按规矩吻你",
+      "note": "带南部口语味，瑞德挑衅说过去的追求者们太怕她或太敬她，从没人敢“按女人该被吻的方式好好收拾她”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p143",
+      "exact": "uppity",
+      "short_gloss": "美式口语：傲慢自大、拿腔拿调",
+      "note": "源自 up，专指自以为高人一等、目中无人的傲慢派头；瑞德一针见血点中思嘉娇纵任性的死穴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p144",
+      "exact": "worsted",
+      "short_gloss": "v. 熟词僻义：彻底击败，压倒",
+      "note": "由形容词 worst 转化为动词“击败、占上风”，思嘉每次想拿捏瑞德都反被他牵着鼻子走。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p145",
+      "exact": "holding her temper in check",
+      "short_gloss": "短语：死死勒住脾气，强压怒火",
+      "note": "check 在此作“遏制、勒住缰绳”，思嘉绿眼冒火却还强撑着冷嘲反击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p147",
+      "exact": "slight",
+      "short_gloss": "n. 熟词僻义：轻慢，怠慢侮辱",
+      "note": "听瑞德淡淡说“如果我肯费心思的话（其实懒得亲）”，把自身魅力视为王牌的思嘉顿时觉得受了奇耻大辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p147",
+      "exact": "He was smiling, but in the dark depths of his eyes a tiny light flickered for a brief moment, like a small raw flame.",
+      "short_gloss": "修辞点睛：假笑深处闪现的生火",
+      "note": "全段将视线聚焦到瑞德黑眸最深处那瞬即逝的微光——“a small raw flame”，一语戳破他平时玩世不恭的调笑面具，露出压抑在深处的真实炽热欲望。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "微表情特写",
+        "暗喻破防"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "表里反差",
+            "精准形容词 raw",
+            "瞬间定格"
+          ],
+          "plain_rewrite": "He smiled casually, though for a second there was a sudden look of desire in his dark eyes.",
+          "why_it_works": "raw（生冷、未加掩饰、灼痛的）用得极狠，与表面平静的 smiling 撕开裂口：瑞德并非真的毫不动心，只是将滚烫欲念极力封在眼底，令思嘉瞬间慌神垂眸。",
+          "takeaway": "揭示伪装潇洒之人的真实动心时，不必写脸红心跳，只需在他笑容背后捕捉眼底一闪即逝的一簇“生火”。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p150",
+      "exact": "take heart",
+      "short_gloss": "短语：别灰心，打起精神来",
+      "note": "瑞德反客为主安慰思嘉“别急，总有一天我会吻你的”，把气得跳脚的大小姐逼入更深羞愤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p151",
+      "exact": "ill bred",
+      "short_gloss": "adj. 没教养的，粗鄙无礼的",
+      "note": "南方贵族家庭最看重的评判尺度（good breeding 教养），思嘉咬牙把瑞德重新定性为“粗鲁之徒”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p153",
+      "exact": "ministering angel",
+      "short_gloss": "典故反讽：救死扶伤的天使",
+      "note": "源自沃尔特·司各特名诗“当痛苦与病痛折磨额头，女子便是救苦的天使”；瑞德故意用来讽刺刚刚逃离虱子脓水的思嘉，辛辣无比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p153",
+      "exact": "slops",
+      "short_gloss": "n. 污物泔水，伤兵秽物",
+      "note": "单复数同义作污秽液体，瑞德故意把她推回最恶心不堪的医院现实里，嘲弄她“宁愿闻屎尿也不愿听真话”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p154",
+      "exact": "fancied",
+      "short_gloss": "v. 熟词僻义：喜欢，中意",
+      "note": "英国及美南常见用法，瑞德淡然补刀“我从不喜欢亲小孩子”，精准踩中19岁思嘉最忌讳被当成黄毛丫头的痛脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p155",
+      "exact": "bosom heave",
+      "short_gloss": "短语：胸脯剧烈起伏（强忍怒气）",
+      "note": "瑞德眼角余光瞄见她气得胸口剧烈喘息，自己却偷笑在心，尽显猫捉老鼠的恶趣味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p156",
+      "exact": "estimable",
+      "short_gloss": "adj. 值得敬重的，品行端正的",
+      "note": "书面褒义词被瑞德咬着牙讽刺说出，“可敬的阿什利·威尔克斯”一句话便拉爆全章最高潮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p157",
+      "exact": "She thought of Ashley wounded, dying in a far-off Yankee prison, with no blankets over him, with no one who loved him to hold his hand, and she was filled with hate for the well-fed man who sat beside her, jeers just beneath the surface of his drawling voice.",
+      "short_gloss": "修辞点睛：冰冷牢狱激化对瑞德之恨",
+      "note": "借思嘉脑中“无毯御寒、无人握手的远方战俘营”画面，与身旁“脑满肠肥、嘴角藏讽”的瑞德并置，把思嘉由羞转恨的情绪推向爆发临界点。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理对照",
+        "情绪引爆"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "苦难排比",
+            "感官冷暖对比",
+            "人物对立"
+          ],
+          "plain_rewrite": "She imagined Ashley dying cold and alone in a Northern prison, which made her hate the comfortable, mocking man next to her.",
+          "why_it_works": "连用两个 with no... 勾勒阿什利的孤苦寒凉，再由 well-fed（养尊处优）一词集中承载思嘉的全部道德义愤——她恨他不仅因为嘲笑自己，更因他凭什么安然无恙地活着讥笑受苦的人。",
+          "takeaway": "渲染人物对眼前人的憎恶到达顶点时，可把对方“养尊处优的体态”与远处所爱之人的“受冻孤绝”同框对比。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p159",
+      "exact": "done her a pretty trick",
+      "short_gloss": "反讽短语：干得好事，把她蒙在鼓里",
+      "note": "pretty 在此作反话“好一对漂亮勾当”，指阿什利与思嘉一明一暗瞒着善良纯真的梅兰妮背地生情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p159",
+      "exact": "piques my curiosity",
+      "short_gloss": "短语：强烈勾起我的好奇心",
+      "note": "pique（读作 /piːk/）本义“刺痛、激怒”，此处指痒痒地撩拨起好奇心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p159",
+      "exact": "jeopardize",
+      "short_gloss": "v. 危及，拿……冒险",
+      "note": "源自 jeopardy（危境），瑞德用近乎宗教审判的夸张词“拿不朽灵魂去冒险”，反讽阿什利那点小心翼翼的偷腥吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p159",
+      "exact": "Oh, that you still cherish a romantic schoolgirl passion for him which he reciprocates as well as his honorable nature will permit him.",
+      "short_gloss": "长句：独立从句 + 程度反讽",
+      "note": "句首承接问句 What things? 省略主句直接抛出 that 宾语从句；定语从句 which he reciprocates 后紧跟 as well as his honorable nature will permit him，绵里藏针剥开阿什利“又想克制又割舍不下”的道德窘境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p161",
+      "exact": "Ah, well, so he did kiss you. I suppose it was when he was here on furlough. And now that he's probably dead you are cherishing it to your heart.",
+      "short_gloss": "关系决裂：揭穿探亲假秘吻",
+      "note": "瑞德一举猜中去年圣诞夜阿什利归来时的那次私吻，彻底踩碎思嘉心中最神圣的隐秘圣坛，引发全章最决绝的翻脸下车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p163",
+      "exact": "slits of rage",
+      "short_gloss": "神态：怒极眯成细缝的眼眸",
+      "note": "比喻思嘉那双绿色猫眼因极端暴怒而骤然缩窄成两条寒光细缝，一字一顿蹦出她最狠的诅咒“去海利法克斯吧”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p164",
+      "exact": "alight",
+      "short_gloss": "v. 熟词僻义：从马车踏下着地",
+      "note": "并非“点燃”，而是传统高雅动词“下车、落脚”；思嘉等不及男人绅士搀扶便气急败坏纵身跳下马车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p164",
+      "exact": "pantalets",
+      "short_gloss": "历史服饰词：19世纪女式花边衬裤",
+      "note": "露在衬裙底下的白色花边长衬裤裤管，在五点路口大庭广众下露出一角足以令维多利亚淑女羞愧欲死。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 16,
+      "paragraph_id": "c17-p164",
+      "exact": "flounced off",
+      "short_gloss": "短语：气呼呼扭腰甩袖拂衣而去",
+      "note": "flounce 本义女裙上的荷叶褶边，作动词精准摹写出宽大裙摆随主人怒步剧烈摇曳甩开的戏剧背影，伴随瑞德一声轻笑落幕。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "铁壁豪言与二十二英里撤退反差",
+      "line_style": "solid",
+      "from_chapter": 16,
+      "from_pid": "c17-p017",
+      "from_exact": "General Johnston and his army stands there in the mountains like an iron rampart.",
+      "to_chapter": 16,
+      "to_pid": "c17-p060",
+      "to_exact": "But Kennesaw Mountain was only twenty-two miles away!",
+      "note": "第17段米德医生信心满满宣称约翰斯顿如“铁壁”拒敌于百里之外；短短六周后，第60段战线已步步后撤至距亚特兰大仅二十二英里的肯尼索山，盲目乐观彻底破产。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "出山必遭屠戮预言与外壕筑城实锤",
+      "line_style": "solid",
+      "from_chapter": 16,
+      "from_pid": "c17-p088",
+      "from_exact": "when they push him out of the mountains and onto the flatter land around here, he's going to be butchered.",
+      "to_chapter": 16,
+      "to_pid": "c17-p123",
+      "to_exact": "The General is preparing to make his final stand here.",
+      "note": "第88段瑞德预言老乔一旦被逼出山地进入平川便将陷入绝境；第123段结合大萨姆赶挖外围新战壕的实情，瑞德挑明全城即将迎来死守围城之战。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "塔拉黑奴修壕与防线逼近城防",
+      "line_style": "solid",
+      "from_chapter": 16,
+      "from_pid": "c17-p098",
+      "from_exact": "This is Big Sam our foreman, and Elijah and Apostle and Prophet from Tara.",
+      "to_chapter": 16,
+      "to_pid": "c17-p112",
+      "to_exact": "These new ones are going to be farther away. You see, another retreat may bring our men into Atlanta.",
+      "note": "街头偶遇从塔拉庄园征调来挖散兵坑的大萨姆等四名强壮黑奴，迫使兰德尔上尉脱口道出“旧防线离城仅一英里太危险，必须再撤就得退进城里”的绝密恐慌。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "德罗赫达惨剧与“异域珍馐”毒舌回击",
+      "line_style": "dashed",
+      "from_chapter": 16,
+      "from_pid": "c17-p128",
+      "from_exact": "The siege at Drogheda when Cromwell had the Irish",
+      "to_chapter": 16,
+      "to_pid": "c17-p131",
+      "to_exact": "exotic viands the Irish ate at the siege",
+      "note": "思嘉惊恐搬出父亲口中1649年德罗赫达围城啃食猫鼠蟑螂的噩梦，瑞德却戏谑地将其雅称为“异域珍馐（exotic viands）”，尽显两人面对危局的心理温差。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "糖果赌吻开端与“终将自愿”宣言",
+      "line_style": "solid",
+      "from_chapter": 16,
+      "from_pid": "c17-p140",
+      "from_exact": "I'll bet you a box of bonbons against--\" His dark eyes wandered to her lips. \"Against a kiss.",
+      "to_chapter": 16,
+      "to_pid": "c17-p150",
+      "to_exact": "Some day, I will kiss you and you will like it. But not now, so I beg you not to be too impatient.",
+      "note": "第140段瑞德借打赌打破一年来克制的绅士边界；第150段他以退为进宣称“别心急，早晚你会甘心让我吻”，精准点燃思嘉的胜负欲与羞怒。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "超长逃难人群主语与谓语跨距",
+      "line_style": "dashed",
+      "from_chapter": 16,
+      "from_pid": "c17-p053",
+      "from_exact": "Planters and Crackers, rich and poor, black and white, women and children, the old, the dying, the crippled, the wounded, the women far gone in pregnancy",
+      "to_chapter": 16,
+      "to_pid": "c17-p053",
+      "to_exact": "crowded the road to Atlanta",
+      "note": "十三个并列对仗的难民群体名词连绵铺展近三十词，最后才一口气落到核心谓语 crowded 上，从句法长度上逼真再现出逃难人流遮天蔽日、水泄不通的窒息感。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "General Joe Johnston",
+      "entity_type": "Character",
+      "summary": "邦联田纳西军团统帅约瑟夫·约翰斯顿（老乔）。深谙兵力悬殊，采用节节抗击、保路撤退策略，却遭后方平民唾骂。",
+      "first_paragraph_id": "c17-p003"
+    },
+    {
+      "name": "Dalton",
+      "entity_type": "Place",
+      "summary": "佐治亚州北部铁路重镇，距亚特兰大西北约百英里。1864年5月亚特兰大保卫战的最初对峙前线。",
+      "first_paragraph_id": "c17-p001"
+    },
+    {
+      "name": "Resaca",
+      "entity_type": "Place",
+      "summary": "道尔顿以南十五英里的铁路枢纽。谢尔曼首次迂回包抄后，南军在此抢筑工事展开激战。",
+      "first_paragraph_id": "c17-p047"
+    },
+    {
+      "name": "New Hope Church",
+      "entity_type": "Place",
+      "summary": "距亚特兰大三十五英里的前线要地。南军曾在此浴血坚守十一天，伤员如潮涌回亚特兰大。",
+      "first_paragraph_id": "c17-p054"
+    },
+    {
+      "name": "Kennesaw Mountain",
+      "entity_type": "Place",
+      "summary": "玛丽埃塔附近的险峻高地，距亚特兰大仅二十二英里。南军借陡坡架炮死守的最后山地屏障。",
+      "first_paragraph_id": "c17-p059"
+    },
+    {
+      "name": "Grandpa Merriwether",
+      "entity_type": "Character",
+      "summary": "梅里韦瑟家年迈的长辈，在亚特兰大经营铺子并加入了地方防卫队（Home Guard）。",
+      "first_paragraph_id": "c17-p077"
+    },
+    {
+      "name": "Captain Randall",
+      "entity_type": "Character",
+      "summary": "邦联工兵部队上尉，负责押送从乡间征调来的强壮黑奴在亚特兰大城外抢挖新战壕。",
+      "first_paragraph_id": "c17-p098"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 16,
+      "paragraph_id": "c17-p025",
+      "summary_zh": "“富人的战争，穷人的拼命”：揭开南军逃兵潮的残酷民生底色",
+      "note": "米德太太怒斥“南军绝无逃兵”，瑞德随即借“春耕假”撕开体制遮羞布：真正拖垮军力的并非贪生怕死，而是无数收到家人“我们饿得快死了、没人耕地”家书的底层农夫。此段以书信群声打破客厅里的贵族爱国神话。",
+      "tags": [
+        "历史真相",
+        "底层视角"
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "paragraph_id": "c17-p066",
+      "summary_zh": "医院地狱与麻醉剂耗尽：战时护理的浪漫想象彻底碎裂",
+      "note": "全章最触目惊心的感官段。苍蝇、坏疽恶臭、氯仿极度匮乏下的惨叫，使思嘉早年对“白衣天使挽救俊美军官”的幻想荡然无存；后方伤兵不再调情而是沉默等死，标志着南方的心理防线随前线一并坍塌。",
+      "tags": [
+        "战时写实",
+        "幻灭时刻"
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "paragraph_id": "c17-p159",
+      "summary_zh": "马车里的心理剥皮：瑞德一语戳破阿什利与思嘉的隐秘一吻",
+      "note": "从调情打赌急转直下的情感核爆点。瑞德不仅洞悉思嘉自十二橡树园以来的执念，更借“阿什利圣诞探亲归来曾吻过你”精确刺中思嘉最神圣不可侵犯的隐私，令她在极度羞愤中跳车决裂。",
+      "tags": [
+        "情感冲突",
+        "人物交锋"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 16,
+      "title": "第 17 章导读：百里退兵潮、医院炼狱与马车唇枪舌剑",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1. **门廊夜宴与“铁壁”幻想（第1—46段）**：1864年5月，谢尔曼十万大军进抵道尔顿。皮蒂姑妈宰掉家中最后一只老母鸡设宴，席间米德医生夸口约翰斯顿将军如“铁壁”守山、南军一人可敌十二名北佬；瑞德冷眼指出南军仅四万人且逃兵泛滥，甚至借“温泉关全员战死”暗讽医生迂腐，气氛剑拔弩张之际由思嘉与瑞德合唱解围。\n2. **节节后撤与医院人间炼狱（第47—69段）**：现实迅速打了后方平民的脸。谢尔曼屡施侧翼迂回包抄铁路补给线，老乔为保兵力与铁路只得从道尔顿、雷萨卡、卡尔霍恩一路退至新希望教堂，最后退守距亚特兰大仅二十二英里的肯尼索山。成列伤兵与难民潮水般涌入亚特兰大，麻药与奎宁告罄、苍蝇嗡鸣、截肢惨叫不绝，厌倦透顶的思嘉终于在正午偷溜出医院。\n3. **街头偶遇大萨姆与马车决裂（第70—164段）**：瑞德驾马车接走落魄的思嘉。两人先是偶遇被征调来城外抢挖新战壕的塔拉忠仆大萨姆一行，从而印证亚特兰大已迫近围城险境；随后瑞德借打赌索吻逗弄思嘉，言辞交锋间骤然挑明自己早已看穿她与阿什利的隐秘恋情及圣诞夜一吻。思嘉暴怒跳车，裙箍挂轮露出衬裤狼狈拂袖而去，留瑞德在车上轻笑驱马。\n\n### 时代与历史背景\n- **亚特兰大战役的拉锯逻辑**：谢尔曼兵力两倍于约翰斯顿，每遇南军固守险要即分兵绕后威胁西方与大西洋铁路；约翰斯顿以保存有生力量、死护铁路为最高原则，却因一路南撤而背上懦弱骂名。\n- **“春耕假”（Plow Furloughs）与州权掣肘**：大量农兵因家中妻儿断粮私自返乡耕种后再归队；佐治亚州长布朗又以保卫本州为由扣留民兵拒绝驰援前线，凸显邦联内部撕裂。\n- **医疗崩盘与围城预兆**：1864年夏，封锁线勒紧令南方医院连基本消毒剂与止痛药都近乎断绝，征召种植园壮年黑奴赶筑外壕更是大难临头的明确信号。\n\n### 语言与叙事看点\n本章前半段以宏阔的战局地理与《去吧，摩西》《温泉关》等历史文化互文构建史诗纵深，中段用大量拟声词、短句急拍与感官恶臭写活战地地狱，末段收归两人狭小马车内的双人交锋，从“围城恐惧”无缝切入“情场角力”，节奏张弛极尽大师风范。"
+    }
+  ]
+}

@@ -1,0 +1,1174 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p001",
+      "exact": "palled on",
+      "short_gloss": "使……生厌，失去兴味",
+      "note": "不及物动词短语 pall on sb.，指往日能带来满足感的事物变得索然无味。一向痴迷赚钱的斯嘉丽竟对店铺生意提不起半分兴致，可见瑞德出走对她的打击之深。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p001",
+      "exact": "treble",
+      "short_gloss": "adj. 三倍的，增至三倍",
+      "note": "熟词僻义：并非音乐中的“高音”，此处作形容词表语，指营业额暴涨至去年同期的三倍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p001",
+      "exact": "cross",
+      "short_gloss": "adj. 脾气坏的，易怒的",
+      "note": "熟词僻义：作形容词在口语和小说中常指“恼火、没好气”，sharp and cross 精准描摹出她对店员吹毛求疵、动辄发火的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p001",
+      "exact": "tirade",
+      "short_gloss": "n. 长篇痛骂，激烈斥责",
+      "note": "正式文学词汇，指积怨爆发后一泻千里、停不下来的严厉训斥或怒骂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p001",
+      "exact": "the curse of Cromwell",
+      "short_gloss": "克伦威尔的诅咒（爱尔兰俗语）",
+      "note": "爱尔兰历史怨毒诅咒语：1649年克伦威尔率军血洗爱尔兰德罗赫达等地，从此爱尔兰人常以此句咒骂令人忍无可忍的对头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p001",
+      "exact": "appease",
+      "short_gloss": "v. 安抚，赔礼息怒",
+      "note": "考研高频动词，指放低姿态去平息对方的怒气或满足无理要求；向来跋扈的斯嘉丽也不得不低头挽留能干的工头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p002",
+      "exact": "held her at arm's length",
+      "short_gloss": "保持距离，拒人千里",
+      "note": "形象习语：仿佛伸长手臂挡在身前，不让对方靠近半步。写出阿什利在绯闻之后对斯嘉丽既恐惧又回避的疏离姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p002",
+      "exact": "haggard",
+      "short_gloss": "adj. 形容枯槁的，憔悴的",
+      "note": "高阶描写形容词，专指因长期失眠、忧虑或愧疚而眼窝深陷、面容枯瘦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p003",
+      "exact": "irked",
+      "short_gloss": "v. 使烦躁，令……厌烦",
+      "note": "简练传神的文学动词，比 annoy 更侧重长期看着某人无所作为而产生的一阵阵心烦意乱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "welter",
+      "short_gloss": "n. 翻腾混乱，杂乱一团",
+      "note": "原指海浪翻滚翻搅，此处喻指狂喜、盛怒、心碎与自尊受挫交织在一起的混乱情绪漩涡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "carrion crow",
+      "short_gloss": "n. 食腐乌鸦，不祥暗影",
+      "note": "专吃腐肉的乌鸦在西方文学中象征死气、衰败与挥之不去的厄运；此处蹲踞在她肩头，外化了失去瑞德后的阴郁孤寂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "flippant",
+      "short_gloss": "adj. 轻佻戏谑的，嬉皮笑脸的",
+      "note": "形容对严肃世故不屑一顾、偏要用漫不经心的俏皮话去打趣，恰是瑞德逗笑斯嘉丽的独特魅力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "sardonic",
+      "short_gloss": "adj. 讥讽冷笑的，嘲弄的",
+      "note": "带有一丝苦涩与洞悉世态的冷嘲笑意；奇怪的是，瑞德那抹讥讽的笑反而总能把斯嘉丽眼里的天大烦事缩小成笑谈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "jeers",
+      "short_gloss": "n. 尖刻嘲笑，冷嘲热讽",
+      "note": "比 tease 刺耳得多，原指充满恶意的哄笑戏弄；斯嘉丽连他的冷嘲热讽都开始想念，足见内心空虚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "skinned people out of their eyeteeth",
+      "short_gloss": "把人盘剥精光，连眼牙都榨干",
+      "note": "地道美式俚语：skin sb. out of sth. 为“狠狠宰人一笔”，加上 eyeteeth（犬齿，极珍贵难拔之物），夸张展现斯嘉丽做生意的心狠手辣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p004",
+      "exact": "Out of the welter of rapture and anger and heartbreak and hurt pride that he had left, depression emerged to sit upon her shoulder like a carrion crow.",
+      "short_gloss": "修辞点睛：郁积化作肩头食腐鸦",
+      "note": "先以四个并列情绪名词铺陈混乱漩涡，再让抽象的“消沉”化作一只蹲上肩头的食腐乌鸦，冷寂孤绝的画面骤然定格。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "具象隐喻",
+        "拟物明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "抽象情绪具象化",
+            "多名词并列铺垫"
+          ],
+          "plain_rewrite": "After all those mixed feelings of joy, anger, and hurt pride, Scarlett began to feel very depressed.",
+          "why_it_works": "四个由 and 串联的情绪名词先制造出胸口翻江倒海的窒息感，随后动词 emerged 让 depression 像活物般破水而出、稳稳栖上肩头；选用专门啄食腐肉的 carrion crow 作喻，更暗示这种抑郁正在啃噬她的生机。",
+          "takeaway": "写持久的坏心情时，别停留在 feel sad，可以让情绪化作一只具体动物或重物“爬上、蹲在”人物身上。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p006",
+      "exact": "went off at childish tangents",
+      "short_gloss": "孩子气地跑题，思绪东拉西扯",
+      "note": "源自习语 go off at a tangent（像几何切线一样突然偏离曲线），形容小埃拉听故事时注意力一秒跑偏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p006",
+      "exact": "draw him out",
+      "short_gloss": "哄某人开口，引出心里话",
+      "note": "短语动词 draw out，指耐心地引导害羞或戒备的人敞开心扉多说话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p006",
+      "exact": "bubbled over with",
+      "short_gloss": "抑制不住地洋溢、滔滔不绝",
+      "note": "像沸水或气泡水般扑扑往外冒，生动反衬韦德面对温和的梅兰妮时毫无顾忌的雀跃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p006",
+      "exact": "She couldn't keep her little mind on one subject any longer than a bird could stay on one twig and even when Scarlett tried to tell her stories, Ella went off at childish tangents, interrupting with questions about matters that had nothing to do with the story and forgetting what she had asked long before Scarlett could get the explanation out of her mouth.",
+      "short_gloss": "比较状语+多重复合分词长句",
+      "note": "前半句用 any longer than... 展开生活化比较；后半句以 even when 让步时间从句切入，主句后拖出 interrupting... 与 forgetting... 两个并列现在分词作伴随状语，内部还嵌套定语从句与时间从句 long before...，精准模拟孩童连珠炮般打断大人的节奏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p007",
+      "exact": "There was no getting around it.",
+      "short_gloss": "这事儿没法否认，铁板钉钉",
+      "note": "地道口语习惯句型，表示绕不过去、再不情愿也必须承认的客观事实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p008",
+      "exact": "Rebel Yell",
+      "short_gloss": "南部邦联冲锋战吼",
+      "note": "美国内战历史专有词：南方军队冲锋时发出的尖利高亢呐喊，据说能让北军闻风丧胆；怯懦的韦德只在梅兰妮家才敢发出这声吼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p008",
+      "exact": "abashed",
+      "short_gloss": "adj. 羞窘局促的，不好意思的",
+      "note": "作主语补足语，写两个男孩玩嗨了突然撞见严肃母亲时霎时收声、满脸窘迫的神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p010",
+      "exact": "fathom",
+      "short_gloss": "v. 摸透，彻底理解",
+      "note": "原为航海计量单位“英寻”（测水深），引申为“参透、琢磨明白”深奥之事，多用于否定句。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p012",
+      "exact": "biliousness",
+      "short_gloss": "n. 胆汁症，肠胃肝火不适",
+      "note": "19世纪医学与日常高频词，泛指恶心呕吐、食欲不振或脾气烦闷的躯体不适；斯嘉丽完全没料到自己怀了孕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p014",
+      "exact": "belle",
+      "short_gloss": "n. 社交名媛，倾城佳人",
+      "note": "法语借词（意为“美人”），19世纪美南庄园文化特指迷倒众生、舞会簇拥的大家闺秀，正合邦妮长大后的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p014",
+      "exact": "mesalliance",
+      "short_gloss": "n. 门不当户不对的低嫁联姻",
+      "note": "法语借词 mésalliance，专指旧贵族千金屈尊下嫁门第低微或名声狼藉之辈，体现了查尔斯顿外家根深蒂固的门第观念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p014",
+      "exact": "credit",
+      "short_gloss": "v. 轻信，信以为真",
+      "note": "熟词僻义：此处不是“赊账”或“归功于”，而是正式文体中作及物动词，指“相信流言”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p015",
+      "exact": "loath",
+      "short_gloss": "adj. 极不情愿的，厌恶的",
+      "note": "固定搭配 be loath to do sth.，文雅地表达老一辈淑女打心眼里不肯相信斯嘉丽真去守铺子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p015",
+      "exact": "in quite comfortable circumstances",
+      "short_gloss": "手头宽裕，家境相当殷实",
+      "note": "维多利亚时代体面阶层的委婉措辞：绝口不提俗气的“有钱”，而是用 comfortable circumstances 代指丰衣足食。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p015",
+      "exact": "point-blank",
+      "short_gloss": "adj. 直截了当的，当面逼问的",
+      "note": "原指火炮零仰角平射（弹道直奔目标不拐弯），比喻老太太们被逼急了当面直问、丝毫不留余地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p016",
+      "exact": "in trade",
+      "short_gloss": "从商做买卖（含旧贵族蔑称）",
+      "note": "19世纪英美老牌种植园世家讲究“靠土地收租体面，靠柜台算账丢人”，be in trade 在她们眼中几乎等于自降阶层。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p016",
+      "exact": "ruffian",
+      "short_gloss": "n. 恶徒，亡命暴徒",
+      "note": "老太太对阿奇的惊恐称呼，恰恰暴露了瑞德在查尔斯顿如何添油加醋地“吓唬”两位外家老小姐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p016",
+      "exact": "wrung",
+      "short_gloss": "v. 绞痛，揪紧（wring 过去式）",
+      "note": "原指用力拧干湿布，引申为痛苦把心拧成一团；老太太竟真信了瑞德装出来的“心如刀绞”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p016",
+      "exact": "He also admitted that you had some interest in a mill or mills (we did not press him on this, being most upset at this information which was news to us) that necessitated your riding about alone, or attended by a ruffian who, Captain Butler assures us, is a murderer.",
+      "short_gloss": "多层定语嵌套+括号插叙+插入语",
+      "note": "主干为 He admitted that...；第二个 that 跨过括号插叙回指前文的 interest，后接动名词复合结构 your riding about；末尾 who 引导定语从句修饰 ruffian，中间插入 Captain Butler assures us 增添老太太转述时的惊悸语气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p017",
+      "exact": "palming himself off on",
+      "short_gloss": "把假面孔兜售给，冒充蒙骗",
+      "note": "源自扑克魔术藏牌手法 palm off（暗中塞假牌），活画出瑞德在外家两位姑妈面前装乖卖惨的恶作剧嘴脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p017",
+      "exact": "harrowing",
+      "short_gloss": "v. 惊吓折磨，令……毛骨悚然",
+      "note": "原指用铁耙狠狠翻犁土地，此处写出瑞德故意挑最耸人听闻的细节去折腾老太太脆弱的神经。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p021",
+      "exact": "by the scruff",
+      "short_gloss": "拎着后颈皮",
+      "note": "scruff 指猫狗颈背松弛的皮肉；幼儿把小猫拎起来献宝的憨态跃然纸上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p024",
+      "exact": "impervious",
+      "short_gloss": "adj. 无动于衷的，油盐不进的",
+      "note": "原指水火不透、无法穿透，此处写瑞德那张看不出喜怒的冷硬面孔让斯嘉丽无从试探。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p025",
+      "exact": "landing",
+      "short_gloss": "n. 楼梯平台，楼梯转角平地",
+      "note": "熟词僻义：建筑词汇，指楼梯上下两段之间的休息平台——正是这个半空平台成了接下来悲剧发生的舞台。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p026",
+      "exact": "bobbing a curtsy",
+      "short_gloss": "利落屈膝行了个礼",
+      "note": "bob 作动词指短促上下一蹲身；老仆玛咪见了男主人不敢怠慢，顺手屈膝致意后匆匆带走孩子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p026",
+      "exact": "appraising",
+      "short_gloss": "v. 上下审视，冷冷估量",
+      "note": "原指对古董或货品估值定价，此处写瑞德像挑剔商人般淡漠地打量妻子的脸色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p027",
+      "exact": "wanness",
+      "short_gloss": "n. 苍白病容，毫无血色",
+      "note": "由形容词 wan（苍白倦容）派生，瑞德明知故问地拿她毫无血色的脸打趣，瞬间点燃斯嘉丽的火气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p028",
+      "exact": "venom",
+      "short_gloss": "n. 毒液，深沉怨毒",
+      "note": "本指毒蛇分泌的毒液，此处形容斯嘉丽眼中淬着不加掩饰的仇恨与恶意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p032",
+      "exact": "newel post",
+      "short_gloss": "n. 楼梯主柱，扶手端柱",
+      "note": "维多利亚洋房楼梯顶端或底端用来支撑扶手的粗壮雕花立柱；斯嘉丽死死攥住雕着狮头的柱顶以强压扑上去抓花他脸的冲动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p032",
+      "exact": "rake",
+      "short_gloss": "v. 狠狠抓挠，划过",
+      "note": "名词指农具长柄钉耙，作动词喻指用尖利指甲像铁耙一样抓破对方脸皮，恨意极具画面冲击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p033",
+      "exact": "cad",
+      "short_gloss": "n. 卑劣无赖，下流混蛋",
+      "note": "19世纪英美上流社会骂男人的重话，专指全无绅士荣誉感、专门欺侮女人的无耻之徒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p034",
+      "exact": "swarthy",
+      "short_gloss": "adj. 黝黑的，深棕肤色的",
+      "note": "文学高频人物描摹词，全书多次用来刻画瑞德常年风吹日晒、略带海盗野性的深色面庞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p037",
+      "exact": "miscarriage",
+      "short_gloss": "n. 流产，小产",
+      "note": "既是医学名词“流产”，也是全书最具杀伤力的一句毒言——瑞德本是赌气冷嘲，却在几秒后亲眼见证它应验。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p037",
+      "exact": "\"Cheer up,\" he said, turning from her and starting up the stairs, \"maybe you'll have a miscarriage.\"",
+      "short_gloss": "致命毒言：气话触发坠楼悲剧",
+      "note": "瑞德出于妒恨与受创自尊说出这句生平最残忍的冷笑，彻底激怒斯嘉丽扑上前厮打，直接引发下一秒坠楼流产与两人几乎无法挽回的裂痕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p038",
+      "exact": "ward her off",
+      "short_gloss": "抬手格挡，推开防身",
+      "note": "动词短语 ward off 表示“架开攻击、挡住来势”；瑞德本能的一挡却阴差阳错令站在打蜡台阶边缘的斯嘉丽失去重心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p039",
+      "exact": "forlorn",
+      "short_gloss": "adj. 孤苦绝望的，凄凉无助的",
+      "note": "比 lonely 更有“被世界遗弃、求助无门”的苍凉感，写尽向来天不怕地不怕的斯嘉丽首次病危时的脆弱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p039",
+      "exact": "pain racked",
+      "short_gloss": "adj. 剧痛撕扯煎熬的",
+      "note": "rack 原指中世纪将囚犯四肢拉扯脱臼的刑具，与 pain 连用形象形容全身仿佛在酷刑架上反复受折磨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p039",
+      "exact": "pinchers",
+      "short_gloss": "n. 铁钳，老虎钳",
+      "note": "美式拼写变体（常见作 pincers），文中喻指像恶魔烧红铁钳般一下下掐扯肉体的阵痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p039",
+      "exact": "regain grip on herself",
+      "short_gloss": "重新稳住心神，恢复自控",
+      "note": "比喻像死死抓牢缆绳一样拉住涣散的意志力，展现肉体剧痛反复碾压精神的窒息节奏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p039",
+      "exact": "her whole body was given over to demons who plucked at her with hot pinchers and sawed on her with dull knives and left her, for short intervals, so drained of strength that she could not regain grip on herself before they returned.",
+      "short_gloss": "修辞点睛：恶魔酷刑喻写尽剧痛",
+      "note": "把无形的内伤与流产剧痛化身为一群挥舞烧红铁钳与钝锯的恶魔，在“施虐—暂歇—卷土重来”的节奏里让读者感同身受。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "暗喻具象化",
+        "感官痛觉"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "超现实具象暗喻",
+            "长句呼吸节奏"
+          ],
+          "plain_rewrite": "Her entire body hurt terribly in waves, leaving her too weak to recover between them.",
+          "why_it_works": "hot pinchers（烧红铁钳猛掐）对准锐痛，dull knives（钝刀慢锯）对准漫长撕裂感；再用 so drained... that... 拉出喘息的间隙，紧接着 before they returned 又把绝望合拢，痛感极具实体压迫力。",
+          "takeaway": "描写剧烈病痛时，用具体的器械动词（pluck、saw）配合间歇时间的失控感，比“非常疼”有力十倍。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p040",
+      "exact": "pang",
+      "short_gloss": "n. 一阵揪心刺痛，剧痛",
+      "note": "多指心头猛地一抽的悔恨或哀痛，此处既叠合肉体痛感，也指得知痛失爱子时的失落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p040",
+      "exact": "Strange, what a pang it had been even in her pain, to know that she would not have this child. Stranger still that it should have been the first child she really wanted.",
+      "short_gloss": "心理顿悟：唯一期盼之子竟没了",
+      "note": "斯嘉丽婚前曾对前面三个孩子百般嫌弃或疏远，偏偏这第四个在瑞德激情与余温中孕育的孩子是她头一次真正期待的——命运的残酷反讽令她骤然心碎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p041",
+      "exact": "bring herself to",
+      "short_gloss": "下定决心做，拉下脸去",
+      "note": "高频地道搭配，多用于否定句（could not bring herself to），精准写出了她嘴硬心软、濒死也不肯低头开口叫瑞德名字的骄傲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p042",
+      "exact": "brusque",
+      "short_gloss": "adj. 粗率简短的，雷厉风行的",
+      "note": "法语源形容词，形容医术果断却不耐烦寒暄的作风，极符合战地老军医米德大夫的声口。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p042",
+      "exact": "tiptoes",
+      "short_gloss": "n. 踮着脚尖的轻碎脚步",
+      "note": "借代用法：以走廊里“踮起脚尖的脚步”指代屋外既焦急又不敢惊扰病人的众人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p042",
+      "exact": "Her last memory of him was how he looked as he picked her up in the dark hall at the bottom of the steps, his face white and wiped clean of all save hideous fear, his voice hoarsely calling for Mammy.",
+      "short_gloss": "表语从句+双独立主格特写",
+      "note": "主句系动词 was 后接 how 引导表语从句并套用 as 时间从句；末尾连续两个独立主格结构（his face white and wiped clean... / his voice hoarsely calling...）如同电影特写镜头，定格瑞德面具碎裂的惨白神情；注意 save 此处作介词表“除了”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p044",
+      "exact": "receded",
+      "short_gloss": "v. 渐渐退去，淡出",
+      "note": "原指潮水退潮或人影后撤，此处写梅兰妮握住她的手后，死亡与恐惧像潮水般悄然退开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p044",
+      "exact": "recurrent",
+      "short_gloss": "adj. 反复袭来的，周期发作的",
+      "note": "由 re-（再次）+ curr-（奔跑）构成，准确描述高烧与产痛记忆交错时一波接一波卷土重来的剧痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p044",
+      "exact": "Melly was having a baby and the Yankees were coming. The town was afire and she must hurry, hurry. But Melly was having a baby and she couldn't hurry.",
+      "short_gloss": "修辞点睛：高烧谵妄中的战火闪回",
+      "note": "短促急迫的短句与叠词 hurry, hurry 重现意识错乱的时空折叠，把今夜濒死之痛瞬间拉回当年围城夜护送梅兰妮逃难的过命记忆。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "意识流闪回",
+        "短句叠词"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "自由间接引语",
+            "重复急迫节奏"
+          ],
+          "plain_rewrite": "In her feverish confusion, Scarlett thought she was back in the burning Atlanta of the war, trying to help Melanie give birth.",
+          "why_it_works": "全句不用“她幻想着”作外在提示，直接切入斯嘉丽混沌的脑内独白：两遍 Melly was having a baby 形成困兽打转般的焦灼，hurry, hurry 的急促呼号与 couldn't hurry 的无力瘫软形成撕裂感，暗暗点出全书最深的患难羁绊。",
+          "takeaway": "写角色陷入高烧或梦魇时，撤掉外部解释词，直接用短句和词组重复模拟其受困打转的思维回路。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p045",
+      "exact": "depot",
+      "short_gloss": "n. 火车总站，军需转运站",
+      "note": "美国南方铁路常用词（读音 /ˈdiːpoʊ/），指1864年亚特兰大围城战期间堆满伤兵的中心火车站；米德大夫本尊正对应了这段历史创伤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p045",
+      "exact": "Delirious",
+      "short_gloss": "adj. 神志不清的，说胡话的",
+      "note": "医学与小说常用词，专指高烧、休克或剧痛引发的精神错乱与胡言乱语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p046",
+      "exact": "futile",
+      "short_gloss": "adj. 徒劳无益的，瞎忙乱的",
+      "note": "写皮蒂姑妈一慌神便乱挥双手哭闹、帮不上半点忙的窘态，与梅兰妮一双冰凉镇定的手形成鲜明反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p047",
+      "exact": "fretfully",
+      "short_gloss": "adv. 焦躁委屈地，哭唧唧地",
+      "note": "形容孩童或重病人因为虚弱难受而反复抱怨哭喊的神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p047",
+      "exact": "sprawled",
+      "short_gloss": "v. 摊开四肢趴卧，颓然瘫倒",
+      "note": "极富失态感的动作词：向来讲究体面风度的瑞德竟醉醺醺地瘫趴在地板上哭泣，瞬间揭开剧烈心理崩塌的冰山一角。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p048",
+      "exact": "tumbled",
+      "short_gloss": "adj. 翻搅凌乱的，皱成一团的",
+      "note": "熟词僻义：非“跌倒”，在描写卧具时指床单被褥反复辗转压得乱七八糟、无人整理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p048",
+      "exact": "gaunt",
+      "short_gloss": "adj. 枯瘦脱形的，面颊深陷的",
+      "note": "比 thin 更有惊心动魄的憔悴感，几天茶饭不思便让高大威猛的瑞德在梅兰妮眼前瘦了一圈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p049",
+      "exact": "He looked so like a damned soul waiting judgment-- so like a child in a suddenly hostile world.",
+      "short_gloss": "修辞点睛：罪魂与孤童的双重明喻",
+      "note": "破折号两端的意象落差巨大——既是地狱门前候审的罪人，又是天地陡变后惶然无依的小孩，一把道尽梅兰妮眼中的瑞德。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "双重明喻",
+        "视角反差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差双喻并置",
+            "视点人物投射"
+          ],
+          "plain_rewrite": "He looked both terrified of punishment and utterly helpless, just like a small child.",
+          "why_it_works": "先用 damned soul waiting judgment 写尽瑞德内心的道德自审与惊惧，再用破折号自然转成 a child in a suddenly hostile world——既点出了铁汉崩塌后的脆弱，也无缝过渡到下句梅兰妮“把众生皆视为孩童”的母性视角。",
+          "takeaway": "在双喻并列时，前半句立住人物自身的处境，后半句转入观察者特有的审美视角，能一举完成人物刻画与视角切换。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p050",
+      "exact": "reeked with",
+      "short_gloss": "弥漫着刺鼻的……味",
+      "note": "动宾搭配，专指令人窒息或作呕的浓烈气味（如酒臭、烟味）扑面而来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p050",
+      "exact": "glazed",
+      "short_gloss": "adj. 呆滞空洞的，像蒙了釉的",
+      "note": "原指瓷器表面光亮冰冷的釉层，形容极度醉酒或精疲力竭时双目无神、死死定住的僵硬目光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p053",
+      "exact": "suave",
+      "short_gloss": "adj. 圆滑老练的，从容温雅的",
+      "note": "法语源词，常用于修饰久经世故、谈吐滴水不漏的上流男士；瑞德平日愈是圆滑莫测，此刻掩面痛哭就愈显震撼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p054",
+      "exact": "frantic",
+      "short_gloss": "adj. 狂乱的，绝望抓狂的",
+      "note": "源自希腊语“狂乱”，描述濒临崩溃之人如溺水抓稻草般死死勒紧梅兰妮裙摆的手劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p055",
+      "exact": "There! There!",
+      "short_gloss": "好了好了，没事了（轻声哄慰）",
+      "note": "英语最经典温柔的哄慰叠词，如同母亲怀抱受惊幼儿时拍背的呢喃；梅兰妮对待崩溃的瑞德完全如同哄抱受委屈的孩子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p056",
+      "exact": "babbling",
+      "short_gloss": "v. 语无伦次地倾吐，呢喃倾诉",
+      "note": "原指婴儿咿呀学语或溪水潺潺，此处形容酒醉神乱后失去自控、断断续续吐露隐秘的喃喃告解。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p056",
+      "exact": "baring himself",
+      "short_gloss": "剥去伪装，赤裸裸剖白内心",
+      "note": "bare 作及物动词表“袒露、剥开”，瑞德生平第一次毫不设防地把最阴暗丑陋的私心摊开在别人眼前。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p056",
+      "exact": "muffled",
+      "short_gloss": "adj. 闷沉低哑的，被捂住的",
+      "note": "因把头深深埋在梅兰妮裙褶间说话，声音时而被布料闷住、模糊发沉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p056",
+      "exact": "abasement",
+      "short_gloss": "n. 自贬自辱，低头忏悔",
+      "note": "书面宗教色彩词汇，指抛弃一切体面尊严、把自己踩到尘埃里的极度自我贬损。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p056",
+      "exact": "modesty",
+      "short_gloss": "n. 贞静端庄，闺房羞耻心",
+      "note": "熟词僻义：并非现代常用的“谦虚”，在19世纪语境中专指端庄淑女听到房帷秘事时本能升起的羞怯与脸红。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p056",
+      "exact": "At her words, his grip tightened and he began speaking rapidly, hoarsely, babbling as though to a grave which would never give up its secrets, babbling the truth for the first time in his life, baring himself mercilessly to Melanie who was at first, utterly uncomprehending, utterly maternal.",
+      "short_gloss": "三重分词伴随+虚拟喻体+平行补语",
+      "note": "began speaking 后连续三个现在分词短语（babbling... / babbling... / baring...）层层递进倾诉节奏；其中 as though to a grave... 借定语从句隐喻梅兰妮的口风严密如坟墓；末尾定语从句用双重 utterly... 并列收束，凸显梅兰妮“浑然不懂却满怀母爱”的纯善。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p057",
+      "exact": "torrent",
+      "short_gloss": "n. 汹涌奔流，急流倾泻",
+      "note": "比喻积郁数月甚至数年的苦水一旦打开闸门便如山洪倾泻、势不可挡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p057",
+      "exact": "outpouring",
+      "short_gloss": "n. 倾吐宣泄，情感迸发",
+      "note": "合成名词，与 torrent 连用强化压抑已久的真话一发不可收拾的失控感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p059",
+      "exact": "beside yourself",
+      "short_gloss": "狂乱失常，急疯了头",
+      "note": "经典习语（仿佛魂魄被挤出身体站在自己身旁），表示因极度惊痛或愧疚而神志失常。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p063",
+      "exact": "fit",
+      "short_gloss": "adj. 妥当体面的，宜入耳的",
+      "note": "熟词僻义：非指“健壮”或“合身”，而是19世纪淑女用来制止失礼言谈的委婉词——“这种闺房私事实在有失体统、不堪入耳”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p069",
+      "exact": "writhing",
+      "short_gloss": "v. 痛苦扭动，煎熬翻滚",
+      "note": "动词 writhe 的现在分词，多写生物临死前或剧痛中的扭曲挣扎，此处形容瑞德埋在膝头承受良心煎熬的黑发头颅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p069",
+      "exact": "recoiled",
+      "short_gloss": "v. 骇然退缩，本能弹开",
+      "note": "原指枪炮开火后的后坐力猛退，此处精确捕捉梅兰妮骤然惊觉眼前人竟藏着冷酷一面时的生理性退缩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p069",
+      "exact": "predatory",
+      "short_gloss": "adj. 掠食性的，凶狠捕猎般的",
+      "note": "阳光突然照出那双粗壮多毛大手背后的野兽气息，与梅兰妮一贯认知的文明礼教世界猛烈冲撞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p069",
+      "exact": "twined",
+      "short_gloss": "v. 缠绕紧绞，纠结勾住",
+      "note": "原指藤蔓攀缠，此处反差感极强：那双刚才还像猛兽利爪般的手，此刻却像无助藤蔓般死死绞着她的裙裾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p069",
+      "exact": "The afternoon sun streamed in through the open window and suddenly she saw, as for the first time, how large and brown and strong his hands were and how thickly the black hairs grew along the backs of them. Involuntarily, she recoiled from them. They seemed so predatory, so ruthless and yet, twined in her skirt, so broken, so helpless.",
+      "short_gloss": "修辞点睛：手部特写显兽性与破碎",
+      "note": "一束午后阳光忽然照亮男人多毛粗大的手背，在“残忍捕食”与“碎裂无助”两组极端对立的形容词并置里，尽显瑞德半生冷酷与一腔孤勇的矛盾本质。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "局部特写",
+        "矛盾并置"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "光影局域特写",
+            "反义词对偶"
+          ],
+          "plain_rewrite": "In the sunlight, she suddenly noticed his big hairy hands and felt scared of how cruel yet helpless he looked.",
+          "why_it_works": "光影的切入让梅兰妮的视野从混浊情绪骤然聚焦到“手背的黑毛与肤色”这一生理细节；紧接着 so predatory, so ruthless 与 so broken, so helpless 形成强烈张力，短短两拍便把瑞德强悍外表下的毁灭与柔弱全部托出。",
+          "takeaway": "刻画复杂角色的矛盾性格时，把镜头推向一个具体身体部位（如一双手），再赋予它截然相反的两组质感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p070",
+      "exact": "sensible",
+      "short_gloss": "adj. 头脑清醒的，理智的",
+      "note": "核心辨析词（莫与 sensitive“敏感”混淆）：梅兰妮认定瑞德一向精明理智，绝不可能去信全城荒唐流言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p071",
+      "exact": "inconceivable",
+      "short_gloss": "adj. 无法想象的，绝不可能的",
+      "note": "由 in-（不）+ conceive（构想）+ -able 构成，精准交代梅兰妮为何不信残酷：因为她的世界观里压根不存在这号恶念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p071",
+      "exact": "humored",
+      "short_gloss": "v. 顺着哄，迁就安抚",
+      "note": "熟词僻义：作及物动词不是“幽默”，而是“迁就、顺着（病患或小孩的脾气）好好哄着”，以免刺激对方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p071",
+      "exact": "Melanie had never seen evil, never seen cruelty, and now that she looked on them for the first time she found them too inconceivable to believe.",
+      "short_gloss": "修辞点睛：纯洁心眼免疫人性之恶",
+      "note": "用简净如箴言的句式点破梅兰妮并非糊涂，而是她的灵魂从未沾染过恶与残忍，因此连亲耳听见也拒绝承认其存在。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人物警句",
+        "too...to结构"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "否定重复定调",
+            "全知警句升华"
+          ],
+          "plain_rewrite": "Because Melanie had no experience with evil or cruelty, she simply could not believe what she was hearing.",
+          "why_it_works": "先用两个 never seen 重重落锤，替她一生的澄澈做证；再用 now that 转入眼前直面人性阴暗的一刻，最后以 too inconceivable to believe 收尾——把“天真”升华为一种令邪恶本身也无地自容的纯净高度。",
+          "takeaway": "写极善之人不信恶时，不要把它写成“愚蠢”，而要写成“在她的生命经验里从未给恶留过坐标”。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p072",
+      "exact": "crooningly",
+      "short_gloss": "adv. 轻声哼哄地，温婉低语地",
+      "note": "源自动词 croon（低声轻哼摇篮曲或情歌），声音仿佛带着旋律般的温柔安抚力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p073",
+      "exact": "bloodshot",
+      "short_gloss": "adj. 眼白布满血丝的，通红的",
+      "note": "复合形容词，写透连日不睡加烈酒浇愁后充血骇人的双眸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p074",
+      "exact": "dog",
+      "short_gloss": "n. 卑劣畜生，无耻混蛋",
+      "note": "英美旧时剧作与小说中极重的人格自辱用语（I'm a dog），表达因逼迫妻子而产生的极度厌恶自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "luminous",
+      "short_gloss": "adj. 澄澈发光的，圣洁明净的",
+      "note": "常用来形容月光、圣像或眼眸中柔和而不刺目的光辉，赋予梅兰妮近乎圣母般的怜悯气息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "serenity",
+      "short_gloss": "n. 澄明宁静，泰然祥和",
+      "note": "比 calm 更深远高洁，形容灵魂不受污浊惊扰的安宁定力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "careering",
+      "short_gloss": "v. 失控狂奔，脱缰疾驰",
+      "note": "熟词僻义：与“职业生涯”无关，career 作动词意为“全速猛冲、横冲直撞”，此处喻指瑞德刹不住车的疯狂醉话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "trailed off",
+      "short_gloss": "（声音）渐弱直至哑然而止",
+      "note": "形象短语动词，如拖长的线头渐渐细微断掉，写出瑞德险些抖出阿什利名字前的悬崖勒马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "batting",
+      "short_gloss": "v. 急促眨动（眼睑）",
+      "note": "在美式口语中 bat one's eyes/lids 指快速眨眼，写瑞德强迫自己从酒精混沌中猛然清醒过来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "His passionate, drunken gaze met hers and he stopped, mouth open, as though for the first time he realized to whom he was speaking.",
+      "short_gloss": "独立主格+介词前置宾语从句",
+      "note": "stopped 后插出极简的独立主格 mouth open（双唇半张）定格惊愕一瞬；随后 as though 引导虚拟方式状语从句，并在 realized 后嵌入正式的介词前置宾语从句 to whom he was speaking，陡然拉回清醒庄重感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "exact": "the innocence in the soft brown depths struck him like a blow in the face, clearing some of the alcohol out of his brain, halting his mad, careering words in mid-flight.",
+      "short_gloss": "修辞点睛：清眸如重拳打醒狂人",
+      "note": "最柔软的“纯真”竟化作“迎面一记重拳”，再以两个凌厉的现在分词（clearing... / halting...）将脱缰奔马般的狂言半空勒住，反差震撼。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "柔中见刚",
+        "飞矢悬停"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "软硬极端反差",
+            "双分词动态急停"
+          ],
+          "plain_rewrite": "Her innocent brown eyes shocked him back to his senses and stopped him from saying anything more.",
+          "why_it_works": "全句妙在力道反转：soft brown depths（柔润褐眸）与 innocence（纯真）看似毫无攻击力，动词却用 struck him like a blow in the face，带来生理震颤；随后两个分词像勒紧缰绳，把 careering words（脱缰狂言）生生截停在半空中（in mid-flight）。",
+          "takeaway": "写“被某种温柔品格震撼清醒”时，可以借用极具物理冲击力的动作词（如重拳、急刹）来制造反差张力。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 55,
+      "paragraph_id": "c56-p076",
+      "exact": "\"I'm a cad,\" he muttered, dropping his head tiredly back into her lap. \"But not that big a cad. And if I did tell you, you wouldn't believe me, would you? You're too good to believe me. I never before knew anybody who was really good. You wouldn't believe me, would you?\"",
+      "short_gloss": "全章落点：善念护秘密瑞德认输",
+      "note": "瑞德原本险些把“她爱的是阿什利”喊出口以求同归于尽，却被梅兰妮纯粹的善意折服而硬生生咽回；他生平第一次遇上“真正善良的人”，甘愿把秘密留给自己独自承受。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "毒誓成谶：流产冷嘲与失子剧痛",
+      "line_style": "solid",
+      "from_chapter": 55,
+      "from_pid": "c56-p037",
+      "from_exact": "\"maybe you'll have a miscarriage.\"",
+      "to_chapter": 55,
+      "to_pid": "c56-p040",
+      "to_exact": "Strange, what a pang it had been even in her pain, to know that she would not have this child.",
+      "note": "瑞德在楼梯转角赌气刺出的那句“或许你会流产”，几秒钟后随着斯嘉丽失足滚下楼梯便即刻应验，令斯嘉丽头一回痛失自己真心期盼的孩子，也让瑞德坠入无边自责。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "谵妄重叠：亚特兰大围城分娩夜闪回",
+      "line_style": "solid",
+      "from_chapter": 55,
+      "from_pid": "c56-p044",
+      "from_exact": "Melly was having a baby and the Yankees were coming. The town was afire and she must hurry, hurry.",
+      "to_chapter": 55,
+      "to_pid": "c56-p045",
+      "to_exact": "even if the soldiers at the depot did need him",
+      "note": "高烧谵妄将斯嘉丽拖回五年前亚特兰大沦陷前夕——当年正是她死守着临盆的梅兰妮、满城奔走寻找被火车站伤兵拖住的米德大夫。生死迷离之际唯独呼唤梅兰妮，足见二人相依为命的深情。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "止于唇边：纯善眼神封住最后的真相",
+      "line_style": "solid",
+      "from_chapter": 55,
+      "from_pid": "c56-p074",
+      "from_exact": "She never has. She loves--",
+      "to_chapter": 55,
+      "to_pid": "c56-p076",
+      "to_exact": "And if I did tell you, you wouldn't believe me, would you?",
+      "note": "瑞德醉后暴怒时差一个名字就要撕破斯嘉丽与阿什利的隐秘真相，但一抬眼撞上梅兰妮清澈无瑕的怜惜，所有狂暴骤然消散——他终究替这两人守住了秘密。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 55,
+      "paragraph_id": "c56-p008",
+      "summary_zh": "对比镜像：怯生生的韦德与梅兰妮客厅里的“南部战吼”",
+      "note": "在亲妈面前局促不敢言的韦德，竟在梅兰妮的沙发前挥剑模仿“南部战吼”冲锋。作者借这场童趣盎然的“葛底斯堡游戏”，无声照出斯嘉丽多年只顾生计而疏离母职的代价。",
+      "tags": [
+        "亲子对比",
+        "人物反差"
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "paragraph_id": "c56-p038",
+      "summary_zh": "高潮转折：楼梯失足坠落与婚姻裂缝骤然撕开",
+      "note": "从冷嘲试探升级到恶毒咒骂，积压数月的怨毒在刚打过蜡的台阶边缘瞬间失控。这一摔不仅夺走斯嘉丽生平唯一真心想要的骨肉，也让这对怨偶的关系堕入冰窟。",
+      "tags": [
+        "情节高潮",
+        "危机爆发"
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "paragraph_id": "c56-p075",
+      "summary_zh": "纯善的力量：梅兰妮不辩一词却打醒瑞德",
+      "note": "面对酒气熏天、满口亵渎的瑞德，梅兰妮既没有道学家式的说教惊斥，也没有庸人的窃喜打探，只用清澈坚定的信赖照进他眼底。这份无瑕纯善如重击般令瑞德哑口认输。",
+      "tags": [
+        "人性光辉",
+        "灵魂震颤"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 55,
+      "title": "第 56 章导读：楼梯坠落与醉夜剖心",
+      "note_type": "summary",
+      "content": "### 本章脉络\n瑞德携邦妮离家三个月杳无音信，孤寂中的斯嘉丽猛然发现韦德与埃拉和自己日渐生疏，只有梅兰妮能走入孩子心扉。随后米德大夫诊出她再次怀孕——这竟成了她唯一打心底期盼的孩子；可未等她联络上瑞德，查尔斯顿姑妈来信指责她经商不守妇道，原来瑞德正扮演“殷勤受气的忠厚女婿”拿她取乐。\n\n瑞德与邦妮突然归来，楼梯平台重逢时夫妻二人言语相试、步步紧逼。斯嘉丽盛怒下脱口宣布有孕，瑞德妒火中烧反唇嘲讽，更吐出“或许你会流产”的毒言；斯嘉丽扑上去抓他却踩滑打蜡台阶滚落楼底，摔断肋骨并痛失胎儿。高烧谵妄中，她只记得当年围城战火里紧握梅兰妮的手；而走廊那头日夜枯守的瑞德终于在听到“她好了”时彻底决堤，醉倒在梅兰妮膝前倾诉起妒忌、粗暴与无人爱他的绝望。当他险些一口抖出斯嘉丽深爱阿什利时，梅兰妮清澈到不容置疑的温柔与“不肯相信”，让他甘愿独自咽下秘密。\n\n### 核心看点\n- **失衡的亲子与隐秘的母爱**：斯嘉丽生平第一次既妒忌梅兰妮会哄孩子，又真心渴望腹中这个新生命，然而醒来却已痛失所爱。\n- **毒舌反噬的悲剧**：瑞德用最尖刻的面具伪装脆弱，结果一句气话转眼应验，将自己推入近乎疯狂的自责。\n- **“真正的好人”如何渡化犬儒**：历尽世故、满口讽刺的瑞德面对高尚纯洁的梅兰妮时彻底缴械——梅兰妮拒绝相信恶，反而成了护住三人体面的最后防线。"
+    }
+  ]
+}

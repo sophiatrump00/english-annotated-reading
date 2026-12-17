@@ -1,13 +1,15 @@
 from __future__ import annotations
 
+import json
 import uuid
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Any
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
-from sqlalchemy import func, select
+from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from app.config import settings
@@ -16,8 +18,8 @@ from app.models import Annotation, Book, DEFAULT_PREFERENCES, Link
 from app.pipeline.epub_compiler import compile_canonical_epub3, extract_chapters_from_epub
 from app.pipeline.generator import generate_study_pack_for_chapters
 from app.pipeline.ingest import ingest_epub, ingest_pdf, ingest_txt_or_md, ingest_url
-from app.schemas import BookOut, BookPatch, FromUrlRequest, GenerateRequest
-from app.services.merge_service import smart_merge_study_pack
+from app.schemas import BookOut, BookPatch, FromTextRequest, FromUrlRequest, GenerateRequest
+from app.services.merge_service import smart_merge_study_pack, verify_and_merge_study_pack
 
 router = APIRouter(prefix="/api/books", tags=["books"])
 
@@ -51,6 +53,46 @@ def _book_to_out(db: Session, book: Book) -> BookOut:
         )
         or 0
     )
+    vocab_cats = ("vocab", "idiom", "nuance")
+    vocab_count = (
+        db.scalar(
+            select(func.count())
+            .select_from(Annotation)
+            .where(
+                Annotation.book_id == book.id,
+                Annotation.state != "deleted",
+                Annotation.category_key.in_(vocab_cats),
+            )
+        )
+        or 0
+    )
+    mastered_count = (
+        db.scalar(
+            select(func.count())
+            .select_from(Annotation)
+            .where(
+                Annotation.book_id == book.id,
+                Annotation.state != "deleted",
+                Annotation.category_key.in_(vocab_cats),
+                Annotation.mastery_level >= 3,
+            )
+        )
+        or 0
+    )
+    now = datetime.now(timezone.utc)
+    due_review_count = (
+        db.scalar(
+            select(func.count())
+            .select_from(Annotation)
+            .where(
+                Annotation.book_id == book.id,
+                Annotation.state != "deleted",
+                Annotation.category_key.in_(vocab_cats),
+                or_(Annotation.next_review_at.is_(None), Annotation.next_review_at <= now),
+            )
+        )
+        or 0
+    )
     return BookOut(
         id=book.id,
         title=book.title,
@@ -65,6 +107,9 @@ def _book_to_out(db: Session, book: Book) -> BookOut:
         annotation_count=ann_count,
         link_count=link_count,
         starred_count=starred_count,
+        vocab_count=vocab_count,
+        mastered_count=mastered_count,
+        due_review_count=due_review_count,
     )
 
 
@@ -75,6 +120,7 @@ def _persist_parsed_book(
     title_override: str | None = None,
     auto_generate: bool = True,
     llm_provider: str | None = None,
+    study_pack: dict[str, Any] | None = None,
 ) -> tuple[Book, dict]:
     book_id = uuid.uuid4()
     epub_path = settings.epubs_dir / f"{book_id}.epub"
@@ -97,7 +143,15 @@ def _persist_parsed_book(
     db.refresh(book)
 
     gen_stats: dict = {}
-    if auto_generate:
+    if study_pack is not None:
+        gen_stats = verify_and_merge_study_pack(
+            db=db,
+            book=book,
+            payload=study_pack,
+            verify_anchors=True,
+            origin_for_new="external",
+        )
+    elif auto_generate:
         chapters = extract_chapters_from_epub(epub_path)
         pack = generate_study_pack_for_chapters(chapters, generation_mode, provider_override=llm_provider)
         gen_stats = smart_merge_study_pack(db, book.id, pack, origin_for_new="external")
@@ -127,12 +181,25 @@ async def upload_book(
     pdf_engine: Annotated[str | None, Form()] = None,
     auto_generate: Annotated[bool, Form()] = True,
     llm_provider: Annotated[str | None, Form()] = None,
+    ann_file: UploadFile | None = File(None),
     db: Session = Depends(get_db),
 ):
     filename = file.filename or "upload.txt"
     raw = await file.read()
     if not raw:
         raise HTTPException(status_code=400, detail="Uploaded file is empty")
+
+    ann_payload: dict[str, Any] | None = None
+    if ann_file is not None:
+        ann_raw = await ann_file.read()
+        if ann_raw:
+            try:
+                parsed_ann = json.loads(ann_raw.decode("utf-8"))
+            except Exception as exc:
+                raise HTTPException(status_code=400, detail=f"Invalid .ann.json file: {exc}") from exc
+            if not isinstance(parsed_ann, dict):
+                raise HTTPException(status_code=400, detail="Invalid .ann.json file: JSON root must be an object")
+            ann_payload = parsed_ann
 
     ext = Path(filename).suffix.lower()
     if ext in {".txt", ".md", ".markdown"}:
@@ -150,8 +217,9 @@ async def upload_book(
         parsed_doc=parsed,
         generation_mode=mode,
         title_override=title,
-        auto_generate=auto_generate,
+        auto_generate=False if ann_payload is not None else auto_generate,
         llm_provider=llm_provider,
+        study_pack=ann_payload,
     )
     return {"book": _book_to_out(db, book), "generation": stats}
 
@@ -170,6 +238,30 @@ def create_book_from_url(req: FromUrlRequest, db: Session = Depends(get_db)):
         title_override=req.title,
         auto_generate=req.auto_generate,
         llm_provider=req.llm_provider,
+    )
+    return {"book": _book_to_out(db, book), "generation": stats}
+
+
+@router.post("/from-text")
+def create_book_from_text(req: FromTextRequest, db: Session = Depends(get_db)):
+    clean_text = (req.text or "").strip()
+    if not clean_text:
+        raise HTTPException(status_code=400, detail="Text content cannot be empty")
+    clean_title = (req.title or "").strip() or "Untitled Reading"
+    parsed = ingest_txt_or_md(clean_text.encode("utf-8"), f"{clean_title}.md", source_type="txt")
+    parsed.title = clean_title
+    if req.author.strip():
+        parsed.author = req.author.strip()
+
+    mode = "novel" if req.generation_mode == "novel" else "article"
+    book, stats = _persist_parsed_book(
+        db=db,
+        parsed_doc=parsed,
+        generation_mode=mode,
+        title_override=clean_title,
+        auto_generate=False if req.study_pack is not None else req.auto_generate,
+        llm_provider=req.llm_provider,
+        study_pack=req.study_pack,
     )
     return {"book": _book_to_out(db, book), "generation": stats}
 

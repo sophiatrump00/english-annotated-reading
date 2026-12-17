@@ -1,0 +1,1807 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p001",
+      "exact": "gloat over",
+      "short_gloss": "v. 幸灾乐祸地炫耀",
+      "note": "原指带着恶意满足感凝视或炫耀，此处写出亚特兰大民众把南军胜仗当作炫耀资本的狂热心态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p001",
+      "exact": "Yankee scalps",
+      "short_gloss": "n. 北佬头皮（战利品）",
+      "note": "典出北美边疆战争剥取敌军头皮示众的旧俗，此处比喻南方将捷报挂在嘴边炫耀，冷峻反衬随后“血的代价”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p001",
+      "exact": "However, there were the Confederate victories in Tennessee scored by General Morgan and General Forrest and the triumph at the Second Battle of Bull Run hung up like visible Yankee scalps to gloat over. But there was a heavy price on these scalps.",
+      "short_gloss": "修辞：头皮意象反讽胜仗",
+      "note": "前句用“挂出的北佬头皮”极写后方民众的虚荣狂热，后句短促转折，以“沉重标价”直接撕开胜利光环下的血腥现实。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "暗喻反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "边疆野蛮意象",
+            "长短句反差"
+          ],
+          "plain_rewrite": "People celebrated the Confederate victories in Tennessee and at Bull Run proudly, though these wins came at a huge cost in lives.",
+          "why_it_works": "平淡写法只交代“代价惨重”，原句却将捷报比作高悬炫耀的头皮，既凸显战时狂热背后的残酷本性，又靠下一句的骤然收束制造冷峻的讽刺感。",
+          "takeaway": "用略带野蛮气息的具象比喻承接风光战果，再以极简短句点出代价，反讽力度立现。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p002",
+      "exact": "levies",
+      "short_gloss": "n. 强行征调，征派",
+      "note": "战时军需部门向民间强制征收物资或税款，此处说明前线征调已严重挤压亚特兰大市民的日常餐桌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p002",
+      "exact": "hog meat",
+      "short_gloss": "n. 猪肉（南方口语）",
+      "note": "19世纪美国南方日常用语常以 hog meat 指代猪肉，与昂贵稀缺的牛羊肉对照，显出佐治亚本地自产的粗食底色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p003",
+      "exact": "whalebone stays",
+      "short_gloss": "n. 鲸须胸衣衬骨",
+      "note": "维多利亚时代女式紧身胸衣内嵌的弹性鲸须条，联邦军海上封锁收紧后，这类进口闺阁用品立刻成了紧俏奢侈品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p003",
+      "exact": "dear",
+      "short_gloss": "adj. 昂贵的，高价的",
+      "note": "熟词僻义：此处并非“亲爱的”，在旧式英语中与 scarce 并列，意为“价格高昂、买不起”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p003",
+      "exact": "butternut",
+      "short_gloss": "n./adj. 白胡桃褐色",
+      "note": "因灰色军呢染料断供，南方士兵改穿用白胡桃壳煮染的黄褐色粗纺土布军装，后来 Butternut 也成了南军官兵的代称。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p004",
+      "exact": "quinine",
+      "short_gloss": "n. 奎宁（退烧抗疟药）",
+      "note": "南北战争战地医院最致命缺口的特效药之一，南方本就多沼泽疟疾，封锁使其比黄金还难求。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p005",
+      "exact": "chrysalis",
+      "short_gloss": "n. 茧，蛹壳",
+      "note": "比喻 Scarlett 刚刚挣脱的沉闷寡居状态——对别人是漫长煎熬的丧服期，对她只是破茧重飞前的短暂蛰伏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p005",
+      "exact": "privations",
+      "short_gloss": "n. 物资匮乏，生活艰苦",
+      "note": "常用复数，指战争封锁带来的衣食日用短缺；在沉醉社交的 Scarlett 眼里，这些只是微不足道的小插曲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p006",
+      "exact": "inveigling",
+      "short_gloss": "v. 诱哄，巧言诱使",
+      "note": "搭配 inveigle sb. into doing sth.，带贬义或狡黠感，精准写出 Scarlett 一心爱着 Ashley 却照样设法套牢其他男人的虚荣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p007",
+      "exact": "antecedents",
+      "short_gloss": "n. 身世，家世背景",
+      "note": "考研熟词僻义：此处不作语法“先行词”，多用复数指一个人的过往履历与家族渊源，是战前南方社交极为看重的门槛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p007",
+      "exact": "Zouave",
+      "short_gloss": "n. 祖阿夫兵",
+      "note": "模仿法军北非轻步兵编制的志愿兵，穿灯笼裤、短坎肩、戴红毡帽，制服极具异域风情；来自新奥尔良的 Rene Picard 即属此类。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p007",
+      "exact": "Mrs. Merriwether, who had never kissed her husband until after the wedding ceremony, could scarcely believe her eyes when she caught Maybelle kissing the little Zouave, Rene Picard, and her consternation was even greater when Maybelle refused to be ashamed.",
+      "short_gloss": "句式：多层从句对比两代礼教",
+      "note": "主干由 and 连接两个并列分句；主语后插入 who 非限制性定语从句交代战前极度矜持的旧俗，再与后文两个 when 状语从句形成两代女性观念碰撞的喜剧反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p008",
+      "exact": "protracted",
+      "short_gloss": "adj. 拖延的，漫长的",
+      "note": "常修饰谈判、战争或如此处的旧式求爱流程，突出战前讲究循序渐进的繁文缛节在死亡威胁下已不合时宜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p008",
+      "exact": "prescribed",
+      "short_gloss": "v. 规定，定下规矩",
+      "note": "熟词僻义：并非医学“开处方”，此处指体面礼教为青年男女交往硬性规定的繁琐章程。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p008",
+      "exact": "headlong",
+      "short_gloss": "adv. 莽撞急切地",
+      "note": "原指“头朝前扑出去”，形象刻画原本该推辞三次的大家闺秀们，一听求婚就生怕错过般立刻扑上去答应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p009",
+      "exact": "equanimity",
+      "short_gloss": "n. 泰然自若，心平气和",
+      "note": "指面对混乱或不快仍保持镇定从容；Scarlett 能忍受血污医院，全因在里面找到了新的情场优势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p009",
+      "exact": "happy hunting ground",
+      "short_gloss": "n. 极佳猎场，狩猎乐土",
+      "note": "原指北美原住民传说中死后猎物丰饶的乐土，此处辛辣调侃 Scarlett 把满是虚弱伤兵的病房当成不费吹灰之力的俘获场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p010",
+      "exact": "belle",
+      "short_gloss": "n. 社交界头号美人",
+      "note": "源自法语“美人”，特指在舞会或一郡之中最受男子追捧、艳压群芳的未婚名媛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p010",
+      "exact": "a straw that would break the backs of",
+      "short_gloss": "n. 压垮…的最后一根稻草",
+      "note": "化用谚语 the last straw that breaks the camel's back，指若连黑纱孝服都脱掉，保守的 Pitty 和 Melanie 就彻底忍无可忍了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p010",
+      "exact": "discommode",
+      "short_gloss": "v. 使不便，打扰",
+      "note": "带19世纪古典书卷气的动词，意为“给某人添麻烦”；精准点出 Scarlett 所谓的好脾气全以不牺牲自己利益为前提。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p010",
+      "exact": "Scarlett was back again where she had been before she married Charles and it was as if she had never married him, never felt the shock of his death, never borne Wade.",
+      "short_gloss": "要点：新寡不改其贪欢本性",
+      "note": "点明 Scarlett 的心理复位：短短一年的婚姻、丧夫与产子对她几乎未留痕迹，她仍以未婚郡中美人自居，只是舞台从乡间扩到了战时亚特兰大。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p010",
+      "exact": "War and marriage and childbirth had passed over her without touching any deep chord within her and she was unchanged.",
+      "short_gloss": "修辞：三连人生巨变轻拂无痕",
+      "note": "以“战争、婚姻、分娩”三大足以重塑女性一生的事件作主语，却只落到“毫无波澜、原封不动”的结论，尽显她惊人的自我中心与钝感生命力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人物本质"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三连重磅名词并列",
+            "轻重强烈倒置"
+          ],
+          "plain_rewrite": "Even though she had been through war, marriage, and having a baby, none of those experiences changed her inner personality at all.",
+          "why_it_works": "普通改写用让步从句陈述事实，原句却让三件沉重的人生经历像微风一样 pass over her，再用“未曾拨动任何深沉心弦”收束，反衬出 Scarlett 内心的冷硬与纯粹的本能。",
+          "takeaway": "把本该改变人物的重大事件写成“擦身而过”，能一笔立住主角异于常人的性格底色。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p011",
+      "exact": "beaux",
+      "short_gloss": "n. 追求者，情郎（复数）",
+      "note": "beau 的法语式复数，是美国南方小说高频词，专指围在姑娘身边献殷勤的翩翩追求者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p012",
+      "exact": "lemon verbena sachet",
+      "short_gloss": "n. 柠檬马鞭草香囊",
+      "note": "19世纪南方主妇常置放于衣橱和裙袋中的干花香包；淡淡柠檬马鞭草香始终是 Ellen 温柔、圣洁母性的感官符号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p013",
+      "exact": "riding his own acres",
+      "short_gloss": "v. 亲自骑马巡视田地",
+      "note": "战前大种植园主多雇白人监工管田，如今因 Jonas Wilkerson 离职且人手断绝，连 Gerald 都得顶着烈日亲自下地督工。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p013",
+      "exact": "arch",
+      "short_gloss": "adj. 俏皮卖乖的，含情的",
+      "note": "熟词僻义：非名词“拱门”，作形容词指带点娇嗔挑逗或故作神秘的做作神态，活画 Suellen 借情歌显摆准婚约的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p013",
+      "exact": "well-nigh",
+      "short_gloss": "adv. 几乎，简直",
+      "note": "略带古雅文学腔的副词，等同于 almost，加强后文 unendurable 的夸张厌烦感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p017",
+      "exact": "danceables",
+      "short_gloss": "n. 舞会（南方旧称）",
+      "note": "19世纪美国南部常用的地方社交词，指气氛比正式宫廷大舞会更轻松、常为募捐或慰问士兵举办的跳舞聚会。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p017",
+      "exact": "lurked",
+      "short_gloss": "v. 潜伏，暗自作祟",
+      "note": "指隐秘却挥之不去的念头；Rhett 撞破她向 Ashley 表白的那一幕始终像阴影般潜伏在她心底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p018",
+      "exact": "baiting",
+      "short_gloss": "n. 故意挑衅，言语激怒",
+      "note": "原指斗兽场放狗撕咬困兽，转指用尖酸话语故意逗弄激怒某人；Rhett 每次精准踩中 Scarlett 的脾气死穴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p019",
+      "exact": "tilts",
+      "short_gloss": "n. 言语交锋，唇枪舌剑",
+      "note": "熟词僻义：原指中世纪骑士持长矛马上比武（joust/tilt），此处喻指两人不分高下却总是 Scarlett 落败的嘴仗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p019",
+      "exact": "preempted",
+      "short_gloss": "v. 抢先占据，理所当然霸占",
+      "note": "形容 Rhett 毫不客气、仿佛天经地义般抢占她身旁座位的霸道派头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p019",
+      "exact": "musicale",
+      "short_gloss": "n. 家庭小型音乐沙龙",
+      "note": "源自法语，指在私人府邸客厅举办的半正式声乐与钢琴聚会，是南方淑女展示才艺的重要舞台。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p019",
+      "exact": "bland",
+      "short_gloss": "adj. 漫不经心却厚颜的",
+      "note": "此处并非“平淡无味”，而是指 Rhett 笑眯眯、一脸无辜却傲慢挑衅的厚脸皮神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p019",
+      "exact": "impudence",
+      "short_gloss": "n. 放肆，厚颜无礼",
+      "note": "指毫无敬畏或顾忌的放肆举止，但正是这种不买账的调皮无赖劲让 Scarlett 忍不住发笑原谅他。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p020",
+      "exact": "subdue",
+      "short_gloss": "v. 制服，降服",
+      "note": "常用于驯服烈马或征服敌人，暗示两人之间并非温情爱慕，而是势均力敌的支配欲较量。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p020",
+      "exact": "There was something breathtaking in the grace of his big body which made his very entrance into a room like an abrupt physical impact, something in the impertinence and bland mockery of his dark eyes that challenged her spirit to subdue him.",
+      "short_gloss": "修辞：以物理撞击写男性压迫感",
+      "note": "连用两个 something 排比，先把高大身躯的优雅喻为骤然的“物理撞击”，再将眼神戏谑化作对她好胜心的战书，瞬间拉满性张力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "感官通感"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "身体撞击通感",
+            "双重 something 排比"
+          ],
+          "plain_rewrite": "His large, graceful body drew everyone's attention as soon as he walked in, and his mocking dark eyes made Scarlett want to conquer him.",
+          "why_it_works": "普通表达只写“吸引注意力”，原句却让人的出场像一次实质性的空气震荡（abrupt physical impact），既凸显 Rhett 异于南方瘦弱文雅绅士的粗粝魅力，又为后文两人斗法定下基调。",
+          "takeaway": "用物理冲击感来具象化角色的气场压迫，比单纯形容“英俊高大”更有画面震撼力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p022",
+      "exact": "fusty",
+      "short_gloss": "adj. 闷腐的，陈旧迂腐的",
+      "note": "原指久不通风的霉味，此处形容 Pitty 姑妈那座处处讲究体面的老宅在 Rhett 浓烈男性荷尔蒙对比下显得苍白陈腐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p022",
+      "exact": "in a flutter and a ferment",
+      "short_gloss": "prep. 既慌乱又躁动兴奋",
+      "note": "双头韵成语搭配：flutter 写小鸟扑腾般的受惊心慌，ferment 写发酵般的躁动期待，活脱脱画出 Pitty 的少女心作祟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p023",
+      "exact": "edict",
+      "short_gloss": "n. 敕令，禁令",
+      "note": "原指君王颁布的官方诏令，此处带有戏谑意味，比喻 Charleston 社交圈封杀 Rhett 时的森严排外。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p023",
+      "exact": "moral stamina",
+      "short_gloss": "n. 道德定力，坚持的骨气",
+      "note": "stamina 原指体力耐力，与 moral 连用幽默反讽 Pitty 在甜蜜礼盒面前软绵绵毫无原则可言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p023",
+      "exact": "While Pitty knew Ellen would disapprove of his calls on her daughter, and knew also that the edict of Charleston banning him from polite society was not one to be lightly disregarded, she could no more resist his elaborate compliments and hand kissing than a fly can resist a honey pot.",
+      "short_gloss": "句式：让步嵌套＋比较结构",
+      "note": "前半句 While 让步从句内嵌两个平行 knew 宾语从句及分词定语 banning him...；主句用 no more...than...（正如…一样无法抗拒），将姑妈比作扑向蜜罐的苍蝇，喜感十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p025",
+      "exact": "blighted",
+      "short_gloss": "v. 摧残，使黯淡枯萎",
+      "note": "原指植物遭病虫枯萎；善良天真的 Melanie 擅自脑补出“情伤摧毁了 Rhett 的纯良”这一浪漫苦情剧本。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p025",
+      "exact": "credit",
+      "short_gloss": "v. 相信，信以为真",
+      "note": "考研熟词僻义：作动词可表“相信某事存在或真实”（could scarcely credit its existence），常用于否定句。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p025",
+      "exact": "And, instead of turning her against him, it only made her more timidly gracious toward him because of her indignation at what she fancied was a gross injustice done him.",
+      "short_gloss": "句式：插入名从＋后置定语",
+      "note": "介词 at 后接 what 引导的宾语从句，其中 she fancied 为主谓插入语（“她自以为是的”），结尾 done him 为过去分词短语作 injustice 的后置定语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p026",
+      "exact": "insolence",
+      "short_gloss": "n. 傲慢放肆，轻狂无礼",
+      "note": "比 rudeness 更强调居高临下的挑衅感，描述 Rhett 目光打量 Scarlett 时毫不遮掩的占有欲与轻蔑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p026",
+      "exact": "appraisal",
+      "short_gloss": "n. 审视评估，打量估价",
+      "note": "原指对商品或房产的估价，用在男女眼神上令人如坐针毡，难怪 Scarlett 觉得自己像被剥光衣服待价而沽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p027",
+      "exact": "petulantly",
+      "short_gloss": "adv. 赌气地，耍小脾气地",
+      "note": "写出 Scarlett 因被冷落而压不住醋意、带着孩子气的抱怨神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p028",
+      "exact": "inscrutable",
+      "short_gloss": "adj. 高深莫测，难窥心思",
+      "note": "形容面孔像面具般让人猜不透心思；Rhett 对 Ashley 并无敬意，面对 Melanie 却收起毒舌礼貌应承。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p028",
+      "exact": "exalted",
+      "short_gloss": "adj. 崇高的，评价极高的",
+      "note": "常含“捧上神坛”的尊崇意味；此处用否定式点明 Rhett 对 Ashley 所谓骑士风度并不买账。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p029",
+      "exact": "cocks his eyebrow up",
+      "short_gloss": "v. 挑起一边眉毛（戏谑）",
+      "note": "cock 表“斜竖起、歪着”，挑眉加似笑非笑是 Rhett 提醒 Scarlett “别忘了我知道你那点秘密”的无声威胁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p032",
+      "exact": "presume",
+      "short_gloss": "v. 放肆僭越，自作多情",
+      "note": "熟词僻义：不只是“假定”，旧式礼仪中常作不及物动词斥责他人越界或自作多情（“少在那儿自作多情！”）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p033",
+      "exact": "If I am 'nicer' to Mrs. Wilkes, it is because she deserves it. She is one of the very few kind, sincere and unselfish persons I have ever known.",
+      "short_gloss": "要点：白瑞德唯一敬重媚兰",
+      "note": "揭示全书最微妙的三角张力：玩世不恭的浪子 Rhett 唯独对善良真诚的 Melanie 怀有真挚敬意，并以此反衬 Scarlett 的虚伪娇纵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p036",
+      "exact": "harping",
+      "short_gloss": "v. 唠叨不休，老调重弹",
+      "note": "常构成 harp on/about，原意为单调反复弹拨竖琴，喻指抓住别人过去一件丑事反复翻旧账。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p037",
+      "exact": "bric-a-brac",
+      "short_gloss": "n. 零碎摆设，瓷器小玩意",
+      "note": "法语借词，泛指客厅壁炉架上摆放的花瓶、瓷偶等小古董，特指 Twelve Oaks 书房里被 Scarlett 摔碎的花瓶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p039",
+      "exact": "drill a dime",
+      "short_gloss": "v. 枪打十美分硬币（神枪）",
+      "note": "drill 表精准打穿小孔，19世纪男子常以“五十步外打穿一角银币”夸耀决斗枪法，劝 Scarlett 别不知死活寻衅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p039",
+      "exact": "for your pains",
+      "short_gloss": "prep. 白费力气，自讨苦吃",
+      "note": "带讽刺意味的固定搭配，常指费尽心思或逞强出头却只换来苦果或丧命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p042",
+      "exact": "drawling",
+      "short_gloss": "adj. 懒洋洋拖长腔调的",
+      "note": "典型美国南方上流男子的慢语速拖音，从 Rhett 嘴里说出来更添几分居高临下的慵懒戏谑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p042",
+      "exact": "impregnable",
+      "short_gloss": "adj. 攻不破，无懈可击的",
+      "note": "原指坚不可摧的堡垒，此处形容 Rhett 坦然承认自己是坏蛋、彻底免疫羞耻感的铜墙铁壁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p042",
+      "exact": "veracity",
+      "short_gloss": "n. 诚实度，真实性",
+      "note": "正式书面名词，意为“说真话的品行”；越是撒谎精越急于标榜诚实，与后文三个对称排比共同讽刺世俗伪善。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p042",
+      "exact": "Her weapons of scorn, coldness and abuse blunted in her hands, for nothing she could say would shame him. It had been her experience that the liar was the hottest to defend his veracity, the coward his courage, the ill-bred his gentlemanliness, and the cad his honor.",
+      "short_gloss": "修辞：卷刃暗喻与四组伪善排比",
+      "note": "先写轻蔑与辱骂的利器在对方胸甲前卷刃，再以四组省去重复动词的四联排比总结常情，反衬 Rhett 无耻到底的绝对优势。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比省略"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "兵器卷刃隐喻",
+            "四联递进省略排比"
+          ],
+          "plain_rewrite": "Her insults had no effect on him because he felt no shame, whereas most dishonest or cowardly people furiously defend the virtues they lack.",
+          "why_it_works": "省略后面三个分句的 was the hottest to defend 让语言节奏疾如鼓点，把“越缺什么越炫耀什么”的社交伪善剥得一干二净，也点破 Rhett 不按套路出牌的恐怖之处。",
+          "takeaway": "在连续排比中省略相同谓语，只保留“主语+宾语”核心对立项，句势会陡然凌厉。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p043",
+      "exact": "unheralded",
+      "short_gloss": "adv. 毫无预告，悄然而至",
+      "note": "herald 指报信官/先声，unheralded 写出 Rhett 行踪飘忽、不打招呼也不辞而别的浪子做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p044",
+      "exact": "titillating",
+      "short_gloss": "adj. 撩人心弦，微带刺激",
+      "note": "指既有点禁忌又让人忍不住偷窥好奇的暧昧刺激感，正是 Rhett 的坏名声对深闺少女的致命吸引力所在。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p044",
+      "exact": "loose with women",
+      "short_gloss": "adj. 男女关系放荡不羁的",
+      "note": "19世纪委婉指代私生活不检点、风流成性；而天真的亚特兰大闺秀们甚至搞不清“放荡”具体指什么。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p045",
+      "exact": "elicited",
+      "short_gloss": "v. 套出，打听引出",
+      "note": "常指通过追问或试探引出原本不公开的信息，写出主妇们互通书信深挖 Rhett 黑历史的八卦热情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p045",
+      "exact": "a ramrod for a backbone",
+      "short_gloss": "n. 如枪通条般硬直的脊梁",
+      "note": "ramrod 是前膛枪塞弹药的铁杆通条，比喻老 Butler 先生固执刚硬、宁折不弯的旧派清教徒做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p045",
+      "exact": "stricken his name from",
+      "short_gloss": "v. 将他从…中彻底除名",
+      "note": "stricken 是 strike 的古雅过去分词；旧时美国南部家庭在族谱《圣经》扉页登记子嗣，除名意味着永久断绝父子关系。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p045",
+      "exact": "savory",
+      "short_gloss": "adj. 正派光彩的，体面的",
+      "note": "熟词僻义：除了“咸香开胃”，此处用于否定句（none too savory）表示品行或名声“绝不光彩、很臭”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p045",
+      "exact": "Scrapes",
+      "short_gloss": "n. 桃色麻烦，惹出的祸端",
+      "note": "熟词僻义：名词复数常指因轻率或风流闯下的麻烦困局（get into a scrape）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p045",
+      "exact": "gun running",
+      "short_gloss": "n. 私运军火，走私武器",
+      "note": "指1850年代在中美洲动荡政局中向各派革命军秘密贩卖枪支弹药的亡命勾当，为 Rhett 日后跑封锁线铺垫了航海与胆识功底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p046",
+      "exact": "own to",
+      "short_gloss": "v. 坦承，不得不认账",
+      "note": "略带口语或旧派味道的动词短语，相当于 admit to，指佐治亚家家户户总有一两个爱赌的败家亲戚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p047",
+      "exact": "strait laced",
+      "short_gloss": "adj. 极其古板严厉的",
+      "note": "原指把紧身胸衣系带勒得极紧（strait 表狭窄紧绷，非 straight），引申为道德观念刻板守旧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p047",
+      "exact": "atone for",
+      "short_gloss": "v. 赎罪，弥补过错",
+      "note": "带宗教救赎色彩的搭配，多愁善感的贵妇们一厢情愿地以为 Rhett 跑封锁线是在洗刷早年劣迹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p047",
+      "exact": "in duty bound",
+      "short_gloss": "adj. 义不容辞，责无旁贷",
+      "note": "固定表达，指受道义或爱国责任感所迫，不得不勉为其难地网开一面、宽容接纳他。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p047",
+      "exact": "intrepid",
+      "short_gloss": "adj. 无畏的，勇猛胆大的",
+      "note": "考研高频文学形容词，特指面对巨大危险仍镇定前行的无畏气概，正是冲破北军舰队封锁最稀缺的品质。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p047",
+      "exact": "eluding",
+      "short_gloss": "v. 巧妙躲避，逃脱追捕",
+      "note": "偏重用机敏和技巧甩开追踪（如封锁船趁夜绕开巡洋舰），比 avoid 更具惊险画面感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p047",
+      "exact": "Had it not been for the upset conditions due to the war and his own services to the Confederate government, Rhett Butler would never have been received in Atlanta.",
+      "short_gloss": "句式：省 If 虚拟条件倒装",
+      "note": "与过去事实相反的虚拟条件句：省略 If 并将 Had 提前构成部分倒装，点明 Rhett 能踏入亚特兰大客厅全靠战时特殊局势护航。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p048",
+      "exact": "shoal",
+      "short_gloss": "n. 浅滩，水下暗沙",
+      "note": "航海专业词，大吃水北军战舰不敢驶入浅滩，熟悉每一处水道的 Rhett 却能借暗沙贴岸潜行甩掉追兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p048",
+      "exact": "utterly without nerves",
+      "short_gloss": "adj. 胆大到毫无惧色的",
+      "note": "此处 nerves 指“紧张神经/怯懦”，毫无神经即心理素质极度强悍、临危不乱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p048",
+      "exact": "realized",
+      "short_gloss": "v. 变现获利，净赚",
+      "note": "商业熟词僻义：意为“将货物或投资变现赚得……利润”，此处一趟航程暴利高达百分之两千。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p048",
+      "exact": "singularly",
+      "short_gloss": "adv. 异常地，格外地",
+      "note": "熟词僻义：并非“单独地”，在书面语中作程度副词，意为“极其、出奇地”（出奇地走运）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p049",
+      "exact": "shepherd's plaid",
+      "short_gloss": "n. 牧羊人黑白小格呢",
+      "note": "起源于苏格兰边境牧羊人的经典黑白细格纹呢料，19世纪中叶流行作绅士日间西装长裤面料。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p049",
+      "exact": "watered-silk",
+      "short_gloss": "n. 波纹真丝（云纹绸）",
+      "note": "又称 moiré，将双层真丝经滚压定型形成如水波荡漾光泽的昂贵衣料，再绣粉色小玫瑰花苞，极写 Rhett 既刚猛又极度讲究排场的浪子派头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p050",
+      "exact": "unbent",
+      "short_gloss": "v. 放下架子，态度缓和",
+      "note": "原指松开弯弓，转指一向板正严厉的权威人物（如 Merriwether 夫人）难得屈尊松口接纳某人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p051",
+      "exact": "furlough",
+      "short_gloss": "n. 官兵探亲假，休假",
+      "note": "军事高频词，指前线士兵获准暂时离队返乡的假期；战时新娘往往只能抢在未婚夫短暂休假时草草完婚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p051",
+      "exact": "upbraid",
+      "short_gloss": "v. 严厉责备，训斥",
+      "note": "书面动词，指居高临下地指出过失并加以责难；即便爱国如 Merriwether 夫人，也劝不住女儿对白缎嫁衣的执念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p051",
+      "exact": "the Cause",
+      "short_gloss": "n. 崇高大业（指南方独立）",
+      "note": "全书贯穿的专有敬称，首字母大写的 Cause 在南方人口中几乎等同于“圣战”，为之付出一切是天经地义的荣誉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p052",
+      "exact": "florid",
+      "short_gloss": "adj. 华丽浮夸，辞藻堆砌",
+      "note": "可指面色潮红，此处指言辞夸张煽情；Rhett 故意摆出最油滑的骑士腔，反而堵得老太太无法拒绝厚礼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p052",
+      "exact": "deck",
+      "short_gloss": "v. 装饰，装扮点缀",
+      "note": "熟词僻义：此处作及物动词（deck the bride），意为“用华服美饰盛装打扮”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p053",
+      "exact": "scalloped festoons",
+      "short_gloss": "n. 扇贝形垂褶花边",
+      "note": "1860年代初巴黎女装新风潮，将外裙边像窗帘般挽起成波浪垂褶，故意露出里面绣有编织滚边的衬裙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p053",
+      "exact": "pantalets",
+      "short_gloss": "n. 蕾丝长筒衬裤",
+      "note": "维多利亚时期女性穿在蓬蓬裙下、裤脚带蕾丝花边并露出踝部的白色衬裤，到1860年代巴黎已嫌过时。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p053",
+      "exact": "drawers",
+      "short_gloss": "n. 女式贴身内裤，衬裤",
+      "note": "熟词僻义：并非“抽屉”，19世纪雅称贴身衬裤；老派贵妇暗自惊心，生怕这个懂时尚的浪子下一步直接点评内衣款式。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p054",
+      "exact": "rankest effeminacy",
+      "short_gloss": "n. 十足的脂粉气，极度娘气",
+      "note": "rank 作形容词可表“极端的、彻底的”（如 rankest nonsense），effeminacy 指男子阴柔娘气，偏偏 Rhett 阳刚十足才反显得滑稽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p054",
+      "exact": "furbelows",
+      "short_gloss": "n. 裙边褶饰，花哨零碎饰品",
+      "note": "常带轻微调侃或贬义，泛指女子服饰上繁琐多余的花边饰物，凸显男子居然记住这些细节的有趣反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p054",
+      "exact": "Godey's Lady's Book",
+      "short_gloss": "n. 《戈迪淑女画报》",
+      "note": "19世纪美国最具权威性的女性时尚、手工与礼仪月刊，战时因联邦封锁无法传入南方，贵妇们只得拿 Rhett 当活体时尚杂志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p054",
+      "exact": "chignon",
+      "short_gloss": "n. 脑后低盘发髻",
+      "note": "源自法语“后颈”，特指在脑后较低位置挽起的圆润发髻；法国皇后改梳高发髻露出耳朵，对南方姑娘已是重磅爆炸新闻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p054",
+      "exact": "For all they knew the ladies of France might be shaving their heads and wearing coonskin caps, so Rhett's memory for furbelows was an excellent substitute for Godey's Lady's Book.",
+      "short_gloss": "修辞：荒诞夸张写出时尚饥渴",
+      "note": "用“法国贵妇或许都剃光头戴浣熊皮帽”的极度荒诞夸张，把封锁隔绝下南方淑女们既窘迫又迫切追逐巴黎潮流的心态写得捧腹又传神。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "喜剧夸张"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "荒诞对比夸张",
+            "文化符号反差"
+          ],
+          "plain_rewrite": "They had no idea what French women were wearing, so Rhett's fashion memory replaced their missing magazines.",
+          "why_it_works": "以极致优雅的“法国贵妇”嫁接最粗野的“剃光头戴边疆浣熊皮帽”，瞬间放大被海上封锁切断信息后的孤岛焦虑，也把 Rhett 充当“人形时尚刊”的喜剧效果推到顶点。",
+          "takeaway": "把雅致主体与粗野意象荒诞嫁接，是制造轻喜剧讽刺感的高效手法。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p055",
+      "exact": "grudging",
+      "short_gloss": "adj. 勉强的，不情愿给的",
+      "note": "形容不情愿却又不得不给出的赞赏或好感（grudging liking），表明人们内心里其实并未真正放下戒备。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p055",
+      "exact": "perverse",
+      "short_gloss": "adj. 拧巴，故意唱反调的",
+      "note": "指违背常理、偏爱跟世俗正统作对的性格怪癖；明明刚洗白站稳脚跟，Rhett 偏偏自己亲手掀桌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p055",
+      "exact": "affront",
+      "short_gloss": "v. 当众冒犯，蓄意顶撞",
+      "note": "比 offend 更具公开挑衅的火药味，说明他是刻意找茬触怒亚特兰大人的爱国神经。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p055",
+      "exact": "Instead, it seemed as though, after trying the company of the staid and patriotic citizens and winning their respect and grudging liking, something perverse in him made him go out of his way to affront them and show them that his conduct had been only a masquerade and one which no longer amused him.",
+      "short_gloss": "句式：插入短语＋双宾语",
+      "note": "as though 引导表语从句，中间插入长介词短语 after trying... and winning...；主句中 go out of his way 接双不定式，末句用 one which... 同位替代 masquerade。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p056",
+      "exact": "studied frigidity",
+      "short_gloss": "n. 刻意摆出的冷若冰霜",
+      "note": "studied 作形容词意为“经过盘算、刻意做作的”，与 frigidity（冰冷寒意）连用，写尽体面绅士们既生气又不敢撕破脸的鞠躬致意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p058",
+      "exact": "shoddy",
+      "short_gloss": "adj. 粗制滥造，以次充好",
+      "note": "原指用旧毛碎布再生纺织的劣质毛呢，内战期间因奸商大量向北军与南军供应一穿就破的再生呢军服，“shoddy”一词才广泛流行起来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p059",
+      "exact": "weevils",
+      "short_gloss": "n. 象鼻虫，面粉米虫",
+      "note": "前线士兵抱怨军粮面粉里爬满黑虫，真实反映邦联军需承包商贪腐克扣、发国难财的腐败黑幕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p059",
+      "exact": "rampant",
+      "short_gloss": "adj. 狂热喧嚣，肆无忌惮",
+      "note": "原指纹章上双腿直立张牙舞爪的猛兽，此处讽刺那些军需奸商在口头上比谁都狂热叫嚣喝北佬血。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "venality",
+      "short_gloss": "n. 贪赃受贿，唯利是图",
+      "note": "高频高级词汇，指政客或官商可被金钱收买的腐败本性，正是 Rhett 一再暗指名流们的致命痛点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "slurs",
+      "short_gloss": "n. 诋毁，侮辱性中伤",
+      "note": "指损害名誉的轻蔑言辞；竟敢暗讽前线士兵也会害怕，在狂热战时的确形同大逆不道的中伤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "pricking the conceits",
+      "short_gloss": "v. 戳破虚妄自负（扎气球）",
+      "note": "prick 意为用细针刺破，conceits 指自以为是的虚荣幻想，与句尾往气球里扎针的明喻精准咬合。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "flamboyant",
+      "short_gloss": "adj. 浮夸炫耀，张扬夺目",
+      "note": "源自火焰般的哥特式繁复纹饰，形容那种只停留在嘴炮和排场上的浮夸爱国主义。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "bigoted",
+      "short_gloss": "adj. 盲从偏执，固执狭隘",
+      "note": "形容不听任何异议、狂热抱持偏见的人，是 Rhett 最乐于引导其当众出丑的靶子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "windy",
+      "short_gloss": "adj. 空洞浮夸，爱放空炮",
+      "note": "熟词僻义：并非“多风的”，口语及书面修辞中可指言谈大话连篇、肚里无货（等同于“满肚子热气”）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "He could no more resist pricking the conceits, the hypocrisies and the flamboyant patriotism of those about him than a small boy can resist putting a pin into a balloon.",
+      "short_gloss": "修辞：顽童扎气球喻揭穿伪善",
+      "note": "用 no more...than 把 Rhett 拆穿名流爱国大话的本能比作淘气男孩拿针戳破膨胀气球，一语道尽他身上的顽劣恶意与快感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "生动明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "生活化明喻",
+            "泡沫膨胀感呼应"
+          ],
+          "plain_rewrite": "He loved exposing the pride, hypocrisy, and exaggerated patriotism of the people around him.",
+          "why_it_works": "“虚荣、伪善、浮夸爱国”本身就像吹得过饱的气球，随时一戳就炸；“小男孩拿针”更把 Rhett 看似深沉的愤世嫉俗还原成一种带恶作剧性质的纯粹乐趣。",
+          "takeaway": "批评虚张声势的人事时，找一个“胀满空气一戳即破”的物理载体来作比，讽刺效果翻倍。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p060",
+      "exact": "He neatly deflated the pompous and exposed the ignorant and the bigoted, and he did it in such subtle ways, drawing his victims out by his seemingly courteous interest, that they never were quite certain what had happened until they stood exposed as windy, high flown and slightly ridiculous.",
+      "short_gloss": "句式：隔断式结果从句复现圈套",
+      "note": "主干 such subtle ways...that... 被现在分词短语 drawing his victims out... 隔开，拉长了“看似恭敬诱导”的潜伏感，直到 until 从句才轰然揭底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p061",
+      "exact": "with his tongue in his cheek",
+      "short_gloss": "prep. 半开玩笑，说着反话",
+      "note": "经典习语（tongue-in-cheek 的完整形式），意为表面一本正经说恭维大话，心里却在暗暗偷笑讽刺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p061",
+      "exact": "suave brutality",
+      "short_gloss": "n. 温文尔雅裹挟的冷酷",
+      "note": "极具张力的矛盾修饰：suave 指社交场上的圆滑优雅，brutality 却是毫不留情的残忍；正是这一层冷峻底色将他与乡间恶作剧少年区分开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p063",
+      "exact": "warrant of ostracism",
+      "short_gloss": "n. 社交放逐判决书",
+      "note": "ostracism 源自古希腊雅典以陶片投票流放危险公民的制度；Rhett 在这场音乐会上的狂言等于亲手签下了被全城封杀的令状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p063",
+      "exact": "convalescents",
+      "short_gloss": "n. 康复期伤病员",
+      "note": "来自拉丁词根，指刚脱离危险期、仍在医院或民宅休养等待归队的伤兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p063",
+      "exact": "Home Guard",
+      "short_gloss": "n. 本土守备队（留守民兵）",
+      "note": "南北战争中由未服现役的老弱男丁或免役富家子组成的后方自卫队，在真上过前线的伤兵眼里常带几分可笑的避战意味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p064",
+      "exact": "tableaux vivants",
+      "short_gloss": "n. 活人画表演",
+      "note": "法语“活的画作”：19世纪极其风靡的客厅余兴节目，由宾客身着戏服一动不动定格摆造型，再现名画或爱国寓意画面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p064",
+      "exact": "sprightly",
+      "short_gloss": "adj. 轻快活泼，生机勃勃",
+      "note": "修饰安可返场的小曲，与前面端庄抒情的二重唱形成一庄一谐的对比，恰好衬出 Scarlett 俏皮灵动的一面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p065",
+      "exact": "fetching",
+      "short_gloss": "adj. 迷人的，娇俏动人的",
+      "note": "熟词僻义：口语和文学常用作形容词表“妩媚迷人”（与动词“取来”无关），即便裹着廉价粗白纱布，Scarlett 照样艳压全场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p065",
+      "exact": "Stars and Bars",
+      "short_gloss": "n. 邦联星条国旗",
+      "note": "美利坚联盟国第一面官方国旗，因左上角蓝底白星环与右侧红白三横道得名（不同于后来常见的斜十字蓝色军旗），常与象征正义的女神造型配套。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p065",
+      "exact": "She had looked most fetching, wearing a modestly draped Greek robe of white cheesecloth girdled with red and blue and holding the Stars and Bars in one hand, while with the other she stretched out to the kneeling Captain Carey Ashburn, of Alabama, the gold-hilted saber which had belonged to Charles and his father.",
+      "short_gloss": "句式：长宾语后置定格画面",
+      "note": "前半句用两个现在分词伴随状语 wearing... and holding... 定格姿态；while 从句中由于直接宾语 the gold-hilted saber... 过长且带定语从句，作者刻意将间接宾语 to the kneeling Captain... 前置，维持句子平衡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p068",
+      "exact": "sanctify",
+      "short_gloss": "v. 使神圣化，赋予崇高光环",
+      "note": "宗教感极强的动词，Willie 质问“难道大业不神圣吗”，Rhett 偏拿“被火车撞死不能让铁路公司变神圣”冷酷解构。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p068",
+      "exact": "\"If you were run over by a railroad train your death wouldn't sanctify the railroad company, would it?\" asked Rhett and his voice sounded as if he were humbly seeking information.",
+      "short_gloss": "修辞：归谬类比＋假装谦卑反讽",
+      "note": "把为“神圣邦联”赴死降维类比成“被火车轧死”，再配上“仿佛虚心求教”的软语调，杀伤力远胜拍桌怒骂。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "苏格拉底反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "世俗化降维类比",
+            "反语语气反差"
+          ],
+          "plain_rewrite": "\"Just because men die for a cause does not make the cause sacred,\" Rhett said in a fake polite voice.",
+          "why_it_works": "直接反驳“死人不代表事业正义”容易落入干瘪说教；换成毫无崇高感的商业事故“火车轧人”，不仅让高调爱国词瞬间熄火，假装诚恳的语气更把对手架在滑稽的窘境上。",
+          "takeaway": "反驳宏大口号时，用日常荒诞类比配上一本正经的虚心反问，往往能一剑封喉。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p071",
+      "exact": "went scarlet",
+      "short_gloss": "v. 涨红了脸（羞愤充血）",
+      "note": "go + 颜色词表状态骤变，Willie 身为适龄健康壮丁却躲在后方民兵队里，被 Rhett 反讽“英勇人尽皆知”，顿时羞得无地自容。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p071",
+      "exact": "irreverent",
+      "short_gloss": "adj. 大不敬，戏谑不恭的",
+      "note": "原指对神明缺少敬畏；真从前线负伤回来的军官对留守派民兵嗤之以鼻，这几声不敬的偷笑正是前线与后方的真实裂痕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p074",
+      "exact": "usurper",
+      "short_gloss": "n. 篡位者，强盗夺权者",
+      "note": "南方演说家给林肯与联邦政府贴上的政治标签，把北方描绘成侵夺南方宪法主权的暴君。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p074",
+      "exact": "States' Rights",
+      "short_gloss": "n. 州权至上主义",
+      "note": "南部邦联核心立国口号，主张各州主权高于联邦政府；在南方精英话语里，它往往用来替代敏感的“奴隶制”作为正义旗号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p076",
+      "exact": "squabbles",
+      "short_gloss": "n. 利益争吵，鸡毛蒜皮争端",
+      "note": "原指小孩子或街坊间为鸡零狗碎吵架，用在此处故意贬低所有宏大战争的本质——归根结底不过是分赃不均。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p076",
+      "exact": "Down with Popery!",
+      "short_gloss": "exclam. 打倒教皇制！",
+      "note": "欧洲宗教改革及英格兰新旧教冲突时期的煽动口号（Popery 贬称天主教体制），Rhett 借历史上以宗教包装利益的先例刺痛南方听众。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p076",
+      "exact": "All wars are in reality money squabbles.",
+      "short_gloss": "要点：音乐会爆发彻底决裂",
+      "note": "Rhett 在募捐音乐会上当众否定南方立国信仰的神圣性，彻底激怒全体市民，完成了他与亚特兰大主流社会决裂的转折点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p076",
+      "exact": "All wars are in reality money squabbles. But so few people ever realize it. Their ears are too full of bugles and drums and the fine words from stay-at-home orators.",
+      "short_gloss": "修辞：以喧嚣军乐反衬利益本质",
+      "note": "先用轻蔑的 money squabbles 剥去战争神圣外衣，再用耳朵塞满“军号、战鼓与留守后方演说家的漂亮话”解释世人为何盲从，批判力直击人心。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "警句讽喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉塞满具象化",
+            "留守者对比反讽"
+          ],
+          "plain_rewrite": "All wars are actually fought over money, though people do not see it because patriotic speeches and music distract them.",
+          "why_it_works": "“被爱国演讲分散注意力”太温和，原句写耳朵被号角战鼓与“待在家里不上阵的演说家”灌满，既制造出震耳欲聋的感官洗脑感，又犀利指出了煽动者与赴死者的不对称。",
+          "takeaway": "揭示群体盲从时，写感官如何被具体声浪“堵满”，比抽象写“受骗”更有冲击力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p078",
+      "exact": "incensed",
+      "short_gloss": "adj. 怒不可遏的，激怒的",
+      "note": "考研高频词（注意重音在第二音节，作形容词与“熏香 incense”拼写相同但读音词义全别），指愤怒已达沸点的人群。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p078",
+      "exact": "jauntily",
+      "short_gloss": "adv. 得意洋洋，轻快傲慢",
+      "note": "在千夫所指的死寂大厅里却昂首轻松鞠躬退场，充分显出 Rhett 挑衅得手后的游刃有余。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p079",
+      "exact": "a viper that we have nursed to our bosoms",
+      "short_gloss": "n. 贴怀喂养的忘恩毒蛇",
+      "note": "典出《伊索寓言》“农夫与蛇”，指好心收留养育却反咬一口的叛徒；不料紧接着竟被 Rhett 用目光反将一军。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p080",
+      "exact": "He looked pointedly at Mrs. Elsing's flat bosom, grinned suddenly and, bowing, made his exit.",
+      "short_gloss": "修辞：无声一瞥完成神级反杀",
+      "note": "不用回嘴半句，仅用目光精准落到老太太干瘪平坦的胸脯上再露齿一笑，当场把“怀中养蛇”的道德控诉变成荒诞黑色幽默。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "黑色幽默"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "成语字面化拆解",
+            "极简动作反讽"
+          ],
+          "plain_rewrite": "Rhett looked straight at Mrs. Elsing, smiled sarcastically, bowed, and walked out.",
+          "why_it_works": "去掉 pointedly at Mrs. Elsing's flat bosom 这句锋利的呼应，就完全失去了前文 nursed to our bosoms 的戏剧闭环。用身体细节把正气凛然的成语拆解成冷笑话，是米切尔极高明的喜剧笔法。",
+          "takeaway": "借用动作将对方激昂的比喻“字面化”，能以四两拨千斤之势瓦解对方气焰。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p084",
+      "exact": "harboring",
+      "short_gloss": "v. 窝藏，庇护（罪犯）",
+      "note": "熟词僻义：常见义为“心怀（怨恨）”，此处取法律意味的“窝藏包庇”，把 Pitty 招待客人直接拔高成“通敌窝匪”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p085",
+      "exact": "studiously",
+      "short_gloss": "adv. 刻意装模作样专心地",
+      "note": "熟词僻义：并非“勤奋学习地”，而是“假装无比专注地”，描述两个姑娘生怕卷入长辈炮火而死死低头盯手套的滑稽场面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p086",
+      "exact": "passementerie",
+      "short_gloss": "n. 珠片穗带繁复饰边",
+      "note": "法语服装词，指用丝绳、珠串与亮片编织在礼服胸襟上的奢华装饰；老太太气得胸口起伏，闪亮饰边跟着乱颤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p087",
+      "exact": "take a hand in",
+      "short_gloss": "v. 插手帮忙，帮腔解围",
+      "note": "原指打牌时入局摸一把，此处 Pitty 姑妈可怜巴巴指望忠仆 Uncle Peter 转过身替自己解围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p088",
+      "exact": "gumption",
+      "short_gloss": "n. 骨气，主见魄力",
+      "note": "地道美式口语与南方高频词，指关键时刻拿得起主意、硬气出头的胆识；姑妈缺的正是这种硬气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p090",
+      "exact": "rear",
+      "short_gloss": "v. （受惊烈马般）人立暴跳",
+      "note": "熟词僻义：动词指马匹受惊或被粗暴勒缰时猛然扬起前蹄人立反抗，精准呼应 Scarlett 骨子里的烈马脾气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p090",
+      "exact": "By this time Scarlett was boiling, ready to rear like a horse at the touch of a strange rough hand on its bridle.",
+      "short_gloss": "修辞：烈马受缰喻野性难驯",
+      "note": "以烈马被陌生粗手猛拽缰绳便要昂首尥蹶作比，极贴合种植园骑士世家出身的 Scarlett 厌恶被人指手画脚的天性。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人物明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "烈马驯驭意象",
+            "角色背景贴合"
+          ],
+          "plain_rewrite": "By this time Scarlett was furious and felt ready to lash out at anyone trying to boss her around.",
+          "why_it_works": "泛泛说“怒火中烧想反抗”千篇一律，用“陌生粗手拽缰绳”一下子把 Merriwether 夫人的蛮横越界与 Scarlett 平时骄纵惯了的烈性同时写活。",
+          "takeaway": "挑选比喻时优先从主角成长环境（如马背文化）里取材，人物血肉感会瞬间增强。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p091",
+      "exact": "buffalo",
+      "short_gloss": "n. 老母牛（腹诽胖老太）",
+      "note": "美国南方口语偶尔用来暗骂体态臃肿、脾气蛮横爱冲撞人的老妇人，鲜活再现 Scarlett 心里暗骂的泼辣口吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p092",
+      "exact": "ferment",
+      "short_gloss": "n. 激愤沸腾，骚动状态",
+      "note": "名词指情绪如酿酒般翻腾冒气泡，与 p022 形容 Pitty 姑妈时的心猿意马一词同源而意境各异。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p094",
+      "exact": "I will speak to him again,\" she said in a low voice. \"I will not be rude to him. I will not forbid him the house.",
+      "short_gloss": "要点：“小兔子”媚兰硬刚权威",
+      "note": "全章最令人动容的性格爆发：向来温顺怯懦的 Melanie 宁可顶撞全城最霸道的长辈，也不肯对恩人兼思想同路人落井下石，证实 Rhett 敬她是“真正贵妇”绝非虚言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p096",
+      "exact": "spunk",
+      "short_gloss": "n. 胆量，硬骨头精神",
+      "note": "生动传神的口语词，指弱小者临阵爆发出的那股硬气；Scarlett 自愧不如，竟连她也不敢当场顶撞这位老夫人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p099",
+      "exact": "charged",
+      "short_gloss": "v. （猛兽般）扑上反击",
+      "note": "熟词僻义：既可指冲锋，亦呼应前文 Scarlett 暗骂她的“老野牛”，写她吸足一口气便如蛮牛冲锋般扑向 Melanie。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p102",
+      "exact": "taken leave of her senses",
+      "short_gloss": "v. 失去理智，脑子糊涂了",
+      "note": "典雅旧式习语，等同于 lost her mind，可见 Scarlett 平素对 Ashley 的情书只读情话、根本没看懂他忧国忧民的内核。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p103",
+      "exact": "mouthing",
+      "short_gloss": "v. 装腔作势地空喊",
+      "note": "熟词僻义：作及物动词带强烈贬义，指政客嘴唇一张一合念叨却自己都未必真信的虚伪空话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p103",
+      "exact": "catchwords",
+      "short_gloss": "n. 煽动性口号，空洞套话",
+      "note": "指政客用来蛊惑群众情绪、经不起现实检验的流行大词，Ashley 在家书中将战争起源直指此类谎言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p110",
+      "exact": "carriage block",
+      "short_gloss": "n. 上下马车踏脚石墩",
+      "note": "19世纪宅邸大门路沿旁安置的方形石阶或铁墩，专供穿着巨大钢圈蓬蓬裙的贵妇稳当踩踏上下马车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p110",
+      "exact": "alighted",
+      "short_gloss": "v. （从车马上）下来，落地",
+      "note": "较正式典雅的动词，专指从马车或鞍上轻盈或庄重地走下来，此处却反衬老太太气鼓鼓离去的狼狈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p110",
+      "exact": "Mrs. Merriwether alighted, her bonnet ribbons shaking like sails in a storm.",
+      "short_gloss": "修辞：暴风雨船帆喻盛怒退场",
+      "note": "短小精悍的独立主格结构，让女士帽子上颤抖的缎带化作狂风暴雨中猎猎作响的风帆，画面与喜剧音效兼备。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动态明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "独立主格动作捕捉",
+            "局部配件放大幽默"
+          ],
+          "plain_rewrite": "Mrs. Merriwether got out of the carriage looking furious.",
+          "why_it_works": "不去干写“她看起来怒不可遏”，而是聚焦到帽带颤抖这一细微衣饰，又把它夸张为风暴里的帆，让长辈盛怒的威严瞬间多了一丝滑稽喜剧感。",
+          "takeaway": "写人物震怒退场时，抓住随身一件配饰的剧烈晃动来作特写，比直白写表情更鲜活。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p113",
+      "exact": "ought ter tek shame",
+      "short_gloss": "v. 实在该感到羞愧（方言）",
+      "note": "美国南方黑人方言拼写（ought to take shame），展现老车夫 Uncle Peter 凭借忠仆与长辈双重地位训斥两位年轻主人的家庭温情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p114",
+      "exact": "take Dolly down a peg",
+      "short_gloss": "v. 杀杀 Dolly 威风",
+      "note": "典出旧时海军升旗或酒桶刻度的挂钩（peg），下调一格即压低某人的嚣张气焰、让她别太不可一世。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p116",
+      "exact": "doan cry hyah",
+      "short_gloss": "v. 别在这儿哭呀（方言）",
+      "note": "南方黑人方言音译（don't cry here）；Uncle Peter 深谙体面门道，赶紧催马防止小姐在市中心桃树街当街落泪遭人闲话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p117",
+      "exact": "reprobate",
+      "short_gloss": "n. 堕落无赖，恶棍浪子",
+      "note": "带浓重道德谴责意味的名词，在 Scarlett 心中原本只有“完美圣徒 Ashley”与“恶棍 Rhett”两极，此刻防线首次出现裂痕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 11,
+      "paragraph_id": "c12-p117",
+      "exact": "They both see the same unpleasant truth, but Rhett likes to look it in the face and enrage people by talking about it--and Ashley can hardly bear to face it.",
+      "short_gloss": "要点：双男主价值观首次并置",
+      "note": "全章最深邃的结尾顿悟：Scarlett 震惊发现完美情人 Ashley 与浪子 Rhett 对战争残酷本质的看法竟然一致，只是前者选择痛苦殉道，后者选择冷笑抽身。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "欲擒故纵的征服较量",
+      "line_style": "solid",
+      "from_chapter": 11,
+      "from_pid": "c12-p020",
+      "from_exact": "challenged her spirit to subdue him",
+      "to_chapter": 11,
+      "to_pid": "c12-p043",
+      "to_exact": "maneuverings to bring him to his knees",
+      "note": "Scarlett 起初被挑起好胜心想要制服 Rhett，随后数月便用尽手段想让他拜倒脚下，点明两人感情自始至终是一场棋逢对手的意志拔河。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "唯一敬重与侠义回报",
+      "line_style": "solid",
+      "from_chapter": 11,
+      "from_pid": "c12-p033",
+      "from_exact": "she is one of the few great ladies I have ever been privileged to know",
+      "to_chapter": 11,
+      "to_pid": "c12-p094",
+      "to_exact": "I will speak to him again",
+      "note": "前文 Rhett 独独推崇 Melanie 是真正高贵的贵妇；章末当全城名流封杀他时，正是这位看似胆小的女性挺身反抗长辈权威、拒绝将他拒之门外。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "腐败暗涌与战争本质",
+      "line_style": "dashed",
+      "from_chapter": 11,
+      "from_pid": "c12-p059",
+      "from_exact": "The full tide of fury against those profiteering on government contracts had not yet risen",
+      "to_chapter": 11,
+      "to_pid": "c12-p076",
+      "to_exact": "All wars are in reality money squabbles",
+      "note": "军需贪腐的怒潮虽尚未全面爆发，但已为 Rhett 在音乐会上毫不留情撕破“圣战”外衣提供了扎实的现实注脚。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "一瞥封喉的成语反讽",
+      "line_style": "solid",
+      "from_chapter": 11,
+      "from_pid": "c12-p079",
+      "from_exact": "a viper that we have nursed to our bosoms",
+      "to_chapter": 11,
+      "to_pid": "c12-p080",
+      "to_exact": "Mrs. Elsing's flat bosom",
+      "note": "Elsing 夫人刚激昂套用“怀中养毒蛇”的成语谴责 Rhett，他便立刻盯住老太太干瘪平坦的胸脯冷笑回敬，令庄严声讨瞬间沦为笑柄。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "相通的清醒与相反的抉择",
+      "line_style": "dashed",
+      "from_chapter": 11,
+      "from_pid": "c12-p103",
+      "from_exact": "we have been betrayed into it by statesmen and orators mouthing catchwords and prejudices",
+      "to_chapter": 11,
+      "to_pid": "c12-p117",
+      "to_exact": "They both see the same unpleasant truth",
+      "note": "Ashley 战地来信中关于政客空洞口号的痛心控诉，与 Rhett 在大厅上的狂言如出一辙，迫使 Scarlett 第一次怀疑起两人背后的精神同构。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Oakland Cemetery",
+      "entity_type": "Location",
+      "summary": "亚特兰大的主要公墓，随着战事升级，此处的南军阵亡将士墓碑日渐延绵，是战争残酷代价的静默见证。",
+      "first_paragraph_id": "c12-p001"
+    },
+    {
+      "name": "Mrs. Merriwether",
+      "entity_type": "Character",
+      "summary": "原名 Dolly，亚特兰大社交圈最有威望、性格霸道热心的老派贵妇，对战时礼教滑坡痛心疾首，后在马车上怒斥庇护 Rhett 的 Pitty 姑妈。",
+      "first_paragraph_id": "c12-p007"
+    },
+    {
+      "name": "Maybelle Merriwether",
+      "entity_type": "Character",
+      "summary": "Merriwether 夫人的女儿，敢爱敢恨的战时新派少女，热恋并决心穿着 Rhett 送来的白缎嫁给祖阿夫兵 Rene Picard。",
+      "first_paragraph_id": "c12-p007"
+    },
+    {
+      "name": "Rene Picard",
+      "entity_type": "Character",
+      "summary": "来自新奥尔良、穿华丽祖阿夫军服的年轻士兵，热切追求 Maybelle 并在众人惊愕中与之订婚。",
+      "first_paragraph_id": "c12-p007"
+    },
+    {
+      "name": "Nassau",
+      "entity_type": "Location",
+      "summary": "巴哈马群岛首府与重要自由港，南北战争期间南方封锁船队卸下棉花、换购紧俏欧洲军需与奢侈品的关键中转枢纽。",
+      "first_paragraph_id": "c12-p019"
+    },
+    {
+      "name": "Mrs. Elsing",
+      "entity_type": "Character",
+      "summary": "亚特兰大上流社会重要女主之一，本章举办慈善银币音乐会，在 Rhett 发表反战言论后当众怒斥其为“怀中养的毒蛇”。",
+      "first_paragraph_id": "c12-p054"
+    },
+    {
+      "name": "Willie Guinan",
+      "entity_type": "Character",
+      "summary": "体格健壮却留在后方佐治亚州民兵队服役的适龄青年，在音乐会上质问 Rhett 时反遭对方当众讽刺懦弱避战。",
+      "first_paragraph_id": "c12-p067"
+    },
+    {
+      "name": "Dr. Meade",
+      "entity_type": "Character",
+      "summary": "亚特兰大德高望重的主治医师与公民领袖，爱国热忱极高，在音乐会上愤怒驳斥 Rhett 的金钱战争论。",
+      "first_paragraph_id": "c12-p073"
+    },
+    {
+      "name": "Uncle Peter",
+      "entity_type": "Character",
+      "summary": "Hamilton 家的忠诚老黑奴兼马车夫，既极有威严地护卫全家体面，又常像长辈一样管教 Pitty 姑妈与年轻主子们。",
+      "first_paragraph_id": "c12-p087"
+    },
+    {
+      "name": "Peachtree Street",
+      "entity_type": "Location",
+      "summary": "亚特兰大最核心的主干道与上流住宅区所在，社交体面与风闻流言皆系于此街。",
+      "first_paragraph_id": "c12-p116"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 11,
+      "paragraph_id": "c12-p001",
+      "summary_zh": "战果炫耀与墓园延绵的冷峻开篇",
+      "note": "开篇即建立强烈的双重视角：报端胜仗被民众当成战利品高悬炫耀，但紧随其后的黑衣寡妇潮与 Oakland Cemetery 不断拉长的坟墓行列，已悄然透出南方的内耗阴影。",
+      "tags": [
+        "战时背景",
+        "双线基调"
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "paragraph_id": "c12-p048",
+      "summary_zh": "白瑞德的海上封锁发家史",
+      "note": "用“毫不怯懦、从不沉船弃货”勾勒 Rhett 的冒险传奇，点出他利用英法棉荒与南方补给危机攫取暴利的冷酷精明——他不是狂热烈士，而是把战争当作高风险生意的局外玩家。",
+      "tags": [
+        "人物侧写",
+        "封锁经济"
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "paragraph_id": "c12-p094",
+      "summary_zh": "媚兰温柔外壳下的钢铁锋芒",
+      "note": "在强势权威 Merriwether 夫人的炮火下，连叛逆的 Scarlett 都不敢作声，偏偏一向怯弱温和的 Melanie 挺身硬刚，用纯粹的义气和公平感赢下全章最震撼的一场道德胜仗。",
+      "tags": [
+        "人物高光",
+        "性格反转"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 11,
+      "title": "第 12 章导读：欢场掩盖的裂痕与“小兔子”的锋芒",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1. **1862年秋的战时亚特兰大**：尽管封锁加剧、百物腾贵、医院伤兵满患，新寡解禁的 Scarlett 却把战时社交场当成最畅快的猎场；相比之下，Tara 庄园正陷入重重农产征调的疲惫，母女温情难再。\n2. **白瑞德的短暂“洗白”与假面撕裂**：Rhett 靠精湛航海术冲破封锁赚得盆满钵满，又借着给 Maybelle 带白缎嫁衣、给贵妇讲巴黎时尚一度赢得亚特兰大表面接纳；然而骨子里的顽劣与冷眼旁观，终究驱使他不断戳破本地乡绅与军需承包商的虚伪。\n3. **音乐会风波与马车夜话**：在 Elsing 夫人的慈善音乐会上，Rhett 抛出“一切战争本质都是金钱争吵”的惊世骇俗之言，遭到全城社交放逐；归途马车上，一贯温顺的 Melanie 竟然挺身反驳 Merriwether 夫人，揭示 Ashley 其实持有同样悲观反战的清醒认知。\n\n### 赏析焦点\n- **道德三角的首次定型**：Rhett 独独敬重 Melanie 的无私纯良，却把虚荣好胜的 Scarlett 看作“同一类人”，而本章末尾两代男主（Ashley 与 Rhett）在战争真相前的并置，为全书核心冲突埋下深远伏笔。"
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p001",
+      "exact": "stilled",
+      "short_gloss": "v. 止住，使平息",
+      "note": "熟词僻义：still 作动词表示“使平静、止住话语”，梅兰妮轻轻覆手止住斯嘉丽的辩解，动作温柔却不容违拗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p001",
+      "exact": "furrow",
+      "short_gloss": "n. 犁沟，耕垄",
+      "note": "农业词汇，指犁铧翻开土地留下的深沟。梅兰妮铭记斯嘉丽战后赤脚扶犁耕作的苦难，以此筑起对她绝对信任的防线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p002",
+      "exact": "fumbled",
+      "short_gloss": "v. 支吾词穷，笨拙摸索",
+      "note": "原指手忙脚乱地摸索，此处写言语磕绊中断，反衬向来伶牙俐齿的斯嘉丽此刻彻底失语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p003",
+      "exact": "cut her",
+      "short_gloss": "装作不认识，当众冷落",
+      "note": "19世纪上流社会交际习语：cut someone 指在社交场合迎面相逢却故意视而不见，是最体面也最残酷的社交放逐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p003",
+      "exact": "armory",
+      "short_gloss": "n. 军械库，武器库",
+      "note": "战斗隐喻：面对公开敌意时斯嘉丽总能披挂还击，但梅兰妮的坦荡信任却让她全身武艺无处施展。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p003",
+      "exact": "blurt out",
+      "short_gloss": "忍不住脱口而出",
+      "note": "短语动词，指因内心愧疚难耐而毫无保留地冲口说出秘密。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p003",
+      "exact": "standing between her and social ruin, standing like a thin, shining blade, with trust and a fighting light in her eyes",
+      "short_gloss": "修辞点睛：纤刃护主意象",
+      "note": "把体弱单薄的梅兰妮喻为“纤细而闪亮的剑刃”，外柔内刚的形象瞬间立住。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "人物反差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差式明喻",
+            "重复强化"
+          ],
+          "plain_rewrite": "Melanie stood bravely in front of her to protect her from social ruin, looking trusting and determined.",
+          "why_it_works": "连用两个 standing 形成画面定格，再用 thin 与 shining blade 并置——“纤薄”贴合梅兰妮娇小的身形，“利刃”与“眼中战意”则照亮她护短时寸步不让的锋芒。",
+          "takeaway": "刻画柔弱角色爆发勇气时，选取既保留其体态特征又具锋锐质感的器物作喻（如“纤细利刃”），比空喊“勇敢”更有震撼力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p004",
+      "exact": "contrition",
+      "short_gloss": "n. 痛悔，深切忏悔",
+      "note": "天主教宗教用语，指因深知己过而怀着痛惜向神告解的心境，反映母亲艾伦的宗教训诫在危机时刻重新攥住斯嘉丽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p004",
+      "exact": "penance",
+      "short_gloss": "n. 补赎，赎罪苦行",
+      "note": "天主教“忏悔—补赎”仪轨词汇，斯嘉丽认为目睹梅兰妮从信任转为厌恶的那一刻，便是自己最难承受的赎罪刑罚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p005",
+      "exact": "tauntingly",
+      "short_gloss": "adv. 挑衅嘲讽地",
+      "note": "描绘斯嘉丽昔日恨不得将残酷真相摔在梅兰妮脸上、看她幻灭的恶意冲动，与眼下的极力维护形成剧烈反转。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p005",
+      "exact": "fool's paradise",
+      "short_gloss": "虚幻的幸福，自欺之境",
+      "note": "经典习语，指建立在假象或不知情之上的安乐生活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p005",
+      "exact": "tumult",
+      "short_gloss": "n. 翻涌纷乱，内心激荡",
+      "note": "既可指人群喧嚣骚动，也常用于心理描写，形容相互冲突的念头在脑海中轰鸣翻搅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p005",
+      "exact": "She only knew that as she had once desired to keep her mother thinking her modest, kind, pure of heart, so she now passionately desired to keep Melanie's high opinion.",
+      "short_gloss": "as...so...主从类比",
+      "note": "knew that 引导宾语从句，内部套用 as..., so...（正如……同样……）关联结构，将昔日对母亲的敬畏与今日对梅兰妮声誉的执念精准对位，并通过 keep + 宾语 + 分词补足语（thinking her...）带出三重形容词并列。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p006",
+      "exact": "masquerade in false colors",
+      "short_gloss": "戴假面具示人，虚伪伪装",
+      "note": "masquerade（化装假面）与航海隐喻 false colors（悬挂别国旗帜伪装身份）叠加，写出斯嘉丽良心发现后不愿再在恩人面前装清白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p007",
+      "exact": "imperiously",
+      "short_gloss": "adv. 不容置疑地，威严地",
+      "note": "令人意外的副词修饰：向来谦卑柔顺的梅兰妮在封口护友时，竟流露出帝王般不可抗拒的威仪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p007",
+      "exact": "shamefaced",
+      "short_gloss": "adj. 羞惭窘迫的",
+      "note": "复合词，比 ashamed 更具神态画面感，直指愧不敢抬头对视的神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p007",
+      "exact": "championship",
+      "short_gloss": "n. 捍卫，公开力挺",
+      "note": "熟词僻义：此处无关“锦标赛”，而是源自及物动词 champion（拥护、为……出头），指梅兰妮不惜与亲族反目也要力保斯嘉丽的举动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p009",
+      "exact": "hair shirt",
+      "short_gloss": "n. 苦修粗毛衣",
+      "note": "西方宗教苦行意象：中世纪悔罪者贴身穿着粗糙山羊毛衬衣以自惩；斯嘉丽必须一辈子把秘密咽在肚里，承受良心昼夜刺痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p009",
+      "exact": "chafing",
+      "short_gloss": "v. 摩擦刺痛，折磨",
+      "note": "紧承前文的 hair shirt 隐喻：粗硬布料磨破皮肤的物理痛感，喻指梅兰妮往后每一句温柔关怀都将化作良心上的尖刺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p009",
+      "exact": "to keep this torment silent within her, to wear the hair shirt of shame, to feel it chafing her at every tender look and gesture Melanie would make throughout the years, to subdue forever the impulse to cry",
+      "short_gloss": "修辞点睛：四连不定式写尽钝痛",
+      "note": "四个平行不定式如层层收紧的锁链，把“被爱折磨的终身惩罚”化为可触可感的生理痛楚。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比递进",
+        "苦修隐喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "四重不定式排比",
+            "触觉化心理描写"
+          ],
+          "plain_rewrite": "She would have to hide her pain forever, feel ashamed whenever Melanie was kind to her, and stop herself from telling the truth.",
+          "why_it_works": "先用“严守秘密”定基调，再以“苦修粗毛衣”与“日复一日磨痛”将抽象愧疚具象为皮肤灼痛，最后以“永远压抑呼喊冲动”收束，绵延至余生的压抑感扑面而来。",
+          "takeaway": "描写长期煎熬时，用一连串同构不定式配合具体感官动词（如 chafe、subdue），能拉长读者对时间重量和心理耐力的体会。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p010",
+      "exact": "toted",
+      "short_gloss": "v. 扛，背负（美南口语）",
+      "note": "美国南方典型方言词 tote（搬运、负重），比标准词 carry 更有吃力肩扛、汗流浃背的劳苦质地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p010",
+      "exact": "galling",
+      "short_gloss": "adj. 磨人的，屈辱刺痛的",
+      "note": "原指马鞍把牲畜背磨破生疮，转喻令人难以忍受的内心煎熬与羞恼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p011",
+      "exact": "ottoman",
+      "short_gloss": "n. 无靠背软脚凳",
+      "note": "19世纪客厅常见软垫矮凳；踏脚凳过高令梅兰妮双膝翘起如孩童，显出她气极之下彻底顾不上矜持坐姿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p011",
+      "exact": "proprieties",
+      "short_gloss": "n. 礼节体统，淑女规矩",
+      "note": "常用复数，指维多利亚时代南方名门淑女必须恪守的仪态规范。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p011",
+      "exact": "tatting",
+      "short_gloss": "n. 梭编花边手艺",
+      "note": "19世纪南方贵妇的精细女红，用小梭子穿线结出镂空花边，与紧接其后的“决斗剑”比喻形成极致刚柔反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p011",
+      "exact": "rapier",
+      "short_gloss": "n. 细长决斗剑",
+      "note": "欧洲贵族决斗所用的轻便刺剑，将细小的织花边银针比作剑刃，极写梅兰妮温婉表象下的凌厉杀气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p011",
+      "exact": "she was driving the shining needle back and forth as furiously as though handling a rapier in a duel.",
+      "short_gloss": "修辞点睛：绣针化剑显杀气",
+      "note": "淑女梭织的细小银针被怒火驱动成决斗长剑，不露声色的动作细节胜过千句咆哮。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "刚柔反差",
+        "动作外化"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差比喻",
+            "以动写怒"
+          ],
+          "plain_rewrite": "She was sewing very fast because she was extremely angry.",
+          "why_it_works": "先用 driving 与 furiously 赋予穿针引线以暴力节奏，再用 as though handling a rapier in a duel 陡然切换至血刃相见的决斗场，把南方淑女克制却致命的怒火外化在指尖。",
+          "takeaway": "写有教养者的暴怒，不必让他们摔打喊叫，可以把手中日常器物（茶杯、绣针、折扇）写得像武器。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p012",
+      "exact": "duplicity",
+      "short_gloss": "n. 口是心非，两面三刀",
+      "note": "词根 du-（双）+ plic（折叠），意为心里一套嘴上一套的虚伪欺诈，配合杰拉尔德式痛骂更具戏剧感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p012",
+      "exact": "knavishness",
+      "short_gloss": "n. 无赖行径，狡诈卑劣",
+      "note": "由古旧词 knave（流氓、恶棍）派生，带出爱尔兰老派汉子指天骂地的夸张语感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p012",
+      "exact": "seething",
+      "short_gloss": "v. 怒火暗涌，如汤沸腾",
+      "note": "原指液体滚沸翻腾，精准描写梅兰妮表面保持镇定、内里却已怒火翻江倒海的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p012",
+      "exact": "close clipped",
+      "short_gloss": "吐字短促生硬，字字咬断",
+      "note": "形容语调比平时更短促利落、毫无拖泥带水，显出压抑情绪后的冷峻锋芒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p012",
+      "exact": "Had Scarlett been possessed of such an anger, she would have been stamping both feet and roaring like Gerald in his finest days, calling on God to witness the accursed duplicity and knavishness of mankind and uttering blood-curdling threats of retaliation.",
+      "short_gloss": "倒装虚拟+分词伴随",
+      "note": "句首 Had Scarlett been... 为省略 if 的过去非真实条件倒装句，主句使用过去进行虚拟（would have been stamping...），句尾再以 calling on... 与 uttering... 两个并列现在分词短语生动补绘暴跳如雷的场面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p013",
+      "exact": "vexed",
+      "short_gloss": "adj. 恼火的，心烦不快的",
+      "note": "偏典雅的传统用词，体现梅兰妮细心体察朋友的自尊，生怕自己直白夸奖惹她生厌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p013",
+      "exact": "unsexed",
+      "short_gloss": "v. 失掉女性温柔本色",
+      "note": "19世纪南方传统礼教重词：当时保守人士认为女性抛头露面经商赚钱就是违背妇道、丧失女性天性（化用莎剧《麦克白》）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p014",
+      "exact": "vehemence",
+      "short_gloss": "n. 激昂猛烈，强烈情绪",
+      "note": "与前面的 soft（轻柔）形成矛盾修辞（oxymoron），点明梅兰妮轻声细语中蕴含的惊人爆发力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p014",
+      "exact": "ejaculation",
+      "short_gloss": "n. 脱口而出的惊呼感叹",
+      "note": "古今词义变迁：19世纪小说中高频指情绪激荡时冲口而出的一声感叹（即前句的“Stars above!”）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p015",
+      "exact": "concocted",
+      "short_gloss": "v. 编造，捏造拼凑",
+      "note": "原指混合调配食材药剂，引申为煞有介事地杜撰脏水谣言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p015",
+      "exact": "incensed",
+      "short_gloss": "adj. 勃然大怒的",
+      "note": "熟词僻义：区别于名词 incense（香火），此处重音在后，指被狠狠戳中痛处而怒火中烧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p015",
+      "exact": "piddling",
+      "short_gloss": "adj. 琐碎窝囊的",
+      "note": "极富轻蔑意味的口语贬义词，梅兰妮毫不留情地用它否定发小兼旧日追求者休·埃尔辛的工作能力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p015",
+      "exact": "with a large flea in his ear",
+      "short_gloss": "挨了一顿痛斥狼狈而去",
+      "note": "经典地道习语：send someone away with a flea in his ear 喻指严厉训斥一番后将人赶走，令其如耳边进了跳蚤般坐立难安。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p016",
+      "exact": "insinuation",
+      "short_gloss": "n. 含沙射影，恶意暗示",
+      "note": "指不挑明指控却拐弯抹角传递男女私情的毒辣流言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p019",
+      "exact": "harbored",
+      "short_gloss": "v. 心怀，暗藏怨疑",
+      "note": "熟词僻义：由“港口停泊庇护”引申为在心底长期蓄养不满、怀疑或敌意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p020",
+      "exact": "writhing",
+      "short_gloss": "v. 痛苦翻搅，备受煎熬",
+      "note": "原指身体剧痛时的扭曲翻滚，用来刻画看重荣誉如生命的阿什利内心如受酷刑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p020",
+      "exact": "shelter behind Melanie's skirts",
+      "short_gloss": "躲在女人裙裾后求庇护",
+      "note": "极具羞辱感的传统习语：在南方骑士荣辱观里，男子汉遇事退缩、由妻子出头周旋掩饰是最失体面的软弱表现。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p020",
+      "exact": "tarnish",
+      "short_gloss": "n. 晦暗污斑，蒙尘",
+      "note": "金属表面氧化失去光泽的暗斑，精妙呼应前句 bright glow，形容阿什利在斯嘉丽眼中神圣光环首次受玷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p020",
+      "exact": "And, for the first time, some of the bright glow which had enveloped him since the first day she fell in love with him began to fade imperceptibly.",
+      "short_gloss": "心理转折：阿什利光环首次褪色",
+      "note": "面对丑闻，阿什利选择躲在梅兰妮身后沉默，斯嘉丽下意识想起瑞德的讥嘲，心里第一次觉得他不够男子汉——少女时代近乎盲目的迷恋开始悄悄出现裂纹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p021",
+      "exact": "what's what",
+      "short_gloss": "是非利害，点颜色看看",
+      "note": "口语习语 show someone what's what，意为给对方点厉害瞧瞧、教他们认清谁才是主事者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p022",
+      "exact": "vista",
+      "short_gloss": "n. 绵延远景，漫长前景",
+      "note": "空间远眺词借用于时间维度，仿佛一眼望见前方跨越数十年岁月、不见尽头的家族宿怨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p022",
+      "exact": "feud",
+      "short_gloss": "n. 世仇，长期宗族宿怨",
+      "note": "专指家族或派系间结怨甚深、代代难以化解的公开敌对。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p022",
+      "exact": "Scarlett, looking sorrowfully down the long vista of years to come, knew that she was the cause of a feud that would split the town and the family for generations.",
+      "short_gloss": "关键后果：撕裂数代的家族世仇",
+      "note": "梅兰妮寸步不让的护短宣言把原本局限于私下的绯闻升级为两大阵营的公开决裂，从此威尔克斯—汉密尔顿家族与亚特兰大社交圈陷入持久分裂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p023",
+      "exact": "as good as her word",
+      "short_gloss": "言出必行，说到做到",
+      "note": "经典习语，强调行动与诺言完全相符，毫无虚言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p023",
+      "exact": "partisanship",
+      "short_gloss": "n. 结党站队，派系偏袒",
+      "note": "带政治色彩的名词，刻画全城民众围绕这桩八卦迅速选边站队、党同伐异的狂热氛围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p023",
+      "exact": "gave no quarter",
+      "short_gloss": "毫不留情，不予丝毫宽贷",
+      "note": "军事习语：原指战场上不接受降兵、格杀勿论，此处写梅兰妮对中伤斯嘉丽者（哪怕是老友血亲）绝不手软。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p024",
+      "exact": "made converse",
+      "short_gloss": "v. 寒暄交谈，从容周旋",
+      "note": "略带古典仪式的书面表达，写梅兰妮面带“爱我就要接受她”的凛然神情，在瞠目结舌的女主人客厅里镇定攀谈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p025",
+      "exact": "taken in adultery",
+      "short_gloss": "行淫当场被抓，犯下奸淫罪",
+      "note": "化用《圣经·约翰福音》“a woman taken in adultery”的古典句式，凸显南方贵妇心底森严的清教徒式道德审视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p025",
+      "exact": "She hated the knowledge that these women would not have spoken to her, had it not been that they loved Melanie and did not want to lose her friendship.",
+      "short_gloss": "同位语从句+虚拟倒装条件",
+      "note": "knowledge 后接 that 引导的同位语从句说明认知内容；从句内部主句为过去虚拟（would not have spoken），条件部分采用省略 if 的倒装结构 had it not been that...（若非因为……），精炼点破社交场冷暖皆系于梅兰妮一人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p026",
+      "exact": "rankled",
+      "short_gloss": "v. 长期刺痛心头，结怨难消",
+      "note": "原指伤口发炎化脓、久不愈合，写活了斯嘉丽平日冷言冷语和商战狠辣在邻里心中积攒的陈年宿怨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p027",
+      "exact": "espoused",
+      "short_gloss": "v. 拥护支持，站在…一边",
+      "note": "熟词僻义：除“结婚迎娶”外，正式书面语中常指公开拥护某种立场或站队支持某一方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p027",
+      "exact": "cracked",
+      "short_gloss": "adj. 疯癫错乱的，糊涂的",
+      "note": "旧式口语（同 crack-brained），用于梅兰妮支持者对英迪娅的定性：因思念旧情人郁结成疾而满口胡言的老姑娘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p028",
+      "exact": "countenance",
+      "short_gloss": "n. 体面撑腰，公开维护",
+      "note": "古雅书面语：既指神情面容，在“lending her the strength of his countenance”中更指丈夫站在妻子身旁给予的尊严与庇护。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p029",
+      "exact": "wash the family dirty linen",
+      "short_gloss": "抖落家丑，外扬家庭丑闻",
+      "note": "经典习语 wash dirty linen in public 的变体，意为把关起门来的丑事摊到街市上让外人看笑话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p030",
+      "exact": "ramifications",
+      "short_gloss": "n. 错综分支牵连",
+      "note": "原指树枝四散分叉，用于形容佐治亚老家族通婚连姻织就的庞大亲属网。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p030",
+      "exact": "clannish",
+      "short_gloss": "adj. 宗族抱团的",
+      "note": "极具南方与苏格兰/爱尔兰氏族特色的词，强调宗亲内部极度紧密、一致对外的归属感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p030",
+      "exact": "phalanx",
+      "short_gloss": "n. 古希腊盾牌方阵",
+      "note": "古典军事词汇：原指古希腊重装步兵举盾相叠、密不透风的方阵，喻指家族危机时对外铁板一块的防御姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p031",
+      "exact": "in twain",
+      "short_gloss": "一分为二，彻底撕裂",
+      "note": "古雅文学用语（twain 即 two 的古形），带有《圣经》或史诗中帐幔裂为两半般的戏剧撕裂感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p031",
+      "exact": "forbearance",
+      "short_gloss": "n. 克制忍耐，体面容让",
+      "note": "社交礼仪高级词汇，形容无关旁人小心周旋、生怕惹火烧身的谨慎定力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p031",
+      "exact": "rupture",
+      "short_gloss": "n. 彻底决裂，裂痕",
+      "note": "词义颇重，既可指器官血管破裂，此处指全城教会与慈善社团因派系站队爆发的公开分裂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p032",
+      "exact": "matrons",
+      "short_gloss": "n. 端庄已婚贵妇，女主人",
+      "note": "19世纪英语中专指有社会地位、主持客厅茶叙的体面已婚妇人，与未婚姑娘相区分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p033",
+      "exact": "run with the hares and hunt with the hounds",
+      "short_gloss": "两边讨好，两面骑墙",
+      "note": "生动传神的英国老谚语：既想跟野兔一同逃窜，又想随猎犬一起追捕，恰如其分地讽刺皮蒂姑妈不愿得罪任何一方的怯懦心理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p034",
+      "exact": "cubbyhole",
+      "short_gloss": "n. 狭小局促的小隔间",
+      "note": "富有口语色彩的贬义名词，突出皮蒂姑妈一想到寄居小隔间就本能退缩的安逸本性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p035",
+      "exact": "stiff-necked",
+      "short_gloss": "adj. 固执僵硬的",
+      "note": "典出《圣经》“硬着颈项的百姓”，形象勾勒出英迪娅刻板、死硬且不容通融的性格棱角。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p035",
+      "exact": "establishment",
+      "short_gloss": "n. 家宅排场，体面门户",
+      "note": "熟词僻义：19世纪文学常见用法，并非“机构设施”，而是指维持住宅、仆役与日常开销的一整套体面生活架子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p037",
+      "exact": "protested",
+      "short_gloss": "v. 郑重表白，再三声称",
+      "note": "熟词僻义：此处并非“抗议反对”，而是书面语中的“信誓旦旦地声明、诉说（爱与忠诚）”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p038",
+      "exact": "console table",
+      "short_gloss": "n. 靠墙长桌，玄关桌",
+      "note": "维多利亚时期客厅靠墙摆放的窄长装饰桌（多置于穿衣镜下方），瑞德每次来访后便悄悄把现金藏在上面接济姑妈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p038",
+      "exact": "be-whiskered",
+      "short_gloss": "adj. 留着大胡子的",
+      "note": "be- 前缀构成的幽默形容词，借瑞德拿“大胡子梅里韦瑟老爷爷”打趣，反衬皮蒂姑妈大惊小怪的老派淑女做派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p038",
+      "exact": "found brand-new purses stuffed with bills on her console table or lace handkerchiefs knotted about gold pieces which had been slyly slipped into her sewing box",
+      "short_gloss": "修辞点睛：藏金细节见狡黠温情",
+      "note": "不提“大方施舍”，只用塞满钞票的新钱包与包着金币的蕾丝手帕，写活瑞德不伤人自尊的体贴方式。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "物象特写",
+        "侧面刻画"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "生活物象特写",
+            "动作侧面写性格"
+          ],
+          "plain_rewrite": "Rhett often left money for Aunt Pitty secretly in her house without admitting it.",
+          "why_it_works": "stuffed with bills（鼓囊塞满纸币）、knotted about gold pieces（系紧金币的蕾丝手帕）、slyly slipped（狡黠悄悄塞进）一连串触感鲜明的细节，把瑞德“外冷内暖、既戏谑又体恤老小姐薄面”的魅力刻入日常物件中。",
+          "takeaway": "表现角色的隐秘善意时，写清“钱放在哪里、用什么包着、怎么假装不知情”，远比直接评价他“慷慨细心”更有余味。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p040",
+      "exact": "mental reservations",
+      "short_gloss": "心中暗存保留，半信半疑",
+      "note": "社交与外交常见搭配，指表面上对斯嘉丽彬彬有礼，心底其实并未完全相信她清白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 54,
+      "paragraph_id": "c55-p040",
+      "exact": "except for Melanie's championship and her quick action, the face of the whole town would have been set against her and she would have been an outcast.",
+      "short_gloss": "修辞点睛：全城转脸的冷峻收束",
+      "note": "“全城的面孔板起转对她”拟人化意象配合与现实相反的虚拟语气，沉沉点出梅兰妮此番出手救了斯嘉丽一命。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人意象",
+        "虚拟收束"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人化空间群像",
+            "虚拟条件对照"
+          ],
+          "plain_rewrite": "Without Melanie's quick defense, everyone in town would have rejected Scarlett completely.",
+          "why_it_works": "the face of the whole town set against her 将成千上万市民的冷漠聚拢成一张冰冷翻脸的巨面，借 except for... would have been 的虚拟推演，在章节收尾定格“差一点万劫不复”的后怕感。",
+          "takeaway": "在章节末尾总结重大危机时，用“若非……早就……”的虚拟句式搭配一个群体拟人意象，能迅速拉满命运的惊险落差。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "“十字架”预言即刻应验",
+      "line_style": "solid",
+      "from_chapter": 54,
+      "from_pid": "c55-p008",
+      "from_exact": "let that be your cross.",
+      "to_chapter": 54,
+      "to_pid": "c55-p009",
+      "to_exact": "it would be her cross, until she died",
+      "note": "瑞德此前醉酒时冷冷抛下的预言（“就让那成为你的十字架吧”），在梅兰妮开口封住斯嘉丽坦白之路的瞬间立刻成真：这份愧疚成了斯嘉丽必须背负终生的无声十字架。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "护短誓言引爆全城社团分裂",
+      "line_style": "solid",
+      "from_chapter": 54,
+      "from_pid": "c55-p021",
+      "from_exact": "anybody who believes them or receives them is my enemy.",
+      "to_chapter": 54,
+      "to_pid": "c55-p031",
+      "to_exact": "the India-Melanie feud made a rupture in practically every social organization.",
+      "note": "梅兰妮在客厅里立下的铁血誓言绝非气话——短短数周内，她把这股护短到底的立场彻底推向亚特兰大全城，连教会与慈善会都被迫选边裂成两派。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 54,
+      "paragraph_id": "c55-p007",
+      "summary_zh": "斯嘉丽罕见的成熟觉醒：沉默才是真正的偿还",
+      "note": "面对梅兰妮炽热而毫无保留的信赖，斯嘉丽生平第一次意识到“痛快坦白换取良心安宁”其实是最自私的转嫁痛苦。自己欠下的恩情，只能用一辈子的缄默去背负。",
+      "tags": [
+        "心理觉醒",
+        "道德反转"
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "paragraph_id": "c55-p020",
+      "summary_zh": "骑士滤镜破碎：躲在妻子身后的阿什利",
+      "note": "斯嘉丽明知阿什利出于大局只能沉默，却仍本能地觉得若换作真汉子便会开枪护人、敢作敢当。瑞德的影子与阿什利的虚弱在此交错，她对阿什利长达数年的仰望开始松动。",
+      "tags": [
+        "人物祛魅",
+        "性格对照"
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "paragraph_id": "c55-p033",
+      "summary_zh": "剑拔弩张中的喜剧调剂：左右为难的皮蒂姑妈",
+      "note": "在写完高门大族分裂、全城社团站队的沉重裂痕后，作者立刻把镜头切到只想舒舒服服过日子的皮蒂姑妈身上，以“既想陪野兔跑又想随猎犬追”的辛辣比喻制造出绝佳的悲喜反差。",
+      "tags": [
+        "喜剧讽刺",
+        "叙事节奏"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 54,
+      "title": "第 55 章导读：纤刃护主与无声十字架",
+      "note_type": "summary",
+      "content": "### 本章脉络\n瑞德带着邦妮和普里西离城后，孤立与内疚将斯嘉丽推向梅兰妮的家门，准备全盘坦白以求良心解脱。然而梅兰妮一开口便以不容置疑的温柔与怒火堵住了她的嘴——这位温顺如鸽的小妇人绝不信流言，反而狠狠斥走了阿奇、决绝逐出大姑姐英迪娅。\n\n随后几周，梅兰妮以行动彻底履行誓言：每日寸步不离陪斯嘉丽去锯木厂和铺子，硬拽着她登门拜访亚特兰大各家女主人并坐到最后，硬生生凭借一己威望迫使全城礼待斯嘉丽。代价则是威尔克斯与汉密尔顿庞大宗族的彻底对立，以及亚特兰大几乎所有教会与社团的分崩离析。\n\n### 核心看点\n- **“温和者之怒”的震撼力**：梅兰妮平日轻声细语，护起短来却宛如“纤细而闪亮的剑刃”，言出必行、毫不留情，连见惯风浪的斯嘉丽都暗自心惊。\n- **从“自我救赎”到“缄默偿债”**：斯嘉丽终于明白坦白只是甩掉包袱的自私之举，真正对梅兰妮的回报是独自咬牙背负这个秘密，穿上一辈子的“良心苦修衣”。\n- **两处暗流涌动**：一边是斯嘉丽心中阿什利的圣洁光环首次因他的软弱沉默而悄然褪色；另一边则是夹在梅兰妮的温情、斯嘉丽的金钱与英迪娅的陪伴之间的皮蒂姑妈，进退维谷、日日以泪洗面。"
+    }
+  ]
+}

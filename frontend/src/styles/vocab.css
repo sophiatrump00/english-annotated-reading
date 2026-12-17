@@ -1,0 +1,208 @@
+/* ==========================================================================
+   Phase 2: Vocabulary Center, Multi-Context Grouping & SRS Flashcard Stage
+   ========================================================================== */
+
+.vocab-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-5) var(--sp-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.vocab-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.vocab-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--border-hairline);
+  padding-bottom: var(--sp-3);
+}
+
+.vocab-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.vocab-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--sp-3);
+}
+
+.vocab-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vocab-card:hover {
+  border-color: var(--border-strong);
+}
+
+.vocab-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.vocab-card-term {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.vocab-context-quote {
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--ink-primary);
+  padding: 7px 10px;
+  border-left: 2px solid var(--accent);
+  background: var(--bg-elevated);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.mastery-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-elevated);
+  color: var(--ink-secondary);
+}
+
+.mastery-dot.level-3 {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+.mastery-dot.level-1,
+.mastery-dot.level-2 {
+  border-color: var(--accent-warm);
+  color: var(--accent-warm);
+}
+
+/* SRS Review Stage */
+.srs-stage {
+  max-width: 680px;
+  width: 100%;
+  margin: var(--sp-4) auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.srs-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.srs-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-popover);
+  padding: var(--sp-6);
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+
+.srs-front-term {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin: var(--sp-2) 0;
+}
+
+.srs-phonetic {
+  text-align: center;
+}
+
+.srs-cloze-sentence {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.85;
+  text-align: center;
+  color: var(--ink-primary);
+}
+
+.srs-answer-box {
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.srs-rating-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-2);
+}
+
+.srs-rate-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  cursor: pointer;
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.srs-rate-btn:hover {
+  border-color: var(--accent);
+  background: var(--bg-elevated);
+}
+
+.srs-rate-sub {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 900px) {
+  .vocab-shell {
+    padding: var(--sp-3) var(--sp-3) var(--sp-8);
+  }
+
+  .vocab-list {
+    grid-template-columns: 1fr;
+  }
+
+  .srs-rating-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

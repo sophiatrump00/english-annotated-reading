@@ -72,35 +72,43 @@ def _build_silent_wav(duration_ms: int = 450, sample_rate: int = 24000) -> bytes
 
 
 async def _synthesize_edge_tts(text: str, voice: str) -> tuple[bytes, str, list[dict[str, Any]], int]:
-    communicate = edge_tts.Communicate(text=text, voice=voice, boundary="WordBoundary")
-    audio_chunks: list[bytes] = []
-    timings: list[dict[str, Any]] = []
-    max_end_ms = 0
+    last_exc: Exception | None = None
+    for attempt in range(2):
+        try:
+            communicate = edge_tts.Communicate(text=text, voice=voice, boundary="WordBoundary")
+            audio_chunks: list[bytes] = []
+            timings: list[dict[str, Any]] = []
+            max_end_ms = 0
 
-    async for chunk in communicate.stream():
-        ctype = chunk.get("type")
-        if ctype == "audio":
-            audio_chunks.append(chunk["data"])
-        elif ctype == "WordBoundary":
-            offset_ms = int(chunk.get("offset", 0) / 10_000)
-            dur_ms = int(chunk.get("duration", 0) / 10_000)
-            max_end_ms = max(max_end_ms, offset_ms + dur_ms)
-            timings.append(
-                {
-                    "word": chunk.get("text", ""),
-                    "offset_ms": offset_ms,
-                    "duration_ms": dur_ms,
-                }
-            )
+            async for chunk in communicate.stream():
+                ctype = chunk.get("type")
+                if ctype == "audio":
+                    audio_chunks.append(chunk["data"])
+                elif ctype == "WordBoundary":
+                    offset_ms = int(chunk.get("offset", 0) / 10_000)
+                    dur_ms = int(chunk.get("duration", 0) / 10_000)
+                    max_end_ms = max(max_end_ms, offset_ms + dur_ms)
+                    timings.append(
+                        {
+                            "word": chunk.get("text", ""),
+                            "offset_ms": offset_ms,
+                            "duration_ms": dur_ms,
+                        }
+                    )
 
-    audio_bytes = b"".join(audio_chunks)
-    if not audio_bytes:
-        raise RuntimeError("Edge-TTS returned empty audio stream")
-    if max_end_ms == 0:
-        max_end_ms = max(400, len(text.split()) * 360)
-    if not timings:
-        timings = _estimate_word_timings(text, max_end_ms)
-    return audio_bytes, ".mp3", timings, max_end_ms
+            audio_bytes = b"".join(audio_chunks)
+            if not audio_bytes:
+                raise RuntimeError("Edge-TTS returned empty audio stream")
+            if max_end_ms == 0:
+                max_end_ms = max(400, len(text.split()) * 360)
+            if not timings:
+                timings = _estimate_word_timings(text, max_end_ms)
+            return audio_bytes, ".mp3", timings, max_end_ms
+        except Exception as exc:
+            last_exc = exc
+            if attempt == 0:
+                continue
+    raise last_exc or RuntimeError("Edge-TTS failed")
 
 
 def _synthesize_gemini_tts(

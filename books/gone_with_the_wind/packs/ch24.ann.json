@@ -1,0 +1,2532 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p001",
+      "exact": "stiffened",
+      "short_gloss": "v. 僵硬酸痛",
+      "note": "因整夜蜷缩在硬木车板上，醒来时浑身肌肉发僵发紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p001",
+      "exact": "pillowed",
+      "short_gloss": "v. 枕靠",
+      "note": "名词用作动词，写小韦德把脑袋就着斯嘉丽的双膝当枕头睡着。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p001",
+      "exact": "wedged",
+      "short_gloss": "v. 挤塞进",
+      "note": "指小婴儿紧紧楔夹在普里西与韦德之间的狭小缝隙里，生怕颠簸滑落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p002",
+      "exact": "died away",
+      "short_gloss": "脚步声渐行渐远",
+      "note": "指瑞特抛下她们离开后，脚步声彻底消散在夜色中。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p002",
+      "exact": "gullies",
+      "short_gloss": "n. 路旁深沟",
+      "note": "指路两侧雨水冲刷出的沟壑，车轮一打滑就陷下去。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p002",
+      "exact": "fear-crazed",
+      "short_gloss": "adj. 惊恐发狂的",
+      "note": "复合形容词，写斯嘉丽和普里西被恐惧逼出的蛮力，竟能把陷沟的车轮硬推出来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p002",
+      "exact": "betray",
+      "short_gloss": "v. 暴露行踪",
+      "note": "熟词僻义：此处不是“背叛某人”，而是指咳嗽或打嗝会“无意间泄露”她们的藏身处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "voices stilled",
+      "short_gloss": "人声屏息静默",
+      "note": "still 作及物动词表“使安静”；独立主格刻画夜行军队压低嗓音、悄无声息如幽灵掠过。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "bridles",
+      "short_gloss": "n. 马笼头，缰绳",
+      "note": "行军骑兵马匹口衔上的金属环扣与皮带，在寂静黑夜里发出微弱清脆的轻响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "straining",
+      "short_gloss": "adj. 绷紧吱嘎的",
+      "note": "修饰挽具皮革被重物扯紧时发出的紧绷摩擦声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "balked",
+      "short_gloss": "v. 突然拒步不前",
+      "note": "专指牲口在黑暗中受惊或精疲力竭时突然死活不肯迈步，险些让她们暴露。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "rumbled",
+      "short_gloss": "v. 隆隆驶过",
+      "note": "描摹骑兵与轻型火炮车轮碾过夜路时低沉震耳的声响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "stale",
+      "short_gloss": "adj. 浑浊发馊的",
+      "note": "形容行军士兵身上久未清洗、闷在制服里的陈腐汗臭味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p004",
+      "exact": "rear guard",
+      "short_gloss": "n. 殿后部队",
+      "note": "军事术语：大部队撤退时留在最后负责掩护与阻敌的部队（此处指斯蒂夫·李的部队）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p004",
+      "exact": "traces",
+      "short_gloss": "n. 挽具皮带",
+      "note": "熟词僻义：不是“痕迹”，而是马匹拉车时套在两侧的皮挽绳；sank in the traces 指马累垮瘫倒在套绳里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p005",
+      "exact": "unharnessed",
+      "short_gloss": "v. 卸下马具",
+      "note": "由 harness 加否定前缀而来，指脱去马身上的挽具让它喘口气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p005",
+      "exact": "clamped down",
+      "short_gloss": "死死合上",
+      "note": "原指用钳子夹紧，此处比喻极度疲惫瞬间把眼皮压合、强行拖入睡眠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p007",
+      "exact": "serene",
+      "short_gloss": "adj. 宁静安详的",
+      "note": "考研核心词，描绘战火退去后清晨林间令人心悸的静谧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p007",
+      "exact": "field hand",
+      "short_gloss": "n. 田间劳作黑奴",
+      "note": "历史文化词：种植园里从事重体力农活的奴隶，与内宅仆人区分；大小姐竟像田工般睡硬木板。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p008",
+      "exact": "snarled",
+      "short_gloss": "adj. 缠结打结的",
+      "note": "熟词僻义：不是动物“咆哮”，而是形容梅兰妮凌乱纠缠成团的黑发。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p011",
+      "exact": "granite",
+      "short_gloss": "n. 花岗岩",
+      "note": "大宅焚毁后木构建筑灰飞烟灭，只剩耐火的花岗岩地基与砖砌烟囱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p011",
+      "exact": "charred",
+      "short_gloss": "adj. 烧焦炭化的",
+      "note": "指大火烘烤后熏黑焦枯的树叶，勾勒废墟现场的焦灼气味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p012",
+      "exact": "level with the ground",
+      "short_gloss": "夷为平地",
+      "note": "形容建筑被彻底焚毁坍塌、与地面齐平的惨状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p014",
+      "exact": "prodded",
+      "short_gloss": "v. 推捅叫醒",
+      "note": "指斯嘉丽伸手戳弄或推醒睡在车座下的普里西。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p015",
+      "exact": "Promise Lan'",
+      "short_gloss": "方言：应许之地",
+      "note": "非裔南方黑人英语对 Promised Land（天堂/福地）的缩音拼写，反映宗教慰藉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p016",
+      "exact": "acutely",
+      "short_gloss": "adv. 极其剧烈地",
+      "note": "强调浑身酸痛与狼狈感尖锐到前所未有的程度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p016",
+      "exact": "exertions",
+      "short_gloss": "n. 剧烈体力消耗",
+      "note": "考研高频正式词，指前一晚推车拉马所耗尽的体力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p017",
+      "exact": "baggy",
+      "short_gloss": "adj. 浮肿松垂的",
+      "note": "形容梅兰妮高烧重病后眼下青黑松弛的眼袋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p017",
+      "exact": "appealingly",
+      "short_gloss": "adv. 恳切哀求地",
+      "note": "由 appeal 派生，写出梅兰妮干裂嘴唇微启讨水喝时的脆弱可怜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p019",
+      "exact": "hants",
+      "short_gloss": "方言：鬼魂",
+      "note": "haunts 的南方黑人口音，普里西生怕废墟里死人闹鬼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p019",
+      "exact": "Sposin'",
+      "short_gloss": "方言：万一，假使",
+      "note": "Supposing 的口语吞音形式，用于引出令人发怵的假设。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p020",
+      "exact": "in no mood for",
+      "short_gloss": "毫无兴致应付",
+      "note": "口语习语，表明斯嘉丽疲惫焦躁到极点，懒得再哄普里西。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p022",
+      "exact": "timorously",
+      "short_gloss": "adv. 胆怯畏缩地",
+      "note": "高阶文学副词，比 timidly 更具颤巍巍不敢出声的画面感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p022",
+      "exact": "whitewashed",
+      "short_gloss": "adj. 刷过白石灰的",
+      "note": "南方种植园奴隶木屋常用的廉价白灰粉刷工艺，与主宅形成对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p022",
+      "exact": "slave quarters",
+      "short_gloss": "n. 奴隶住屋区",
+      "note": "种植园专有区域，通常成排建在主宅后方的树荫下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p024",
+      "exact": "nurse",
+      "short_gloss": "v. 亲自哺乳喂奶",
+      "note": "熟词僻义：不是“照料病人”，而是指产妇给婴儿喂奶。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p028",
+      "exact": "putting on any airs",
+      "short_gloss": "摆架子，装内行",
+      "note": "习语，斥责普里西昨晚还一问三不知，今早倒装起接生婆的派头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p028",
+      "exact": "A precious little",
+      "short_gloss": "讽刺：少得可怜",
+      "note": "反语倒装强调结构，意为“你昨天对婴儿懂得简直少得可怜”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p029",
+      "exact": "futile",
+      "short_gloss": "adj. 徒劳无功的",
+      "note": "考研核心词，指在被洗劫一空的废墟里翻找食物全无收获。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p029",
+      "exact": "stouter",
+      "short_gloss": "adj. 更结实耐穿的",
+      "note": "熟词僻义：stout 修饰鞋子时指“厚实牢固”，而非人体“微胖”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p030",
+      "exact": "contemptible",
+      "short_gloss": "adj. 卑鄙可耻的",
+      "note": "表达斯嘉丽想起瑞特半路丢下她们时咬牙切齿的鄙夷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p031",
+      "exact": "washboard",
+      "short_gloss": "n. 搓衣板",
+      "note": "用瘦马肋骨一根根凸起比作搓衣板的波纹，极写牲口饥饿瘦削。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p031",
+      "exact": "shrank from",
+      "short_gloss": "厌恶退缩",
+      "note": "指斯嘉丽伸手套挽具时本能地嫌恶躲闪，怕碰到马背烂疮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p031",
+      "exact": "As old as the hills",
+      "short_gloss": "老得掉牙了",
+      "note": "地道夸张习语，借“像群山一样古老”讽刺瑞特偷来的竟是匹老朽残马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p032",
+      "exact": "hickory limb",
+      "short_gloss": "n. 山核桃树枝",
+      "note": "美国南方常见硬木树枝，斯嘉丽拿它临时当马鞭抽打老马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p032",
+      "exact": "wheezed",
+      "short_gloss": "v. 喘息作响",
+      "note": "拟声动词，写出老马肺气不足、呼哧呼哧勉强迈步的声响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p033",
+      "exact": "broiling",
+      "short_gloss": "adj. 酷热炙烤的",
+      "note": "把九月毒辣烈日形容成仿佛能把人烤熟的煎烤感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p034",
+      "exact": "jerked loose",
+      "short_gloss": "猛地扯松",
+      "note": "一连串动作动词刻画斯嘉丽顾不上优雅，一把扯下自己帽子给梅兰妮遮阳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p035",
+      "exact": "guinea egg",
+      "short_gloss": "n. 珍珠鸡蛋",
+      "note": "珠鸡蛋壳上布满细密褐色雀斑，用来比喻晒成大花脸的窘态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p036",
+      "exact": "plod along",
+      "short_gloss": "沉重蹒跚前行",
+      "note": "形容老马拉着破车在红土路上一步一挨地挪动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p036",
+      "exact": "at a snail's pace",
+      "short_gloss": "如蜗牛般龟速",
+      "note": "常用比喻习语，反衬斯嘉丽归心似箭的焦灼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p036",
+      "exact": "blown up",
+      "short_gloss": "骤然酿成风暴",
+      "note": "熟词僻义：不是“爆炸”，而是气象用法“云团迅速积聚演变成狂风暴雨”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p038",
+      "exact": "laid the whip on",
+      "short_gloss": "挥鞭狠抽",
+      "note": "叙事惯用动宾短语，指一遍遍抽打马背催促前行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p038",
+      "exact": "waggling",
+      "short_gloss": "adj. 摇晃松脱的",
+      "note": "生动的拟态词，写老旧马车轮子左右摇摆随时会散架。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p038",
+      "exact": "drunkenly",
+      "short_gloss": "adv. 如醉汉般歪斜地",
+      "note": "拟人化副词，描摹车厢随着歪斜车轮一路晃荡颠簸的失控感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p039",
+      "exact": "unearthly",
+      "short_gloss": "adj. 诡异非人间的",
+      "note": "修饰林野间连鸟叫牛哞都绝迹的死寂，令人毛骨悚然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p039",
+      "exact": "shell-pitted",
+      "short_gloss": "adj. 弹坑累累的",
+      "note": "战后新造复合词，写房屋外墙被炮弹炸得千疮百孔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p039",
+      "exact": "standing sentinel",
+      "short_gloss": "如哨兵般矗立",
+      "note": "经典文学搭配，把大火后孤零零竖立的烟囱比作守望废墟的哨兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p039",
+      "exact": "lowed",
+      "short_gloss": "v. 牛低沉哞叫",
+      "note": "文学书面动词，专指牛发出低长嘶鸣；此处写“没有牛鸣”以反衬死寂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p040",
+      "exact": "enchantment",
+      "short_gloss": "n. 邪恶魔咒",
+      "note": "把整片死寂的乡村比作被施了凝固妖术的荒境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p040",
+      "exact": "death agonies",
+      "short_gloss": "n. 临终垂死挣扎",
+      "note": "指剧烈临终抽搐痛苦之后的苍白安详，既骇人又精准。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p040",
+      "exact": "eerily",
+      "short_gloss": "adv. 阴森诡谲地",
+      "note": "写斜阳穿过纹丝不动的树叶，洒下令人脊背发凉的幽光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p040",
+      "exact": "rickety",
+      "short_gloss": "adj. 摇摇欲坠的",
+      "note": "专门形容破旧家具或马车松垮散架、吱嘎作响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p040",
+      "exact": "glazed",
+      "short_gloss": "adj. 呆滞失神的",
+      "note": "熟词僻义：不是“上釉光亮的”，而是死者睁目直视却毫无神采的瞳孔状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p041",
+      "exact": "win to",
+      "short_gloss": "古雅：历尽艰难抵达",
+      "note": "文学古风及物搭配，意为“拼命挣扎终于去到艾伦身边”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p044",
+      "exact": "shambled",
+      "short_gloss": "v. 蹒跚拖步而行",
+      "note": "比 walk 更具步履沉重、双腿拖沓随时瘫倒的疲态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p044",
+      "exact": "final lap",
+      "short_gloss": "最后一段路程",
+      "note": "赛跑术语借用，指漫长逃难终于拐进离塔拉仅剩一英里的终点段。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "loomed up",
+      "short_gloss": "赫然浮现",
+      "note": "指暮色里树篱庞大模糊的暗影骤然逼近眼前。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "bulk",
+      "short_gloss": "n. 庞大轮廓",
+      "note": "此处不指“体积/大宗”，而指黑暗中沉甸甸压过来的实体黑影。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "mock-orange hedge",
+      "short_gloss": "n. 山梅花树篱",
+      "note": "美国南方种植园常见灌木篱笆，常用来划定庄园地界。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "gathering dusk",
+      "short_gloss": "渐浓暮色",
+      "note": "文学固定意象，形容黄昏暗影一丝丝聚拢合围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "discerned",
+      "short_gloss": "v. 勉强辨认出",
+      "note": "考研高频动词，强调在昏暗光线中凝神才隐约看清废墟轮廓。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "blotching",
+      "short_gloss": "v. 污渍般斑驳覆盖",
+      "note": "形容焦黑无窗的洞口像黑斑一样破坏了墙体原貌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p047",
+      "exact": "frenzy",
+      "short_gloss": "n. 狂乱失控",
+      "note": "刻画普里西听见斯嘉丽在废墟前大喊时吓得发疯般抓扯她的衣袖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p050",
+      "exact": "pricked the last bubble of hope",
+      "short_gloss": "戳破最后一丝幻想",
+      "note": "形象隐喻：麦金托什家也成焦土，把斯嘉丽心中最后一点侥幸扎破。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p050",
+      "exact": "leveled",
+      "short_gloss": "adj. 被彻底夷平的",
+      "note": "与前文 level with the ground 呼应，指建筑沦为瓦砾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p051",
+      "exact": "fool's errand",
+      "short_gloss": "白费苦心的傻差事",
+      "note": "固定习语，指明知无望却硬着头皮跑这一趟的愚蠢之举。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p052",
+      "exact": "doubly binding",
+      "short_gloss": "具有双重约束力",
+      "note": "指阿什利失踪生死未卜后，那句托孤承诺在道义上更加沉重不可违背。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p052",
+      "exact": "mewing",
+      "short_gloss": "adj. 如小猫般微弱啼哭的",
+      "note": "写新生儿饿到极点、像幼猫那样细声细气令人心烦的哭声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p052",
+      "exact": "hereafter",
+      "short_gloss": "n. 来世，阴间",
+      "note": "宗教与文学词汇，指死后灵魂相见的彼岸世界。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p053",
+      "exact": "toiled",
+      "short_gloss": "v. 艰难苦行",
+      "note": "强调一路拉车赶路的苦役般疲惫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p053",
+      "exact": "smallpox",
+      "short_gloss": "n. 天花",
+      "note": "南北战争战俘营（如罗克岛）最致命的烈性传染病。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p054",
+      "exact": "underbrush",
+      "short_gloss": "n. 林下灌木丛",
+      "note": "森林大树下方丛生的低矮枝杈，乳牛就是从中冲出来的。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p054",
+      "exact": "bawl",
+      "short_gloss": "n. 凄厉长嚎",
+      "note": "形容乳牛涨奶疼痛发出的沉重吼叫，初听吓得众人魂飞魄散。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p057",
+      "exact": "deliberately",
+      "short_gloss": "adv. 不紧不慢冷酷地",
+      "note": "熟词僻义：不只是“故意”，更突出动作沉着冷峻、毫不手软的节奏感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p058",
+      "exact": "wear this out on you",
+      "short_gloss": "把鞭子抽断在你身上",
+      "note": "南方严厉训斥习惯用语，威胁要狠抽对方直到树枝折断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p059",
+      "exact": "Yelping",
+      "short_gloss": "v. 尖声痛叫",
+      "note": "常用以描摹小狗挨打时短促尖锐的哀叫，此处写普里西挨了一鞭的反应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p061",
+      "exact": "bag",
+      "short_gloss": "n. 奶牛乳房",
+      "note": "熟词僻义：美国农村口语中特指奶牛鼓胀的乳房（下文作 udder）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p063",
+      "exact": "busts",
+      "short_gloss": "v. 方言：胀破",
+      "note": "bursts 的口语拼写，普里西解释奶牛久不挤奶乳房就会肿裂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p065",
+      "exact": "had no truck wid",
+      "short_gloss": "方言：从不沾边",
+      "note": "地道老派习语（wid 即 with），truck 作“往来交道”，意为“向来不和奶牛打交道”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p066",
+      "exact": "petticoat",
+      "short_gloss": "n. 女式衬裙",
+      "note": "19世纪女性长裙内穿着的蕾丝亚麻衬裙，竟被撕成牵牛绳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p066",
+      "exact": "gnawed",
+      "short_gloss": "v. 咬嚼撕扯",
+      "note": "写出双手磨出泡的斯嘉丽干脆用牙齿咬破精致亚麻布的狠劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p068",
+      "exact": "house nigger",
+      "short_gloss": "历史语境：内宅黑奴",
+      "note": "蓄奴制种植园内部的等级划分：普里西自诩“内宅仆人”，看不起管牲口的外院杂役（yard nigger），凸显其虚荣与畏惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p071",
+      "exact": "set face",
+      "short_gloss": "紧绷铁青的脸",
+      "note": "set 作形容词表“冷硬固执、毫无转圜余地”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p071",
+      "exact": "plaintively",
+      "short_gloss": "adv. 哀怨凄楚地",
+      "note": "考研高频书面副词，写乳牛因涨奶痛苦发出的委屈低鸣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p072",
+      "exact": "truckle to",
+      "short_gloss": "屈从迁就",
+      "note": "高阶文学动词短语，指生死关头哪还顾得上向区区“怕牛”的小胆怯低头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p072",
+      "exact": "looped",
+      "short_gloss": "v. 绕圈套住",
+      "note": "指把衬裙布条套在牛角上的动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p075",
+      "exact": "constriction",
+      "short_gloss": "n. 喉咙哽咽发紧",
+      "note": "由 constrict（收缩）派生，准确写出强忍泪水时喉头发涩的感觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p077",
+      "exact": "dejectedly",
+      "short_gloss": "adv. 垂头丧气地",
+      "note": "刻画老马耷拉着脑袋彻底失去求生意志的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p077",
+      "exact": "mercilessly",
+      "short_gloss": "adv. 毫不留情地",
+      "note": "反映斯嘉丽为了赶回塔拉，只得狠心鞭打老马的无奈残忍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p077",
+      "exact": "shafts",
+      "short_gloss": "n. 马车车辕",
+      "note": "架在马身两侧拉车用的两根木杆；drop in the shafts 意为“倒毙在车辕之间”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p078",
+      "exact": "rasped on",
+      "short_gloss": "刺耳磨折神经",
+      "note": "rasp 原指粗锉刀锉木头，引申为牛叫声像锯子一样刮擦她紧绷的神经。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p078",
+      "exact": "udder",
+      "short_gloss": "n. 奶牛乳房",
+      "note": "牲畜解剖正式用词，与前文黑人口语 bag 形成语域对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p079",
+      "exact": "decrepit",
+      "short_gloss": "adj. 衰老破败的",
+      "note": "考研核心高阶词，形容这匹老朽不堪、濒临报废的劣马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p079",
+      "exact": "fleet-footed",
+      "short_gloss": "adj. 捷足飞驰的",
+      "note": "合成词，追忆战前斯嘉丽骑乘母马轻快飞驰过这片缓坡的少女时光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p082",
+      "exact": "whimperings",
+      "short_gloss": "n. 低声抽泣呜咽",
+      "note": "动名词复数，写小韦德在黑夜吓得断断续续地抽噎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p085",
+      "exact": "scrambled",
+      "short_gloss": "v. 手脚并用爬下",
+      "note": "写普里西在恐惧催促下狼狈不堪地从马车上爬下来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p087",
+      "exact": "borne",
+      "short_gloss": "v. 生育，怀胎生下",
+      "note": "bear（生育）的过去分词，注意拼写区别于“忍受”（无 e 的 born 仅作被动出生，主动“生下某人”用 borne）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p093",
+      "exact": "slobbering",
+      "short_gloss": "adj. 流着口水的",
+      "note": "形容老马精疲力竭时嘴角不断滴落黏稠唾沫的恶心细节。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p097",
+      "exact": "like cold lead",
+      "short_gloss": "如冰冷铅块般沉坠",
+      "note": "极简而冷冽的明喻，写出看到漆黑无灯时心底彻底沉下去的绝望。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p098",
+      "exact": "verandas",
+      "short_gloss": "n. 带顶长廊",
+      "note": "南方种植园大宅标志性的宽阔门廊，夏天乘凉待客之处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p100",
+      "exact": "untarnished",
+      "short_gloss": "adj. 未被烟火熏黑的",
+      "note": "tarnish 原指金属失去光泽，此处指塔拉白墙竟完好无损、未受战火焦烟玷污。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p101",
+      "exact": "shrouded",
+      "short_gloss": "v. 笼罩裹挟",
+      "note": "shroud 原意是“裹尸布”，此处精准烘托大宅虽完整却如灵堂般死寂的预兆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p102",
+      "exact": "huskily",
+      "short_gloss": "adv. 声音沙哑低沉地",
+      "note": "干渴、泪意与惊疑交汇，让斯嘉丽喊“爸爸”时嗓音嘶哑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p103",
+      "exact": "sleepwalker",
+      "short_gloss": "n. 梦游者",
+      "note": "贴切比喻杰拉尔德受丧妻重创后魂不守舍、眼神空洞的行走姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p107",
+      "exact": "sagged",
+      "short_gloss": "v. 垮塌下垂",
+      "note": "一词道尽昔日昂首挺胸的爱尔兰硬汉如今双肩垮塌的衰老感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p107",
+      "exact": "virility",
+      "short_gloss": "n. 男性刚健活力",
+      "note": "高阶抽象名词，指杰拉尔德曾经充沛如野马的生命力彻底消散。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p108",
+      "exact": "dammed up",
+      "short_gloss": "如筑坝般堵截",
+      "note": "隐喻汹涌而来的追问话语像洪水一样被恐惧堵在嘴边。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p117",
+      "exact": "scuffle",
+      "short_gloss": "n. 仓促拖沓脚步声",
+      "note": "拟声名词，写波克急忙从黑洞洞门厅跑出来迎主人的脚步响动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p119",
+      "exact": "part and parcel",
+      "short_gloss": "密不可分的组成部分",
+      "note": "地道固定短语，说明老仆波克已与塔拉砖瓦一样成了家族血肉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p120",
+      "exact": "caught them all in hand",
+      "short_gloss": "一把收拢稳住众人",
+      "note": "驯马隐喻：像骑手猛然收紧缰绳，瞬间压住全员的崩溃哭闹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p121",
+      "exact": "back company room",
+      "short_gloss": "n. 后侧贵宾客房",
+      "note": "南方旧用法：company 常指“来访宾客”，company room 即专为体面客人备的客房。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p122",
+      "exact": "Galvanized",
+      "short_gloss": "v. 如遭电击般振作",
+      "note": "原指通电镀锌或电击肌肉，文学中极常用来写人受威严号令猛然醒神行动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p122",
+      "exact": "fumbled",
+      "short_gloss": "v. 笨拙摸索",
+      "note": "摸黑打开马车后挡板时手足无措的动作细节。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p122",
+      "exact": "wrenched",
+      "short_gloss": "v. 猛然揪出，挤出",
+      "note": "写抱起伤重梅兰妮时从她喉咙里硬生生扯出一声呻吟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p122",
+      "exact": "feather tick",
+      "short_gloss": "n. 羽毛褥垫",
+      "note": "传统厚软羽毛床垫，出发逃难时铺在马车板上给梅兰妮垫身子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p126",
+      "exact": "monstrous",
+      "short_gloss": "adj. 骇人到难以置信",
+      "note": "非指“怪物般庞大”，而指“塔拉死寂是因为艾伦已死”这一念头残忍得令她不敢直视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p130",
+      "exact": "quill poised",
+      "short_gloss": "手执鹅毛笔悬停",
+      "note": "独立主格短语，定格母亲当年坐在账桌前抬头望来的优雅瞬间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p130",
+      "exact": "rustling hoops",
+      "short_gloss": "沙沙作响的裙撑",
+      "note": "战前贵妇撑起大裙摆的鲸骨裙撑（hoop skirt），是艾伦温柔秩序的听觉象征。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p131",
+      "exact": "shackled",
+      "short_gloss": "v. 如戴镣铐般束缚",
+      "note": "把极度倦怠比作沉重铁链锁住四肢，写尽失去反应能力的麻木。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p131",
+      "exact": "monotonously",
+      "short_gloss": "adv. 单调麻木地",
+      "note": "写小孩子毫无起伏地一直哭下去，她必须忍住才不至于崩溃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p134",
+      "exact": "hawg fat",
+      "short_gloss": "方言：猪油",
+      "note": "hog fat 的黑人口音，北军抢光蜡烛后只剩碗里泡布条当灯芯的猪油。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p136",
+      "exact": "groped",
+      "short_gloss": "v. 摸黑摸索前行",
+      "note": "写斯嘉丽在伸手不见五指的小办公室里凭记忆摸向沙发。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p136",
+      "exact": "crook",
+      "short_gloss": "n. 手臂弯处",
+      "note": "熟词僻义：不是“骗子/弯曲”，而是专指肘部内侧弯曲的臂弯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p138",
+      "exact": "wavered",
+      "short_gloss": "v. 摇曳晃动",
+      "note": "传神描绘半截残烛走动时明灭不定的光影效果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p138",
+      "exact": "fine hand",
+      "short_gloss": "n. 娟秀工整的笔迹",
+      "note": "熟词僻义：hand 此处指“书法笔迹”，写纸张上仍留有艾伦生前清秀账目字迹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p139",
+      "exact": "putty-colored",
+      "short_gloss": "adj. 灰白如油灰般的",
+      "note": "用嵌玻璃用的灰白色腻子形容杰拉尔德失血苍老的面色，对比昔日红润（florid）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p139",
+      "exact": "bristles",
+      "short_gloss": "n. 粗硬银白胡茬",
+      "note": "写一向讲究仪容的绅士下巴上第一次冒出凌乱粗糙的白胡渣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p139",
+      "exact": "muzzle",
+      "short_gloss": "n. 狗的口鼻吻部",
+      "note": "贴切比喻老忠仆波克此刻像条冻坏的老猎犬般渴望主人轻拍安慰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p154",
+      "exact": "desolated",
+      "short_gloss": "v. 摧残蹂躏至荒芜",
+      "note": "不仅指破坏建筑物，更指彻底断绝生路、让土地沦为绝境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p158",
+      "exact": "swimming nausea",
+      "short_gloss": "一阵天旋地转的恶心",
+      "note": "swimming 此处取“眩晕摇晃”之义，精准传达空腹加噩耗引起的反胃头晕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p158",
+      "exact": "compounded of",
+      "short_gloss": "由……混合交织而成",
+      "note": "书面语常用搭配，指这股晕眩是饥饿、失眠、劳累与噩耗的四重叠加。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p160",
+      "exact": "scuppernong arbor",
+      "short_gloss": "n. 斯库珀农白葡萄架",
+      "note": "美国东南部特有的野生甜青葡萄藤架，杰拉尔德曾把私藏玉米威士忌埋在架下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p162",
+      "exact": "de beatenes' chile",
+      "short_gloss": "方言：最能干倔强的小人精",
+      "note": "波克惊叹斯嘉丽连埋了一年的老酒都记得，南方赞人本领高强的爱称。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p162",
+      "exact": "plum",
+      "short_gloss": "adv. 方言：彻底完全",
+      "note": "plumb 的南方口语简化，意为“我真是彻彻底底把那桶酒给忘了”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p164",
+      "exact": "julep",
+      "short_gloss": "n. 薄荷朱利普鸡尾酒",
+      "note": "美国南方绅士标志性夏日饮品，由威士忌、碎冰、新鲜薄荷叶与糖调制而成。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p166",
+      "exact": "take it neat",
+      "short_gloss": "喝纯酒，不掺水冰",
+      "note": "酒吧与社交习语，指不加薄荷糖水直接干喝烈酒，凸显淑女面具彻底破碎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p180",
+      "exact": "scurried",
+      "short_gloss": "v. 慌忙小步逃窜",
+      "note": "写波克被斯嘉丽突然变厉的嗓音吓得一溜烟逃出房间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p180",
+      "exact": "roughened",
+      "short_gloss": "v. 嗓音变粗厉",
+      "note": "刻画强撑镇定崩断一瞬声音里的沙哑火气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p180",
+      "exact": "shrunken",
+      "short_gloss": "adj. 干瘪萎缩的",
+      "note": "今昔肉体对照：曾因常年骑马鼓胀有力的大腿肌肉如今萎缩塌陷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p180",
+      "exact": "apathy",
+      "short_gloss": "n. 麻木痴呆状态",
+      "note": "考研核心抽象词，指杰拉尔德受剧痛冲击后对一切丧失兴趣的迟钝麻木。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p185",
+      "exact": "defiled",
+      "short_gloss": "v. 亵渎玷污",
+      "note": "宗教感极强的动词，写出斯嘉丽觉得母亲圣洁的家宅被北军靴底踩脏的屈辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p193",
+      "exact": "begotten",
+      "short_gloss": "v. 生养繁衍后代",
+      "note": "beget 的古典过去分词，带出家族绵延不绝、誓死守土的血脉庄严感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p198",
+      "exact": "hemorrhaging",
+      "short_gloss": "v. 大出血",
+      "note": "医学专业动词，指出苏伦伤寒病情曾凶险到内出血，全靠北军军医用鸦片保命。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p198",
+      "exact": "stubbly",
+      "short_gloss": "adj. 长满短硬胡茬的",
+      "note": "修饰杰拉尔德疲惫垂落胸前的下巴，凸显老态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p205",
+      "exact": "undermined",
+      "short_gloss": "v. 暗中耗损掏空",
+      "note": "原意“在城墙下挖地道破坏地基”，比喻艾伦长期操劳把元气暗中耗干。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p210",
+      "exact": "spirits",
+      "short_gloss": "n. 烈性蒸馏酒",
+      "note": "熟词僻义：复数 spirits 在饮食语境中指威士忌等高度烈酒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p211",
+      "exact": "bung hole",
+      "short_gloss": "n. 酒桶塞孔",
+      "note": "木制橡木酒桶上塞木塞的小圆孔，往窄口葫芦里倒酒极易洒出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p213",
+      "exact": "receptacle",
+      "short_gloss": "n. 容器，盛物器皿",
+      "note": "略带幽默感的正式大词，称呼那只用来装威士忌的寒酸葫芦瓢。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p220",
+      "exact": "steadiest head",
+      "short_gloss": "酒量最稳最不醉",
+      "note": "日常习语“head”指酒量与清醒度，斯嘉丽搬出“继承父亲好酒量”来打趣宽慰老人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p221",
+      "exact": "bracing",
+      "short_gloss": "v. 振作提神",
+      "note": "brace 本义“支撑加固”，指烈酒在给老人注入一点支撑精神的力气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p223",
+      "exact": "hung on her words",
+      "short_gloss": "对她言听计从",
+      "note": "比喻全神贯注依赖对方每一句指示，标志父女权力角色彻底颠倒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p228",
+      "exact": "stank vilely",
+      "short_gloss": "发出刺鼻恶臭",
+      "note": "stink 过去式 stank 配副词 vilely，毫不留情还原重病封闭房间的腐臭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p228",
+      "exact": "dispelling",
+      "short_gloss": "v. 驱散消弭",
+      "note": "指室外橡树叶的清香仍难以冲散数周积郁的药味与猪油烟臭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p229",
+      "exact": "emaciated",
+      "short_gloss": "adj. 骨瘦如柴的",
+      "note": "考研高阶词汇，精确刻画伤寒高烧折磨后形销骨立的两位妹妹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p229",
+      "exact": "four-poster",
+      "short_gloss": "n. 带四柱挂帐大床",
+      "note": "19世纪南方富户卧室标志性家具，四根立柱可挂蚊帐帷幔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p230",
+      "exact": "loomed large",
+      "short_gloss": "骤然放大逼近",
+      "note": "固定搭配，写出空腹喝烈酒后幻觉里妹妹面孔时远时近、猛然扑来的眩晕感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p231",
+      "exact": "unweary",
+      "short_gloss": "adj. 不知疲倦的",
+      "note": "诗意否定前缀词，追想母亲在孩子心中曾是永不倒下的庇护所。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p232",
+      "exact": "hawk-bridged",
+      "short_gloss": "adj. 鹰钩鼻梁的",
+      "note": "突出迪尔茜体内流淌的印第安高鼻深目血统。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p238",
+      "exact": "unravel",
+      "short_gloss": "v. 解开理清乱麻",
+      "note": "比喻未来无数生死难题像纠缠的线团，此刻实在无力去理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p238",
+      "exact": "hour of reckoning",
+      "short_gloss": "算总账的时刻",
+      "note": "指战后情感、婚姻与阿什利归来后不可避免要面对的抉择时刻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p240",
+      "exact": "shredded",
+      "short_gloss": "adj. 被撕成碎条的",
+      "note": "形容神经被折磨得像碎布一样脆弱，连熟悉井绳声都能惊跳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p241",
+      "exact": "glutted",
+      "short_gloss": "adj. 吃饱喝足餍足的",
+      "note": "此处非贬义“贪婪暴食”，而是写饿极的婴儿终于喝饱奶水后的满足沉睡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p242",
+      "exact": "ponderous",
+      "short_gloss": "adj. 沉重笨拙的",
+      "note": "考研核心词，刻画保姆如山般厚重步伐踩得楼板微颤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p242",
+      "exact": "uncomprehending",
+      "short_gloss": "adj. 茫然无解的",
+      "note": "形容老保姆失去灵魂支柱艾伦后像老猴子一样哀伤却参不透世事的表情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p243",
+      "exact": "dispelled",
+      "short_gloss": "v. 击碎打消",
+      "note": "前文还靠酒精幻觉维持一角旧日安定，保姆一声哀哭立刻把这层错觉击碎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p247",
+      "exact": "surcease",
+      "short_gloss": "n. 苦痛的停歇终结",
+      "note": "古典文学雅词，指斯嘉丽原以为回到家就能歇口气，却只是接手更沉重担子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p249",
+      "exact": "martinet",
+      "short_gloss": "n. 严格死板的规矩人",
+      "note": "源自法国军官姓氏，此处带几分笑中带泪的温情调侃保姆“死守礼仪”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p249",
+      "exact": "forestalled",
+      "short_gloss": "v. 抢先打断阻止",
+      "note": "抢在保姆又要念叨“手起茧嫁不出去”前开口转移话题。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p251",
+      "exact": "in tatters",
+      "short_gloss": "破烂成布条",
+      "note": "形容战时物资匮乏到连富家小姐的睡衣也只剩褴褛破布。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p251",
+      "exact": "negligee",
+      "short_gloss": "n. 女式轻便晨衣",
+      "note": "法语借词，昔日体面宽松长袍如今却成了病房里唯一勉强遮体的旧衣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p251",
+      "exact": "tagging ends",
+      "short_gloss": "垂挂晃荡的破边",
+      "note": "指爱尔兰蕾丝饰边已经开线脱落，只剩零碎丝线晃荡在衣襟上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p252",
+      "exact": "sot in her ways",
+      "short_gloss": "方言：固执己见",
+      "note": "set in her ways 的黑人口音变体，叹艾伦心软到固执的地步。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p254",
+      "exact": "hotfootin'",
+      "short_gloss": "v. 急匆匆跑来",
+      "note": "口语动词 hotfoot 的方言进行时，生动再现斯莱特里太太一有事就火急火燎跑上山求艾伦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p254",
+      "exact": "tuck",
+      "short_gloss": "v. 方言：揽下承担",
+      "note": "took 的南方黑人方言发音，写艾伦病后仍顺手揽下照料两女儿的重活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p255",
+      "exact": "cool as a cucumber",
+      "short_gloss": "极其镇定自若",
+      "note": "经典英语明喻习语，赞叹艾伦在炮火与奴隶逃亡夹击下依旧泰然处之。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p255",
+      "exact": "worried ter a ghos'",
+      "short_gloss": "方言：愁成鬼模样",
+      "note": "意为 worried to a ghost，形容心里为女儿高烧悬到魂都要吓飞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p263",
+      "exact": "Injun-nigger",
+      "short_gloss": "时代失态贬称",
+      "note": "Indian 与黑人蔑称的合写；保姆怕戳穿艾伦临终喊“菲利普”的秘密，急得骂出迪尔茜的混血出身。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p267",
+      "exact": "tech it off",
+      "short_gloss": "方言：点燃，引爆",
+      "note": "touch it off 的南方音变，指北军兵士把棉花堆推出棚子放火点着。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p270",
+      "exact": "turned to stone",
+      "short_gloss": "骇呆石化",
+      "note": "经典神话感比喻，保姆见秘密被迪尔茜当场抖出，顿时僵在原地如石雕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p271",
+      "exact": "eiderdown quilt",
+      "short_gloss": "n. 绒鸭毛厚被",
+      "note": "比喻母爱曾像最暖最软的鸭绒被一样将斯嘉丽严实裹住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p272",
+      "exact": "plucking at",
+      "short_gloss": "伸手扯拽索求",
+      "note": "把无助家人比作死死扯住她裙角求救的弱者，压得她喘不过气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p274",
+      "exact": "poor relations",
+      "short_gloss": "寄人篱下的穷亲戚",
+      "note": "英美社会史常见词组，指靠有钱亲戚赏饭吃的低微角色，奥哈拉家死也不甘如此。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p274",
+      "exact": "charity bread",
+      "short_gloss": "n. 施舍救济粮",
+      "note": "比喻寄人篱下仰人鼻息讨生活的可悲面包。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p274",
+      "exact": "sufferance",
+      "short_gloss": "n. 勉强容忍宽容",
+      "note": "核心词 on sufferance 指“别人看在情面勉强收留你”，最伤傲骨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p276",
+      "exact": "fieldward bound",
+      "short_gloss": "驶向农田干活的",
+      "note": "后缀 -ward 与航海词 bound 组合，勾勒战前清晨农场井然有序的劳作记忆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p279",
+      "exact": "plastic clay",
+      "short_gloss": "n. 可塑软陶土",
+      "note": "plastic 此处取古义“易受外力塑形的”，比喻少女时代柔软易变的心性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p279",
+      "exact": "indeterminate",
+      "short_gloss": "adj. 漫无边际的",
+      "note": "修饰这“仿佛熬了一千年”般漫长到失去时间边界的一昼夜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p279",
+      "exact": "ministered to",
+      "short_gloss": "像孩子般被照料",
+      "note": "高雅书面语，指“今晚是她最后一次像个孩子那样被人伺候宽衣洗脚”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p280",
+      "exact": "yoke",
+      "short_gloss": "n. 牛轭，沉重枷锁",
+      "note": "原指架在耕牛脖颈上的木轭，象征斯嘉丽主动俯首套上家族生计重担。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p280",
+      "exact": "beat them",
+      "short_gloss": "搜遍丛林赶出猎物",
+      "note": "熟词僻义：狩猎术语，指派人进沼泽丛林敲打树丛翻找走失猪鸡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p281",
+      "exact": "oft-told",
+      "short_gloss": "adj. 常被反复讲起的",
+      "note": "古雅合成形容词，指童年听腻了、如今却忽然全盘听懂的家族往事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p281",
+      "exact": "for their pains",
+      "short_gloss": "徒劳换来……下场",
+      "note": "常用反讽习语，原意“忙活半天只落得如此结果”，此处指先祖为爱尔兰自由换来绞刑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "machetes",
+      "short_gloss": "n. 砍甘蔗大砍刀",
+      "note": "指海地黑奴起义时手持的农具砍刀，写家族曾历过的血火剧变。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "proscription",
+      "short_gloss": "n. 剥夺公权与放逐令",
+      "note": "高阶历史政治词，特指战败或反叛贵族遭政府通缉放逐的严酷法令。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "Malign",
+      "short_gloss": "adj. 恶毒凶险的",
+      "note": "高阶文学修饰语，把命运拟作充满恶意专门折磨人的对手。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "spent",
+      "short_gloss": "adj. 筋疲力尽耗干的",
+      "note": "熟词僻义：作形容词表精力彻底耗尽，却与 unquenched（不熄）形成悲壮对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "unquenched",
+      "short_gloss": "adj. 斗志未灭的",
+      "note": "quench 原指熄灭火焰或解渴，unquenched 意为骨子里的傲气烈火从未熄灭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "kinsmen",
+      "short_gloss": "n. 血脉先祖，族亲",
+      "note": "古典集体称谓，将跨洋列祖列宗凝聚为今夜月下环绕她的同族魂灵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p003",
+      "exact": "Oh, that dark road where men went by like ghosts, voices stilled, only the muffled tramping of feet on soft dirt, the faint clicking of bridles and the straining creak of leather!",
+      "short_gloss": "修辞点睛：听觉白描压出黑夜行军的窒息感",
+      "note": "全句用“如鬼影掠过”定调，后接三重细微声响连缀，不写一字“害怕”却字字惊心动魄。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "感官白描",
+        "气氛营造"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "明喻",
+            "听觉意象",
+            "感叹句"
+          ],
+          "plain_rewrite": "On that dark road, silent soldiers marched past us in the night, and we could only hear their footsteps, bridles, and leather gear.",
+          "why_it_works": "在全无光线的黑夜里，作者刻意剥夺视觉，只放大软土脚步声、金属马衔轻碰声与皮革紧绷声，让读者仿佛和斯嘉丽一起屏住呼吸贴在路边。",
+          "takeaway": "写惊险潜伏场景时，抑制直接抒情，改写黑暗中几处极细微的声音细节，紧张感立现。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p011",
+      "exact": "she saw there only a long rectangle of blackened granite foundation stones and two tall chimneys rearing smoke-stained bricks into the charred leaves of still trees.",
+      "short_gloss": "修辞点睛：废墟几何构图与焦灼残迹",
+      "note": "只用焦黑地基长方形与两根烟熏烟囱两笔白描，便把战前繁华种植园被焚后的空旷凄凉定格在读者眼前。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "废墟意象",
+        "色彩对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "白描构图",
+            "视觉对比"
+          ],
+          "plain_rewrite": "Instead of the white house, all that remained were burned stone foundations and two blackened brick chimneys under scorched trees.",
+          "why_it_works": "动词 rearing 赋予冰冷砖石一种残忍的屹立感，而 blackened、smoke-stained、charred 三个暗色调分词层层叠加，与前文“昔日白墙木屋”形成废墟反差。",
+          "takeaway": "刻画灾难过后的荒凉，不必铺陈破坏过程，精准捕捉留存下来的几何残骸与烟熏质感往往更有冲击力。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p036",
+      "exact": "But the small cloud which appeared in the northwest four months ago had blown up into a mighty storm and then into a screaming tornado, sweeping away her world, whirling her out of her sheltered life, and dropping her down in the midst of this still, haunted desolation.",
+      "short_gloss": "修辞点睛：渐进风暴隐喻与“动静骤停”落差",
+      "note": "把北军南下比作由小云骤变成尖啸龙卷风，连用三个现在分词剧烈抛甩后，猛然坠入死寂荒原。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "延伸隐喻",
+        "动静对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "延伸隐喻",
+            "分词排比",
+            "反差收束"
+          ],
+          "plain_rewrite": "The distant threat from four months ago quickly grew into a violent war that destroyed her safe old life and left her alone in a ruined land.",
+          "why_it_works": "前段 small cloud → mighty storm → screaming tornado 节奏逐级加速，紧接着 sweeping、whirling、dropping 三个强动词如狂风席卷，末尾却陡然跌入 still, haunted desolation 的极静，与书名“随风而逝”形成全章核心回响。",
+          "takeaway": "用“递进隐喻+高速动词排比+极静名词收尾”的节奏落差，最适合表现时代剧变把人抛离安稳生活的失重感。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p040",
+      "exact": "The countryside lay as under some dread enchantment. Or worse still, thought Scarlett with a chill, like the familiar and dear face of a mother, beautiful and quiet at last, after death agonies.",
+      "short_gloss": "修辞点睛：以母容遗容喻故土的惨痛预兆",
+      "note": "先用“恶毒魔咒”写乡村静谧，紧接着转成“母亲历经垂死剧痛后终于归于宁静的遗容”，既骇人又暗伏艾伦噩耗。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "惊悚明喻",
+        "双关伏笔"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "递进明喻",
+            "心理透视",
+            "反讽伏笔"
+          ],
+          "plain_rewrite": "The quiet countryside looked as if it were under a terrible spell, or almost like a dead mother's peaceful face after painful suffering.",
+          "why_it_works": "一般作家绝不会把战后荒野比作母亲遗容，米切尔却借斯嘉丽当时莫名一寒的直觉写出这一惊心比喻，既表现土地受尽战火煎熬后的残酷平静，又在无声中替即将揭晓的艾伦死讯敲响丧钟。",
+          "takeaway": "高明的伏笔不必故弄玄虚，借人物当下“打了个冷战”的微妙联想，就能让意象同时服务于写景与命运预言。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p045",
+      "exact": "two tall chimneys, like gigantic tombstones towering above the ruined second floor, and broken unlit windows blotching the walls like still, blind eyes.",
+      "short_gloss": "修辞点睛：巨型墓碑与失明盲眼的废宅拟人",
+      "note": "两座烟囱化作墓碑，破损黑窗洞化作死去双目，使整座烧毁的老宅成为一具无人收殓的巨人尸体。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "双重明喻",
+        "鬼魅意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "明喻",
+            "拟物化",
+            "视觉隐喻"
+          ],
+          "plain_rewrite": "Two tall chimneys stood over the burned upper floor like huge gravestones, and the dark broken windows looked like blind eyes on the walls.",
+          "why_it_works": "麦金托什家与马洛里家的残骸在本章反复出现，此句通过 tombstones 与 blind eyes 两个死亡意象将废墟彻底人格化，把斯嘉丽心底最后一线关于塔拉幸存的希望压碎。",
+          "takeaway": "同一类景物在文中二次出现时，应升级修辞视角（由写实构件转为墓碑与盲眼），推进人物心理绝望度。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p098",
+      "exact": "Peering up the long tunnel of darkness, straining her eyes she saw ahead--or did she see? Were her tired eyes playing her tricks?-- the white bricks of Tara blurred and indistinct.",
+      "short_gloss": "修辞点睛：破折号中断句法摹写绝望生光的疑惧",
+      "note": "句子正要说出看见白墙时，突然插入两句急促反问，完美复刻人在希望破灭边缘不敢相信眼前微光的心跳。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理节奏",
+        "破折号插入"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "句法模拟",
+            "反问插入语",
+            "悬念推迟"
+          ],
+          "plain_rewrite": "Looking down the dark driveway, she thought she dimly saw the white brick walls of Tara, though she feared her exhausted eyes might be deceiving her.",
+          "why_it_works": "作者不采用平稳的“她怀疑自己看错了”转述，而是用破折号强行劈开主谓宾，直接让内心自我怀疑的连珠发问撞出来，读者与斯嘉丽同时在最后半秒才辨认出 the white bricks of Tara。",
+          "takeaway": "表现人物极度紧张或惊喜交集时的迟疑，用破折号插进直接疑问句来推迟核心宾语揭晓，代入感极强。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p108",
+      "exact": "And now, fear of unknown things seized her, leaped swiftly out of the darkness at her and she could only stand and stare at him, all the flood of questioning dammed up at her lips.",
+      "short_gloss": "修辞点睛：恐惧伏击与“洪水筑坝”的双重动态隐喻",
+      "note": "把恐惧写活成潜伏黑夜扑出的猛兽，而一肚子疑问则像决堤前被死死截住的洪水。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人动作",
+        "情绪张力"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人化",
+            "蓄水隐喻",
+            "独立主格"
+          ],
+          "plain_rewrite": "Suddenly she became terribly afraid of what might have happened, and she stood staring at him, unable to ask any of the questions in her mind.",
+          "why_it_works": "seized 与 leaped 赋予抽象情绪以猛兽扑咬的物理速度；结尾用独立主格 all the flood of questioning dammed up at her lips，写出见到父老容颜瞬间千万句问话堵死在咽喉的无声高压。",
+          "takeaway": "写“吓得说不出话”，可以把抽象恐惧变成主动扑咬的动词主体，再把想说的话比作被水坝截住的洪流。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p138",
+      "exact": "Scarlett felt a small pain in her heart as of nerves numbed by a deep wound, struggling to make themselves felt again.",
+      "short_gloss": "修辞点睛：深创麻木神经苏醒的延时痛感",
+      "note": "用受重伤后先麻木、继而神经试图恢复知觉的一点抽痛，精准刻画丧母剧痛尚在延时发作的心理机制。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "创伤通感",
+        "心理学描摹"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "生理比喻",
+            "分词后置"
+          ],
+          "plain_rewrite": "Scarlett felt a dull ache in her heart, like deep wounded nerves slowly beginning to feel pain again.",
+          "why_it_works": "真正在极限疲惫中承受毁灭性噩耗时，人往往不会当场号啕，而是先进入情绪休克；small pain 与 struggling to make themselves felt 极其节制克制，反比放声痛哭更叫人心碎。",
+          "takeaway": "刻画巨大悲痛初临时的滞后感，用“麻醉退去前的细微刺痛”比直接写“撕心裂肺”更具真实心理重量。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p193",
+      "exact": "There were too many Irish ancestors crowding behind Gerald's shoulders, men who had died on scant acres, fighting to the end rather than leave the homes where they had lived, plowed, loved, begotten sons.",
+      "short_gloss": "修辞点睛：先祖幽灵并肩与农耕四动词史诗感",
+      "note": "杰拉尔德独自站在门廊挡住千军万马，背后却仿佛站满世世代代守土不离的爱尔兰先祖，四动词浓缩一代代人的一生。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "族群记忆",
+        "四动词排比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "存在句",
+            "群体意象",
+            "动词四连排"
+          ],
+          "plain_rewrite": "Behind Gerald stood generations of stubborn Irish ancestors who had died fighting on small farms rather than abandon the homes where they lived and raised families.",
+          "why_it_works": "crowding behind Gerald's shoulders 把虚无的家族血性视觉化为拥挤的护卫队；末尾 lived, plowed, loved, begotten sons 四个简洁单双音节动词一气呵成，概括土地民族的全部生命尊严，也为尾声斯嘉丽继承同款先祖血脉埋下伏笔。",
+          "takeaway": "用“三至四个递进基础动词”收束人物一生的坚守（生、耕、爱、育），能瞬间赋予平凡个体以史诗质感。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p232",
+      "exact": "Held close against her, Melanie's baby pressed his pale rosebud mouth greedily to the dark nipple, sucking, gripping tiny fists against the soft flesh like a kitten in the warm fur of its mother's belly.",
+      "short_gloss": "修辞点睛：战火夜室里的明暗对比与生命本能",
+      "note": "苍白花苞小嘴贴上深铜色肌肤，在猪油灯微光下如小猫依偎母腹般贪婪吮吸，生机从绝境里强韧破土。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "色彩反差",
+        "生命意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "色彩对比",
+            "幼兽明喻",
+            "分词群雕"
+          ],
+          "plain_rewrite": "Held against Dilcey, the pale baby eagerly nursed at her dark breast, clutching softly with his tiny fists like a newborn kitten.",
+          "why_it_works": "pale rosebud 与 dark nipple、bronze breast 构成极强烈的视觉与种族张力，却在最原始的哺乳动作与 kitten 明喻中融成一片毫无隔阂的母性暖意，宣告小生命终于活了下来。",
+          "takeaway": "在压抑苦难的篇章中安插一处纯生理本能的温暖特写，用明暗色彩与幼兽比喻，能在不煽情的前提下点亮希望。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p272",
+      "exact": "Through the window, in the faint light of the rising moon, Tara stretched before her, negroes gone, acres desolate, barns ruined, like a body bleeding under her eyes, like her own body, slowly bleeding.",
+      "short_gloss": "修辞点睛：三连独立主格叠加“人园同体流血”痛感",
+      "note": "窗外奴仆四散、田园荒芜、谷仓坍毁，三组极简短语排开后，骤然收束为“如同一具正在她眼前流血的躯体——正如她自己的躯体”。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "独立主格",
+        "人地同构"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三段式独立主格",
+            "递进明喻",
+            "回环复沓"
+          ],
+          "plain_rewrite": "Under the dim moonlight outside, Tara looked completely ruined without workers or barns, suffering slowly just like her own exhausted body.",
+          "why_it_works": "negroes gone, acres desolate, barns ruined 仅用六个词便扫尽庄园创伤；随后两次重复 bleeding，完成从“土地即父辈基业”向“塔拉即斯嘉丽血肉自身”的致命绑定。",
+          "takeaway": "用“短促无动词独立主格清单+递进反复核心词”收尾，能把外景破败瞬间转化为角色体内感同身受的剧痛。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p279",
+      "exact": "She was no longer plastic clay, yielding imprint to each new experience. The clay had hardened, some time in this indeterminate day which had lasted a thousand years.",
+      "short_gloss": "修辞点睛：陶土烧结硬化——全书成人礼的核心意象",
+      "note": "告别少女时代可任人揉捏的软泥质感，在这漫长如千年的日子里，她被绝望与责任彻底烧制成坚硬器坯。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "核心意象",
+        "夸张对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "暗喻",
+            "意象延续",
+            "时间夸张"
+          ],
+          "plain_rewrite": "She was no longer soft and easily shaped by life; during this endless day, her character had grown hard and unyielding.",
+          "why_it_works": "用“制陶软泥烧结变硬”比喻人性的质变，既不美化苦难（硬了便再也不柔和），又精准点明成长不可逆转；“持续了一千年的一天”则把一天之内母丧、家园濒毁、独撑危局的密度压缩成永恒。",
+          "takeaway": "提炼人物根本性性格转折时，寻找一个带物理不可逆性的材料隐喻（如软泥烧硬），远胜抽象议论。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p280",
+      "exact": "She could not desert Tara; she belonged to the red acres far more than they could ever belong to her. Her roots went deep into the blood-colored soil and sucked up life, as did the cotton.",
+      "short_gloss": "修辞点睛：主客易位宣言与扎根吸血泥土的植物性觉醒",
+      "note": "不是庄园属于她，而是她彻底属于这片红土地；像棉花一样把根须深扎进血色泥土吮吸养分。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "主客倒置",
+        "土地根系隐喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "回文对照",
+            "植物暗喻",
+            "类比收束"
+          ],
+          "plain_rewrite": "She could not abandon Tara because she belonged to the red land even more than it belonged to her, drawing life from it just like the cotton plants.",
+          "why_it_works": "belonged to... than they could ever belong to her 翻新了一般地主“拥有土地”的傲慢观念；紧接着 blood-colored soil 与 sucked up life 赋予红土地血液般的滋养力，与棉株相提并论更见粗粝野性的生命力。",
+          "takeaway": "通过调换“A属于B”与“B属于A”的语序对比，能强有力地翻转人物与故土、事业之间的依附与使命关系。"
+        }
+      }
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p282",
+      "exact": "They had not been broken by the crash of empires, the machetes of revolting slaves, war, rebellion, proscription, confiscation. Malign fate had broken their necks, perhaps, but never their hearts.",
+      "short_gloss": "修辞点睛：历史劫难罗列与“断颈不断心”的硬骨收束",
+      "note": "把帝国倾覆、黑奴举刀、战火没产一气排开，最后用两字之差的对仗——折断脖颈而非心志——为整章画下钢铁句号。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "历史纵深",
+        "对比对仗"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "名词排比",
+            "转折对仗",
+            "硬核收尾"
+          ],
+          "plain_rewrite": "Empires falling, slave rebellions, war, and lost property never broke their spirit; bad fortune might have killed them, but it never defeated their will.",
+          "why_it_works": "前句以一连串节奏急促的历史灾难名词砸出沉重压力，次句却冷峻承认“命运或许扭断过他们的脖子（指被绞死）”，随即用 but never their hearts 猛然反弹，将斯嘉丽的个人求生欲升华成百年家族不屈基因的觉醒。",
+          "takeaway": "先大方承认对手或命运的毁灭性（broken their necks），再用短促否定转折守住最后底线（never their hearts），极具英雄悲壮感。"
+        }
+      }
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p002",
+      "exact": "She recalled with a shudder how often she had driven the unwilling horse into fields and woods when she heard soldiers approaching, not knowing if they were friends or foes--recalled, too, her anguish lest a cough, a sneeze or Wade's hiccoughing might betray them to the marching men.",
+      "short_gloss": "并列谓语+how宾语从句+lest虚拟同位语",
+      "note": "主句两个 recalled 并列呼应：第一个 recalled 统摄 how often 宾语从句，内嵌 when 时间状语与 not knowing 分词伴随；破折号后第二个 recalled 引出抽象名词 anguish，再由 lest（惟恐）引导同位语从句解释煎熬内容，完整还原一夜逃亡的窒息回溯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p041",
+      "exact": "If only, by a miracle of God, Tara were still standing and she could drive up the long avenue of trees and go into the house and see her mother's kind, tender face, could feel once more the soft capable hands that drove out fear, could clutch Ellen's skirts and bury her face in them.",
+      "short_gloss": "If only 虚拟祈愿句与三重并列情态谓语",
+      "note": "If only 引导与现在或现实可能相反的强烈祈愿句（were still standing / could...），后半段连续使用三个“could + 动词原形”排比（could drive... / could feel... / could clutch...），层层推近母亲的容颜、双手与裙裾，把归心似箭的依恋感推向极致。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p043",
+      "exact": "If she could only reach the kind arms of Tara and Ellen and lay down her burdens, far too heavy for her young shoulders--the dying woman, the fading baby, her own hungry little boy, the frightened negro, all looking to her for strength, for guidance, all reading in her straight back courage she did not possess and strength which had long since failed.",
+      "short_gloss": "孤悬虚拟条件句+独立主格负荷清单",
+      "note": "全句以 If she could only... 悬空未接主句，重现疲惫脑海中挥之不去的渴望；破折号后用四个名词短语展开 burdens 同位语，再以两个 all + 现在分词的独立主格收束众人对她的依赖，内嵌两重省略/保留关系代词的定语从句（courage [that] she did not possess / strength which had long since failed）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p052",
+      "exact": "But had she done that, she could never face Ashley, either on this earth or in the hereafter and tell him she had left his wife and child to die among strangers.",
+      "short_gloss": "省略if的倒装虚拟条件句",
+      "note": "条件从句 had she done that 省去 if 并把助动词 had 提前构成倒装，表示与过去事实相反的假设（“假如她当时真把梅兰妮丢在医院”）；主句用 could never face... and tell... 表绝无颜面再见的后果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p130",
+      "exact": "Surely, when she entered that room, Mother would again be sitting there before the secretary and would look up, quill poised, and rise with sweet fragrance and rustling hoops to meet her tired daughter.",
+      "short_gloss": "过去将来进行时+独立主格夹心三连动",
+      "note": "when 从句点出推门动作，主句用过去将来进行时 would again be sitting 幻想推门即见母亲仍在写字台前，随后以两个并列动作 would look up 与 [would] rise 衔接，中间自然插入两词独立主格 quill poised，生动定格艾伦停笔相迎的鲜活幻象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p138",
+      "exact": "The dark cave came to life, the sagging old sofa on which they sat, the tall secretary reaching toward the ceiling with Mother's fragile carved chair before it, the racks of pigeonholes, still stuffed with papers written in her fine hand, the worn carpet--all, all were the same, except that Ellen was not there, Ellen with the faint scent of lemon verbena sachet and the sweet look in her up-tilted eyes.",
+      "short_gloss": "长同位语群+all复指主语+except that表语从句",
+      "note": "句首主句点题后，连续堆叠四组家具细节名词（分别套嵌 on which 定语从句、reaching 现在分词与 with 复合结构、stuffed/written 过去分词修饰），随后以破折号后重复的 all, all 统摄全军接入谓语 were the same，最后由 except that 引导转折从句戳破“物是人非”的残酷现实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p204",
+      "exact": "Mother never knew, never heard the enemy in the rooms below, never heard the guns at Jonesboro, never learned that the land which was part of her heart was under Yankee feet.",
+      "short_gloss": "四重never递进排比+多层从句嵌套",
+      "note": "全句用四个 never 步步加重侥幸感，前三个直指感官（不知、未闻敌兵、未闻炮声），第四个 never learned 后接 that 宾语从句，从句主语 the land 又被 which was part of her heart 修饰限定，把艾伦对土地的深情与免于羞辱之幸合二为一。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p243",
+      "exact": "Her eyes lighted up at the sight of Scarlett, her white teeth gleamed as she set down the buckets, and Scarlett ran to her, laying her head on the broad, sagging breasts which had held so many heads, black and white.",
+      "short_gloss": "三并列分句动作流+定语从句后置修饰",
+      "note": "由三个并列分句构成一连串重逢镜头（眼神点亮→白牙闪亮→扑进怀里），第三个分句以 laying... 现在分词作伴随，which 定语从句交代胸怀的厚重历史，末尾 black and white 作后置同位修饰 heads，简洁带出黑白两族共依保姆怀抱的深情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p276",
+      "exact": "This was all a dream, this smoke-filled dim room, the scrawny girls, Mammy shapeless and huge crouching beside the bed, Dilcey a still bronze image with the sleeping pink morsel against her dark breast--all a dream from which she would awake, to smell bacon frying in the kitchen, hear the throaty laughter of the negroes and the creaking of wagons fieldward bound, and Ellen's gentle insistent hand upon her.",
+      "short_gloss": "梦境名词群同位语+介词前置定语从句",
+      "note": "破折号前用四组特写展开 dream 的同位语画面，破折号后以 all a dream 复指拉回核心词，接 from which 引导的定语从句；后续不定式 to smell... hear... 表醒来后的结果预期，最后甚至省略动词直接接出“母亲轻抚自己的手”之触觉意象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p281",
+      "exact": "Of a sudden, the oft-told family tales to which she had listened since babyhood, listened half-bored, impatient and but partly comprehending, were crystal clear.",
+      "short_gloss": "主语内嵌定语从句+修正重复拉长主谓距",
+      "note": "全句主语是 the oft-told family tales，谓语却直到末尾才出现 were crystal clear；中间插入 to which 引导的定语从句，并以逗号重复 listened 加三重形容词/分词补足语回忆童年听故事的敷衍态度，让结尾“骤然清澈”显得厚重有力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p052",
+      "exact": "But Ashley had left Melanie in her care.",
+      "short_gloss": "核心羁绊：对阿什利的托孤誓言",
+      "note": "精疲力竭、几度厌弃累赘的斯嘉丽本可把梅兰妮甩进医院一走了之，但“无论生死都无法向阿什利交代”的道德誓言死死拴住了她，迫使她咬牙扛起全队生路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p100",
+      "exact": "Tara had escaped!",
+      "short_gloss": "重大转折：塔拉奇迹般免于焚毁",
+      "note": "沿途马洛里家与麦金托什家尽成焦土后，斯嘉丽原已彻底死心，却在黑夜林荫道尽头惊见白砖大宅依然矗立。然而死寂无灯的院落立刻暗示危机并非逃过战火那么简单。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p129",
+      "exact": "Your mother died yesterday.",
+      "short_gloss": "全书巨变：艾伦已于前日病逝",
+      "note": "一路支撑斯嘉丽穿行荒原的最大精神寄托瞬间轰然坍塌——赶了一整夜一天，仍迟了一步，连母亲最后一面也未能见到。这也成为迫使她告别少女时代的决定性一击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p183",
+      "exact": "they used the house as a headquarters.",
+      "short_gloss": "悬念揭晓：塔拉幸存的真正原因",
+      "note": "杰拉尔德宁可被烧死屋下也不肯转移染病妻女，一位北军年轻军官与善良军医查实伤寒疫情后，谢尔曼将军索性将塔拉设为司令部，屋宅才得以保全，但粮食牲畜已被扫荡殆尽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p269",
+      "exact": "Feeleep! Feeleep!",
+      "short_gloss": "关键隐秘：艾伦临终呼唤“菲利普”",
+      "note": "保姆本想隐瞒的秘密被迪尔茜当场说出：棉棚燃起冲天大火那晚，艾伦在高烧昏迷中反复呼喊年轻时挚爱的表兄“菲利普”（Philippe），而非杰拉尔德。斯嘉丽首次窥见圣母般母亲深埋一生的痛楚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 23,
+      "paragraph_id": "c24-p280",
+      "exact": "She would stay at Tara and keep it, somehow, keep her father and her sisters, Melanie and Ashley's child, the negroes.",
+      "short_gloss": "人格重塑：拒绝施舍，接掌塔拉生计",
+      "note": "在烈酒与极度倦怠带来的清冽觉醒中，十九岁寡妇斯嘉丽拒绝把妹妹送去当穷亲戚，正式接过家族全部重担并列出明日求生计划——塔拉真正的女主人就此诞生。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "死容虚惊成真谶",
+      "line_style": "solid",
+      "from_chapter": 23,
+      "from_pid": "c24-p008",
+      "from_exact": "She looked like a dead, old woman",
+      "to_chapter": 23,
+      "to_pid": "c24-p129",
+      "to_exact": "Your mother died yesterday.",
+      "note": "开篇晨光里惊见梅兰妮形如死人尚是一场虚惊，却在章节中段归家时化作艾伦已逝的残酷现实。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "荒原遗容预兆母丧",
+      "line_style": "solid",
+      "from_chapter": 23,
+      "from_pid": "c24-p040",
+      "from_exact": "like the familiar and dear face of a mother, beautiful and quiet at last, after death agonies.",
+      "to_chapter": 23,
+      "to_pid": "c24-p129",
+      "to_exact": "Your mother died yesterday.",
+      "note": "归途看见死寂乡村时，斯嘉丽脑中莫名闪过“母亲临终痛极归寂的容颜”，竟暗合昨日母亲真正离世的事实。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "断续歌谣终合龙",
+      "line_style": "solid",
+      "from_chapter": 23,
+      "from_pid": "c24-p095",
+      "from_exact": "just a few more steps for to tote the weary load.",
+      "to_chapter": 23,
+      "to_pid": "c24-p246",
+      "to_exact": "Just a few more days for to tote the weary load! No matter, 'twill never be light!",
+      "note": "斯嘉丽推车爬坡时只能想起与瑞特唱过的半句歌词，直到保姆脱口说出“只是沉重担子”，整首黑人歌谣全词浮现，点破归家并非歇脚而是永远背负重担。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "三仆留守之因",
+      "line_style": "dashed",
+      "from_chapter": 23,
+      "from_pid": "c24-p143",
+      "from_exact": "Us three, Miss Scarlett.",
+      "to_chapter": 23,
+      "to_pid": "c24-p235",
+      "to_exact": "How could I go off wid them trashy niggers, Miss Scarlett, after yo' pa been so good to buy me and my little Prissy and yo' ma been so kine?",
+      "note": "百名黑奴散尽后仅剩波克、保姆和迪尔茜三人留守；后文迪尔茜亲口点出，留住他们的不是枷锁，而是当年杰拉尔德不肯拆散母女的买奴恩情与艾伦的仁厚。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "临终谜名解开家族隐痛",
+      "line_style": "solid",
+      "from_chapter": 23,
+      "from_pid": "c24-p269",
+      "from_exact": "'Feeleep! Feeleep!'",
+      "to_chapter": 23,
+      "to_pid": "c24-p281",
+      "to_exact": "Ellen had risen above some mysterious sorrow",
+      "note": "艾伦弥留之际在棉堆火光中反复喊出“菲利普”，让斯嘉丽终于串联起家族往事里母亲一直背负却从未向人诉说的“神秘哀伤”。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "长列景物后all收束接谓语",
+      "line_style": "solid",
+      "from_chapter": 23,
+      "from_pid": "c24-p138",
+      "from_exact": "the sagging old sofa on which they sat, the tall secretary reaching toward the ceiling with Mother's fragile carved chair before it, the racks of pigeonholes, still stuffed with papers written in her fine hand, the worn carpet",
+      "to_chapter": 23,
+      "to_pid": "c24-p138",
+      "to_exact": "all, all were the same",
+      "note": "破折号前长达四组带定语与分词的物件描写横亘在句中，最终全由“all, all”代指收拢为主语，接上“were the same”形成物是人非的视觉停顿。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mallory place",
+      "entity_type": "Location",
+      "summary": "邻近琼斯伯勒与塔拉之间的一处南方种植园。斯嘉丽一行摸黑夜宿其前院雪松林下，天亮后惊觉昔日白墙木屋已被北军彻底焚毁，只剩焦黑花岗岩地基与双烟囱。",
+      "first_paragraph_id": "c24-p010"
+    },
+    {
+      "name": "Grandfather Robillard",
+      "entity_type": "Character",
+      "summary": "斯嘉丽母系的罗比拉德家先祖。在拿破仑帝国崩溃的动荡中死里逃生，随后在佐治亚州富饶沿海地带白手重建家族产业，是斯嘉丽在月夜觉醒时汲取韧性的先辈榜样之一。",
+      "first_paragraph_id": "c24-p281"
+    },
+    {
+      "name": "Great-grandfather Prudhomme",
+      "entity_type": "Character",
+      "summary": "斯嘉丽母系普吕多姆曾外祖父。早年曾深入海地蛮荒丛林开辟起一座小型种植园王国，虽在奴隶起义的血火中失掉一切，仍流亡萨凡纳重振声望。",
+      "first_paragraph_id": "c24-p281"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 23,
+      "paragraph_id": "c24-p036",
+      "summary_zh": "“随风而逝”题眼首现：龙卷风隐喻收割整个战前世界",
+      "note": "本段紧扣全书书名核心意象（并在下一段 p037 首次点出“gone with the wind”）。作者用“四个月前西北天际的小云团”指代谢尔曼南侵，一路加速成毁天灭地的龙卷风，再猛然坠入死寂荒原，把战争从报纸上的战报彻底拉成斯嘉丽肌肤可触的个体剥夺。",
+      "tags": [
+        "全书题眼",
+        "气象隐喻"
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "paragraph_id": "c24-p131",
+      "summary_zh": "极度哀恸前的心理麻木与防卫机制",
+      "note": "听到“你母亲昨天死了”之后，斯嘉丽反而“什么也感觉不到”，只觉四肢像戴了铁镣、肚子饿得膝盖发软。这种面对毁灭性打击时的情绪冻结与推迟感受（“等以后再想母亲”），正是她区别于崩溃瘫软的杰拉尔德和哭闹不休的韦德的关键生存本能。",
+      "tags": [
+        "创伤心理",
+        "性格底色"
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "paragraph_id": "c24-p280",
+      "summary_zh": "告别少女与救济心态：塔拉新主人月下加冕",
+      "note": "借助烈酒褪去的疼痛与极度疲惫激发的冷澈视角，斯嘉丽先是拒绝让姐妹去当亲戚家的“受气穷亲戚”，随后完成从“我拥有塔拉”到“我属于这片红土地”的主客易位。明日计划事无巨细（搜沼泽找猪鸡、拿母亲首饰换粮），标志着爱尔兰血统的实用主义正式接管塔拉。",
+      "tags": [
+        "人物蜕变",
+        "土地主题"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 23,
+      "title": "第 24 章导读：荒原归途与少女的死去，塔拉新主在月光下淬火重生",
+      "note_type": "summary",
+      "content": "### 本章脉络\n失去瑞特护送后，斯嘉丽带着高烧昏迷的梅兰妮、新生婴儿、受惊哭闹的小韦德与战栗的普里西，驾着破马车与病马，从拉夫安德雷迪（Rough and Ready）一路熬到傍晚。沿途所见尽是焦土与死寂：马洛里家只余焦黑石基，麦金托什庄园窗口如失明盲眼，路上连飞鸟和牛鸣都已绝迹，唯有丛林里钻出一头涨奶哀鸣的乳牛被斯嘉丽撕碎蕾丝衬裙系在车后带走。\n\n熬到精疲力竭爬上最后一道山坡，斯嘉丽竟在林荫道尽头看见白墙完整的塔拉大宅。然而迎接她的并非母亲温暖的怀抱，而是瞬间苍老垮塌的父亲杰拉尔德和一句冷硬残酷的实话——“你母亲昨天死了”。夜色中的黑暗小办公室与楼上弥漫恶臭的伤寒病房，迅速把昔日百名奴仆簇拥的富足家园压缩成一地残局：只有波克、保姆和正在哺乳的迪尔茜三人留守，北军司令部虽保住了房子本身，却把牲畜、地窖、谷仓乃至三年积存的十五万美元棉花尽数烧抢一空。直到尾声，独卧月光下褪去紧身胸衣的斯嘉丽拒绝了寄人篱下求亲戚施舍的退路，在父祖血脉的感召下完成蜕变，主动将全家的生死重担揽上肩头。\n\n### 核心看点\n- **“随风而逝”的初次破题**：行进在灼热荒凉的红土路上，斯嘉丽首次直观感到昔日安稳世界已如龙卷风过境般灰飞烟灭，“塔拉是否也随风而逝”正式叩响全书题眼。\n- **父女权力易位与人情冷暖**：昔日如太阳神般威严的杰拉尔德在失妻打击下沦为唯她是从的脆弱老人；而忠仆迪尔茜凭当年“不拆散母女”的恩情留守，以自己刚生产的乳汁救活了梅兰妮虚弱的新生儿。\n- **圣母形象的最后一抹人味**：艾伦因救治贫苦邻居艾米·斯莱特里而染上伤寒，并在绵棚大火当夜高烧呼喊早年恋人“菲利普”。这声临终呼唤揭开了母亲半生端庄背后的隐痛，也让斯嘉丽彻底看清现实中已无任何长辈可依靠。\n- **少女死亡与女性家长诞生**：被折磨了“仿佛一千年”的一昼夜过后，那块“任由经验捏塑的软陶土”终于彻底烧结硬化；她不再做索取庇护的小姐，而是像棉花一样把根扎进塔拉的血色红土里，接过家族的生存之轭。"
+    }
+  ]
+}

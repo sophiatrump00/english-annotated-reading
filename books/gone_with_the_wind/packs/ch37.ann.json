@@ -1,0 +1,1565 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p001",
+      "exact": "lathered",
+      "short_gloss": "adj. 浑身汗沫的",
+      "note": "源自 lather（肥皂泡沫/马汗白沫），形容马匹长途狂奔后汗水泛起白沫、筋疲力尽的状态，开篇即渲染出紧急逃亡的紧迫感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p001",
+      "exact": "with their hearts in their throats",
+      "short_gloss": "习语：心提到了嗓子眼",
+      "note": "经典英语惯用表达，形容半夜骤然被砸门声惊醒时极度紧张、心跳窒息的恐惧状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p001",
+      "exact": "acutely",
+      "short_gloss": "adv. 痛切地，敏锐地",
+      "note": "指感官或内心极其尖锐、深刻地体会到某种痛苦或危机，与下文“worse than death”的切肤之感相呼应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p001",
+      "exact": "Then for the second time in four months, Scarlett was made to feel acutely what Reconstruction in all its implications meant, made to understand more completely what was in Will's mind when he said \"Our troubles have just begun,\" to know that the bleak words of Ashley, spoken in the windswept orchard of Tara, were true: \"This that's facing all of us is worse than war--worse than prison--worse than death.\"",
+      "short_gloss": "长句：三重使役被动并列递进",
+      "note": "主句以三个平行结构 `was made to feel... made to understand... [made] to know...` 逐层推深斯佳丽的认知震颤，从对“重建”后果的直觉刺痛，一路收束到艾希礼在果园预言的冰冷验证。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p001",
+      "exact": "\"This that's facing all of us is worse than war--worse than prison--worse than death.\"",
+      "short_gloss": "修辞点睛：三重递进定调绝境",
+      "note": "破折号切断三个由轻到重的比照项，替全章的“重建期恐怖”定下压倒性的悲凉基调。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比递进",
+        "全章定调"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三重排比",
+            "破折号停顿"
+          ],
+          "plain_rewrite": "The Reconstruction era ahead of us will be even harder to endure than war, prison, or death.",
+          "why_it_works": "原句重复 `worse than` 并借双破折号强迫读者在每一项后短暂停顿，将战争、囚禁与死亡依次踩在脚下，凸显“失去尊严与秩序的屈辱苟活”比死更可怕的南方心理创伤。",
+          "takeaway": "短词重复配合节奏性标点停顿，能瞬间把抽象的恐惧锻造成砸向心口的重锤。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p002",
+      "exact": "advent",
+      "short_gloss": "n. 突然降临，到来",
+      "note": "较正式的书面语，常带宿命或重大转折色彩（原指基督降临），此处形容托尼深夜现身如同灾厄的突然降临。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p002",
+      "exact": "brought it all home to her",
+      "short_gloss": "习语：使她切身深刻体会",
+      "note": "bring sth. home to sb. 意为“使某人彻底认清、深切感受到某种利害或真相”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p002",
+      "exact": "Tony came in the dark and the lashing rain and in a few minutes he was gone back into the night forever, but in the brief interval between he raised the curtain on a scene of new horror, a curtain that she felt hopelessly would never be lowered again.",
+      "short_gloss": "修辞点睛：永不落幕的噩梦帷幕",
+      "note": "以“骤雨黑夜的来去”衬托短促停留，再用“拉开却永不降下的剧幕”定格无法回头的命运感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "戏剧隐喻",
+        "命运转折"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "剧场意象",
+            "同位重复"
+          ],
+          "plain_rewrite": "Tony stayed only a few minutes on that stormy night, yet he made Scarlett see a new terrifying reality that would last indefinitely.",
+          "why_it_works": "米切尔将托尼短短几分钟的现身喻为“拉开舞台大幕”，并在句尾回扣 `a curtain that... would never be lowered again`，把一时的惊吓升格为漫长无望的时代困局。",
+          "takeaway": "在长句结尾把核心喻体重复一次并加上否定定语，能制造强烈的宿命余韵。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p003",
+      "exact": "wrapper",
+      "short_gloss": "文化：女式居家晨衣便袍",
+      "note": "19世纪女性卧室起居穿的长款宽松便袍，半夜仓促起身时拢在身上，兼顾体面与御寒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p003",
+      "exact": "saturnine",
+      "short_gloss": "adj. 阴郁冷峻的",
+      "note": "源自占星学中的土星（Saturn），形容人面色沉郁、目光冷厉，准确刻画方丹家男儿血脉中的阴狠气质。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p004",
+      "exact": "scrape together",
+      "short_gloss": "习语：东拼西凑，勉强凑出",
+      "note": "常指在物资或钱财匮乏时费力凑出一顿饭或一笔钱，贴合战后家里冷菜剩饭的拮据。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p005",
+      "exact": "greatcoat",
+      "short_gloss": "文化：厚呢男式长大衣",
+      "note": "19世纪骑马或御寒穿的厚重长外套，后文弗兰克把家里唯一一件大衣送给了托尼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p005",
+      "exact": "swoon",
+      "short_gloss": "v. 昏厥，晕倒",
+      "note": "略带维多利亚时代言情色彩的“晕厥”，斯佳丽用来调侃皮蒂姑妈一贯的娇弱吓晕毛病。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p005",
+      "exact": "apparition",
+      "short_gloss": "n. 鬼魅般的身影，怪影",
+      "note": "指夜间猝然出现、浑身湿透惨白如鬼魂般的人影，凸显皮蒂姑妈若撞见必然大惊失色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p006",
+      "exact": "lay low",
+      "short_gloss": "习语：隐匿避风头",
+      "note": "此处为美式口语用法（规范书面语作 lie low），指杀人后潜逃藏身、避免暴露行踪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p006",
+      "exact": "like a bat out of hell",
+      "short_gloss": "习语：拼命飞逃，狂奔不止",
+      "note": "地道美式粗犷俚语，形容仓皇逃命时速度极快、顾不上任何随身物品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p007",
+      "exact": "corn pone",
+      "short_gloss": "文化：南方玉米面烤饼",
+      "note": "美国南方传统粗粮主食，仅用玉米粉、水和盐烤成，冷硬扎口，战后穷困时常配菜汤充饥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p007",
+      "exact": "congealed",
+      "short_gloss": "adj. 凝结成块的",
+      "note": "指肉汤或猪油冷却后凝成白色硬块的质感，以粗粝细节反衬托尼饿极了的狼狈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p009",
+      "exact": "had my neck stretched",
+      "short_gloss": "习语：被送上绞刑架",
+      "note": "19世纪西部与南方俚语“stretch one's neck”，意为被绞死；托尼用漫不经心的黑幽默掩饰生死一线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p014",
+      "exact": "peevishly",
+      "short_gloss": "adv. 恼火烦躁地",
+      "note": "因对方问出天真愚蠢的问题而露出不耐烦、没好气的神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p014",
+      "exact": "cut him to ribbons",
+      "short_gloss": "习语：将某人乱刀砍死",
+      "note": "直译“把人砍成一条条布带”，是极为血腥残酷的方言夸张说法，表现方丹家的暴烈天性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p018",
+      "exact": "saw reason",
+      "short_gloss": "习语：听进劝告，明白道理",
+      "note": "see reason 指人在冲动或固执之后终于被说服、接受合理判断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p020",
+      "exact": "ruled out",
+      "short_gloss": "习语：取消资格，排除在外",
+      "note": "政治与法律语境中表示“通过条文把某类人排除在选举权之外”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p022",
+      "exact": "gall",
+      "short_gloss": "n. 厚颜无耻，狂妄胆量",
+      "note": "原指苦胆，引申为令人气结的厚脸皮与放肆胆量，口语中常作“have the gall to do sth.”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p022",
+      "exact": "spluttered",
+      "short_gloss": "v. 气急结巴地喷话",
+      "note": "拟声动作动词，描写人在极度愤怒或羞恼时语无伦次、吞吐不清地讲出下文。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p026",
+      "exact": "tend to",
+      "short_gloss": "习语：收拾，教训（委婉）",
+      "note": "在南方暴力语境中作为冷峻的委婉语（euphemism），实指半夜蒙面私刑处置仇敌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p026",
+      "exact": "buck",
+      "short_gloss": "文化：壮年黑人男子（旧蔑称）",
+      "note": "19世纪美国白人对体格强壮的年轻黑人男子的带有物化与蔑视色彩的称呼，反映当时蓄奴制残余视角。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p026",
+      "exact": "foreman",
+      "short_gloss": "n. 工头，监工",
+      "note": "种植园或工厂中负责带领和监督其他劳工的头目；尤斯蒂斯曾是方丹家含羞草园的黑人工头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p028",
+      "exact": "drunk as a fiddler's bitch",
+      "short_gloss": "习语：酩酊大醉（粗俗俚语）",
+      "note": "19世纪美式粗野俗谚（源自醉酒琴师身边的母犬），托尼脱口而出后立刻因淑女在场而致歉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p031",
+      "exact": "gnawed",
+      "short_gloss": "v. 啃咬，大口嚼咽",
+      "note": "形容牙齿费力撕咬又冷又硬的玉米面饼，与方丹家“嗜血狂怒”的野性并置，画面感极强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p032",
+      "exact": "lit into",
+      "short_gloss": "习语：猛扑上去狠砍痛打",
+      "note": "light into 的过去式，美式口语，指毫无犹豫地扑上去猛烈攻击或大发雷霆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p032",
+      "exact": "in a pinch",
+      "short_gloss": "习语：在危急紧要关头",
+      "note": "指在千钧一发、左右为难的困境中；托尼借此称赞艾希礼关键时刻极其可靠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p032",
+      "exact": "keeps his head",
+      "short_gloss": "习语：保持冷静，临危不乱",
+      "note": "与 lose one's head（惊慌失措）相对，指在突发血案后依然头脑清醒、安排退路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p035",
+      "exact": "drumhead court",
+      "short_gloss": "文化：战地简易军事法庭",
+      "note": "原指战场上把大鼓鼓面当审判桌召开的速决军法审判，无陪审团且立判绞刑，凸显重建期军管的专断。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p035",
+      "exact": "She thinks the Yankees will reward a man for keeping niggers off his women folks. So they will, with a drumhead court and a rope.",
+      "short_gloss": "转折：旧道德与军管法的撞碎",
+      "note": "托尼冷笑戳破斯佳丽“自首解释就能没事”的天真幻想：南方昔日捍卫家族女性荣誉的私力复仇，在北军军管法律下只会换来一根绞索。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p036",
+      "exact": "heaving",
+      "short_gloss": "adj. 剧烈起伏喘息的",
+      "note": "形容刚跑完几十英里泥路的马匹胸腹剧烈起伏、几乎站立不稳的精疲力竭之态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p037",
+      "exact": "breech clouts",
+      "short_gloss": "文化：缠腰布，兜裆布",
+      "note": "古代或原始部落男子的简易下体遮羞布，作者借以形容斯佳丽瞬间感到屋舍仿佛被野蛮人重重围困。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p037",
+      "exact": "futile",
+      "short_gloss": "adj. 徒劳的，白费口舌的",
+      "note": "指弗兰克先前叮嘱她别只带老彼得去锯木厂时，斯佳丽只当耳旁风，使他的劝告形同虚设。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p037",
+      "exact": "Now there came rushing to her mind many things to which she had given little thought recently, conversations she had heard but to which she had not listened, masculine talk which had been checked half finished when she came into rooms, small incidents in which she had seen no significance at the time, Frank's futile warnings to her against driving out to the mill with only the feeble Uncle Peter to protect her.",
+      "short_gloss": "句式盒：倒装涌现+五重并列回忆",
+      "note": "以 `there came rushing to her mind` 倒装起势，把真正的主语 `many things...` 及其四组同位语片段（conversations / masculine talk / small incidents / Frank's futile warnings）层层叠涌在后，模拟记忆瞬间炸开拼合的窒息节奏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p038",
+      "exact": "avenged",
+      "short_gloss": "v. 替……报仇，雪恨",
+      "note": "avenge sb. 指替受害者讨回血债；此处揭示南方人在重建期“私力复仇必遭绞刑”的无解困局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p038",
+      "exact": "go through the motions",
+      "short_gloss": "习语：走过场，装模作样",
+      "note": "指敷衍了事地履行表面程序（此处指北军军官假装开庭走一遍形式，结果早已被定下）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p039",
+      "exact": "wringing her hands",
+      "short_gloss": "习语：焦虑绝望地绞着双手",
+      "note": "经典的文学肢体动作描写，表现无助到极点、坐立难安的煎熬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p040",
+      "exact": "on a minute's notice",
+      "short_gloss": "习语：随时待命，即刻行动",
+      "note": "亦作 at a moment's notice，意为“一接到通知立刻就能动身”，形容南方男子枕戈待旦的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p040",
+      "exact": "She fell to trembling and, for the first time in her life, she saw people and events as something apart from herself, saw clearly that Scarlett O'Hara, frightened and helpless, was not all that mattered.",
+      "short_gloss": "觉醒：首次跳出绝对自我中心",
+      "note": "斯佳丽性格成长的关键一笔：向来只顾自身安危和塔拉田产的她，头一次真切感受到千千万万南方男女共同背负的生存恐惧与集体悲剧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p041",
+      "exact": "ruthless",
+      "short_gloss": "adj. 冷酷无情的，不手软的",
+      "note": "形容战后南方男人从战败麻木中苏醒后，眼中重新燃起的那股狠绝决绝的复仇意志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p041",
+      "exact": "Now they were caring about something again, numbed nerves were coming back to life and the old spirit was beginning to burn. They were caring again with a cold ruthless bitterness.",
+      "short_gloss": "修辞点睛：冰与火交织的意志苏醒",
+      "note": "前句用“麻木神经复苏、旧魂开始燃烧”写暖意复燃，次句立刻接以 `cold ruthless bitterness`（冰冷残酷的苦恨），形成极危险的张力。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "冷热对比",
+        "心理刻画"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "冷热意象冲突",
+            "词组复沓"
+          ],
+          "plain_rewrite": "They were no longer apathetic; their fighting spirit had returned in the form of grim, unforgiving anger.",
+          "why_it_works": "先用 `burn` 点起火苗，再紧接 `cold ruthless bitterness` 泼上寒霜，以“又冷又烧”的矛盾修辞精准写出战败者被逼到绝境后不带幻想的地下反抗心理。",
+          "takeaway": "把看似矛盾的温度词（burn 与 cold）并置在同一情绪上，最能写出隐忍到极致的狠劲。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p042",
+      "exact": "heartened",
+      "short_gloss": "v. 鼓舞，使胆气一振",
+      "note": "由 heart 派生的动词，指给人增添勇气和信心；斯佳丽既从男人们的狠劲中感到靠山仍在，又为之胆寒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p042",
+      "exact": "stop at nothing",
+      "short_gloss": "习语：不择手段，在所不惜",
+      "note": "固定习语，指为了达成目的或守护底线，哪怕冒杀身之祸也绝不退缩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p043",
+      "exact": "kinship",
+      "short_gloss": "n. 休戚与共感，血脉亲缘",
+      "note": "不仅指血缘亲属关系，更指命运相连、同仇敌忾的族群归属感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p044",
+      "exact": "marauding",
+      "short_gloss": "adj. 四处劫掠的，流窜抢劫的",
+      "note": "回指此前潜入塔拉劫掠、最终被斯佳丽当场击毙的那个北军逃兵（第25章）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p044",
+      "exact": "perilously",
+      "short_gloss": "adv. 危险地，岌岌可危地",
+      "note": "源自 peril（险境），形容暴烈血性就蛰伏在南方人温和礼貌的表皮之下，一触即发。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p044",
+      "exact": "conscienceless",
+      "short_gloss": "adj. 毫无良心的，肆无忌惮",
+      "note": "斯佳丽习惯性给瑞德贴上的道德标签，但哪怕连他也有自己绝不退让的南方底线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p044",
+      "exact": "uppity",
+      "short_gloss": "文化：目中无人，不知分寸",
+      "note": "19世纪末至20世纪初美国南方带有强烈种族等级意味的方言词，白人常用来指责黑人“摆架子、冒犯白人”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p056",
+      "exact": "menace",
+      "short_gloss": "n. 威胁，心腹大患",
+      "note": "指长期笼罩在头顶、随时会摧毁生活的危险因素（威尔克森此前一直虎视眈眈欲夺塔拉）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p058",
+      "exact": "gingerly",
+      "short_gloss": "adv. 小心翼翼地，试探地",
+      "note": "形容生怕触怒对方、动作拘谨试探的样子，反衬出弗兰克平时在婚姻里的小心卑微与今夜的判若两人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p061",
+      "exact": "pestering",
+      "short_gloss": "v. 纠缠不休，持续骚扰",
+      "note": "pester 带“像讨厌的小虫一样烦人”的轻蔑感，体现弗兰克坚信南方终将把北方佬耗走。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p061",
+      "exact": "dent",
+      "short_gloss": "v. 撼动，使动摇凹陷",
+      "note": "熟词僻义：名词指“凹痕”，作动词比喻“压垮、在对方意志上砸出缺口”，口语常用 can't even dent us。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p062",
+      "exact": "welter",
+      "short_gloss": "n. 混乱漩涡，一团糟",
+      "note": "文学高频词，指各种恶势力、仇恨与苦难搅成一锅翻滚泥潭的动荡局面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p062",
+      "exact": "No, she didn't want her children raised in this welter of hate and uncertainty, of bitterness and violence lurking just below the surface, of poverty and grinding hardships and insecurity.",
+      "short_gloss": "句式盒：三组 of 短语并列构筑乱世",
+      "note": "中心名词 `this welter` 后连挂三个平行的 `of...` 介词短语，从精神仇恨（hate and uncertainty）、潜伏暴戾（bitterness and violence...）一路落到物质煎熬（poverty and grinding hardships and insecurity），铺出斯佳丽极力想让孩子逃离的三重深渊。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p063",
+      "exact": "bulwark",
+      "short_gloss": "n. 堡垒，坚实屏障",
+      "note": "原指防波堤或军事壁垒，比喻能抵御命运风暴、绝对可靠的护身符；在斯佳丽眼里，只有金钱才配得上这个词。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p063",
+      "exact": "calamity",
+      "short_gloss": "n. 灾祸，大难",
+      "note": "指突如其来、毁灭性的重大灾难或打击，与前文的 war、confiscation 一脉相承。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p063",
+      "exact": "feverishly",
+      "short_gloss": "adv. 狂热焦切地，发烧般地",
+      "note": "形容斯佳丽内心被极度不安点燃后，对赚钱一事近乎病态偏执的狂热盘算。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p063",
+      "exact": "There was only one thing in the world that was a certain bulwark against any calamity which fate could bring, and that was money.",
+      "short_gloss": "修辞点睛：尾焦点立拜金信条",
+      "note": "用“世上唯有一物”做长段蓄势，直到句末才吐出短促冷硬的 `money`，把全书核心价值观之一钉死。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "尾焦点",
+        "人物信条"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "掉尾句悬念",
+            "硬核收束"
+          ],
+          "plain_rewrite": "She believed money was the only reliable protection against life's disasters.",
+          "why_it_works": "先以 `only one thing` 吊足胃口，并用堡垒 `bulwark` 与命运灾祸 `calamity which fate could bring` 撑起宏大防御感，最后仅用 `and that was money` 四词落锤，反讽与决绝感并存。",
+          "takeaway": "把核心答案锁在句末（end-focus），前面的修辞铺垫越庄严，末尾的世俗实词就越显震撼。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p064",
+      "exact": "Abruptly, she told him she was going to have a baby.",
+      "short_gloss": "转折：突发宣告怀孕的深层动机",
+      "note": "看似突兀的八字短段，实则是斯佳丽刚立下“必须狂攒钱护佑子女”的毒誓后，顺理成章向弗兰克摊牌，彻底锁定自己今后不择手段敛财的正当性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p065",
+      "exact": "subjected to",
+      "short_gloss": "习语：被迫经受，遭受",
+      "note": "正式被动结构，常搭配搜查、盘问、虐待等令人反感的强加行为。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p065",
+      "exact": "prodding",
+      "short_gloss": "v. 戳探，用棍捅翻",
+      "note": "生动刻画北军士兵用枪刺或木棍粗暴翻捣家里脏衣筐的抄家画面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p066",
+      "exact": "chronically",
+      "short_gloss": "adv. 长期反复地，老毛病般",
+      "note": "源自 chronic（慢性的），此处带几分幽默调侃，指皮蒂姑妈持续数周都陷在惊魂未定的“发癫状态”里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p066",
+      "exact": "fluttery",
+      "short_gloss": "adj. 惊慌颤抖的，扑腾似的",
+      "note": "原指鸟翼扑腾拍打，米切尔惯用此词形容皮蒂姑妈既紧张又急于显得诚实配合的琐碎神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p067",
+      "exact": "intoxicated",
+      "short_gloss": "adj. 醉酒的（雅词委婉）",
+      "note": "体面老派淑女绝口不提粗俗的 drunk，改用正式优雅的 intoxicated，反衬皮蒂姑妈天真呆萌的搞笑效果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p068",
+      "exact": "knick-knack",
+      "short_gloss": "n. 小摆设，零碎玩意儿",
+      "note": "指壁炉架或桌面上供观赏的小瓷器、小银件；士兵顺手牵羊的细节写尽军纪败坏的屈辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p068",
+      "exact": "undoing",
+      "short_gloss": "n. 毁灭，垮台之祸根",
+      "note": "常用搭配 prove one's undoing（终成某人的灭顶之灾/致命祸患）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p068",
+      "exact": "iota",
+      "short_gloss": "n. 丝毫，极微小的一丁点",
+      "note": "希腊字母表第九字母 ι（最小字母），英文常用于否定或条件句 not an iota / one iota，表“哪怕一丁点儿”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p069",
+      "exact": "confiscate",
+      "short_gloss": "v. 没收，强行充公",
+      "note": "政治与法律核心词，指官方以行政或军事权力强制剥夺私人财产（即后文的 confiscation）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p069",
+      "exact": "apprehension",
+      "short_gloss": "n. 忧惧，不祥预感",
+      "note": "熟词僻义：除“理解、逮捕”外，文学中高频表示对即将发生坏事的忐忑与恐惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p069",
+      "exact": "quaked",
+      "short_gloss": "v. 战栗，吓得发抖",
+      "note": "语气强于 shake 或 tremble，常带土地震颤般的剧烈惊惧感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p070",
+      "exact": "come clear",
+      "short_gloss": "习语：脱身，洗脱干系",
+      "note": "旧时美式口语，指成功躲过追捕或法律追究、全身而退（即艾希礼没因协助托尼而遭逮捕）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p071",
+      "exact": "blinders",
+      "short_gloss": "文化：马眼罩；盲障",
+      "note": "套在驾车马匹眼睛两侧、遮挡余光防止马受惊的皮制护片；此处比喻斯佳丽昔日靠天真麻木自欺保护自己的心理防线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p071",
+      "exact": "It was as if Tony's appearance that wild rainy night had stripped merciful blinders from her eyes and forced her to see the true uncertainty of her life.",
+      "short_gloss": "修辞点睛：扯掉“仁慈眼罩”",
+      "note": "将无知带来的短暂安心称为“仁慈的眼罩”，被暴雨夜粗暴扯下后，留下的只有裸露的不确定性。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "矛盾修饰",
+        "马具喻象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反常定语修饰",
+            "触觉剥离感"
+          ],
+          "plain_rewrite": "Tony's sudden arrival on that stormy night shattered her comforting illusions and forced her to face how insecure her life really was.",
+          "why_it_works": "通常 blinders 代表愚昧或局限，作者却反其道加了 `merciful`（仁慈的），再用强动词 `stripped` 写残忍撕落，瞬间传达出“看清真相反而更痛苦”的心理打击。",
+          "takeaway": "给原本负面的意象（如眼罩、枷锁）搭配带有怜悯色彩的修饰词，能写出极高级的讽刺与悲哀。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p072",
+      "exact": "dint",
+      "short_gloss": "n. 力量，凭借（固定搭配）",
+      "note": "现代英语几乎只存于固定短语 by/through dint of（凭借……之力、靠着硬拼），此处突出斯佳丽全凭孤勇苦撑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p072",
+      "exact": "redress",
+      "short_gloss": "n. 法律救济，申冤赔偿",
+      "note": "法律核心词，指权利受损后向法庭寻求纠正与补偿的渠道（no legal redress 即彻底求助无门）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p072",
+      "exact": "prostrate",
+      "short_gloss": "adj. 趴伏溃败的，无力反抗",
+      "note": "原指俯伏叩拜，政治语境中形容国家或地区被彻底击垮、奄奄一息地任人宰割。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p072",
+      "exact": "The South had been tilted as by a giant malicious hand, and those who had once ruled were now more helpless than their former slaves had ever been.",
+      "short_gloss": "修辞点睛：恶神翻覆大地的倾覆感",
+      "note": "把整个南方社会比作一块被恶意巨掌猛然掀斜的棋盘，主奴地位在一夕之间彻底颠倒。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "宏观喻象",
+        "地位倒置"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "巨观拟物",
+            "倒置对比"
+          ],
+          "plain_rewrite": "Southern society had been turned upside down by hostile forces, leaving former masters even more powerless than their former slaves.",
+          "why_it_works": "动词 `tilted` 配合 `a giant malicious hand` 赋予历史剧变一种超自然、不可抗拒的物理倾斜感，紧接 `once ruled` 与 `more helpless than...` 的落差，极具史诗压迫力。",
+          "takeaway": "描摹剧烈社会翻覆时，可用一个具体的力学动作（如倾斜、掀翻）将抽象历史具象为可见的几何失衡。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p073",
+      "exact": "hamstring",
+      "short_gloss": "v. 束缚手脚，使瘫痪无力",
+      "note": "原指“挑断膝盖后方的腿筋”使马或人动弹不得，转喻用繁苛政令把商人与百姓的手脚死死捆住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p073",
+      "exact": "Iron Clad oath",
+      "short_gloss": "文化：《铁甲效忠宣誓》",
+      "note": "1862年美国国会通过的极严苛宣誓法，要求发誓“从未向邦联提供过任何协助”，将几乎全部诚实的南方男子排斥在公职乃至邮政、婚姻许可之外。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p074",
+      "exact": "muzzled",
+      "short_gloss": "v. 封口，严厉钳制言论",
+      "note": "源自 muzzle（套在恶犬嘴上的防咬嘴套），极具画面感地讽刺军管当局对报纸舆论的死死封嘴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p074",
+      "exact": "depredations",
+      "short_gloss": "n. 掠夺，肆意破坏",
+      "note": "考研高频高级名词，指战争或占领期间的洗劫、侵害与破坏行径。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p074",
+      "exact": "habeas corpus",
+      "short_gloss": "文化：人身保护令（法律原则）",
+      "note": "源自拉丁语（“你应将身体交出”），英美法治基石，规定当局不得未经司法审查无限期关押公民；重建期军管曾予以中止。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p074",
+      "exact": "after a fashion",
+      "short_gloss": "习语：勉强地，敷衍过场式地",
+      "note": "表示某事物虽还在运转，但早已徒有其表、质量大打折扣（民事法庭不过是军事长官的傀儡）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p074",
+      "exact": "seditious",
+      "short_gloss": "adj. 煽动叛乱的，颠覆性的",
+      "note": "政治法律术语，常用于政权罗织罪名压制异议言论（seditious utterances 即“反政府煽动言论”）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p074",
+      "exact": "complicity",
+      "short_gloss": "n. 共谋，同谋串通",
+      "note": "法律常用词，指暗中参与或包庇违法行为（如 suspected complicity in the Ku Klux Klan）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p076",
+      "exact": "lords of creation",
+      "short_gloss": "习语：万物主宰，天之骄子",
+      "note": "旧时带戏谑或反讽色彩的称呼，原指“人类作为万物之灵”，此处反讽昔日奴隶突然高踞主人之上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p076",
+      "exact": "avail themselves of",
+      "short_gloss": "习语：利用，享有某项权利",
+      "note": "正式书面语，avail oneself of sth. 意为“抓住并利用好机会或权利”；许多忠于旧主的田间奴隶拒绝接受这种“新自由”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p077",
+      "exact": "pickaninnies",
+      "short_gloss": "文化：黑人小孩（旧南方称谓）",
+      "note": "19世纪南方种植园常用词（可能源自西班牙语 pequeño），现已被公认为带种族歧视色彩的历史词汇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p077",
+      "exact": "consigned",
+      "short_gloss": "v. 分派，打发去某种境地",
+      "note": "常含“被动发配或归入较低等/不幸的去处”的意味（如将挑剩的黑奴分派到田间做苦工）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p078",
+      "exact": "unscrupulous",
+      "short_gloss": "adj. 肆无忌惮，毫无底线的",
+      "note": "来自 scruple（道德顾忌），加否定前缀指为达政治或私利完全不讲原则的投机客。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p078",
+      "exact": "perverse",
+      "short_gloss": "adj. 乖张作恶的，执拗反常的",
+      "note": "指违背常理、偏偏以破坏为乐的恶劣脾性（注意米切尔此段流露出鲜明的南方旧庄园阶级偏见）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p078",
+      "exact": "Like monkeys or small children turned loose among treasured objects whose value is beyond their comprehension, they ran wild--either from perverse pleasure in destruction or simply because of their ignorance.",
+      "short_gloss": "长句：前置长喻+破折号双因分析",
+      "note": "句首以 `Like...` 引出长达十六词的嵌套比喻（含过去分词短语 `turned loose...` 与所属格定语从句 `whose value...`），主句仅三词 `they ran wild` 短促收紧，再用破折号分列两个平行原因状语，极富评论锋芒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p079",
+      "exact": "actuated",
+      "short_gloss": "v. 驱使，促使某人行动",
+      "note": "书面动词，比 motivate 更具“受某种内在冲动或恶意驱动”的意味（few were actuated by malice）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p080",
+      "exact": "insolence",
+      "short_gloss": "n. 傲慢无礼，狂妄放肆",
+      "note": "对应形容词 insolent，指挑衅权威或毫无敬畏的嚣张态度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p080",
+      "exact": "squalid",
+      "short_gloss": "adj. 肮脏破败的，邋遢穷酸",
+      "note": "既指物理环境如棚屋般污秽不堪，也常带道德或生存处境的凄惨意味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p081",
+      "exact": "darkies",
+      "short_gloss": "文化：黑人（旧南方惯称）",
+      "note": "19世纪南方白人常用的带居高临下家长制色彩的称呼，在当时白人眼中往往混杂着怜悯与轻蔑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p081",
+      "exact": "Mistis",
+      "short_gloss": "方言：女主人（Mistress）",
+      "note": "美国南方黑人方言对 Mistress 的音变写法；同样下文的 Mah/mah（my）、hyah（here）、tek（take）均为方言拟音。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p081",
+      "exact": "Marster",
+      "short_gloss": "方言：男主人，老爷（Master）",
+      "note": "南方黑人方言对 Master 的称呼，与上文 Mistis 一同再现走投无路的老奴隶向路边白人小姐哭求回乡的哀音。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p083",
+      "exact": "drap",
+      "short_gloss": "方言：一小口酒（drop）",
+      "note": "源自苏格兰/爱尔兰及美国南方方言对 drop 的读音，指圣诞节时庄园主人按人头分给奴隶的一小盅烈酒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p083",
+      "exact": "perpetrators",
+      "short_gloss": "n. 肇事者，作恶凶手",
+      "note": "法律与新闻高频词，源自 perpetrate（犯下罪行），指实施暴行却逍遥法外的罪犯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p084",
+      "exact": "ignominies",
+      "short_gloss": "n. 奇耻大辱，屈辱行径",
+      "note": "ignominy 的复数，比 humiliation 更强调公开丢尽脸面、令尊严扫地的耻辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p084",
+      "exact": "bereft",
+      "short_gloss": "adj. 失去……的，孤苦无依",
+      "note": "bereave 的过去分词作形容词，固定搭配 bereft of...（被战火夺走亲人或失去倚靠）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p085",
+      "exact": "disfranchisement",
+      "short_gloss": "文化：剥夺公民选举权",
+      "note": "重建期政治核心词，指通过法案剥夺前邦联参战者及官员的投票权，从而在制度上压制南方白人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p085",
+      "exact": "Most of those who had fought for the Confederacy, held office under it or given aid and comfort to it were not allowed to vote, had no choice in the selection of their public officials and were wholly under the power of an alien rule.",
+      "short_gloss": "长句：三层定语+三重并列谓语",
+      "note": "主语 `Most of those` 后嵌套三个并列过去完成时定语（参战、任职、资助），主句则以 `were not allowed... had no choice... and were wholly under...` 三重谓语层层加码，精确复刻重建法案对南方公民权的立体剥夺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p086",
+      "exact": "I can be restored to the Union, but by God, I can't be reconstructed into it!",
+      "short_gloss": "点题：拒斥“重建改造”的南方宣言",
+      "note": "全章最凝练的政治双关金句：restored（和平复归联邦）与 reconstructed（按征服者意志强行改头换面）一字之差，道出战后南方人从顺服走向绝望反抗的心理拐点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p087",
+      "exact": "preyed on her mind",
+      "short_gloss": "习语：日夜折磨她的心神",
+      "note": "prey on 意为“像猛兽吞噬猎物般持续啃噬折磨（人的良心或精神）”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p089",
+      "exact": "boom town",
+      "short_gloss": "文化：暴发兴旺的新兴城镇",
+      "note": "美国拓展史词汇，指因铁路、矿产或战后投机热潮而一夜喧嚣膨胀、鱼龙混杂的城市。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p090",
+      "exact": "Yankeefied",
+      "short_gloss": "文化：染上北方佬习气的",
+      "note": "带有浓郁老派南方嘲讽的构词：在南方名城（萨凡纳、查尔斯顿等）眼里，追逐金钱、步履匆匆是只有北方人才有的粗俗风气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p090",
+      "exact": "gaudy",
+      "short_gloss": "adj. 俗艳扎眼的，花哨浮夸",
+      "note": "专门形容暴发户审美——色彩鲜艳、堆砌奢华却毫无文化底蕴的新建豪宅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p090",
+      "exact": "sedate",
+      "short_gloss": "adj. 端庄沉静的，古朴稳重",
+      "note": "与前文的 gaudy 形成鲜明对仗，描绘老市民居所沉稳内敛的旧式格调。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p090",
+      "exact": "The shiny carriages of Yankee officers' wives and newly rich Carpetbaggers splashed mud on the dilapidated buggies of the townspeople, and gaudy new homes of wealthy strangers crowded in among the sedate dwellings of older citizens.",
+      "short_gloss": "修辞点睛：溅泥与挤逼的阶层羞辱",
+      "note": "用光鲜马车向破旧马车“溅泥”，与俗艳新宅挤进端庄老宅“抢地盘”，写活征服者与旧城居民的空间冲突。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "意象对仗",
+        "阶层冲突"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动态溅泥",
+            "词组对称"
+          ],
+          "plain_rewrite": "Rich newcomers drove fancy carriages past the poor locals and built flashy houses in old neighborhoods.",
+          "why_it_works": "全句构成工整的审美二元对立：`shiny` 对 `dilapidated`、`newly rich` 对 `townspeople`、`gaudy` 对 `sedate`，再借 `splashed mud` 与 `crowded in` 两个动作，把无形的政治屈辱落到泥浆与砖瓦上。",
+          "takeaway": "写社会阶层洗牌时，让新旧两派的交通工具或建筑直接在物理空间里产生“摩擦”（溅泥、挤入），胜过百句议论。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p091",
+      "exact": "hitherto",
+      "short_gloss": "adv. 迄今为止，在此之前",
+      "note": "高雅书面副词，表示“直到战前一直如此”，衬托亚特兰大从昔日偏僻铁路枢纽一跃成为南方重镇的戏剧性崛起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p092",
+      "exact": "bounty men",
+      "short_gloss": "文化：领赏金入伍的北方兵",
+      "note": "南北战争期间联邦政府或富人出重金招募的新移民雇佣兵（常以爱尔兰与德意志裔居多），战后退役便留在南方谋生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p093",
+      "exact": "affray",
+      "short_gloss": "n. 聚众斗殴，持械骚乱",
+      "note": "法律及历史叙事高频词，指街头或赌场深夜发生的开枪、动刀流血冲突。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p093",
+      "exact": "brazenly",
+      "short_gloss": "adv. 厚颜无耻地，公然放肆地",
+      "note": "源自 brazen（黄铜般的，引申为“脸皮厚如铜墙”），形容风尘女子在窗口毫不掩饰地向路人抛媚眼招揽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p093",
+      "exact": "taking the air",
+      "short_gloss": "习语：乘车兜风透气（反讽）",
+      "note": "19世纪上流社会淑女周日下午乘马车散心的优雅社交词，此处用在红灯区老鸨和妓女身上，反讽意味十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p093",
+      "exact": "And on Sunday afternoons, the handsome closed carriages of the madams of the district rolled down the main streets, filled with girls in their best finery, taking the air from behind lowered silk shades.",
+      "short_gloss": "句式盒：主干+双分词伴随反讽",
+      "note": "主干仅是 `the handsome closed carriages... rolled down the main streets`，随后连挂 `filled with...`（过去分词）和 `taking the air...`（现在分词）两个状语，把“红灯区女郎半遮丝帘游街兜风”的奢靡与礼教崩坏写得宛如一幅讽刺风俗画。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p094",
+      "exact": "rabbit warrens",
+      "short_gloss": "文化：拥挤杂乱的陋室群",
+      "note": "warren 原指野兔掘洞繁殖的土丘窟穴，喻指狭小破败、通道曲折的低档妓院群，反衬贝尔·沃特林新宅的气派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p094",
+      "exact": "comely",
+      "short_gloss": "adj. 清秀动人的，端庄好看",
+      "note": "略显古雅的褒义形容词，指外貌端正标致，连带着也说明贝尔挑人的眼光与规矩之高。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p094",
+      "exact": "comported themselves",
+      "short_gloss": "习语：举止表现得体",
+      "note": "正式书面语 comport oneself，指举止仪态符合某种规矩或分寸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p095",
+      "exact": "furtively",
+      "short_gloss": "adv. 鬼鬼祟祟地，偷着窃语",
+      "note": "形容正派主妇们私下咬耳朵嚼舌根时，既猎奇又怕有失身份的躲闪神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p095",
+      "exact": "a hissing and a reproach",
+      "short_gloss": "典故：沦为笑柄与耻辱",
+      "note": "化用《圣经·耶利米书》经典修辞“成为令人嗤笑与羞辱的对象”，生动再现19世纪南方牧师讲道时的古雅措辞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p095",
+      "exact": "bays",
+      "short_gloss": "文化：枣红良驹（马种毛色）",
+      "note": "指通体枣红棕色、四肢与鬃尾乌黑的优质骏马，在马匹极度匮乏的战后，一对枣红马足以彰显财力惊人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p096",
+      "exact": "mansard roofs",
+      "short_gloss": "文化：复折式阁楼屋顶",
+      "note": "19世纪法国第二帝国建筑风潮的标志性屋顶，战后暴发户热衷以此炫耀新潮奢华，与南方传统柱廊宅邸格格不入。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p096",
+      "exact": "squired",
+      "short_gloss": "v. 由男伴护送陪同",
+      "note": "由名词 squire（侍从/绅士）转化而来的动词，指男士殷勤陪伴女伴出席社交场合。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p096",
+      "exact": "pate de foie gras",
+      "short_gloss": "文化：法式肥鹅肝酱",
+      "note": "借自法语的顶级宴席珍馐，与后文正统人家孩子因营养不良患上的佝偻病、糙皮病形成刺眼对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p096",
+      "exact": "Shouldering the shell-pitted houses patched with bits of old lumber and smoke-blackened bricks, the fine homes of the Carpetbaggers and war profiteers were rising, with mansard roofs, gables and turrets, stained-glass windows and wide lawns.",
+      "short_gloss": "修辞点睛：新宅“挤肩”压迫废墟",
+      "note": "句首分词 `Shouldering` 赋予豪宅以人推挤他人的傲慢姿态，将弹孔焦砖的破屋衬得更为凄凉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人动词",
+        "战后对照"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人分词",
+            "建筑细节堆叠"
+          ],
+          "plain_rewrite": "Right next to the war-damaged old houses, Carpetbaggers and war profiteers were building large, ornate new mansions.",
+          "why_it_works": "先用 `shell-pitted`、`patched`、`smoke-blackened` 铺出满目疮痍的战火底色，再用 `Shouldering` 像用肩膀硬挤过去一般，紧接一串豪华建筑部件清单，无需任何谴责词便完成道德控诉。",
+          "takeaway": "把静态建筑写成具有推挤侵略感的动作主体，是描写城市贫富撕裂的高效笔法。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "gentility",
+      "short_gloss": "n. 名门体面，教养风度",
+      "note": "指昔日有教养阶层哪怕家徒四壁也要咬牙维持的尊严、礼仪与自尊心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "declines",
+      "short_gloss": "文化：虚痨衰退之症（雅称）",
+      "note": "19世纪医学与社交委婉语，实指因严重营养不良或肺结核导致的慢性消瘦衰弱，体面太太们以此遮掩“挨饿”二字。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "consumption",
+      "short_gloss": "文化：肺痨，肺结核（旧称）",
+      "note": "熟词僻义：19世纪对肺结核的通用称呼（因病患日渐消瘦如同生命被一点点“消耗”殆尽），在战后饥荒中肆虐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "making inroads on",
+      "short_gloss": "习语：不断侵蚀吞噬",
+      "note": "make inroads on/into 原指敌军侵入抢占，转喻疾病或困境步步蚕食摧毁整个家庭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "pellagra",
+      "short_gloss": "文化：糙皮病（营养缺乏症）",
+      "note": "因长期只能吃玉米粗粮、缺乏肉蛋奶与烟酸引发的贫困病，往昔只见于最赤贫白人，如今却蔓延进名门望族。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "rickety",
+      "short_gloss": "adj. 患佝偻病的，瘦弱变形",
+      "note": "源自 rickets（儿童缺钙佝偻病），形容婴幼儿双腿弯曲细弱的揪心惨状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "wont",
+      "short_gloss": "adj. 习惯于，向来（古雅）",
+      "note": "古雅书面语 be wont to do sth.（素来习惯做某事），反衬老医生如今连迎新生命都感到沉重绝望。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "boon",
+      "short_gloss": "n. 恩赐，莫大的福分",
+      "note": "常用词“福泽、恩惠”；梅德医生看着频频夭折的婴儿，怀疑活下来是否还算一种恩赐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "exact": "Behind the shabby doors of the old houses, poverty and hunger lived--all the more bitter for the brave gentility with which they were borne, all the more pinching for the outward show of proud indifference to material wants.",
+      "short_gloss": "修辞点睛：体面越硬，饥饿越刺骨",
+      "note": "连续两组 `all the more... for...` 揭示南方贵族悲剧的本质：外在的骄傲淡然越盛，背地里的饥饿苦楚就越深重。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对仗反衬",
+        "尊严悲歌"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人居住",
+            "双重让步反衬"
+          ],
+          "plain_rewrite": "Inside the run-down old houses, poor families suffered quietly from hunger because they were too proud to show it.",
+          "why_it_works": "先让“贫穷与饥饿”像住客般住进破败老屋（lived），再用两个工整的 `all the more + 痛感词 + for + 体面词` 结构，精准算出“体面”与“苦难”之间成正比的残酷函数。",
+          "takeaway": "`all the more [痛苦] for [美德/掩饰]` 是刻画隐忍悲剧极有分量的高级句模。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p098",
+      "exact": "brocade",
+      "short_gloss": "n. 织锦缎，华丽丝绸",
+      "note": "织有浮雕般花纹的高档提花丝绸，通常用来制女士晚礼服，在此象征新贵门第的纸醉金迷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p098",
+      "exact": "callousness",
+      "short_gloss": "n. 铁石心肠，冷酷麻木",
+      "note": "源自 callus（硬茧），喻指心肠像长了厚茧一样对旁人的生死饥寒毫无知觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 36,
+      "paragraph_id": "c37-p098",
+      "exact": "Bright lights and wine, fiddles and dancing, brocade and broadcloth in the showy big houses and, just around the corners, slow starvation and cold. Arrogance and callousness for the conquerors, bitter endurance and hatred for the conquered.",
+      "short_gloss": "修辞点睛：名词剪影定格双城撕裂",
+      "note": "全章末尾彻底抽掉谓语动词，只用成对的质感名词并排撞击，像两帧并列的冷峻铜版画。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "名词蒙太奇",
+        "章末收束"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "零动词断片",
+            "并列蒙太奇"
+          ],
+          "plain_rewrite": "The conquerors enjoyed luxury and showed no mercy in their mansions, while the defeated endured starvation and hatred nearby.",
+          "why_it_works": "前三对亮色名词（灯酒、琴舞、锦缎呢料）在奢华大宅里狂欢，只隔一个 `just around the corners` 就直坠入饥饿与严寒；第二句再以 `for the conquerors` 对 `for the conquered` 收尾，把全章的历史控诉凝练成碑铭般的静物定格。",
+          "takeaway": "章末收尾时删去所有动词，直接让成对具象名词与抽象情感词隔空碰撞，能留下极强的余震。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "绝境预言的回响：从塔拉果园到亚特兰大暗夜",
+      "line_style": "solid",
+      "from_chapter": 36,
+      "from_pid": "c37-p001",
+      "from_exact": "This that's facing all of us is worse than war--worse than prison--worse than death.",
+      "to_chapter": 36,
+      "to_pid": "c37-p088",
+      "to_exact": "\"Good God, Scarlett, it isn't to be borne! And it won't be borne!\"",
+      "note": "开篇艾希礼在果园发出的“比死亡更甚”的冰冷预言，经托尼深夜血案与重建期铁幕的层层兑现，到第88段化为在斯佳丽心头反复回响的托尼呐喊，预示南方白人即将采取极端的地下反抗。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "一词两极：uppity 折射战前战后的权力倒置",
+      "line_style": "dashed",
+      "from_chapter": 36,
+      "from_pid": "c37-p044",
+      "from_exact": "killed a negro for being \"uppity to a lady.\"",
+      "to_chapter": 36,
+      "to_pid": "c37-p074",
+      "to_exact": "complaint by a negro that a white man had been uppity to him",
+      "note": "第44段中瑞德曾因黑人“对白人淑女目中无人（uppity）”而将其枪杀；仅仅三十段后的第74段，重建期军管当局竟会因黑人指控白人“对己无礼（uppity）”而直接将白人下狱——同一枚方言词完成了整场社会颠倒的镜像讽刺。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "金钱堡垒 vs 慢性饿死：斯佳丽拜金哲学的残酷互证",
+      "line_style": "solid",
+      "from_chapter": 36,
+      "from_pid": "c37-p063",
+      "from_exact": "There was only one thing in the world that was a certain bulwark against any calamity which fate could bring, and that was money.",
+      "to_chapter": 36,
+      "to_pid": "c37-p097",
+      "to_exact": "He knew, and they knew he knew, that slow starvation was the trouble.",
+      "note": "第63段斯佳丽立下“只有金钱能抵御命运灾祸”的冷硬信条；章尾第97段梅德医生目睹名门望族在骄傲死撑中“慢性饿死”的惨剧，恰好以最冷峻的现实为斯佳丽的拜金偏执提供了血淋淋的注脚。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "长列表主语收束：零散旧事拼成恐怖图景",
+      "line_style": "dotted",
+      "from_chapter": 36,
+      "from_pid": "c37-p037",
+      "from_exact": "many things to which she had given little thought recently",
+      "to_chapter": 36,
+      "to_pid": "c37-p037",
+      "to_exact": "they fitted themselves together into one horrifying picture.",
+      "note": "句首通过 `there came rushing...` 将长长的名词短语 `many things...` 及其四组同位语回忆推向句尾，紧接着下一句以简洁的 `they` 全部收拢并点破“拼成一幅骇人图景”，读时需注意跨句回指。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Eustis",
+      "entity_type": "Character",
+      "summary": "方丹家含羞草园昔日的黑人工头，战后受威尔克森蛊惑在醉酒后前往厨房骚扰萨莉·方丹，被托尼·方丹当场击毙，直接引爆全章危机。",
+      "first_paragraph_id": "c37-p026"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 36,
+      "paragraph_id": "c37-p020",
+      "summary_zh": "托尼厨房爆发：剥权与种族恐慌引爆私力复仇",
+      "note": "托尼边等备马边倾泻出战后南方白人男性的集体恐惧：战时老兵全部被剥夺投票权、自由民局与投机分子煽动仇恨，让此前从不恨黑人的南方庄园主在屈辱中走向极端反扑。",
+      "tags": [
+        "历史背景",
+        "矛盾引爆"
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "paragraph_id": "c37-p044",
+      "summary_zh": "暴力血脉觉醒：斯佳丽看穿南方绅士礼貌下的底线",
+      "note": "从父亲杰拉尔德当年因命案仓皇逃离爱尔兰，到她自己开枪击毙北军劫匪，再到温和的艾希礼、木讷的弗兰克乃至风流的瑞德——斯佳丽第一次认清这片土地上所有男男女女骨子里共同的暴烈血统。",
+      "tags": [
+        "人物心理",
+        "家族血脉"
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "paragraph_id": "c37-p097",
+      "summary_zh": "梅德医生的暗账：体面强撑下的名门饥荒",
+      "note": "把镜头从街头的红灯区与提包客豪宅猛然切进老房门后，用医学细节（“虚弱症”、肺痨、糙皮病与婴儿佝偻病）写透战败贵族最不敢示人的惨烈伤口。",
+      "tags": [
+        "社会群像",
+        "悲剧对比"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 36,
+      "title": "第 37 章导读：暴夜叩门、铁甲重建与撕裂的亚特兰大",
+      "note_type": "summary",
+      "content": "### 时代与场景坐标\n- **时间**：1866 年 4 月的一个暴雨夜至随后的重建期春季（战争结束满一年，军管与社会动荡全面加剧）。\n- **地点**：亚特兰大皮蒂姑妈寓所，继而延展至重建期混乱喧嚣、贫富撕裂的整座亚特兰大城。\n\n### 本章三幕推进\n1. **暴夜惊变：手刃仇敌与天涯逃亡（p001–p036）**：风雨交加的深夜，托尼·方丹策马狂奔至亚特兰大求马求钱逃往得州。原是方丹家旧黑人工头尤斯蒂斯受威尔克森煽动醉酒骚扰嫂子萨莉，托尼击毙尤斯蒂斯后与艾希礼赶赴琼斯伯勒，在酒吧乱刀砍死威尔克森。平日怯懦的弗兰克此刻冷静果断，献出马匹与唯一的大衣，展露出南方男子隐忍而危险的另一面。\n2. **撕下眼罩：斯佳丽的觉醒与拜金立誓（p037–p064）**：托尼去后，斯佳丽第一次跳出只顾自保的小圈子，看懂战后南方人“比战争与死亡更甚”的生存处境，并意识到自己体内与父亲、艾希礼、弗兰克流着同样的暴烈血液。面对弗兰克寄望“将来靠选票赢回来”的温和信念，她冷酷地认定唯有**金钱**才是抵御灾祸的唯一堡垒，并骤然告知弗兰克自己已怀孕。\n3. **铁甲重建与双城剪影（p065–p098）**：北军士兵连续数周突袭搜查皮蒂姑妈家；视野随即拉远至整个佐治亚与亚特兰大——《铁甲效忠宣誓》、人身保护令中止、自由民局煽动与白人剥权并行，城市治安恶化催生三K党夜行崛起。与此同时，亚特兰大再度成为畸形繁荣的暴发户之城：提包客豪宅酒宴通宵、贝尔·沃特林红灯区门庭若市，而一墙之外的老派名门却在骄傲死撑中因慢性饥饿与营养病悄然凋零。\n\n### 阅读小贴士\n本章前半段对话紧凑犀利，后半段转入全景式历史白描，密集出现美国南方重建史专有术语（如 `drumhead court`、`Iron Clad oath`、`habeas corpus`、`disfranchisement`）以及南方黑人与白人方言（如 `Mistis`、`Marster`、`drap`）。阅读时可重点留意米切尔对“**明暗双城**”的镜头调度，以及斯佳丽如何在这夜彻底完成从“逃避真相的女孩”向“冷酷敛财求生者”的心理定型。"
+    }
+  ]
+}

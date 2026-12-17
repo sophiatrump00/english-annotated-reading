@@ -1,0 +1,1289 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p001",
+      "exact": "moire",
+      "short_gloss": "n./adj. 波纹绸（的）",
+      "note": "一种经压轧工艺呈现水波状暗纹的奢华丝织物。思嘉连平日最爱惜的礼服也不顾，直接扑倒在床上，足见刚经历的羞辱与惊恐之深。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p002",
+      "exact": "set in",
+      "short_gloss": "v. phr. 突然袭来，开始发作",
+      "note": "指情绪、天气或生理反应骤然开始并持续加重。在宴会上死撑的神经一旦松弛，后怕与颤抖便接踵而至。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p002",
+      "exact": "tinkled",
+      "short_gloss": "v. 发出清脆叮当声",
+      "note": "拟声动词，精准捕捉金属发夹从颤抖指尖滑落木地板的细碎声响，反衬深夜宅邸的死寂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p003",
+      "exact": "reprieve",
+      "short_gloss": "n. 暂缓（处决），喘息之机",
+      "note": "原指对死刑犯的暂缓执行。思嘉把瑞特当晚没回卧室视为“缓刑”，暗写出她对丈夫暴怒的死囚般恐惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p003",
+      "exact": "glittering",
+      "short_gloss": "adj. 寒光闪烁的，阴鸷的",
+      "note": "此处不表璀璨生辉，而是形容瑞特眼底那股如刀锋般冰冷刺骨的杀意，令人不敢直视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p004",
+      "exact": "putting Rhett in the wrong",
+      "short_gloss": "v. phr. 倒打一耙，让对方理亏",
+      "note": "put someone in the wrong 意为在争执中反客为主、把过错推给对方，这是思嘉惯用的自我防卫话术。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p004",
+      "exact": "squaring",
+      "short_gloss": "n. 挺直，端正（肩膀）",
+      "note": "由动词 square 名词化而来，刻画身材瘦弱的梅兰妮在众人环伺下毅然挺直肩背、迎面护短的傲骨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p004",
+      "exact": "covertly",
+      "short_gloss": "adv. 暗地里，隐晦地",
+      "note": "与 outspoken（坦率直言）相对，写亚特兰大名流们表面维持礼貌、实则暗藏恶意的窥探神色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p004",
+      "exact": "scotched",
+      "short_gloss": "v. 扼杀，彻底平息（谣言）",
+      "note": "常与 rumor 或 scandal 搭配，表示在祸患蔓延前果断踩熄。梅兰妮挽手现身，一举粉碎了所有流言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p004",
+      "exact": "Of course he would hate her now--now that they had both been saved by the indignant squaring of Melanie's thin shoulders and the love and outspoken trust which had been in her voice as she crossed the glassy floor to slip her arm through Scarlett's and face the curious, malicious, covertly hostile crowd.",
+      "short_gloss": "顶真复指+多层定状嵌套",
+      "note": "破折号以 now--now that 顶真引出超长原因状语从句，内含被动语态及双主语（the indignant squaring... and the love and outspoken trust）；随后 which 定语从句与 as 时间状语从句层层回放梅兰妮穿越舞池护友的全景，将思嘉的羞愧推至顶点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p005",
+      "exact": "ignominy",
+      "short_gloss": "n. 奇耻大辱，屈辱",
+      "note": "正式文学词汇，指公开蒙羞、颜面扫地的痛苦。思嘉宁可正面迎战流言，也不甘躲在情敌梅兰妮的庇护之下。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p005",
+      "exact": "torn her to bits",
+      "short_gloss": "v. phr. 撕成碎片，狠批得体无完肤",
+      "note": "原形 tear someone to bits，此处比喻亚特兰大社交圈闲言碎语如野兽利齿般足以彻底毁掉一个女人的名节。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p006",
+      "exact": "wrapper",
+      "short_gloss": "n. 居家晨袍，宽松罩衫",
+      "note": "19 世纪美式英语中指女性在卧室或夜间穿在睡裙外的长款系带外袍，在维多利亚礼教下绝不可穿到外人面前。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p007",
+      "exact": "pluck off",
+      "short_gloss": "v. phr. 急忙扯下，脱下",
+      "note": "pluck 本义为采摘、拔毛，此处传神表现思嘉发现楼下有灯光后弯腰一把扯下高跟拖鞋的仓惶动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p007",
+      "exact": "silhouetted",
+      "short_gloss": "v. 映出剪影，勾勒黑影",
+      "note": "背对微弱烛光立在门口，使瑞特五官隐入黑暗，只余一个高大摇晃的黑色轮廓，极度放大了威慑感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p008",
+      "exact": "thick",
+      "short_gloss": "adj. （嗓音）含糊沉浊的",
+      "note": "熟词僻义，形容醉酒或情绪激动时舌头打结、吐字不清的沉重声线，暴露了瑞特罕见的失态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p009",
+      "exact": "irresolutely",
+      "short_gloss": "adv. 犹豫不决地，踌躇地",
+      "note": "刻画思嘉想逃回卧室却又被醉酒丈夫截住去路时，僵在楼梯半腰进退两难的瞬间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p011",
+      "exact": "punctilious",
+      "short_gloss": "adj. 一丝不苟的，拘泥礼节的",
+      "note": "指在言谈举止上过分讲究分寸与客套。瑞特平日越醉越讲礼数，反衬今夜他撕破绅士伪装的骇人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p013",
+      "exact": "wince",
+      "short_gloss": "v. （因刺痛或受辱）畏缩",
+      "note": "瑞特带着辛辣讽意弯腰让路，这个虚伪的鞠躬让思嘉本能地身体一震、暗感刺痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p013",
+      "exact": "cravat",
+      "short_gloss": "n. 绅士领巾（现代领带前身）",
+      "note": "19 世纪南方绅士晚礼服领口必系的丝质宽领巾，此刻松垮垂在敞开的衣领两侧，象征理智与克制的解体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p013",
+      "exact": "decanter",
+      "short_gloss": "n. 玻璃醒酒瓶，盛酒瓶",
+      "note": "西式餐厅银托盘上常置的厚底刻花玻璃酒瓶，瓶塞已被拔出，暗示瑞特在此独自牛饮许久。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p013",
+      "exact": "One candle burned on the table, a tiny spark of light that threw monstrous shadows about the highceilinged room and made the massive sideboards and buffet look like still, crouching beasts.",
+      "short_gloss": "修辞点睛：明暗意象外化内心惊惧",
+      "note": "以微弱孤烛与高大房间里的庞然黑影对比，将静止家具拟作伺机扑咬的猛兽。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "环境拟物"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "明暗反差",
+            "拟兽化意象",
+            "氛围烘托"
+          ],
+          "plain_rewrite": "Only one candle was lit in the large dark dining room, casting big shadows from the heavy furniture.",
+          "why_it_works": "先用 a tiny spark of light 缩紧光源，再以 monstrous shadows 骤然放大空间的压迫感，最后用 still, crouching beasts 赋予静态餐具柜危险的生命力，让环境直接替思嘉开口诉说恐惧。",
+          "takeaway": "写心理恐慌时不必直呼“害怕”，可通过局部微光与家具阴影的拟兽化来投射人物内心。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p015",
+      "exact": "nonchalant",
+      "short_gloss": "adj. 冷淡从容的，漫不经心的",
+      "note": "源自法语的文学高频词，指刻意表现得无动于衷。瑞特多年来一直用这副玩世不恭的铠甲保护自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p015",
+      "exact": "suave",
+      "short_gloss": "adj. 圆滑老练的，温文尔雅的",
+      "note": "常带贬义或防备感，指流于表面的八面玲珑。哪怕在发怒时，平日的瑞特也总能维持这副优雅假面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p015",
+      "exact": "satirical",
+      "short_gloss": "adj. 爱挖苦的，冷嘲热讽的",
+      "note": "瑞特惯用讽刺与调侃作武器，思嘉早先恨他这样，后来却把他的轻佻当成了彼此相安无事的护身符。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p015",
+      "exact": "But as she faced him across the table, she knew with a sinking feeling in her stomach that at last something was mattering to him, mattering very much.",
+      "short_gloss": "插入状语延迟+词尾复沓收束",
+      "note": "as 状语从句起首后，主句谓语 knew 与 that 宾语从句之间嵌入 with a sinking feeling in her stomach 延迟揭晓真相；句末将进行体 mattering 重复一遍并加 very much，敲响“他终于在乎了”的警钟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p016",
+      "exact": "nightcap",
+      "short_gloss": "n. 睡前酒（借代睡帽）",
+      "note": "字面义是旧时保暖“睡帽”，19 世纪起引申为临睡前喝一杯烈酒以助安眠，瑞特此处借此讽刺思嘉偷喝白兰地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p020",
+      "exact": "sloshed",
+      "short_gloss": "v. 晃荡泼溅着倒（酒）",
+      "note": "形容液体剧烈晃动溅出，一反瑞特平日斟酒的利落优雅，用笨拙的肢体细节坐实他的醉意与失控。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p021",
+      "exact": "on the quiet",
+      "short_gloss": "adv. phr. 私底下，背着人偷偷地",
+      "note": "英美口语习语，相当于 secretly。瑞特当面戳穿思嘉平时装作淑女、实则躲起来喝烈酒的秘密。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p022",
+      "exact": "read her like a book",
+      "short_gloss": "v. phr. 把她看得一清二楚",
+      "note": "意为对某人的心思了如指掌。偏偏是这个最令她想隐藏真实想法的男人，总能一眼识破她的把戏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p024",
+      "exact": "bolted",
+      "short_gloss": "v. 一口闷下，猛吞",
+      "note": "熟词僻义，bolt 常见义为“门栓/飞奔”，作及物动词搭配食物或酒水时指不加品尝地猛然吞咽下肚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p024",
+      "exact": "neat",
+      "short_gloss": "adj. （酒）纯饮的，不兑水的",
+      "note": "酒吧与饮酒文化专业用法，指不加冰、不兑水或苏打水的纯烈酒，显出思嘉承自父亲杰拉尔德的豪饮习惯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p028",
+      "exact": "wonted",
+      "short_gloss": "adj. 惯常的，素常的",
+      "note": "文雅书面语（读作 /ˈwəʊntɪd/），指一贯的、习惯性的。他嗓音里只剩一丝惯常的慵懒拖腔，底下已是狂暴杀气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p028",
+      "exact": "wrench",
+      "short_gloss": "n. 猛拧，狠拽",
+      "note": "既是工具“扳手”，作动作名词时指粗暴拧转的一拽。瑞特抓着她手臂猛地一扯，彻底打破肢体界限。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p028",
+      "exact": "slumped",
+      "short_gloss": "v. 颓然跌坐，瘫倒",
+      "note": "写支撑身体的力气瞬间抽离，瑞特站着居高临下盯完她后重重跌坐椅中，暴露内心的极度疲惫与煎熬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p028",
+      "exact": "lay a line of defenses",
+      "short_gloss": "v. phr. 构筑防线，盘算辩词",
+      "note": "借用军事构筑防御阵地的比喻，精准呈现思嘉面对丈夫审讯时飞速运转、准备说辞的应激本能。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p028",
+      "exact": "His voice still held a remnant of its wonted cool drawl but beneath the words she could feel violence fighting its way to the surface, violence as cruel as the crack of a whip.",
+      "short_gloss": "修辞点睛：表里张力与鞭响明喻",
+      "note": "慵懒语调与地下涌动的暴力正面冲撞，再以皮鞭脆响作喻，让紧绷感如弦欲断。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻张力"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差对照",
+            "复沓强调",
+            "听觉/触觉明喻"
+          ],
+          "plain_rewrite": "He still sounded calm, yet she could sense a cruel, violent anger rising inside him.",
+          "why_it_works": "句子用 a remnant of cool drawl 与 fighting its way to the surface 形成液态破土般的压迫张力，随后重复 violence 一词并接上 the crack of a whip，将无形情绪瞬间化作耳畔与皮肉上的剧痛。",
+          "takeaway": "刻画克制将破的暴怒时，把“表面的慢”和“内在的冲撞”并置，往往比直接吼叫更有震慑力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p032",
+      "exact": "erring",
+      "short_gloss": "adj. 犯错的，失足越轨的",
+      "note": "源自动词 err（犯错），此处明显化用《圣经·约翰福音》“众人拿石头砸行淫妇人”的典故，讽意辛辣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p032",
+      "exact": "The village assembled to stone the erring woman, the wronged husband supporting his wife as a gentleman should, the wronged wife stepping in with Christian spirit and casting the garments of her spotless reputation over it all.",
+      "short_gloss": "修辞点睛：戏剧角色排比与反讽",
+      "note": "以三个独立主格将当晚的丑闻聚会拆解成一场各司其职的荒诞喜剧。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "独立主格排比",
+            "圣经用典",
+            "反讽"
+          ],
+          "plain_rewrite": "Everyone came to judge the guilty woman, while her husband stood by her and the other wife kindly protected her reputation.",
+          "why_it_works": "瑞特故意用 the erring woman / the wronged husband / the wronged wife 这种舞台剧名册式的标签，把私情羞辱包装成全村围观的道德戏码，结尾 casting the garments 更把梅兰妮的纯洁映照得既崇高又刺眼。",
+          "takeaway": "借用舞台角色名目与经典宗教典故做平行排比，能把人物的冷嘲与剧场感推向极致。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p036",
+      "exact": "save your hide",
+      "short_gloss": "v. phr. 保住小命，免遭毁灭",
+      "note": "hide 原指兽皮，美式粗犷口语里指“身家性命/面子”，瑞特用这个词把思嘉的算盘揭得赤裸难堪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p038",
+      "exact": "conceive of",
+      "short_gloss": "v. phr. 想象，构想出",
+      "note": "比 imagine 更强调心智认知上的可能性。梅兰妮骨子里的纯善让她根本无法想象所爱之人会背叛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p038",
+      "exact": "crosses",
+      "short_gloss": "n. 磨难，背负的十字架",
+      "note": "基督教核心隐喻，指命运降下不得不忍受的苦役。瑞特反讽地让思嘉把“被情敌真心疼爱”当作她的报应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p041",
+      "exact": "lusting in your heart",
+      "short_gloss": "v. phr. 心里动淫念（圣经典故）",
+      "note": "化用《圣经·马太福音》“凡看见妇女就动淫念的，这人心里已经与她犯奸淫了”。瑞特借此嘲弄思嘉守身如玉却精神出轨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p042",
+      "exact": "irrelevantly",
+      "short_gloss": "adv. 不相干地，走神地",
+      "note": "心理写实神来之笔：极度惊恐下思维反而失焦，竟去琢磨瑞特引用的“那本书”究竟是哪一本。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p043",
+      "exact": "cast out",
+      "short_gloss": "v. phr. 逐出，驱赶出去",
+      "note": "沿用圣经“逐出伊甸/教会”的庄严口吻，夸张反讽思嘉当年决定分房、将他赶出卧室的绝情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p043",
+      "exact": "ardors",
+      "short_gloss": "n. 炽热情欲，热忱",
+      "note": "正式文学词汇，此处带强烈反讽，瑞特故意将自己对妻子的亲热贬称为“粗鄙的情欲（coarse ardors）”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p043",
+      "exact": "consolation",
+      "short_gloss": "n. 慰藉，安慰",
+      "note": "冷隽的委婉说法，实指被思嘉拒之门外后到百丽·沃特林处买醉寻欢。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p043",
+      "exact": "long-suffering",
+      "short_gloss": "adj. 逆来顺受的，长期隐忍的",
+      "note": "原指耐得住长期苦难的美德，被瑞特用来毒舌挖苦艾希礼左右逢源却又装出一副苦大仇深的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p043",
+      "exact": "ails",
+      "short_gloss": "v. 使苦恼，出毛病",
+      "note": "带古雅或方言气息的动词，what ails him 意为“他到底哪里有毛病/中了什么邪”，愤怒溢于言表。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p043",
+      "exact": "passing them off as",
+      "short_gloss": "v. phr. 冒充成，鱼目混珠",
+      "note": "pass X off as Y 意为“拿 X 冒充成 Y 糊弄别人”，瑞特的猜忌已狠毒到质疑血脉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p044",
+      "exact": "lunged",
+      "short_gloss": "v. 猛扑，前冲",
+      "note": "击剑或猛兽扑击的动作动词，思嘉刚弹起身，瑞特便如猎豹般跨桌扑至眼前。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p045",
+      "exact": "flexing",
+      "short_gloss": "v. 屈伸（手指或肌肉）",
+      "note": "在思嘉眼前缓缓攥紧又张开棕色大手，以无声的肉体威慑将暴行可视化。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p045",
+      "exact": "blot him out",
+      "short_gloss": "v. phr. 彻底抹除，消去印记",
+      "note": "blot out 本指墨迹涂黑抹去，此处喻指用暴力将艾希礼的影子从思嘉脑海中连根拔除。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p045",
+      "exact": "I'll put my hands, so, on each side of your head and I'll smash your skull between them like a walnut and that will blot him out.",
+      "short_gloss": "修辞点睛：停顿演示+核桃碎裂喻",
+      "note": "用“核桃壳”的日常脆响比喻粉碎头颅，平实语调里透出令人窒息的绝望与妒火。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "残酷明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "插话停顿",
+            "日常物象明喻",
+            "连词推进"
+          ],
+          "plain_rewrite": "I will hold your head in my hands and crush it to erase him from your mind.",
+          "why_it_works": "插入语 , so, 模拟瑞特边说边把双手贴上她太阳穴的慢动作，随后用日常捏核桃的动作 like a walnut 举重若轻地描写杀意，反差之大令人脊背发凉。",
+          "takeaway": "台词中加入手势指示副词停顿（如 , so,），配合日常硬物破碎的意象，比空洞的狠话更有画面冲击。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p046",
+      "exact": "animal courage",
+      "short_gloss": "n. phr. 动物本能般的悍勇",
+      "note": "区别于端庄淑女的道德勇气，指人被逼到死角时血液里涌出的原始求生斗志与野性刚烈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p049",
+      "exact": "cornered",
+      "short_gloss": "adj. 被逼入绝境的，走投无路的",
+      "note": "源自动物被猎犬赶进墙角的意象，瑞特反而从思嘉困兽犹斗的泼辣里看出她最迷人的生命力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p050",
+      "exact": "stand him off",
+      "short_gloss": "v. phr. 顶住，虚张声势吓退",
+      "note": "stand someone off 指在气势对峙中咬牙不让步、试图反过来压服对方，思嘉惯以强硬掩盖心慌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p051",
+      "exact": "cuttingly",
+      "short_gloss": "adv. 尖酸刻薄地，一刀见血地",
+      "note": "思嘉绝境反扑时总能精准刺向对方的道德污点，用这句话把瑞特骂作混迹风尘的肮脏野兽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p058",
+      "exact": "breed",
+      "short_gloss": "n. 同一阶层/血统的人",
+      "note": "原指动物品种，此处指艾希礼所代表的那一类恪守古老荣誉准则的南方传统绅士。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p062",
+      "exact": "hiccoughed",
+      "short_gloss": "v. 打了个酒嗝",
+      "note": "即 hiccuped 的旧式拼法。正说着鬼魅般森然的床笫讽刺，突然打出一个酒嗝，荒诞又真实地拉回醉态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p063",
+      "exact": "grudged",
+      "short_gloss": "v. 嫉妒，吝惜给予",
+      "note": "与后文对照呼应：瑞特毫不在乎肉体归属，唯独对“灵魂与心智”斤斤计较、妒火中烧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p063",
+      "exact": "unscrupulous",
+      "short_gloss": "adj. 不择手段的，无所顾忌的",
+      "note": "考研核心词汇。在艾希礼眼中这是丑恶，但在瑞特口中与 dear 并列，是他对思嘉最深刻也最偏爱的告白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "crying for the moon",
+      "short_gloss": "v. phr. 妄想捞月，痴心妄想",
+      "note": "西方经典谚语，比喻孩童对着天上月亮哭闹索求，一语道破思嘉追逐艾希礼这种幻影的幼稚与徒劳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "dollars and cents",
+      "short_gloss": "n. phr. 银钱算计，世俗利益",
+      "note": "指具体可量化的金钱账目，反衬思嘉骨子里的实用主义与艾希礼精神世界的格格不入。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "bosom",
+      "short_gloss": "n. 胸怀，贴心（圣经式爱称）",
+      "note": "wife of my bosom 化用《圣经·申命记》“怀中的妻”，在争吵中说出这句近乎虔诚的称呼，深情却又满是苦涩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "scoundrels",
+      "short_gloss": "n. 无赖，恶棍，投机分子",
+      "note": "瑞特主动把两人划归同党：正因彼此都不是光明磊落的善类，才最懂得彼此的野心与孤独。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "nothing is beyond us",
+      "short_gloss": "clause. 没有我们不敢做的事",
+      "note": "beyond sb. 在此表“超出道德底线/力所不及”，点出这对夫妻为达目的同样百无禁忌的狠辣底色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "mooning",
+      "short_gloss": "v. 痴痴发呆，神魂颠倒地空想",
+      "note": "由名词 moon 转化而来的动词（moon after），呼应前文的 crying for the moon，形成一语双关的嘲弄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "A child crying for the moon. What would a child do with the moon if it got it? And what would you do with Ashley?",
+      "short_gloss": "修辞点睛：隐喻延展与连环设问",
+      "note": "借“孩童泣求明月”一层层追问到思嘉脸上，把全书最大的一场执念拆解成幻觉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "隐喻追问"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "意象延展",
+            "三步递进设问",
+            "主客置换"
+          ],
+          "plain_rewrite": "You are chasing something impossible, and even if you got Ashley, you wouldn't know what to do with him.",
+          "why_it_works": "先抛出寓言式的短片断句定性，再紧跟两个结构对称的假设问句，前问“月亮”，后问“艾希礼”，让读者随着逻辑坠落，瞬间明白思嘉追的根本不是活生生的男人。",
+          "takeaway": "善用俗谚后不要止步于点缀，用一连串假设反问把比喻里的荒谬推演到底，说服力倍增。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "I'm sorry because you are such a fool you don't know there can't ever be happiness except when like mates like.",
+      "short_gloss": "多重嵌套从句+全章哲理命题",
+      "note": "because 原因从句内先嵌套省略 that 的 such... (that) 结果从句，再嵌入省略 that 的宾语从句 there can't ever be happiness，末尾以 except when 引导例外条件从句收束，用古谚般的“like mates like（同类相契）”点破全章悲剧核心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p066",
+      "exact": "We could have been happy, for I loved you and I know you, Scarlett, down to your bones, in a way that Ashley could never know you.",
+      "short_gloss": "核心转折：瑞特首次卸下假面表白",
+      "note": "瑞特全书第一次撕掉玩世不恭的调侃外衣，直白承认自己深爱思嘉并“洞悉她到骨子里”，同时用过去时 loved 和虚拟句 could have been 暗示一切或许已晚，将夫妻关系推进到摊牌临界点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p067",
+      "exact": "rooted",
+      "short_gloss": "adj. 呆立不动的，脚底生根的",
+      "note": "思嘉向来行动果决，此刻却被瑞特一句“我爱过你”钉死在原地，连逃跑都慢了半拍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p067",
+      "exact": "made a weaving way",
+      "short_gloss": "v. phr. 醉步蹒跚地走去",
+      "note": "weave 本义为编织穿梭，作不及物动词形容醉汉脚步左右摇晃、画出蜿蜒轨迹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p068",
+      "exact": "turned me out on the town",
+      "short_gloss": "v. phr. 把我逼到花街柳巷去",
+      "note": "turn out 原指把人撵出门外，on the town 指混迹烟花风月地，控诉思嘉的冷漠将他推入妓院。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p069",
+      "exact": "savagery",
+      "short_gloss": "n. 野蛮狂暴，原始占有欲",
+      "note": "形容这个吻褪去了全部文明教养与克制，只剩赤裸而毁灭性的原始力量。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p069",
+      "exact": "evoking",
+      "short_gloss": "v. 唤起，激发出（深层情感）",
+      "note": "evoke 多用于唤醒久违记忆或潜意识里的情绪，说明他触动了思嘉连自己都未曾知晓的女性本能。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p069",
+      "exact": "bruising",
+      "short_gloss": "adj. 令人青紫生痛的，粗暴的",
+      "note": "由名词 bruise（瘀青）转化而来的感官形容词，精准写出狂吻中“痛感与激情并存”的强烈触觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p069",
+      "exact": "For the first time in her life she had met someone, something stronger than she, someone she could neither bully nor break, someone who was bullying and breaking her.",
+      "short_gloss": "修辞点睛：递进复沓与主客对仗",
+      "note": "一连四个 someone 层层逼近，最后以镜像倒置的动词短语定格思嘉一生的命运对手。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "回环对仗"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同位语递进",
+            "反义对称",
+            "节奏加速"
+          ],
+          "plain_rewrite": "She finally met a person stronger than herself whom she could not control, and who was instead overpowering her.",
+          "why_it_works": "从 someone 滑向 something，把具体的人升格为无可抗拒的命运之力；结尾用 neither bully nor break 与 bullying and breaking 构成强力镜像回环，让读者几乎听见心理防线坍塌的声音。",
+          "takeaway": "表现关系力量逆转时，重复同一组核心动词并调换施受语态，能制造极强的宿命震撼感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p070",
+      "exact": "preposterous",
+      "short_gloss": "adj. 荒谬绝伦的，离奇的",
+      "note": "清晨阳光照进房间，思嘉回想昨夜失控的激情，只觉与向来精明算计的自己格格不入、荒唐得像场梦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p070",
+      "exact": "went crimson",
+      "short_gloss": "v. phr. 涨红了脸，满面绯红",
+      "note": "go + 颜色词表状态骤变，crimson 为深红、绯红，显出向来脸皮极厚的思嘉难得一见的羞怯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p070",
+      "exact": "When she awoke the next morning, he was gone and had it not been for the rumpled pillow beside her, she would have thought the happenings of the night before a wild preposterous dream.",
+      "short_gloss": "倒装虚拟条件句+复合宾语",
+      "note": "后半句使用省略 if 的倒装与过去事实相反虚拟语气 had it not been for（若非身旁那只揉皱的枕头），主句 thought + 宾语 + 名词宾补（a wild preposterous dream），细腻传达翌晨恍如隔世的失重感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p071",
+      "exact": "stood to the fore",
+      "short_gloss": "v. phr. 凸显在眼前，占据首要位置",
+      "note": "fore 指最前端，相当于 came into prominence，表示在纷乱记忆中两件铁一般的事实无比清晰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p071",
+      "exact": "gloried in",
+      "short_gloss": "v. phr. 引以为荣，沉醉于……的快感",
+      "note": "glory 作不及物动词接 in，表示自豪或狂喜地享受。明明受了“粗暴折辱”，身体与灵魂却甘之如饴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p072",
+      "exact": "rapture",
+      "short_gloss": "n. 狂喜，销魂",
+      "note": "文学高位词，指超越理性控制的极乐体验，力量远胜维多利亚时代规训出的闺阁羞耻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p072",
+      "exact": "ecstasy",
+      "short_gloss": "n. 狂喜，出神入迷",
+      "note": "与前文 rapture 构成同义叠加，ecstasy of surrender（臣服的狂喜）精准揭示思嘉内心极度矛盾的快感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p072",
+      "exact": "For the first time in her life she had felt alive, felt passion as sweeping and primitive as the fear she had known the night she fled Atlanta, as dizzy sweet as the cold hate when she had shot the Yankee.",
+      "short_gloss": "修辞点睛：全书极端情感跨章互文",
+      "note": "把爱欲之烈与逃离亚特兰大、枪杀北方逃兵并置，勾勒出思嘉野性生命力的三条主脉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "矛盾修饰"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "跨章互文比喻",
+            "矛盾修饰法",
+            "平行句式"
+          ],
+          "plain_rewrite": "She felt truly alive for the first time, experiencing a passion as strong as her past fear and hatred.",
+          "why_it_works": "作者打破浪漫小说甜腻套路，把情欲与战火逃亡的极度恐惧、枪杀敌人的刺骨仇恨拉在同一高度；更以 dizzy sweet 修饰 cold hate，写出思嘉灵魂深处“恨与欲同源”的原始野性。",
+          "takeaway": "用主角过往经历中最极端的生死体验去类比当下的情感高峰，能瞬间拉通全书厚度。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p073",
+      "exact": "entrap",
+      "short_gloss": "v. 设陷阱诱捕，套牢",
+      "note": "猎人捕兽用词。刚体验完狂喜的思嘉立刻故态复萌，盘算着用爱情套牢瑞特、反过来驯服他。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p073",
+      "exact": "insolent",
+      "short_gloss": "adj. 傲慢无礼的，目中无人的",
+      "note": "长期以来瑞特对她的冷嘲与居高临下令她憋了一肚子火，此刻她终于觉得抓住了反制他的把柄。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p073",
+      "exact": "smarted",
+      "short_gloss": "v. 感到刺痛，深受屈辱",
+      "note": "熟词僻义，smart 作动词意为伤口火辣辣地疼，或内心因受嘲讽而耿耿于怀、刺痛难忍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p073",
+      "exact": "make him jump through any hoops",
+      "short_gloss": "v. phr. 让他乖乖听话，任凭摆布",
+      "note": "源自马戏团训练狮子或小狗钻铁圈的典故，形象暴露了思嘉总想把爱情变成主从控制权的盲区。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p074",
+      "exact": "sober light of day",
+      "short_gloss": "n. phr. 清醒的白昼，现实日光下",
+      "note": "与昨夜黑沉迷狂的楼梯形成对照，指酒醒梦醒后双方在理智与日光照耀下的正面重逢。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p078",
+      "exact": "barbered",
+      "short_gloss": "v. 理发修面",
+      "note": "名词作动词，指在理发店修整头发与胡须。纵使纵酒两天两夜，瑞特回府前仍收拾得一丝不苟。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p078",
+      "exact": "airy",
+      "short_gloss": "adj. 轻描淡写的，漫不经心的",
+      "note": "熟词僻义，不表“空气流通”，而指举手投足刻意装作若无其事、毫不在乎的轻佻模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p081",
+      "exact": "adage",
+      "short_gloss": "n. 古训，谚语，老话",
+      "note": "书面常用词，指流传已久的警世格言，瑞特故意甩出“正妻总是最后一个知道”来刺激思嘉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p090",
+      "exact": "repulsive",
+      "short_gloss": "adj. 令人作呕的，可憎的",
+      "note": "极端的贬抑用词，思嘉羞恼至极，索性把前夜的温柔与疯狂统统定性为一场恶心的酒后玩笑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p090",
+      "exact": "sardonic",
+      "short_gloss": "adj. 冷笑的，充满讥讽的",
+      "note": "比 satirical 更添几分阴郁冷峻，瑞特重新把面具扣回脸上，让思嘉以为前夜的表白全是醉后恶作剧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p090",
+      "exact": "rallied",
+      "short_gloss": "v. 振作精神，重整防线",
+      "note": "熟词僻义，常见义为“集会”，军事及心理描写中指溃败边缘重新聚拢意志、强撑体面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p090",
+      "exact": "She looked up quickly at him and caught that old, puzzling, watchful glint in his eyes--keen, eager as though he hung on her next words, hoping they would be--what was he hoping?",
+      "short_gloss": "双破折号截断+自由间接引语",
+      "note": "前半句连用三个前置定语刻画瑞特眼底的试探；第一道破折号插入 keen, eager as though 虚拟从句及现在分词短语 hoping...，第二道破折号骤然打断句法滑入内心独白 what was he hoping?，完美复刻思嘉电光石火间的警觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p090",
+      "exact": "He hadn't changed, nothing had changed, and she had been a fool, a stupid, conceited, silly fool, thinking he loved her.",
+      "short_gloss": "关键误判：真情窗口就此关闭",
+      "note": "瑞特眼底其实闪过渴望听到她回应的微光，但自尊心受创的思嘉误以为他在等自己出丑，立刻以冷脸回敬，使两人彻底错过唯一一次坦诚相爱的契机。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p093",
+      "exact": "gall",
+      "short_gloss": "n. 厚颜无耻，狂妄胆大",
+      "note": "熟词僻义，本义“胆汁”，美式口语中指令人发指的厚脸皮或傲慢嚣张（have the gall to do）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p096",
+      "exact": "Set her up in business",
+      "short_gloss": "v. phr. 出资扶植她自立门户",
+      "note": "正经商界用语“提供创业本金”，瑞特却故意用来指代出钱替情妇百丽开豪华妓院，并与思嘉的木材生意相提并论。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p098",
+      "exact": "got the edge on",
+      "short_gloss": "v. phr. 略占上风，胜过一筹",
+      "note": "get/have the edge on someone 意为在竞争中占微弱优势，瑞特拿风尘老鸨的良善反衬妻子冷血。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p100",
+      "exact": "lounged",
+      "short_gloss": "v. 懒洋洋地踱步，晃荡",
+      "note": "刻意做出漫不经心、松散挑衅的步态往门口走，反衬身旁气急败坏的思嘉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p100",
+      "exact": "quizzically",
+      "short_gloss": "adv. 戏谑地，似笑非笑地",
+      "note": "与 raised eyebrow 连用，写出瑞特挑起眉毛、饶有兴味地欣赏思嘉跳脚的恶趣味表情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p100",
+      "exact": "going out of his way",
+      "short_gloss": "v. phr. 刻意地，费尽心思地",
+      "note": "go out of one's way to do 原指“特地绕道去做”，常引申为不惜代价、故意为之。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p100",
+      "exact": "writhed",
+      "short_gloss": "v. （痛苦或羞愤地）扭曲煎熬",
+      "note": "形容身体或内心因极度屈辱而如虫豸般剧烈扭动，思嘉一想到自己痴等两天而他却在妓院鬼混便痛不欲生。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p100",
+      "exact": "bawdy house",
+      "short_gloss": "n. 妓院，风月场所（旧称）",
+      "note": "19 世纪英语对妓院的常见贬称（bawdy 意为猥亵下流的），比 whorehouse 略文雅却依然充满鄙夷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p106",
+      "exact": "infamous",
+      "short_gloss": "adj. 臭名昭著的，无耻的",
+      "note": "考研高频词，注意重音在第一音节 /ˈɪnfəməs/。瑞特冷笑着用思嘉嘴里的道德词汇来给自己定罪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p106",
+      "exact": "contest",
+      "short_gloss": "v. （对诉讼）提出抗辩，争夺",
+      "note": "熟词僻义，法律专业动词，在离婚官司语境下指“提出异议或出庭抗辩”，won't contest it 即痛快放手。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p110",
+      "exact": "I'm going to Charleston and New Orleans and--oh, well, a very extended trip. I'm leaving today.",
+      "short_gloss": "决定分居：瑞特带邦妮远行",
+      "note": "从前夜的深情失控到今日宣布带女儿长期离开，并愿交出离婚自由以换取邦妮抚养权，标志着这对夫妻的名存实亡与正式分居。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p112",
+      "exact": "duds",
+      "short_gloss": "n. 衣物，随身行头（口语）",
+      "note": "美式口语与南方俚语，指日常穿戴的衣服杂物，带点轻松宠溺的意味指代小邦妮的小衣裳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p115",
+      "exact": "my foot",
+      "short_gloss": "interj. 鬼才信，去你的（断然否定）",
+      "note": "重复对方刚说的话尾接 my foot!，表示极度不屑与嗤之以鼻，相当于“看奶奶个鬼！”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p116",
+      "exact": "acridly",
+      "short_gloss": "adv. 刺鼻辛辣地",
+      "note": "形容烟气呛鼻刺眼，被狠狠摔在地毯上的雪茄冒出焦烟，嗅觉细节瞬间点燃剑拔弩张的氛围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p116",
+      "exact": "He threw down the cigar violently and it smoked acridly on the carpet, the smell of scorching wool rising to their nostrils.",
+      "short_gloss": "修辞点睛：焦味物象外化怒火",
+      "note": "以摔落雪茄与灼烧羊毛地毯的刺鼻气味，先行引爆瑞特濒临杀意的狂怒。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "感官外化"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "嗅觉通感",
+            "动作切镜",
+            "独立主格收束"
+          ],
+          "plain_rewrite": "He angrily threw his cigar onto the floor and burned the carpet.",
+          "why_it_works": "镜头先随雪茄坠落，再借副词 acridly 调动嗅觉，最后用独立主格 the smell of scorching wool rising to their nostrils 让焦糊味直冲鼻腔——仿佛二人最后一层婚姻地毯也随之烧穿。",
+          "takeaway": "人物大怒将发未发时，写一件随手物品破坏环境并牵出气味细节，能极大延长紧张的爆发前摇。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p117",
+      "exact": "pious",
+      "short_gloss": "adj. 假惺惺装正经的，伪善虔诚的",
+      "note": "常带反讽贬义，瑞特痛斥思嘉平时对孩子不闻不问，此刻却忽然装出一副虔诚慈母的派头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p117",
+      "exact": "buggy whip",
+      "short_gloss": "n. 轻便四轮马车鞭",
+      "note": "19 世纪南方常见的细长韧性皮鞭，抽打清脆生疼。瑞特气极撂下“早该拿马车鞭好好抽你一顿”的狠话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p118",
+      "exact": "turned on his heel",
+      "short_gloss": "v. phr. 猛地转过身，拂袖而去",
+      "note": "以脚跟为轴利落转身，不留一丝回旋余地，与前夜在楼梯上抱着她不放形成冰火两重天。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p118",
+      "exact": "treble",
+      "short_gloss": "n. 清脆的童声高音",
+      "note": "音乐词汇借用，指高音部或孩童尖细欢快的嗓音，瞬间刺破大人房间里剑拔弩张的死寂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 53,
+      "paragraph_id": "c54-p120",
+      "exact": "rabbit's skin",
+      "short_gloss": "n. 兔皮（化用著名英文摇篮曲）",
+      "note": "出自英美传统童谣 Bye, Baby Bunting（“爸爸去打猎，猎一张小兔皮，裹住小宝贝”）。瑞特一踏出房门面对女儿瞬间化作慈父，反衬对思嘉的彻骨失望。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "梅兰妮的庇护与死后算计",
+      "line_style": "solid",
+      "from_chapter": 53,
+      "from_pid": "c54-p004",
+      "from_exact": "now that they had both been saved by the indignant squaring of Melanie's thin shoulders",
+      "to_chapter": 53,
+      "to_pid": "c54-p108",
+      "to_exact": "You'd disgrace it quick enough if Miss Melly was dead, wouldn't you?",
+      "note": "章首思嘉刚因被情敌挺身护短而感到屈辱难当，章末瑞特便一针见血揭穿她心底巴不得梅兰妮早逝以顺理成章离婚的冷酷念头。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "“三人同床”的讽刺兑现",
+      "line_style": "dashed",
+      "from_chapter": 53,
+      "from_pid": "c54-p062",
+      "from_exact": "Like having three in a bed where there ought to be just two.",
+      "to_chapter": 53,
+      "to_pid": "c54-p068",
+      "to_exact": "By God, this is one night when there are only going to be two in my bed.",
+      "note": "瑞特先以鬼魅般的“三人同床”比喻戳穿思嘉亲密时的精神出轨，几分钟后即借酒意狂怒兑现“今晚我的床上只准有两个人”的占有宣言。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "算计落空与心门骤闭",
+      "line_style": "solid",
+      "from_chapter": 53,
+      "from_pid": "c54-p073",
+      "from_exact": "now she had him where she could make him jump through any hoops she cared to hold.",
+      "to_chapter": 53,
+      "to_pid": "c54-p090",
+      "to_exact": "He hadn't changed, nothing had changed, and she had been a fool, a stupid, conceited, silly fool, thinking he loved her.",
+      "note": "翌晨醒来思嘉还窃喜终于抓住瑞特把柄、能拿捏他任己摆布，两天后这番胜负算计立刻在瑞特的冷嘲面具前摔得粉碎，令她彻底锁紧心扉。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 53,
+      "paragraph_id": "c54-p015",
+      "summary_zh": "假面剥落的寒意：瑞特首次不再把一切当成玩笑",
+      "note": "前文以微烛、兽影和散落领巾营造出窒息感，本段点明思嘉真正恐慌的根源——瑞特素日靠玩世不恭（nonchalant, suave, satirical）隔绝真心，一旦他连伪装都懒得维持，意味着积蓄已久的痛苦终于到了爆发的边缘。",
+      "tags": [
+        "心理转折",
+        "人物面具"
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "paragraph_id": "c54-p069",
+      "summary_zh": "黑暗楼梯的狂澜：暴力、恐惧与狂喜交织的高潮",
+      "note": "作者连用黑暗、狂风与瘀伤般的触觉描摹将现实空间抽空。向来靠拿捏别人横行无忌的思嘉，生平第一次遇上无法摧折的对手，在抵抗与沉沦的边缘缴械，也为次日“胜券在握”的误判埋下反讽。",
+      "tags": [
+        "全章高潮",
+        "关系逆转"
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "paragraph_id": "c54-p117",
+      "summary_zh": "触及底线的审判：揭穿思嘉作为母亲的彻底失格",
+      "note": "思嘉拿妓院恶意揣测瑞特对女儿的照料，彻底击穿了他的底线。瑞特不仅痛斥她连野猫都不如，更当面撕开韦德与艾拉长期被她吓破胆、只能向梅兰妮讨取温暖的残酷事实，将全章冲突升格为不可弥合的亲情决裂。",
+      "tags": [
+        "夫妻决裂",
+        "亲子对比"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 53,
+      "title": "第 54 章导读：暗室剖心、一夜沉沦与彻底决裂",
+      "note_type": "summary",
+      "content": "### 本章脉络\n紧接前章酒会丑闻收场，本章全部聚焦于巴特勒宅邸内思嘉与瑞特长达两天多的正面交锋，构成全书心理张力最密集的“室内三幕剧”：\n1. **午夜审讯与剖心（p001–p068）**：思嘉独归卧室后余悸未消，下楼偷喝白兰地时撞上罕见失态醉酒的瑞特。瑞特一反平日的玩世不恭，犀利撕开“梅兰妮护短”的虚伪喜剧与“三人同床”的精神出轨，并首次承认“我爱过你”，指出两人本是同类、思嘉对艾希礼不过是孩童泣求月亮。\n2. **黑暗沉沦与错位算计（p069–p077）**：在黑暗楼梯上的狂暴拥吻中，思嘉首次体验到被强于自己的人征服的狂喜；然而翌晨醒来，她迅速用惯常的胜负心解读昨晚，自以为从此能把瑞特套牢摆布，却在空等两天后陷入焦虑。\n3. **冷面归来与最终决裂（p078–p120）**：两日后瑞特修整归来，重新戴上冷嘲面具自曝在百丽处买醉闹事。自尊受挫的思嘉错过了他眼底一闪而逝的试探与期待，二人言语升级，最终瑞特宣布带邦妮长期远行并提出交出抚养权即可离婚，以童谣反衬彻底决裂收尾。\n\n### 人物与心理暗流\n- **瑞特的铠甲与软肋**：他嘴上最毒、最刺人的时候，恰恰是他最痛苦无力之时。从“想要她的心智与灵魂”的绝望剖白，到归来时眼里一闪而逝的期盼，再到一听怀疑自己会带坏邦妮便暴跳如雷，全章立起了一个深情、骄傲却终究心灰意冷的复杂形象。\n- **思嘉的习惯性盲区**：她总能凭本能奋起反抗危险，却习惯把爱意换算成“拿捏对方的筹码”，恰如她在危机时本能退回防御阵线，结果在最接近彼此坦诚的一刻亲手关上了门。\n\n### 叙事技巧看点\n- **光影与感官外化**：从餐厅孤烛投下的巨兽黑影，到雪茄烧焦羊毛地毯的刺鼻糊味，外在感官细节始终精准对应着情绪爆发的临界点。\n- **喜剧反讽与童谣落差**：前有“全村投石”的讽刺喜剧，末有“爸爸去打猎”的慈父童谣，冷热剧烈切换之间把成年人婚姻的荒凉照得纤毫毕现。"
+    }
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p001",
+      "exact": "running wild",
+      "short_gloss": "撒野，毫无管束",
+      "note": "形容孩童或动物像野马般任性放纵、不受管教，奠定本章邦妮被过度溺爱的伏笔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p001",
+      "exact": "tantrums",
+      "short_gloss": "n. 撒泼，发脾气",
+      "note": "特指小孩子不依不饶的哭闹撒泼，go into tantrums 为地道搭配。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p001",
+      "exact": "dimity",
+      "short_gloss": "n. 凸条细棉布",
+      "note": "19世纪常见的一种带细凸纹的朴素白棉布，多用于制作规矩耐洗的日常童装，与邦妮偏爱的蓝塔夫绸形成对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p001",
+      "exact": "pinafores",
+      "short_gloss": "n. 围裙式女童罩衣",
+      "note": "维多利亚时期女童穿在连衣裙外防止弄脏的无袖围裙罩衫，在邦妮看来太过老实土气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p002",
+      "exact": "headstrong",
+      "short_gloss": "adj. 任性固执的",
+      "note": "字面意为“脑袋拧不过来”，指一意孤行、不听劝告，精准呼应邦妮遗传自斯嘉丽与杰拉尔德的刚烈血统。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p002",
+      "exact": "put him in his place",
+      "short_gloss": "呛得他下不来台",
+      "note": "原指教训逾矩之人守本分，此处反用在四岁幼女对父亲顶嘴，充满宠溺喜剧感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p003",
+      "exact": "ruefully",
+      "short_gloss": "adv. 无奈又懊恼地",
+      "note": "既有遗憾自嘲又带一丝苦笑的情绪，写活斯嘉丽面对小版“自己”时的束手无策。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p004",
+      "exact": "pertness",
+      "short_gloss": "n. 俏皮机灵，没大没小",
+      "note": "来自 pert，带有活泼伶俐、略带娇蛮的俏皮感，旁人眼中的“没规矩”正是瑞德眼中的灵气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p004",
+      "exact": "He was her god, the center of her small world, and that was too precious for him to risk losing by reprimands.",
+      "short_gloss": "修辞点睛：神明隐喻写尽溺爱软肋",
+      "note": "用“神明”与“小世界的中心”点破铁腕投机商瑞德唯一的精神寄托，揭示他不敢管教的心理根源。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "隐喻",
+        "人物心理"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同位语隐喻",
+            "因果倒推心理"
+          ],
+          "plain_rewrite": "She worshiped him completely, and he did not want to spoil her affection by scolding her.",
+          "why_it_works": "将父女依恋升格为 god 与 small world 的宗教式绝对崇拜，再用 too precious... to risk losing 交代瑞德内心潜藏的恐惧——他一生玩世不恭，唯独怕失去女儿毫无保留的爱，这正是日后酿成悲剧的伏笔。",
+          "takeaway": "写人物的“软肋”时，先用极致的地位隐喻抬高他在对方眼中的分量，再反写他因害怕失去这份崇拜而甘愿缴械。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p006",
+      "exact": "a dart of jealousy",
+      "short_gloss": "一阵尖锐的嫉妒",
+      "note": "dart 原指飞镖或猛冲，此处喻指嫉妒像利箭般突然刺穿斯嘉丽的心头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "impropriety",
+      "short_gloss": "n. 不得体，有失体统",
+      "note": "proper 的反义抽象名词，精准传达保姆眼中“有违南方淑女教养”的忌讳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "a-straddle",
+      "short_gloss": "方言：岔开腿跨骑着",
+      "note": "南方黑人口语，即 astride；19世纪南方上流社会认为女孩子跨骑有失端庄，必须使用侧鞍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "lent an attentive ear",
+      "short_gloss": "虚心倾听，认真采纳",
+      "note": "书面幽默表达，写瑞德这位不可一世的船长偏偏对老保姆的育儿经言听计从。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "sidesaddle",
+      "short_gloss": "n. 女式侧鞍",
+      "note": "专为穿长裙的女子设计的马鞍，双腿置于马匹同侧，对平衡与控马技巧要求极高。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "Ostensibly",
+      "short_gloss": "adv. 表面上，名义上",
+      "note": "考研阅读态度题高频词，暗示表面说法（给三个孩子买）与实际偏心（专为邦妮买）之间的反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "good seat",
+      "short_gloss": "骑术语：稳健的坐姿",
+      "note": "马术专业评价，good seat 指骑手臀腿在马背上贴合稳固，与 good hands（控缰手感好）合称好骑手两大要素。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p007",
+      "exact": "The only flaw in Bonnie's possessive joy was that she could not still ride astride like her father, but after he had explained how much more difficult it was to ride on the sidesaddle, she was content and learned rapidly.",
+      "short_gloss": "表语从句+转折+形式主语从句",
+      "note": "前半句 that 引导表语从句说明唯一美中不足；but 后先以 after 时间状语从句嵌套 how much... 宾语从句与 it 形式主语结构，写出瑞德用“难度更高”巧妙哄好女儿的育儿心理战。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p009",
+      "exact": "riding habit",
+      "short_gloss": "n. 女式骑马装",
+      "note": "habit 在此为旧式熟词僻义，专指特定场合穿的套装（如骑马服、修女服），通常配拖地长裙摆遮盖双脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p010",
+      "exact": "broadcloth",
+      "short_gloss": "n. 细密精纺毛呢",
+      "note": "结实耐脏的高级平纹呢料，是传统女童骑马装的实用选料，反衬邦妮执意用蓝丝绒的奢侈任性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p012",
+      "exact": "reining in",
+      "short_gloss": "勒住缰绳放慢马步",
+      "note": "rein in 原指拉紧马缰使高头大马减速迁就小矮马，也喻克制冲动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p012",
+      "exact": "crop",
+      "short_gloss": "n. 短马鞭（熟词僻义）",
+      "note": "此处非“庄稼”，而是末端带皮圈的短柄骑马鞭，骑手用来轻拍马侧催速。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p012",
+      "exact": "Sometimes they went tearing down the quiet roads about the town, scattering chickens and dogs and children, Bonnie beating Mr. Butler with her crop, her tangled curls flying, Rhett holding in his horse with a firm hand that she might think Mr. Butler was winning the race.",
+      "short_gloss": "多组独立主格+目的状语从句",
+      "note": "主句后先以现在分词 scattering 表伴随，继而连用三个“名词+现在分词”独立主格结构（Bonnie beating... / curls flying / Rhett holding...），收束于 that（= so that）目的状语从句，一镜到底定格父女纵马欢笑的最后晴朗时光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p013",
+      "exact": "hurdle",
+      "short_gloss": "n. 跳栏，障碍木架",
+      "note": "马术训练中供马匹跳跃的横杆障碍，日后却成了夺去邦妮性命的器械。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p014",
+      "exact": "princely",
+      "short_gloss": "adj. 阔绰丰厚的（反讽）",
+      "note": "本义“王公般气派的”，此处带调侃意味形容在穷孩子沃什眼中“每天两角五分”的巨款。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p014",
+      "exact": "equanimity",
+      "short_gloss": "n. 镇定自若，好脾气",
+      "note": "由 equ-（平）+ anim（心神）组成，指心态平和，反衬小马能忍受扯尾巴却忍不了跨栏的傲娇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p014",
+      "exact": "Mr. Butler, who bore with equanimity having his tail pulled by his small mistress and his hooves examined constantly, felt that the Creator of ponies had not intended him to put his fat body over the bar",
+      "short_gloss": "修辞点睛：拟人谐趣反衬平静",
+      "note": "作者把胖矮马塑造成“怀疑造物主本意”的哲学家，用轻喜剧笔调把灾难前夕的家庭日常写得愈发鲜活可爱。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人幽默",
+        "反讽铺垫"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "高雅用词配滑稽处境",
+            "悲剧前喜剧反衬"
+          ],
+          "plain_rewrite": "Mr. Butler usually stayed calm when Bonnie bothered him, but he refused to jump over the bar because he was too fat.",
+          "why_it_works": "故意用 equanimity（泰然自若）、the Creator of ponies（矮马的造物主）这类庄重词汇，去写一匹圆滚滚小马对跨栏的哲学式抗拒，形成强烈的反差喜感，也让后文小马被枪杀的结局更添一层唏嘘。",
+          "takeaway": "描写动物或儿童心理时，可借用神学或哲学的庄重语汇形成“大词小用”的幽默效果。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p015",
+      "exact": "with flying colors",
+      "short_gloss": "大获全胜，漂亮通过",
+      "note": "源自海军战舰凯旋时高悬旗帜（colors）返港，意为“出色地完成首次试跳”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p015",
+      "exact": "held no charms for",
+      "short_gloss": "不再对…有吸引力",
+      "note": "书面拟人习语，表示原先着迷的外出骑马在跨栏面前顿失光彩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p015",
+      "exact": "pall",
+      "short_gloss": "v. 变得乏味，失去兴致",
+      "note": "注意与名词 pall（柩衣/阴霾）区分，此处作不及物动词，指乐趣随着重复而消退。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p015",
+      "exact": "arbor",
+      "short_gloss": "n. 凉棚，藤蔓亭架",
+      "note": "庄园后院由攀援植物搭成的荫凉亭架，是邦妮每次助跑冲刺的起点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p015",
+      "exact": "scalping",
+      "short_gloss": "n. 剥头皮（战俗）",
+      "note": "历史典故：北美边疆冲突中阿帕奇等部族战士取得战利品时发出的高亢战吼，幽默比喻邦妮的尖叫穿透力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p019",
+      "exact": "incessant",
+      "short_gloss": "adj. 没完没了的",
+      "note": "含贬义或不耐烦色彩，指连续不断、令人无处可逃的纠缠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p019",
+      "exact": "importunings",
+      "short_gloss": "n. 死缠硬磨的恳求",
+      "note": "来自 importune（纠缠恳求），比 begging 更强硬执拗，凸显瑞德终究心软妥协。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p027",
+      "exact": "mighty",
+      "short_gloss": "adv. 南方口语：非常，真够",
+      "note": "美国南方常见副词化用法，相当于 very，令斯嘉丽对女儿的赞美显得亲切热络。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p028",
+      "exact": "hammering",
+      "short_gloss": "v. 猛踢，用脚跟敲击",
+      "note": "熟词僻义动态化：小脚后跟像锤子一样狠狠磕在矮马肋侧催它冲刺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p029",
+      "exact": "laying on",
+      "short_gloss": "挥鞭猛抽",
+      "note": "lay on 固定搭配意为“使劲抽打、猛施鞭笞”，写出邦妮起跳前急不可耐的狠劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p031",
+      "exact": "rang a bell",
+      "short_gloss": "听起来耳熟，触动记忆",
+      "note": "经典习语，指某句话像敲响了心底沉睡的钟声，隐约唤起往事警兆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p031",
+      "exact": "ominous",
+      "short_gloss": "adj. 不祥的，凶兆的",
+      "note": "来自 omen（征兆），精准渲染寒意刺入心口的不祥预感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p031",
+      "exact": "poised",
+      "short_gloss": "adj. 轻盈稳踞的，蓄势的",
+      "note": "形容高速驰骋中稳稳立于马鞍上的轻巧姿态，越是轻盈反衬坠落越惨烈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p031",
+      "exact": "crisp",
+      "short_gloss": "adj. 卷曲挺括的（熟词僻义）",
+      "note": "此处不指“酥脆”，而是修饰黑发卷弹性十足、轮廓分明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p033",
+      "exact": "fumbling",
+      "short_gloss": "v. 苦苦摸索搜寻",
+      "note": "原指黑暗中笨拙地摸索物件，此处转喻大脑在记忆深处焦急打捞画面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p033",
+      "exact": "the memory for which she had been fumbling came to her swiftly, came with the heart stopping clarity of summer lightning, throwing, for an instant, a whole countryside into unnatural brightness.",
+      "short_gloss": "修辞点睛：闪电通感照亮宿命",
+      "note": "以夏夜闪电骤然劈亮原野作比，写出尘封记忆在电光火石间击穿时空的震撼与绝望。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感比喻",
+        "宿命回响"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动词叠用提速",
+            "视觉闪回隐喻"
+          ],
+          "plain_rewrite": "She suddenly remembered the exact moment clearly, like a bright flash of lightning illuminating everything for a second.",
+          "why_it_works": "连用两个 came（came to her swiftly, came with...）模拟雷电迫近的节奏；“夏夜闪电将整片乡野投入惨白异光”不仅具象化了心惊肉跳的顿悟（heart stopping clarity），更让塔拉的昔日惨剧与亚特兰大的眼前瞬间完成可怕叠影。",
+          "takeaway": "写“记忆突然闪回”时，可用自然界瞬时强光（如闪电）与“短暂的惨亮”代替抽象的 suddenly remembered。"
+        }
+      }
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p033",
+      "exact": "She could hear an Irish voice singing, hear the hard rapid pounding of hooves coming up the pasture hill at Tara, hear a reckless voice, so like the voice of her child: \"Ellen! Watch me take this one!\"",
+      "short_gloss": "三重感官宾语排比再现往事",
+      "note": "三个由 hear 领起的并列短语由远及近递进：歌声→急促蹄声→与女儿如出一辙的狂放呼喊，让读者与斯嘉丽同步听见跨代悲剧的重演。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p035",
+      "exact": "splintering",
+      "short_gloss": "adj. 碎裂迸断的",
+      "note": "木栏折断时刺耳的崩裂声，三个名词短语省去全句动词，如慢镜头撞击耳膜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p035",
+      "exact": "hoarse",
+      "short_gloss": "adj. 嘶哑撕裂的",
+      "note": "瑞德惊恐之下喉咙瞬间失声的吼叫，全句无一字直写“死亡”，却已震慑人心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p035",
+      "exact": "melee",
+      "short_gloss": "n. 混乱纠缠的一团",
+      "note": "法语借词，原指乱战混战，此处定格蓝丝绒裙摆与乱舞马蹄绞作一团的骇人瞬间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p035",
+      "exact": "Even as she leaned from the window there was a fearful sound of splintering wood, a hoarse cry from Rhett, a melee of blue velvet and flying hooves on the ground.",
+      "short_gloss": "剧情转折：邦妮坠马骤逝",
+      "note": "全书最痛心的转折点之一：小邦妮用与外祖父杰拉尔德完全相同的姿势与喊声纵马越栏而亡，直接摧毁斯嘉丽与瑞德婚姻中仅存的纽带。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p036",
+      "exact": "head rag",
+      "short_gloss": "n. 南方女仆包头巾",
+      "note": "美国南方种植园非裔女仆的标志性头巾，平时保姆多戴白头巾，此刻全黑着装以示服丧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p036",
+      "exact": "slashed",
+      "short_gloss": "v. 划破剪开（鞋帮）",
+      "note": "因年老双脚肿胀变形，只能在男式大皮鞋两侧用刀割开豁口才穿得进去，细节尽显老迈疲惫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p036",
+      "exact": "bewilderment",
+      "short_gloss": "n. 茫然，不知所措",
+      "note": "老人面对白发人送黑发人及主人夫妇崩溃时的惶惑无助，令人鼻酸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p036",
+      "exact": "Her blurred old eyes were bloodshot and red rimmed, and misery cried out in every line of her mountainous figure. Her face was puckered in the sad bewilderment of an old ape but there was determination in her jaw.",
+      "short_gloss": "修辞点睛：哀痛与坚毅并存的肖像",
+      "note": "用“浑身轮廓都在嘶喊悲苦”写尽丧女之痛，末笔“下颌的决意”却瞬间把老人撑起全家的脊梁立住。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "细节肖像",
+        "刚柔对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟声化视觉描写",
+            "末句转折定力"
+          ],
+          "plain_rewrite": "Her old eyes were red from crying and her big body looked very sad and confused, though she still looked determined.",
+          "why_it_works": "先用 bloodshot、red rimmed、sad bewilderment 层层堆叠崩溃与无助，让“悲苦在每条轮廓里呼号”，随即以一个短促的 but 转折落到 jaw（下颌线条）上——哀而不垮，这正是黑人老保姆作为家族最后防线的力量。",
+          "takeaway": "刻画悲伤中的强者时，先放开手写面容与体态的垮塌，最后在“下颌/眼神”等一处硬线条上突然收紧。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p037",
+      "exact": "armistice",
+      "short_gloss": "n. 休战，暂时的停火",
+      "note": "常用军事政治词汇，用于形容两个骄傲老女仆在灾难面前的暂时休兵，分外传神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p037",
+      "exact": "feud",
+      "short_gloss": "n. 宿怨，长期不和",
+      "note": "特指长期积怨或世仇；保姆向来鄙视有印第安血统的迪尔茜，此刻却只余患难体恤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p039",
+      "exact": "bearin' up",
+      "short_gloss": "方言：硬撑着，挺得住",
+      "note": "即 bearing up，指人在打击下咬牙撑住不倒；allus = always，'sturb = disturb。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p041",
+      "exact": "clatter",
+      "short_gloss": "n. 叮当撞击的喧闹声",
+      "note": "汤匙碰撞瓷碗的清脆欢声，与暗夜里哭泣的保姆、隔壁死寂的豪宅形成残忍对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p044",
+      "exact": "weery load",
+      "short_gloss": "方言：沉重苦难的重担",
+      "note": "即 weary load（令人筋疲力尽的重负），保姆连用两遍“唯有重负”，宛如南方黑人灵歌般的哀叹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p045",
+      "exact": "collapsed",
+      "short_gloss": "v. 彻底垮掉，身心崩溃",
+      "note": "梅兰妮理所当然以为刚失爱女的斯嘉丽会崩溃，却不知真正陷入疯狂的是铁石心肠的瑞德。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p050",
+      "exact": "stan'",
+      "short_gloss": "方言：承受，熬得住",
+      "note": "即 stand，此处意为“咬牙扛过苦难”，一语道破斯嘉丽在灾荒与战火中炼就的钢铁韧性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p055",
+      "exact": "think a heap of",
+      "short_gloss": "南方口语：极看重，敬佩",
+      "note": "a heap of 意为“一大堆、非常”，美国南方俗语表示“高度重视某人的看法”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p058",
+      "exact": "put Lil Miss away",
+      "short_gloss": "委婉语：安葬小小姐",
+      "note": "英语文化中避讳直说“埋葬（bury）”，常用 put away 委婉代指入土为安，后文保姆难忍急切才说出 buhy。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p062",
+      "exact": "huccome",
+      "short_gloss": "方言：怎么会，这就是为何",
+      "note": "即 how come 的南方黑人方言连读拼写，表示“这就是我为什么说他疯了”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p064",
+      "exact": "set sech a sto' by",
+      "short_gloss": "方言：如此珍视疼爱",
+      "note": "即 set such a store by（把……看得极重），连用两次极言瑞德对女儿的爱已到病态痴狂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p064",
+      "exact": "'stracted",
+      "short_gloss": "方言：急疯了，六神无主",
+      "note": "即 distracted 的省音形式，形容保姆被这一家人的惨状搞得心神俱裂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p064",
+      "exact": "swoon",
+      "short_gloss": "n. 昏厥，晕过去",
+      "note": "较古典的“晕倒”一词，in a swoon 意为“昏迷不醒”，对应后文醒转的 come to。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p064",
+      "exact": "grabble",
+      "short_gloss": "方言：碎石子，砂砾",
+      "note": "即 gravel（花园沙石路上的碎砾），邦妮摔落时被砂石划破了小脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p066",
+      "exact": "But w'en she come to, she go inter de room whar he settin', holin' Miss Bonnie, an' she say: 'Gimme mah baby whut you kilt.'",
+      "short_gloss": "关键剧情：一句指责击碎温情",
+      "note": "在双方最需要互相搀扶的绝境中，斯嘉丽失控脱口说出“你杀了她”，一剑捅进瑞德心底最深的内疚与绝望，使丧女之痛演变为夫妻间的彻底决裂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p068",
+      "exact": "whup houn'",
+      "short_gloss": "方言：挨了狠揍的猎犬",
+      "note": "即 whipped hound，生动比喻一贯傲慢自持的瑞德挨了这一句重击后凄惶崩溃的神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p068",
+      "exact": "goin's on",
+      "short_gloss": "方言：失常举动，闹剧",
+      "note": "即 goings-on，常指令人震骇、有失体统的荒唐场面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p068",
+      "exact": "tuhn mah blood cole",
+      "short_gloss": "方言：令我浑身血液凝固",
+      "note": "即 turn my blood cold，极言夫妻二人互相捅刀子般的恶言恶语听得令人毛骨悚然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p069",
+      "exact": "evoked",
+      "short_gloss": "v. 唤起，浮现出",
+      "note": "考研阅读高频动词，指话语在脑海中勾起鲜明而令人战栗的画面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p070",
+      "exact": "unnertaker's",
+      "short_gloss": "方言：殡仪馆，入殓师处",
+      "note": "即 undertaker's（殡葬业者处），瑞德亲手抱女儿去入殓又抱回自己床上，固执拒绝把她送入客厅停放。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p070",
+      "exact": "light outer",
+      "short_gloss": "方言：急冲冲跑出",
+      "note": "即 light out of，美国南部及西部方言，意为“拔腿冲出、风风火火离开”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p070",
+      "exact": "cahyin' it",
+      "short_gloss": "方言：酒量稳、撑得住",
+      "note": "即 carrying it（指扛得住海量烈酒而不显醉态），与前面哭闹义的 cahyin' on 构成一词双义。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p075",
+      "exact": "scan'lous",
+      "short_gloss": "方言：成何体统，招惹闲话",
+      "note": "即 scandalous（骇人听闻、有伤风化的），停灵三日仍拒绝下葬在体面南方人家眼中极其反常。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p078",
+      "exact": "tek on so",
+      "short_gloss": "方言：如此大哭大闹",
+      "note": "即 take on so，南方方言表示“过度悲痛哭闹或大发脾气”，斯嘉丽以此讽刺瑞德虚伪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p080",
+      "exact": "haben of refuge",
+      "short_gloss": "方言：避风港，避难所",
+      "note": "即 haven of refuge，瑞德用神圣庇护所反衬家如地狱（house of hell），字字带血刺伤妻子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p080",
+      "exact": "th'ow it up ter",
+      "short_gloss": "方言：拿…当把柄指责",
+      "note": "即 throw it up to（翻旧账刺痛某人），贝儿的宽厚温存反衬出妻子的冷酷责难。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p081",
+      "exact": "stricken to the heart",
+      "short_gloss": "痛彻心扉，如遭雷击",
+      "note": "stricken 为 strike 的古典过去分词，常用于书面语表达惨痛震撼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p082",
+      "exact": "wrapped about with",
+      "short_gloss": "被…紧紧包裹环绕",
+      "note": "像披肩般将梅兰妮护在其中，凸显她的温厚世界与瑞德夫妻血淋淋战场的隔绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p082",
+      "exact": "Her own life was so pleasant, so sheltered, so wrapped about with people who loved her, so full of kindness that what Mammy told her was almost beyond comprehension or belief.",
+      "short_gloss": "四重so排比+结果状语+主语从句",
+      "note": "主句连用四个 so... 平行表语层层铺垫梅兰妮安稳纯善的生命底色，再由 that 引出结果状语从句，从句中又嵌套 what 引导的主语从句，反衬现实冲突之骇人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p082",
+      "exact": "Yet there crawled into her mind a memory, a picture which she hastily put from her, as she would put from her the thought of another's nudity.",
+      "short_gloss": "修辞点睛：羞耻避讳的具象类比",
+      "note": "以“撞见他人裸体般赶紧挪开视线”比喻梅兰妮下意识遮掩瑞德曾倒在她膝头哭诉的隐私，写出极致的端方与体贴。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理类比",
+        "人物品格"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动词crawled悬念感",
+            "道德避讳比喻"
+          ],
+          "plain_rewrite": "However, she suddenly remembered an awkward past scene, and she tried to forget it quickly out of politeness.",
+          "why_it_works": "先用 crawled（悄然爬入）写不受控浮现的秘密记忆，再用 as she would put from her the thought of another's nudity 精准界定梅兰妮的品格：即便只是独处时的念头，她也不愿窥探别人最脆弱难堪的软肋，宛如守护他人的体面。",
+          "takeaway": "刻画人物的善良与体面时，写他“连在自己脑海里都不愿窥探他人隐私”，比直接夸“她很善良”高级得多。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p084",
+      "exact": "jaw set",
+      "short_gloss": "咬紧牙关，下颌紧绷",
+      "note": "独立结构描写，表现一旦下定决心便绝不回头的倔强，与保姆“有决意”的下颌遥相呼应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p084",
+      "exact": "mah heart tuhn over",
+      "short_gloss": "心猛地一翻，心惊肉跳",
+      "note": "即 my heart turned over，地道口语喻指因预感大祸临头而心脏骤然紧缩翻转。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p086",
+      "exact": "buggerboos",
+      "short_gloss": "方言：吓唬小孩的妖怪",
+      "note": "即 bugaboos（黑夜里潜伏的怪物/鬼魅），保姆原为管住小邦妮夜游而编的谎，不料成了死结。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p087",
+      "exact": "ventu'",
+      "short_gloss": "方言：大着胆子试探",
+      "note": "即 ventured（冒险尝试），保姆看瑞德态度稍霁，才小心翼翼提起葬礼二字。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p088",
+      "exact": "kin-folks",
+      "short_gloss": "南方口语：亲戚们，本家人",
+      "note": "美国南方特有复数口语称谓，指赶来奔丧的塔拉与查尔斯顿两家亲眷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p088",
+      "exact": "gabblin'",
+      "short_gloss": "v. 叽喳乱叫，嚼舌根",
+      "note": "即 gabbling，先指禽鸟嘎嘎吵嚷，转喻亲戚邻里对家丑指手画脚、流言四起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p088",
+      "exact": "guinea hens",
+      "short_gloss": "n. 珍珠鸡（喻长舌妇）",
+      "note": "南方农家常见的珍珠鸡，受惊或聚群时鸣声尖厉刺耳，是讽刺长舌妇搬弄是非的绝妙土谚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p094",
+      "exact": "quailing",
+      "short_gloss": "v. 胆怯发怵，打退堂鼓",
+      "note": "生动描摹纤弱的梅兰妮一想到要去面对狂怒酗酒的男人时心跳发虚的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p094",
+      "exact": "grief crazed",
+      "short_gloss": "adj. 悲痛到近乎疯癫的",
+      "note": "复合形容词，比 grief-stricken 程度更深，已越过理智边界。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p094",
+      "exact": "wrung her heart",
+      "short_gloss": "令她肝肠寸断，揪痛不已",
+      "note": "wring（绞拧）的过去式，意为心仿佛被狠狠拧绞，痛极难忍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p094",
+      "exact": "irresolute",
+      "short_gloss": "adj. 犹豫不决，迟疑的",
+      "note": "ir-（否定）+ resolute（果断的），后文门前止步时再度使用 irresolutely，凸显内心的挣扎与勇气之可贵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p094",
+      "exact": "treble",
+      "short_gloss": "adj. 童声高音的，清亮尖细",
+      "note": "原指音乐中的最高声部（女高音/童声），门外传来的儿子银铃般笑声瞬间成为破局关键。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p094",
+      "exact": "For a moment she stood irresolute and through the closed door came the sound of her boy's treble laughter. Like a cold knife in her heart came the thought of him dead.",
+      "short_gloss": "修辞点睛：暖声冻念瞬间共情",
+      "note": "用隔壁传来儿子鲜活的笑声触发“倘若死的是博儿”的冷刃想象，在一秒内让梅兰妮超越道德恐惧，彻底感同身受。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "倒装冲击",
+        "感官转折"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉触发心理转折",
+            "表语倒装加强冲击"
+          ],
+          "plain_rewrite": "She hesitated for a moment until she heard her son laughing behind the door, and then she suddenly felt terrible imagining him dead.",
+          "why_it_works": "两句皆采用介词短语前置的倒装（through the closed door came... / Like a cold knife... came...），把鲜活童声与“冰冷尖刀”般的死别假设并置撞击，让梅兰妮从“怕见疯子”一跃变为“心疼可怜的父亲”。",
+          "takeaway": "人物克服胆怯往往不是靠空洞讲道理，而是借助一记具象的感官刺激（声音、画面）击中同理心软肋。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p098",
+      "exact": "stately",
+      "short_gloss": "adj. 端庄威严、气度雍容的",
+      "note": "形容刚从查尔斯顿赶来的老巴特勒夫人，仅一词便立住南卡贵族世家的冷峻门风。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p099",
+      "exact": "take flight",
+      "short_gloss": "转身逃开，临阵脱逃",
+      "note": "flight 在此非“飞行”，而是 flee 的名词形式“逃跑、退却”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p099",
+      "exact": "bracing herself",
+      "short_gloss": "咬紧牙关，鼓起勇气",
+      "note": "brace oneself 指紧绷身体或精神以迎接即将到来的冲击与硬仗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p099",
+      "exact": "She stood irresolutely for a moment as though she longed to take flight. Then, bracing herself, like a small soldier going into battle, she knocked on the door",
+      "short_gloss": "修辞点睛：小士兵赴战的反差英勇",
+      "note": "瘦弱文静的梅兰妮在房门前先想逃、随即挺胸叩门，一记“小士兵上战场”把柔弱外貌下的钢铁胆魄映照得熠熠生辉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻反差",
+        "英雄弧光"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "欲扬先抑",
+            "小士兵战争明喻"
+          ],
+          "plain_rewrite": "She wanted to run away at first, but then she gathered her courage and knocked on the door.",
+          "why_it_works": "真正的勇敢不是毫无畏惧，而是“明明渴望逃跑（longed to take flight），依然硬着头皮叩门”。small 与 soldier 形成外柔内刚的反差萌与悲壮感，全书最柔软的女子此刻却单枪匹马闯入全城男人都不敢进的屋子。",
+          "takeaway": "写柔和角色的勇毅时刻，先坦诚写出她瞬间的退缩本能，再用刚硬的战士喻象托举出她的选择。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p101",
+      "exact": "stealthily",
+      "short_gloss": "adv. 悄悄地，蹑手蹑脚地",
+      "note": "源于 stealth（隐秘），写胖大的保姆小心翼翼挪到门边椅子旁生怕惊扰里面的情状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p101",
+      "exact": "Strain her ears as hard as she might, she could hear no words from the room, only a low broken humming sound.",
+      "short_gloss": "动词原形前置让步倒装",
+      "note": "将实义动词原形 Strain... 置于句首，配合 as... as she might 构成让步状语从句（相当于 However hard she might strain her ears），极具节奏紧迫感，带出全篇最神秘的“低沉断续嗡嗡声”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p102",
+      "exact": "interminable",
+      "short_gloss": "adj. 熬人的，漫长无尽的",
+      "note": "in-（无）+ termin（终点）+ -able，精准传递门外苦等者在焦灼中的时间拉伸感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p104",
+      "exact": "When the devil drove",
+      "short_gloss": "情急之下，被逼上绝路时",
+      "note": "化用英语谚语 Needs must when the devil drives（情势所迫身不由己），谐谑形容老保姆为看究竟竟健步如飞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p104",
+      "exact": "lithe",
+      "short_gloss": "adj. 轻盈矫健、灵活的",
+      "note": "通常修饰少女或豹猫的柔韧敏捷，此处与前文“如山庞大”的衰老保姆形成逗趣反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p104",
+      "exact": "muffled",
+      "short_gloss": "adj. 闷声闷气、被门隔闷的",
+      "note": "来自 muffle（包裹消音），精准还原隔着厚重房门传出的细柔低语质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p104",
+      "exact": "serene",
+      "short_gloss": "adj. 沉静安详、雨过天晴般的",
+      "note": "与前文 white and strained 构成神态弧光：泪痕未干却已彻底平静，暗喻一场灵魂风暴已由她独自平息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p105",
+      "exact": "Go tell Miss Scarlett that Captain Butler is quite willing for the funeral to take place tomorrow morning,",
+      "short_gloss": "剧情转折：梅兰妮圆满化解僵局",
+      "note": "无人敢近的疯癫硬汉最终只向梅兰妮一人缴械：全章没有直接写出门内密谈的字句，留白反而成全了梅兰妮圣洁温柔的巅峰时刻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p110",
+      "exact": "in a ferment of",
+      "short_gloss": "处于…沸腾交织的情绪中",
+      "note": "ferment 本义为“发酵翻腾”，转喻内心感恩与强烈好奇一齐涌动沸腾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p111",
+      "exact": "specs",
+      "short_gloss": "方言：料想，估摸（expect）",
+      "note": "南方黑人方言 expects 的缩略读音，常作“我想、我猜”解。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 58,
+      "paragraph_id": "c59-p111",
+      "exact": "a-tall",
+      "short_gloss": "方言：根本，压根儿（at all）",
+      "note": "南方口语连读拼写，加重否定语气；保姆对小姐心理的精准拿捏，为下一章暗埋伏笔。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "一语成谶的坠马戏言",
+      "line_style": "solid",
+      "from_chapter": 58,
+      "from_pid": "c59-p020",
+      "from_exact": "If you fall off, don't cry and blame me!",
+      "to_chapter": 58,
+      "to_pid": "c59-p035",
+      "to_exact": "a melee of blue velvet and flying hooves on the ground",
+      "note": "瑞德升栏杆前那句半开玩笑的“摔下来别哭着怪我”，几分钟后便化作血淋淋的现实，也成了后来他自己与斯嘉丽最无法承受的诛心之责。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "跨越两代的同一声狂呼",
+      "line_style": "solid",
+      "from_chapter": 58,
+      "from_pid": "c59-p029",
+      "from_exact": "Mother, watch me take this one!",
+      "to_chapter": 58,
+      "to_pid": "c59-p033",
+      "to_exact": "Ellen! Watch me take this one!",
+      "note": "邦妮策马冲向高栏时的稚嫩呐喊，与当年的外祖父杰拉尔德在塔拉最后一次飞马越篱时喊向妻子的遗言一字不差，将奥哈拉家族炽烈孤勇却宿命难逃的血统闭环焊死。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "恐惧黑暗的隐秘心结与守夜救赎",
+      "line_style": "solid",
+      "from_chapter": 58,
+      "from_pid": "c59-p071",
+      "from_exact": "Doan you know Miss Bonnie's 'fraid of de dahk?",
+      "to_chapter": 58,
+      "to_pid": "c59-p109",
+      "to_exact": "I promised Captain Butler that if he would go to sleep I would sit up by her all night.",
+      "note": "瑞德拒绝下葬并非全因暴戾，而是怜惜女儿怕黑——唯有读懂这份怕黑执念的梅兰妮，用“我替你守着她一整夜”接住了这份崩塌的父爱，方才化开死结。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mr. Butler (Pony)",
+      "entity_type": "Character",
+      "summary": "瑞德买给邦妮的棕白花纹设得兰小矮马，性情温顺却腿短怕跳栏；邦妮坠亡后被悲愤交加的瑞德当场开枪射杀。",
+      "first_paragraph_id": "c59-p007"
+    },
+    {
+      "name": "Wash",
+      "entity_type": "Character",
+      "summary": "彼得大叔年幼的外甥，生性极其怕马，却因抵不住每天二十五美分的“巨额”报酬，勉强受雇教小矮马“巴特勒先生”跨栏。",
+      "first_paragraph_id": "c59-p013"
+    },
+    {
+      "name": "Ole Miss Butler",
+      "entity_type": "Character",
+      "summary": "瑞德的母亲（老巴特勒夫人），闻讯从查尔斯顿赶来参加孙女葬礼，仪态端庄威严，却同样被闭门不出的儿子拒之门外。",
+      "first_paragraph_id": "c59-p075"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 58,
+      "paragraph_id": "c59-p033",
+      "summary_zh": "宿命闪回：祖孙两代在“Watch me take this one!”中完成悲剧叠影",
+      "note": "斯嘉丽从窗口望见邦妮驰骋时的碧蓝眼眸与飘飞黑发，大脑在“夏夜闪电般的惨亮”中轰然接通了塔拉牧场坡上杰拉尔德当年坠马前的一幕。作者未费一字议论，便让家族性格宿命完成了最冷酷的合拢。",
+      "tags": [
+        "宿命回环",
+        "家族血统",
+        "高潮瞬间"
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "paragraph_id": "c59-p082",
+      "summary_zh": "圣洁之镜里的婚姻裂缝：梅兰妮视角下的爱与互相凌迟",
+      "note": "这一段极具哲学深度：越是把梅兰妮写得“被爱与善意包裹、纯洁到无法理解憎恨”，就越衬出斯嘉丽与瑞德这对彼此深爱却持刀互砍（cut each other to pieces with such sharp knives）的灵魂何等悲凉。",
+      "tags": [
+        "婚姻解剖",
+        "视角对照",
+        "心理张力"
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "paragraph_id": "c59-p095",
+      "summary_zh": "无需讲道理的破局钥匙：梅兰妮一秒共情瑞德对黑暗的恐惧",
+      "note": "全城人都在议论“瑞德疯了、不合礼法”，唯有梅兰妮听见隔壁儿子笑声后瞬间跌入“若是博儿死在风雪长夜里我如何放手”的母爱痛感。正是这种毫无评判的感同身受，赋予了她单刀赴会并说服瑞德的真正力量。",
+      "tags": [
+        "共情力",
+        "人物光辉",
+        "破局转折"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 58,
+      "title": "第 59 章导读：骄阳骤陨与暗夜守灵，梅兰妮如何融化瑞德的疯狂",
+      "note_type": "summary",
+      "content": "### 本章脉络\n开篇仍是糖蜜般的暖意：四岁的邦妮成了父亲瑞德心尖上的小暴君，身着蓝色丝绒骑装、骑着设得兰小矮马“巴特勒先生”在院子里一遍遍练习跨栏。瑞德明知危险却依然在女儿软磨硬泡下把横杆升高到一英尺半；当邦妮扬鞭冲刺、喊出与外祖父杰拉尔德生前如出一辙的“Watch me take this one!”时，悲剧在窗前瞬间降临。\n\n故事随后切入邦妮死后第三夜：老保姆忍痛冒夜赶往梅兰妮家求援，泣诉这三天宅内的惊悚真相——斯嘉丽在醒来时的一句“你杀了她”，彻底击溃了瑞德；瑞德射杀小马、将邦妮遗体锁在自己卧房，点满蜡烛守着“怕黑的女儿”，甚至扬言斯嘉丽若敢明天出殡就开枪杀她。颤抖却勇毅的梅兰妮在听见儿子笑声的一刹那读懂了瑞德的痛，孤身敲开房门，用整夜陪伴的承诺终于让狂乱的父亲安静入睡，同意次日举行葬礼。\n\n### 核心看点\n- **跨代宿命的残酷复刻**：邦妮与杰拉尔德同有一双爱尔兰蓝眼睛、同样傲慢孤勇，也死于同一句豪言与同一道栏杆，把奥哈拉家“有勇无怯”的性格悲剧推至极点。\n- **爱与自毁并生的婚姻困局**：瑞德把所有未尽的柔情全数押在邦妮身上，邦妮一死，他和斯嘉丽之间最后一道缓冲带也随之断裂，互相用最锋利的言语凌迟彼此。\n- **全书最温柔的勇者梅兰妮**：在本章后半段，没有人是靠道理或威严降服瑞德的；唯有身材娇小、如小士兵般赴战的梅兰妮，凭着母爱的直觉与体恤接住了他最隐秘的恐惧，再次成为风暴眼中的定海神针。"
+    }
+  ]
+}

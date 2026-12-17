@@ -1,0 +1,1565 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p001",
+      "exact": "reception",
+      "short_gloss": "n. 正式客厅招待晚会",
+      "note": "熟词僻义：并非“接待处”或“反响”，在19世纪社交语境中指家中举办的正式晚间茶会与迎宾聚会。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p001",
+      "exact": "sworn to secrecy",
+      "short_gloss": "发誓严守秘密",
+      "note": "习语，指被人要求起誓保密；连年幼的韦德和博也因此觉得自己担了大事而得意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p001",
+      "exact": "puffed them up with pride",
+      "short_gloss": "使他们骄傲得飘飘然",
+      "note": "puff up 原指吹胀鼓起，此处形容两个小男孩因握有大人秘密而神气十足的样子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p001",
+      "exact": "stormy petrel",
+      "short_gloss": "政坛风暴眼人物",
+      "note": "petrel 原指暴风雨来临时贴海飞翔的海燕，后转喻总在政治漩涡中惹起风波的激进人物，此处指脾气火爆的前邦联国务卿鲍勃·图姆斯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p003",
+      "exact": "call for volunteers",
+      "short_gloss": "史实：林肯征召志愿兵令",
+      "note": "指1861年4月林肯总统在萨姆特堡炮响后发布征召七万五千名志愿兵的公告，正是十二橡树烧烤宴当天传来的噩耗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p003",
+      "exact": "troops in",
+      "short_gloss": "成群结队鱼贯涌入",
+      "note": "troop 作动词时有“成队行进、蜂拥而入”之意，活现宾客齐齐涌进小客厅给阿什利惊喜的场面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p005",
+      "exact": "afire",
+      "short_gloss": "adj. 着火的，烧起来的",
+      "note": "a- + fire 构成的文学及口语表语形容词，常用于比喻焦急忙乱（像失火一样）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p005",
+      "exact": "wild horses could not have dragged",
+      "short_gloss": "九头牛也拉不走",
+      "note": "经典英语惯用夸张语，形容阿奇嘴上嘲笑女人大惊小怪，心里却好奇得一步也不肯离开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p005",
+      "exact": "sech contraptions",
+      "short_gloss": "方言：这等稀奇玩意儿",
+      "note": "阿巴拉契亚山地白人方言：sech 即 such；contraption 指结构古怪、让人摸不着头脑的小器具（此处指手绘彩纸灯笼）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p005",
+      "exact": "minutely",
+      "short_gloss": "adv. 极其细致入微地",
+      "note": "源自形容词 minute /maɪˈnjuːt/（微小的），而非“每分钟”；指阿奇把藏在地下室的灯笼从里到外仔细端详了个遍。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p007",
+      "exact": "flurried",
+      "short_gloss": "adj. 慌乱失措的",
+      "note": "flurry 指一阵急风或骤慌，形容女人遇事容易手忙脚乱、心神不宁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p009",
+      "exact": "stumped off",
+      "short_gloss": "迈着僵硬步子气呼呼走开",
+      "note": "stump 作动词模拟木桩或僵硬双腿跺地行走的沉重声响，下段 thumped 与之呼应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p010",
+      "exact": "There's more ways of killing a cat than choking him to death with butter",
+      "short_gloss": "谚语：达成目的法子多的是",
+      "note": "南方民间俗谚，意为不必硬碰硬，总有绕弯子智取的办法；揭示看似温顺的梅兰妮极懂御人之道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p010",
+      "exact": "breathing down their necks",
+      "short_gloss": "紧盯督工，寸步不离",
+      "note": "形象比喻站在背后近得能感到呼吸声，写黑奴佣人们因畏惧阿奇阴冷的盯梢而束手束脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p011",
+      "exact": "desperado",
+      "short_gloss": "n. 亡命之徒，悍匪",
+      "note": "西班牙语借词，指天不怕地不怕的凶狠狂徒；斯嘉丽借此指责曾杀妻入狱的阿奇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p011",
+      "exact": "mark my words",
+      "short_gloss": "记住我的话（日后必验）",
+      "note": "常用警告习语，极具戏剧反讽：斯嘉丽预言阿奇会给梅兰妮惹麻烦，结果当天最先惹到的人恰是她自己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p013",
+      "exact": "ruffian",
+      "short_gloss": "n. 粗暴恶棍，亡命狂徒",
+      "note": "比普通流氓更带暴力血腥色彩，连向来端庄的英迪娅也这样称呼阿奇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p013",
+      "exact": "I think he'd really like for somebody to insult you, so he could kill them to show his respect for you.",
+      "short_gloss": "修辞点睛：悍匪式骑士逻辑",
+      "note": "把“希望有人冒犯你以便拔刀相杀”说成对贵妇的“敬意”，用温柔语气包裹血腥反差。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "黑色幽默",
+        "反差刻画"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反常逻辑",
+            "骑士礼教与粗暴野性的嫁接"
+          ],
+          "plain_rewrite": "He respects you so much that he would kill anyone who insulted you.",
+          "why_it_works": "普通写法只说他很护主，原句却写成“他巴不得真有人来冒犯你（he'd really like for somebody to insult you）”，将暴力嗜杀与对梅兰妮近乎虔诚的爱护拧成一股奇诡而动人的张力。",
+          "takeaway": "刻画粗豪护主之人的深情，不妨让人物主动“盼望”危机降临以供自己效死，反差感远胜平铺直叙。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p014",
+      "exact": "run on",
+      "short_gloss": "没完没了地瞎扯打趣",
+      "note": "口语熟词僻义，指长辈或女伴絮絮叨叨说些让人害羞或无奈的玩笑话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p014",
+      "exact": "goose",
+      "short_gloss": "n. 傻瓜，笨姑娘",
+      "note": "口语常用温和贬称，梅兰妮羞赧自嘲阿奇其实只把她当个蠢丫头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p015",
+      "exact": "hill-billy",
+      "short_gloss": "贬称：山里来的粗鄙乡巴佬",
+      "note": "19世纪末至20世纪初美式俗称，带有明显阶级歧视意味，特指阿巴拉契亚山地贫苦孤僻的白人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p015",
+      "exact": "convicts",
+      "short_gloss": "战后史实：租赁苦役囚犯",
+      "note": "指战后佐治亚州政府将监狱重刑犯低价租给私营作坊做苦力的制度；阿奇正因鄙视斯嘉丽雇佣囚犯剥削苦工而辞职。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p019",
+      "exact": "lashless",
+      "short_gloss": "adj. 秃无睫毛的",
+      "note": "没有睫毛遮挡的苍白眼珠往往显得更冷硬空洞，是作者反复强化英迪娅阴鸷感的外貌标签。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p021",
+      "exact": "sullenly",
+      "short_gloss": "adv. 闷闷不乐、愠怒地",
+      "note": "形容不甘心受冷落却又发作不得的阴郁怨气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p021",
+      "exact": "receive",
+      "short_gloss": "社交礼仪：立于门口列队迎宾",
+      "note": "熟词僻义：在正式晚会中站在女主人身旁迎接所有宾客称为 receive，代表女主人圈定的核心亲信与门面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p022",
+      "exact": "piddling",
+      "short_gloss": "adj. 寒酸琐碎、不值一提的",
+      "note": "口语贬义词，带有轻蔑腔调，流露斯嘉丽暴富后对梅兰妮清贫茶会的一贯轻视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p022",
+      "exact": "Scallawag",
+      "short_gloss": "南北战争贬称：南方投机叛徒",
+      "note": "重建时期南方民主党人对投靠北军占领军、巴结北方政客发财的本地白人的严厉骂名。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p022",
+      "exact": "muddle headed",
+      "short_gloss": "adj. 头脑糊涂不清的",
+      "note": "瑞德嘲讽斯嘉丽既想跟占领军做生意赚钱、又想在旧派贵族面前站门面的天真幻想。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p022",
+      "exact": "Even had she not known it, Rhett's comment on the subject had been frank enough.",
+      "short_gloss": "省略if的虚拟条件倒装句",
+      "note": "前半句为省略连词 if 的过去完成时虚拟倒装（Even had she not known it = Even if she had not known it），主句用过去完成时表示若非如此瑞德也早就点破了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p023",
+      "exact": "changeable taffeta",
+      "short_gloss": "服饰史：闪色塔夫绸",
+      "note": "用不同颜色的经线与纬线织成的塔夫绸，走动或光线变化时呈现变幻光泽（本句呈暗绿泛紫丁香色调）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p023",
+      "exact": "frizzle",
+      "short_gloss": "v. 将（头发）烫成细碎卷毛",
+      "note": "指用烫发钳把额前刘海烫蓬卷曲，是1860年代末流行起来的时髦前卫发型。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p023",
+      "exact": "atrociously",
+      "short_gloss": "adv. 恶劣透顶地，凶狠地",
+      "note": "程度极强的副词，指瑞德近来脾气暴躁乖张、令人胆寒，夫妻冷战正酣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p025",
+      "exact": "counter boys",
+      "short_gloss": "商铺：柜台年轻店员",
+      "note": "19世纪百货杂货铺里站在柜台后为顾客称货算账的年轻男店员。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p026",
+      "exact": "equipages",
+      "short_gloss": "n. 华丽马车及随行车驾",
+      "note": "书面雅词，泛指配备骏马、车夫的全套豪华马车，彰显暴发户阶层的炫耀排场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p026",
+      "exact": "royal",
+      "short_gloss": "adj. 君王出巡般排场的",
+      "note": "熟词僻义：非指“皇室”，而是喻指斯嘉丽坐在奢华马车中沿途受众人脱帽迎拜、风头无两的派头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p028",
+      "exact": "going over the books",
+      "short_gloss": "核对账簿，查账",
+      "note": "book 复数指账本；go over 指逐页仔细复核，休用略带迟疑的语气说明阿什利并不擅长理账。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p030",
+      "exact": "teamsters",
+      "short_gloss": "n. 大车赶车夫，货运司机",
+      "note": "美式英语专用词，与上文 team drivers 同义，指赶骡马运木车的苦力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p033",
+      "exact": "let on",
+      "short_gloss": "流露真情，假装或泄密",
+      "note": "口语常用短语，否定式 won't let on 表示绝不露声色、装作不知情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p035",
+      "exact": "rheumatism",
+      "short_gloss": "n. 风湿病，关节痛",
+      "note": "考研词汇，梅里韦瑟老爷子借“治风湿”之名偷喝威士忌，是风趣的民间幽默。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p035",
+      "exact": "on the sly",
+      "short_gloss": "偷偷摸摸地，背着人",
+      "note": "地道口语习语，相当于 secretly，常带“偷偷干点小坏事”的诙谐感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p037",
+      "exact": "unconstrained",
+      "short_gloss": "adj. 畅快无拘、毫不矜持的",
+      "note": "与阿什利战后一贯的沉郁紧绷形成对照，他难得放下重负畅所欲言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p037",
+      "exact": "It swelled in her bosom until it positively ached with pleasure, ached as with a burden of joyful, hot, unshed tears.",
+      "short_gloss": "修辞点睛：痛感的狂喜隐喻",
+      "note": "连用两个 ached，把满腔欢喜写得如同即将溢出的滚烫泪水般沉重发痛。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感张力",
+        "反复修辞"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "生理化通感（ached with pleasure）",
+            "词义反复强化（ached... ached as with...）"
+          ],
+          "plain_rewrite": "She felt so overwhelmingly happy that she nearly cried.",
+          "why_it_works": "喜悦极少用“pain/ache”来写，作者偏让欢欣在胸口胀大到“发痛”，并用“喜悦滚烫却未落下的泪水之重负”具象化这股情绪，让下一刻她的大笑与落泪显得水到渠成。",
+          "takeaway": "写极致狂喜时，用“涨痛”“负重”等微痛的生理词反衬，反而比单纯堆砌 happy 更令人心颤。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p039",
+      "exact": "roll-topped desk",
+      "short_gloss": "家具：卷帘盖木质写字台",
+      "note": "19世纪商行办公室典型家具，桌面带有可拉下锁住账本的木条卷帘盖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p044",
+      "exact": "a-tremble",
+      "short_gloss": "adj. 战栗发抖的",
+      "note": "文学古雅用法，前缀 a- 加动词/名词构成表语形容词，类似 a-glow、a-flutter。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p044",
+      "exact": "hushed",
+      "short_gloss": "v. 归于静谧安宁",
+      "note": "与前文的狂跳对比，写心跳在阿什利掌中奇迹般平稳静息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p044",
+      "exact": "disconcerted",
+      "short_gloss": "adj. 颇感困惑不安的",
+      "note": "考研级词汇，指原本笃信的认知被现实打破后感到的微微惊愕与失措。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p044",
+      "exact": "How odd that the touch of his hands did not excite her! Once his very nearness would have set her a-tremble. Now she felt a curious warm friendliness and content.",
+      "short_gloss": "关键转折：对阿什利激情褪色",
+      "note": "这是全书爱情观的核心心理伏笔——斯嘉丽日思夜想的触碰居然只换来温厚友情，揭示她爱恋的其实只是年少执念，而非眼前真实衰老的阿什利。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p045",
+      "exact": "baffling",
+      "short_gloss": "adj. 令人费解难测的",
+      "note": "baffle 指难住、令人困惑；baffling remoteness 指阿什利平时筑起的无形心墙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p046",
+      "exact": "decrepit",
+      "short_gloss": "adj. 衰老虚弱的，老态的",
+      "note": "考研高阶词汇，斯嘉丽明知自己正值盛年，故意用这个重词娇嗔打趣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p047",
+      "exact": "leghorn hat",
+      "short_gloss": "服饰史：意大利麦秸宽檐草帽",
+      "note": "因产自意大利利沃诺（英语旧称 Leghorn）而得名，是战前南方名媛夏季参加烧烤宴的轻盈名贵草帽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p047",
+      "exact": "streamers",
+      "short_gloss": "n. 帽后的长条飘带",
+      "note": "与第1章绿带草帽形成精准首尾遥呼，证明阿什利在战俘营中靠这段记忆熬过黑暗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p047",
+      "exact": "thumb them over",
+      "short_gloss": "逐页摩挲翻看回味",
+      "note": "thumb 作动词指用拇指一页页拨翻，把无形的回忆写得如同磨旧的旧相册般触手可及。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p050",
+      "exact": "bleak",
+      "short_gloss": "adj. 荒凉苍白、缺乏生气的",
+      "note": "多形容凛冽荒原或毫无暖意与希望的苦笑，瞬间熄灭方才的明媚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p051",
+      "exact": "dragging me at your chariot wheels",
+      "short_gloss": "典故：将战俘绑在战车后拖拽",
+      "note": "源自古罗马将军凯旋式将敌方俘虏系于战车轮后游街的典故，喻指斯嘉丽强悍的生命力硬拖着柔弱的阿什利前行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p051",
+      "exact": "Yes, you came swiftly, dragging me at your chariot wheels.",
+      "short_gloss": "修辞点睛：罗马凯旋战车喻",
+      "note": "将世俗拼搏喻作隆隆驰骋的战车，阿什利自比被拖行的俘虏，一语翻转二人真实的主从力量对比。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "历史典故",
+        "关系反转"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "古罗马凯旋式隐喻",
+            "主从地位倒置"
+          ],
+          "plain_rewrite": "You progressed rapidly and forced me to follow along.",
+          "why_it_works": "斯嘉丽一直幻想自己是仰望偶像的崇拜者，阿什利却用“被你拴在战车轮后拖行”这一屈辱又辉煌的画面，点破真正掌控命运、推着二人活下来的人其实是她。",
+          "takeaway": "借用古典战争/凯旋意象来定义现代人际中的强弱支配，能赋予日常对话史诗般的宿命分量。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p054",
+      "exact": "oblivion",
+      "short_gloss": "n. 被世人彻底遗忘的湮没",
+      "note": "考研高频词，指显赫旧族在战后破败沉沦、彻底消逝于时代视野之中。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p057",
+      "exact": "resigned",
+      "short_gloss": "adj. 听天由命、心死认命的",
+      "note": "熟词僻义：非“辞职”，而是经历剧痛后对现实彻底妥协、不再挣扎的死水般心态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p058",
+      "exact": "vehemently",
+      "short_gloss": "adv. 激愤强烈地",
+      "note": "vehement 表情绪猛烈急切；斯嘉丽本能地抵触任何把阿什利和瑞德混为一谈的说辞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p058",
+      "exact": "harping on",
+      "short_gloss": "没完没了地反复唠叨",
+      "note": "源自单调拨弹竖琴琴弦，含强烈厌烦色彩，常用于嫌人老调重弹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p058",
+      "exact": "the survival of the fitting",
+      "short_gloss": "人物口误：错背“适者生存”",
+      "note": "斯宾塞/达尔文进化论名言原为 the survival of the fittest（最适者生存），不学无术的斯嘉丽却记成了 fitting，趣味凸显她的文化水平。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p065",
+      "exact": "fumbled",
+      "short_gloss": "v. 糊涂笨拙地摸索思索",
+      "note": "原指双手笨拙摸索，此处转指很少做哲学反思的斯嘉丽大脑突然卡壳打转。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p065",
+      "exact": "harried",
+      "short_gloss": "adj. 备尝惊惶煎熬的",
+      "note": "源于 harry（反复袭扰掠夺），写战后饥荒重税时代时刻担心明早挨饿的窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p065",
+      "exact": "morrow",
+      "short_gloss": "n. 古雅书面：明日，未来岁月",
+      "note": "多见于文学修辞（the morrow），与 fearful of 搭配带出挥之不去的宿命焦虑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p066",
+      "exact": "ruefully",
+      "short_gloss": "adv. 苦笑自嘲地",
+      "note": "rue 表懊悔酸楚；斯嘉丽难得承认装扮成贤淑淑女一直是她最痛苦的挣扎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p070",
+      "exact": "world falling about my ears",
+      "short_gloss": "整个世界在耳边轰然倾塌",
+      "note": "比喻家园体制与熟悉秩序彻底崩解碎裂，声音仿佛就砸在耳畔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p071",
+      "exact": "set her face against",
+      "short_gloss": "铁了心抵制，坚决拒斥",
+      "note": "圣经及古典书面习语，指板起脸定下钢铁意志，绝不向往昔妥协回头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p072",
+      "exact": "quarters",
+      "short_gloss": "南方庄园：黑奴住房区",
+      "note": "即 slave quarters，紧靠白人主宅后方的成排木屋；黄昏劳作结束后常飘来柔和歌声与笑语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p072",
+      "exact": "(Oh, lazy days and warm still country twilights! The high soft laughter from the quarters! The golden warmth life had then and the comforting knowledge of what all tomorrows would bring! How can I deny you?)",
+      "short_gloss": "修辞点睛：括号心声瞬间破防",
+      "note": "嘴上逞强贬低旧日沉闷，括号内四个感叹与反问瞬间泄露出深埋心底的恋旧柔情。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "表里反差",
+        "感官排比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "括号内心独白（Parenthetical aside）",
+            "无动词名词短语感叹"
+          ],
+          "plain_rewrite": "She secretly missed the peaceful, predictable old days in the countryside.",
+          "why_it_works": "先让主角口头上说出“The old days were so dull”，紧接着用整段括号插白连甩出暮色、黑奴住屋区笑声、金黄暖意等零散感官碎片，不用完整谓语动词而全用感叹号，精准还原记忆如堤坝决口般的失控瞬间。",
+          "takeaway": "利用括号插写与人物台词截然相反的潜意识独白，能以极短篇幅制造出强烈的戏剧诚实感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p075",
+      "exact": "slow-paced glamour",
+      "short_gloss": "n. 慢条斯理的幽雅魅力",
+      "note": "glamour 原义指带有魔力的魅惑，与战后浮光掠影的喧嚣 glitter 形成品位高低之别。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p076",
+      "exact": "Her mind pulled two ways, she dropped her eyes.",
+      "short_gloss": "独立主格作原因/伴随状语",
+      "note": "Her mind pulled two ways 为名词+过去分词构成的独立主格结构（省略了被动助动词 being），紧凑交代低垂眼帘背后的内心剧烈拉扯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "bridle paths",
+      "short_gloss": "庄园：骑马林间小径",
+      "note": "仅容马匹驰骋而不可行马车的林间土路，是战前南方男女青年骑马幽会的浪漫所在。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "dogwood",
+      "short_gloss": "南方春景：山茱萸花树",
+      "note": "佐治亚州早春树林中盛放洁白与淡粉四瓣花的标志性乔木，是塔拉与十二橡树最美记忆的背景色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "sat his horse",
+      "short_gloss": "骑马端坐、马术优雅",
+      "note": "固定表达，坐鞍姿态优美稳健（sit a horse well/with grace），反映南方绅士的自幼马术教养。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "possum dogs",
+      "short_gloss": "南方乡俗：夜间猎负鼠犬",
+      "note": "战前南方种植园秋季夜晚常带猎犬入林追捕负鼠（opossum），狗吠在静夜沼泽里回荡成为乡愁之声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "eggnog",
+      "short_gloss": "节日饮品：圣诞蛋奶酒",
+      "note": "用鲜牛奶、蛋黄、糖浆与白兰地或威士忌调制的圣诞热饮，碗边插冬青叶是旧南方过节仪式感所在。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "languid",
+      "short_gloss": "adj. 慵懒从容、气定神闲的",
+      "note": "无贬义，专指南方贵族子弟不受生计所迫、行动间自带的悠缓仪态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "She could hear the gay jingle of bridle bits as they rode under the dogwood trees to the Tarletons' picnic, hear her own careless laughter, see the sun glinting on his silver-gilt hair and note the proud easy grace with which he sat his horse.",
+      "short_gloss": "四重感官并列+介词定语从句",
+      "note": "情态动词 could 后一气贯通 hear... hear... see... and note... 四个不带 to 的动词原形并列，由声觉切入视觉；结尾 with which 引导定语从句修饰 grace（with proud easy grace），如画卷缓缓展开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p080",
+      "exact": "And old friends came trooping back, laughing as though they had not been dead these many years: Stuart and Brent with their long legs and their red hair and their practical jokes, Tom and Boyd as wild as young horses, Joe Fontaine with his hot black eyes, and Cade and Raiford Calvert who moved with such languid grace.",
+      "short_gloss": "修辞点睛：亡友群像含笑归来",
+      "note": "先用“仿佛从未死去般笑着”定下凄美总纲，再用一串具象特写呼唤出战死或离散的旧友之名。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "群像白描",
+        "以乐写哀"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "似未亡人（as though they had not been dead）",
+            "多连词并列列举"
+          ],
+          "plain_rewrite": "She remembered many of her old friends who had died in the war.",
+          "why_it_works": "米切尔不写战场的血肉横飞，而是点名召回长腿红发爱恶作剧的双胞胎、烈马般的兄弟、黑眸炽热的青年；越是把记忆里那群鲜活少年擦得晶亮，“dead these many years”几个字的杀伤力就越沉重。",
+          "takeaway": "追悼逝者不必正面哭诉死亡，把他们生前最顽皮、最耀眼的一两个动作细节定格出来，悲恸自生。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p083",
+      "exact": "gall",
+      "short_gloss": "n. 苦胆，奇苦无比之物",
+      "note": "源于《圣经》“苦胆与茵陈”意象，as bitter as gall 为英文经典成语，写甜美往事瞬间反胃成苦水。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p083",
+      "exact": "His head was bowed as he looked down absently at her hand which he still held and she saw that his once bright hair was very gray, silver gray as moonlight on still water.",
+      "short_gloss": "修辞点睛：静水月色般的灰发",
+      "note": "三段前的银镀金发丝此刻凝成“静水上的银灰月色”，冷光一下子照穿了时光的残酷。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "色彩明喻",
+        "前后呼应"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "冷调明喻（silver gray as moonlight on still water）",
+            "前后色温对比"
+          ],
+          "plain_rewrite": "She noticed that his hair had turned completely gray.",
+          "why_it_works": "前面回忆里他的头发是阳光下闪烁的 silver-gilt（银镀金），转眼低头却成了“静水月色般的银灰”；金与银、烈日与静水的冷暖骤降，让读者和斯嘉丽同时惊觉岁月已无可挽回。",
+          "takeaway": "用同一物象的前后色彩/温度对照（如阳光镀金→静水银灰）来完成无声的衰老宣告，远胜直白感叹“他老了”。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p084",
+      "exact": "That's what's wrong with Ashley. He can't look forward any more. He can't see the present, he fears the future, and so he looks back.",
+      "short_gloss": "核心洞察：看穿阿什利的症结",
+      "note": "斯嘉丽首次真正读懂阿什利：他与她的根本鸿沟在于——她永远咬牙向前奔跑，而他早已失去直面当下与未来的勇气，只能溺毙于过去。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p086",
+      "exact": "constriction",
+      "short_gloss": "n. 喉头哽咽收紧之感",
+      "note": "constrict（紧缩挤压）的名词形式，极精准捕捉住强忍悲痛时喉咙发紧的生理反应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p088",
+      "exact": "beaux",
+      "short_gloss": "n. 追求少女的翩翩公子",
+      "note": "法语借词 beau 的复数形式，指战前天天围着少女转、讲究风度与献殷勤的追求者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p090",
+      "exact": "paid little heed",
+      "short_gloss": "未加留心，漫不经心",
+      "note": "pay heed to 为书面表达“留神注意”，此处小疏忽直接酿成被当场撞破的灾难。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p090",
+      "exact": "wrenched",
+      "short_gloss": "v. 猛然大力挣脱",
+      "note": "wrench 强调突然且带暴力感的扭开、拽离，与方才温柔相拥的静谧形成剧烈震荡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p091",
+      "exact": "malevolent",
+      "short_gloss": "adj. 满怀恶毒与杀意的",
+      "note": "考研高频高级词，词根 mal-（恶）+ vol-（意愿），活现阿奇独眼盯着“偷情男女”时森寒毒辣的目光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p092",
+      "exact": "converse",
+      "short_gloss": "n. 严厉肃穆的交谈对话",
+      "note": "熟词僻义：作名词时重音在第一音节 /ˈkɒnvɜːs/，意为严肃的会谈，书卷气颇浓。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p092",
+      "exact": "patriarch",
+      "short_gloss": "n. 古圣先知般的白须长老",
+      "note": "原指圣经族长或教会大主教，此处以阿奇的浓密长须烘托其森严宗教裁判感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p092",
+      "exact": "avenging angel",
+      "short_gloss": "圣经典故：降罚的复仇天使",
+      "note": "出自《旧约》奉上帝之命斩杀罪人的毁灭使者，折射斯嘉丽潜意识里的原罪恐慌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p092",
+      "exact": "Shame and fear sped her homeward and, in her mind, Archie with his patriarch's beard assumed the proportions of an avenging angel straight from the pages of the Old Testament.",
+      "short_gloss": "修辞点睛：恐惧放大的复仇天使",
+      "note": "羞耻与恐惧充当心理放大镜，把一个山地老仆膨胀成直接走下《旧约》书页的审判巨神。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理变形",
+        "圣经意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "抽象情绪作主语（Shame and fear sped her）",
+            "宗教神话放大（assumed the proportions of）"
+          ],
+          "plain_rewrite": "She ran home ashamed and afraid, imagining Archie as a terrifying biblical figure.",
+          "why_it_works": "先让“羞耻与恐惧”直接把她“催送（sped）”回家，省去奔跑细节而直抵慌不择路；随后借 assumed the proportions of 写人的恐惧如何在逃亡途中无限神化追兵的威压，极富心理真实感。",
+          "takeaway": "让情绪名词做驱动主语（Shame sped her...），再把对手比作神话/宗教裁决者，能瞬间渲染出无路可逃的愧疚窒息感。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p094",
+      "exact": "glory in",
+      "short_gloss": "因某事洋洋得意、大感快意",
+      "note": "glory 作动词固定搭配 in，写英迪娅不仅不顾家丑，反会暗自享受揭穿仇敌的复仇快感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p094",
+      "exact": "high and mighty",
+      "short_gloss": "不可一世、盛气凌人的",
+      "note": "常见惯用贬义搭配，指平日耀武扬威、自视甚高的姿态，跌落神坛时最招人看笑话。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p094",
+      "exact": "adultery",
+      "short_gloss": "n. 通奸，违背婚誓的私通",
+      "note": "法律与宗教重罪词，与后文瑞德引用的《圣经》“被捉拿行淫的妇人（taken in adultery）”形成直接呼应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p094",
+      "exact": "furlough",
+      "short_gloss": "n. 军人探亲休假",
+      "note": "军事词汇，指战时士兵获准短暂离队返家休假（即第15章阿什利圣诞归家那次）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p094",
+      "exact": "Oh, India would glory in telling her, not caring if she blackened Ashley's name, not caring if she hurt Melanie, if by so doing she could injure Scarlett!",
+      "short_gloss": "双分词伴随+三层if条件嵌套",
+      "note": "主句后连用两个并列否定分词结构 not caring if...（此处的 if 相当于 whether，表“不管是否……”），句尾第三个 if 才真正引出条件状语从句，层层咬合写出英迪娅玉石俱焚般的恨意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p095",
+      "exact": "take her part",
+      "short_gloss": "偏袒护持，站出来替她辩护",
+      "note": "take someone's part 意为在争执中站在某人一边维护其清白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p095",
+      "exact": "champion",
+      "short_gloss": "n. 挺身卫护者，捍卫人",
+      "note": "熟词僻义：非体育“冠军”，源于中世纪骑士替人比武伸冤的“护花骑士/代言捍卫者”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p095",
+      "exact": "insolences",
+      "short_gloss": "n. 傲慢无礼的嘴脸与言行",
+      "note": "insolence 通常不可数，此处加复数 -s 指斯嘉丽平日对待北方暴发户新贵们一桩桩傲慢刻薄的举动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p095",
+      "exact": "blackguard",
+      "short_gloss": "v. 肆意诋毁，恶言抹黑",
+      "note": "高阶词汇，读作 /ˈblæɡɑːd/，名词指无赖恶棍，作及物动词指像泼皮般满口污言地玷污他人名声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p095",
+      "exact": "No, everybody would believe anything about her, though they might regret that so fine a man as Ashley Wilkes was mixed up in so dirty an affair.",
+      "short_gloss": "让步状语从句+双so倒装语序",
+      "note": "though 引导让步状语从句，内嵌 that 宾语从句；宾语从句中先后两次使用“so + 形容词 + a/an + 单数名词”（so fine a man / so dirty an affair）的书面语序，鲜明对比世人对男女双方的双重标准。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p096",
+      "exact": "cuts",
+      "short_gloss": "n. 故意视而不见的社交冷落",
+      "note": "熟词僻义：the cut direct 在19世纪社交界指迎面碰见却硬生生装作素不相识，是最致命的排斥羞辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p096",
+      "exact": "covert",
+      "short_gloss": "adj. 暗藏笑意、鬼祟阴损的",
+      "note": "与 overt（公开的）相对，covert smiles 指躲在扇子或茶杯后心照不宣的偷笑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p096",
+      "exact": "frenziedly",
+      "short_gloss": "adv. 歇斯底里地，发狂般地",
+      "note": "frenzy 指狂乱失智，写出斯嘉丽想象全城崩塌时抓狂紊乱的思绪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p097",
+      "exact": "remorseless",
+      "short_gloss": "adj. 冷酷绝情、毫无怜悯的",
+      "note": "remorse 表悔恨恻隐，remorseless 刻画阿奇如古怪老清教徒般铁石心肠的目光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p097",
+      "exact": "loose women",
+      "short_gloss": "旧称：不守妇道的放荡女子",
+      "note": "19世纪道德观下的严厉贬称；阿奇年轻时曾因妻子行为不检而亲手开枪杀妻，因此对女子私情痛恨入骨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p097",
+      "exact": "dissuade",
+      "short_gloss": "v. 苦口婆心劝阻，打消念头",
+      "note": "与 persuade（劝说去做）相对，dissuade sb. from 意为劝阻某人别做某事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p098",
+      "exact": "hold water",
+      "short_gloss": "站得住脚，经得起盘问推敲",
+      "note": "源自器皿不漏水方能盛水，比喻说辞逻辑严密、没有破绽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p100",
+      "exact": "give her away",
+      "short_gloss": "泄露秘密，暴露心虚",
+      "note": "口语习语，指脸色神态在不经意间把自己最想掩盖的隐情出卖干净。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p102",
+      "exact": "sanctuary",
+      "short_gloss": "n. 神圣庇护所，禁地闺房",
+      "note": "原指教堂至圣所或罪犯避难圣地，瑞德借此讽刺斯嘉丽发誓不准他踏入半步的卧室。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p104",
+      "exact": "give Melanie my regrets",
+      "short_gloss": "社交套话：代向梅兰妮致歉辞谢",
+      "note": "regrets 复数常用于社交场合“抱歉未能赴约”的委婉措辞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p105",
+      "exact": "drawlingly",
+      "short_gloss": "adv. 懒洋洋拖长南方尾音地",
+      "note": "drawl 是南方绅士标志性的慵懒拉长音；瑞德愈是拖慢语调，字字句句愈是杀意凛然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p105",
+      "exact": "bitingly",
+      "short_gloss": "adv. 刻薄刺骨、刀割般地",
+      "note": "与“懒洋洋拖音”并置，外松内狠，先声夺人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p106",
+      "exact": "white livered",
+      "short_gloss": "胆小如鼠、窝囊废般的",
+      "note": "古旧生理隐喻（亦作 lily-livered），古人以为懦夫的肝脏缺乏热血而惨白，骂人极具侮辱性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p115",
+      "exact": "wrapper",
+      "short_gloss": "服饰：居家宽松晨衣睡袍",
+      "note": "19世纪女性在私密卧室内穿着的裹身宽松长袍，斯嘉丽紧紧裹住它既是避寒更是本能防卫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p115",
+      "exact": "impassive",
+      "short_gloss": "adj. 毫无表情、深不可测的",
+      "note": "考研级词汇，指喜怒不形于色、冷硬如铁石的面孔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p117",
+      "exact": "trollop",
+      "short_gloss": "n. 荡妇，行为不检的女人",
+      "note": "极具侮辱性的旧式骂名，瑞德故意用最难听的词撕破脸面逼斯嘉丽挺直腰杆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p117",
+      "exact": "If you don't show your face tonight, you'll never be able to show it in this town as long as you live. And while I may endure a trollop for a wife, I won't endure a coward.",
+      "short_gloss": "危机对峙：瑞德逼妻孤勇迎敌",
+      "note": "瑞德比斯嘉丽更深谙亚特兰大舆论规则——若今晚退缩，丑闻即成铁案并遗祸女儿；他的狠话实则是以毒攻毒逼她披甲上阵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p120",
+      "exact": "in a bad light",
+      "short_gloss": "令某人处于难堪不利的境地",
+      "note": "常用习语，源自绘画布光，指故意从最丑陋的角度呈示人，让人百口莫辩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p123",
+      "exact": "plant my boot",
+      "short_gloss": "粗暴威胁：狠踹一脚",
+      "note": "plant 在此取“重重踩下、狠踢”的俗语用法，瑞德以近乎市井无赖的粗野威胁彻底打破斯嘉丽的逃避幻想。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p124",
+      "exact": "stays",
+      "short_gloss": "服饰：鲸骨硬质紧身胸衣",
+      "note": "即 corset 的19世纪常用旧称（复数），靠鲸须或钢骨束出细腰；往日全靠保姆拉紧系带，今晚却由暴怒的丈夫亲手勒紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p125",
+      "exact": "skulk",
+      "short_gloss": "v. 鬼祟退缩、畏罪躲藏",
+      "note": "极具贬义的动词，专指如耗子般藏在暗处不敢见人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p126",
+      "exact": "stung out of her fear",
+      "short_gloss": "被激怒得忘了胆怯",
+      "note": "sting 原指蜂蛰刺痛，此处写“懦夫”二字如马鞭抽醒了斯嘉丽血液里的傲气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p127",
+      "exact": "saga",
+      "short_gloss": "n. 英雄史诗长篇传奇（反讽）",
+      "note": "原指北欧英雄传记，瑞德用它嘲讽斯嘉丽动辄搬出“击毙北方佬、独守塔拉”的自吹传奇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p128",
+      "exact": "chemise",
+      "short_gloss": "服饰：女士贴身薄麻衬裙",
+      "note": "法语借词，穿在紧身胸衣之内的贴身素白内衫，通常只有至亲女眷或丈夫可见。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p128",
+      "exact": "watered-silk",
+      "short_gloss": "面料：压光水波纹华丽丝绸",
+      "note": "经特殊轧压呈现出流动水波暗纹的奢侈真丝面料（moire），翡翠绿配硕大粉绒玫瑰极尽明艳张扬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p128",
+      "exact": "draped back",
+      "short_gloss": "（裙摆）向后挽拢垂坠",
+      "note": "1860年代末流行将前幅裙摆向后方收拢，堆积在后腰巨型裙撑（bustle）之上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p129",
+      "exact": "dove grays",
+      "short_gloss": "n. 鸽灰素雅端庄色调",
+      "note": "复数泛指浅灰、素紫丁香色等内敛低调、装作循规蹈矩的少妇礼服颜色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p129",
+      "exact": "flag must be nailed to the mast",
+      "short_gloss": "海战典故：死战绝不降旗",
+      "note": "帆船海战中降旗代表认输投降，将战旗用铁钉钉死在主桅杆上意味着宣誓宁死不降。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p129",
+      "exact": "run it down",
+      "short_gloss": "降下战旗（喻认怂退缩）",
+      "note": "与前句“钉死桅杆”成对使用，降下旗帜即放弃抵抗、低头认罪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p129",
+      "exact": "Pharisees",
+      "short_gloss": "圣经典故：虚伪苛刻的法利赛人",
+      "note": "典出《约翰福音》第8章：法利赛人捉拿行淫妇人送到耶稣面前欲以乱石砸死，瑞德借此讽刺亚特兰大自诩贞洁的卫道人群。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p130",
+      "exact": "untoward",
+      "short_gloss": "adj. 荒唐反常、失礼难堪的",
+      "note": "书面词，多指令人极度局促、不合礼教常理的难堪场面——丈夫怒气冲冲亲手替妻子勒胸衣正是其中之最。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p135",
+      "exact": "muchvaunted",
+      "short_gloss": "adj. 久经吹嘘、自诩了得的",
+      "note": "即 much-vaunted（原文连写），vaunt 意为自吹自擂；瑞德再次讥讽她平日标榜的勇猛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p137",
+      "exact": "amphitheater",
+      "short_gloss": "古典意象：古罗马斗兽竞技场",
+      "note": "将梅兰妮家满堂宾客比作坐满古罗马环形竞技场的看客与猛狮，极尽荒诞冷酷的黑色幽默。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p137",
+      "exact": "You have eternity in which to explain and only one night to be a martyr in the amphitheater. Get out, darling, and let me see the lions eat you.",
+      "short_gloss": "修辞点睛：斗兽场喂狮子的今夜",
+      "note": "以“永恒”对“仅此一夜”，借古罗马殉道者喂狮子的残酷典故发出冷酷的逐客令。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "时空对比",
+        "反讽名句"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "极致时空对照（eternity vs. only one night）",
+            "古罗马殉道隐喻"
+          ],
+          "plain_rewrite": "You can explain later; tonight you must go inside and face the gossiping crowd.",
+          "why_it_works": "先用 eternity 荒诞地打发掉她一直求饶的“解释”，再把晚宴推升为一生仅此一回的斗兽场殉难剧，结尾那声带刺的“darling”和“let me see the lions eat you”把瑞德又恨又爱、冷眼旁观的复杂心态拧到了极致。",
+          "takeaway": "善用“永恒 vs. 此刻”的极端时间反差，能彻底堵死人物拖延逃避的借口，瞬间把场景推向高潮。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p138",
+      "exact": "communicating",
+      "short_gloss": "v. 传导、传递（无声的勇气）",
+      "note": "熟词僻义：非“语言沟通”，而是物理或精神能量的直接传导——瑞德铁石般稳硬的手臂将冷硬的胆气灌入她体内。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p139",
+      "exact": "ebb away",
+      "short_gloss": "如潮水般逐渐退却低落",
+      "note": "ebb 指海水退潮，形象描摹人群看见丑闻女主角突然现身后震惊失声的寂静涟漪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p139",
+      "exact": "The music stopped as they entered and the crowd of people seemed to her confused mind to surge up to her like the roar of the sea and then ebb away, with lessening, ever-lessening sound.",
+      "short_gloss": "修辞点睛：海潮涌落写寂静震荡",
+      "note": "音乐骤停后的压迫感不被写成静态的“安静”，而写成海啸扑面又瞬间退潮的声浪消退。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感动态",
+        "声浪渐变"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "潮汐动态明喻（surge up... and then ebb away）",
+            "尾韵渐弱（lessening, ever-lessening）"
+          ],
+          "plain_rewrite": "When they walked in, the music stopped and the noisy crowd suddenly went completely quiet.",
+          "why_it_works": "普通作者只会写“大厅突然安静下来”，米切尔却把受惊后恍惚耳鸣的主观体验写成“人潮似海啸扑来再轰然退却”，并用 lessening, ever-lessening 的叠词尾音拉长那股寒毛直竖的死寂。",
+          "takeaway": "描写人声鼎沸突然陷入尴尬死寂时，用“海浪骤起骤退”与递减叠词，比直接写“silent”更有眩晕临场感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p139",
+      "exact": "God's nightgown",
+      "short_gloss": "方言粗口：见鬼去吧，老天爷呀",
+      "note": "斯嘉丽继承自父亲杰拉尔德的粗俗感叹词；在生死攸关的社交断头台前，骨子里的爱尔兰悍气借这句粗话彻底苏醒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p139",
+      "exact": "crinkling",
+      "short_gloss": "v. 眼角微眯起细小笑纹",
+      "note": "写她扬起下巴假笑迎敌、毫无怯色的矫健假面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p140",
+      "exact": "press",
+      "short_gloss": "n. 拥挤密集的人潮",
+      "note": "熟词僻义：非“新闻界”或“按压”，源自古雅文学用法，指紧紧围堵在一起的宾客人群。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p140",
+      "exact": "for all her notice",
+      "short_gloss": "在她眼中仿佛（别无他人）",
+      "note": "介词短语作让步/范围状语，等同于 as far as she noticed，极写梅兰妮眼中此刻唯有守护斯嘉丽这一件事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p140",
+      "exact": "Then through the lane came Melanie on small feet that hurried, hurried to meet Scarlett at the door, to speak to her before anyone else could speak.",
+      "short_gloss": "修辞点睛：双急步奔赴救场",
+      "note": "先以地点状语前置倒装让人群分列两旁，再用两个 hurried 叠出小脚飞奔抢在流言开口前护住挚友的决绝。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "倒装聚焦",
+        "动词叠用"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "全部倒装（through the lane came Melanie）",
+            "即时叠词（hurried, hurried）"
+          ],
+          "plain_rewrite": "Melanie walked quickly through the crowd to greet Scarlett at the door first.",
+          "why_it_works": "全部倒装句把“通道”先劈开在读者眼前，再缓缓亮出主角 Melanie；紧接着用 small feet 与连敲两下的 hurried, hurried，把身材瘦小却拥有巨人般道义勇气的梅兰妮写得光芒万丈。",
+          "takeaway": "关键人物救场时，先用倒装交代路径留白，再在短句中叠用动作动词，能瞬间拉满全场焦点。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p140",
+      "exact": "Her narrow shoulders were squared and her small jaw set indignantly and, for all her notice, she might have had no other guest but Scarlett.",
+      "short_gloss": "并列句+虚拟语气显风骨",
+      "note": "前两个 and 连接并列神态描写（narrow shoulders / small jaw 反衬 squared / indignantly 的凛然气势）；末尾插入 for all her notice，以与事实相反的虚拟语气 might have had 写出梅兰妮“眼里只有斯嘉丽、蔑视满堂流言”的无上威仪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 52,
+      "paragraph_id": "c53-p141",
+      "exact": "\"What a lovely dress, darling,\" she said in her small, clear voice. \"Will you be an angel? India was unable to come tonight and assist me. Will you receive with me?\"",
+      "short_gloss": "高潮大反转：梅兰妮舍妹护友",
+      "note": "梅兰妮不仅刻意赞美那件招摇的翡翠绿礼服，更当众宣布英迪娅“未能出席”而亲邀斯嘉丽站上迎宾席——以全城无人敢忤逆的道义权威，一举粉碎了全部流言，与第21段形成惊心动魄的闭环呼应。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "阿奇惹祸一语成谶",
+      "line_style": "solid",
+      "from_chapter": 52,
+      "from_pid": "c53-p011",
+      "from_exact": "He'll cause you trouble, mark my words.",
+      "to_chapter": 52,
+      "to_pid": "c53-p112",
+      "to_exact": "Archie dared. A very brave man, Archie.",
+      "note": "上午斯嘉丽还嫌恶地断言阿奇早晚要给梅兰妮添乱，结果当晚第一个敢直面瑞德告发私情的人，偏偏正是这个冷面老头。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "长定语隔离下的主谓识别",
+      "line_style": "dashed",
+      "from_chapter": 52,
+      "from_pid": "c53-p005",
+      "from_exact": "The colored-paper lanterns which Mrs. Elsing and Fanny had made and painted for the occasion",
+      "to_chapter": 52,
+      "to_pid": "c53-p005",
+      "to_exact": "held a special interest for him",
+      "note": "主语 lanterns 后紧跟长达十余词的 which 定语从句说明灯笼来历，核心谓语动词 held 直至从句末尾才出现。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "禁忌回眸招致捉奸之祸",
+      "line_style": "solid",
+      "from_chapter": 52,
+      "from_pid": "c53-p078",
+      "from_exact": "Don't look back! Don't look back!",
+      "to_chapter": 52,
+      "to_pid": "c53-p091",
+      "to_exact": "there stood India, white faced, her pale eyes blazing, and Archie, malevolent as a one-eyed parrot.",
+      "note": "心底警钟再三告诫“别回头看”，斯嘉丽却破例任由阿什利唤回旧梦而感伤相拥，恰恰就在那松懈的一瞬，门外响起了最毒辣的脚步声。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "迎宾席位的冷暖大反转",
+      "line_style": "solid",
+      "from_chapter": 52,
+      "from_pid": "c53-p021",
+      "from_exact": "why didn't she invite me to receive with her and India and Aunt Pitty?",
+      "to_chapter": 52,
+      "to_pid": "c53-p141",
+      "to_exact": "India was unable to come tonight and assist me. Will you receive with me?",
+      "note": "白天斯嘉丽还因没资格与英迪娅一同站在迎宾列而闷闷不乐；谁料午夜险境降临，梅兰妮宁可把亲小姑英迪娅逐出家门，也要亲手将斯嘉丽请上迎宾尊位。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bob Toombs",
+      "entity_type": "Character",
+      "summary": "历史真实人物罗伯特·图姆斯（Robert Toombs），佐治亚州著名雄辩家、曾任南方邦联首任国务卿及准将，以脾气暴烈、言辞犀利著称，战后流亡归来仍为亚特兰大名流。",
+      "first_paragraph_id": "c53-p001"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 52,
+      "paragraph_id": "c53-p044",
+      "summary_zh": "幻梦祛魅时刻：相触无悸动，只余故友温情",
+      "note": "这是理解斯嘉丽情感觉醒的隐藏钥匙。多年以来她把阿什利供奉成神明，可当真正毫无阻隔地握住他双手时，昔日那股令她战栗的激情竟彻底消失，取而代之的是平淡安宁的友情——只可惜她立刻压下了这份困惑，尚未意识到自己爱上的早已是一个幻影。",
+      "tags": [
+        "心理转折",
+        "情感祛魅"
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "paragraph_id": "c53-p084",
+      "summary_zh": "斯嘉丽首次看透阿什利的精神死结：只能向后看",
+      "note": "在战前春色回忆褪去、抬头望见一头银灰白发的那一刻，务实的斯嘉丽终于读懂了这个一直被她误解的男人。阿什利并非故作清高，而是灵魂永远冻结在了十二橡树毁灭前夕；他怕现在、更怕未来，而斯嘉丽唯一能活下去的信条偏偏就是“永不回头”。",
+      "tags": [
+        "人物本质",
+        "全书母题对照"
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "paragraph_id": "c53-p140",
+      "summary_zh": "全书最震撼的出场之一：瘦小梅兰妮只手退众狮",
+      "note": "前文瑞德把晚会比作古罗马斗兽场，满堂都是等着撕碎猎物的恶狮；可真当斯嘉丽顶着一头浓妆和张扬绿裙踏进门时，挺身劈开人群的不是强壮男人，而是身板单薄如纸、下巴却倔强扬起的梅兰妮。她甚至在进门前已把亲小姑英迪娅拦在门外，以绝对的道义纯洁铸成了斯嘉丽这辈子最坚固的盾牌。",
+      "tags": [
+        "高潮救场",
+        "女性情谊"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 52,
+      "title": "第 53 章导读：旧梦幻灭，群狮环伺，与一双小脚的骑士解围",
+      "note_type": "summary",
+      "content": "### 本章脉络\n全章围绕阿什利的惊喜生日派对在一天之内急转直下。白天，斯嘉丽怀着隐秘雀跃替梅兰妮拖住阿什利，在锯木厂小办公室迎来了自塔拉果园一别后首次真正独处；然而一番相握追忆之后，她非但没有感到昔日的狂热心动，反而第一次清醒地看见阿什利斑白的鬓发与枯竭的灵魂。\n\n谁知因感伤而生的一个纯粹安慰之拥，竟被门外撞见的英迪娅、埃尔辛夫人与老阿奇坐实为“通奸铁证”。夜幕降临，斯嘉丽躲在黑暗卧房里发抖求退，却被早已从阿奇处得知真相的瑞德强行勒上胸衣、换上最艳俗张扬的翡翠绿丝绸长裙押赴“斗兽场”；就在踏入客厅、全城名流陷入死寂准备集体发难的千钧一发之际，梅兰妮穿过人群亲手挽住她的腰，请她取代英迪娅并肩迎宾。\n\n### 核心看点\n- **爱情幻象的无声裂痕**：握手不复悸动（p044）与看穿阿什利“只能向后看”（p084），标志着斯嘉丽对阿什利的仰望首次从狂热迷恋松动为清醒的怜悯。\n- **阿奇的审判与瑞德的冷酷守护**：斯嘉丽上午还嫌弃“这个老山地土包子早晚惹祸”，当晚果然应验；而瑞德嘴上骂得最毒（“能忍荡妇，不忍懦夫”），实则亲手替她算清了如何在亚特兰大保住最后体面、保住女儿邦妮前程的唯一生路。\n- **梅兰妮的道义封神时刻**：整部小说中无数人敬重梅兰妮的温柔，而这一夜她以瘦弱双肩护下被全城唾弃的斯嘉丽，甚至果断舍弃亲小姑英迪娅，展现出超越世俗流言的真正贵族风骨。"
+    }
+  ]
+}

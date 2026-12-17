@@ -1,0 +1,612 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p001",
+      "exact": "sagging",
+      "short_gloss": "v. 沉重下垂",
+      "note": "写迪尔茜抱着熟睡的博时双臂因久站而累得往下坠，用肌肉垂沉的实感定格亡屋里的麻木与惶恐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p001",
+      "exact": "stiff-necked",
+      "short_gloss": "adj. 倔强傲慢的",
+      "note": "字面指“脖子梗得笔直”，喻一贯矜持高傲、拿腔作势；连印蒂亚此刻也垮掉这副硬壳，足见梅兰妮之死抽空了所有人的底气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p001",
+      "exact": "imploringly",
+      "short_gloss": "adv. 恳求地；焦急乞盼地",
+      "note": "平时孤高冷眼的印蒂亚和糊涂姑妈此刻只能眼巴巴求她拿主意，无声地把“一屋顶梁柱”的重担交到斯嘉丽肩上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p001",
+      "exact": "closed about her",
+      "short_gloss": "v. phr. 围拢过来",
+      "note": "close about sb. 表“团团围住某人”；两个失魂落魄的女人本能地向唯一看似清醒的斯嘉丽靠拢，令她顿感窒息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p003",
+      "exact": "Overwrought",
+      "short_gloss": "adj. 神经极度紧绷的",
+      "note": "由 over- + wrought（work 的古过去分词，表“锤炼、激荡”）构成，精确刻画连续惊痛后一触即溃的临界状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p004",
+      "exact": "authoritative",
+      "short_gloss": "adj. 不容置疑的；威严的",
+      "note": "斯嘉丽明明内心濒临崩溃，出口的命令声却带着习惯性的强硬威严，一下震住了大厅里哭泣待命的众人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p004",
+      "exact": "pull myself together",
+      "short_gloss": "v. phr. 振作起来；强自镇定",
+      "note": "地道口语习语，意为把散架的神经重新收拢；斯嘉丽深知自己一旦哭出声，整座房子便会彻底失控。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p004",
+      "exact": "darkies",
+      "short_gloss": "n. 黑人仆役（旧称）",
+      "note": "19世纪美国南部白人家庭及内心独白中对黑人老仆的习惯旧称（后世已成带冒犯性的历史用语），此处如实折射斯嘉丽在慌乱中惯于发号施令的庄园主心态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p006",
+      "exact": "cross",
+      "short_gloss": "adj. 烦躁坏脾气的",
+      "note": "熟词僻义：作形容词不指“交叉”，而是美南日常用语中“气冲冲、没好气”。刚硬吼完人的斯嘉丽见皮蒂姑妈委屈的模样，立刻生出愧意放软道歉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p008",
+      "exact": "The world was wrapped in a thick mist, a faintly chill mist that bore on its breath the smell of the dying year.",
+      "short_gloss": "修辞点睛：浓雾与残年的同构",
+      "note": "借“呼吸带着垂死之年气息的微寒浓雾”，把秋末夜色与屋内的生命终结悄然叠印在一起。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人通感",
+        "氛围渲染"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同位重复定调",
+            "拟人呼吸",
+            "季节意象通感"
+          ],
+          "plain_rewrite": "Heavy cold autumn fog covered everything outside.",
+          "why_it_works": "先用 a thick mist 铺底，随即以同位语 a faintly chill mist 放缓节奏并点出寒意，再赋予雾气 breath 与 smell of the dying year，让视觉的迷蒙、触觉的阴冷与嗅觉的枯败共同压向刚失去挚友的主人公。",
+          "takeaway": "描摹哀伤夜景时，可先写单一意象（mist），再用同位结构拉近感官细节，借季节衰朽替人物代言。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "uprights",
+      "short_gloss": "n. 门廊立柱",
+      "note": "熟词僻义：名词复数指房屋或门廊垂直支撑屋檐的木柱。斯嘉丽把额头抵在冰冷廊柱上，想哭却一滴眼泪也挤不出来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "calamity",
+      "short_gloss": "n. 灾难；大祸",
+      "note": "较 disaster 更具宿命打击感；指这场浩劫之深重已超出眼泪所能宣泄的限度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "reverberated",
+      "short_gloss": "v. 回荡；轰鸣震响",
+      "note": "原指雷声或巨响在空间中反复震荡，此处把心理世界的坍塌写成耳畔久久不息的余震。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "impregnable",
+      "short_gloss": "adj. 坚不可摧的",
+      "note": "常搭配 fortress/citadel，指攻不破的要塞；过去支撑斯嘉丽的两座堡垒——梅兰妮的庇护与对阿什利的幻想——此刻竟同时碎成齑粉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "There still reverberated in her mind the crashes of the two impregnable citadels of her life, thundering to dust about her ears.",
+      "short_gloss": "修辞点睛：双塔崩塌的听觉惊雷",
+      "note": "用“攻不破的要塞轰然化为尘土”的建筑崩毁意象，将无形信仰瓦解写得震耳欲聋。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "建筑隐喻",
+        "倒装聚焦"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "倒装主语后置",
+            "声音动词叠加",
+            "心理建筑隐喻"
+          ],
+          "plain_rewrite": "She could not stop thinking about how the two most stable things in her life had suddenly fallen apart.",
+          "why_it_works": "There still reverberated 倒装把主语 the crashes... 推后引爆，再用 thundering to dust about her ears 接力放大声响与碎裂感，使原本抽象的信念幻灭产生近乎耳膜炸裂的在场压迫。",
+          "takeaway": "写重大心理崩塌时，不妨把抽象信念具象为实体建筑，并用持续性声响动词（reverberate, thunder）传递余震。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "potency",
+      "short_gloss": "n. 效力；灵验力",
+      "note": "对应前文 charm（护身魔咒）；斯嘉丽一生受用的“明天再想”口头禅，终于在这个夜里彻底失灵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "obstinate",
+      "short_gloss": "adj. 顽固的；执迷不悟的",
+      "note": "形容不听劝阻、一意孤行；斯嘉丽罕见地如此狠辣自剖，承认自己多年来是故意闭眼不看阿什利的真面目。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "exact": "But the charm had lost its potency. She had to think of two things, now--Melanie and how much she loved and needed her; Ashley and the obstinate blindness that had made her refuse to see him as he really was.",
+      "short_gloss": "关键转折：逃避魔咒首次失灵",
+      "note": "贯穿全书的“明天再想”护身符在此失效，标志斯嘉丽再也无法躲回自我催眠里，必须直面挚友永逝与半生错付的双重真相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p011",
+      "exact": "buggy",
+      "short_gloss": "n. 轻便单马四轮马车",
+      "note": "19世纪美国南部城镇日常代步的敞篷或折篷轻马车；通常由家仆套车驾送，斯嘉丽连这五条街的车程也等不及了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p011",
+      "exact": "bonnet",
+      "short_gloss": "n. 系带软帽；护额女帽",
+      "note": "19世纪南方淑女出门必戴、在下颌系带的正式女帽。一向极重体面排场的斯嘉丽不披外套、不戴女帽就冲入夜雾，足见心神大乱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p012",
+      "exact": "a like set of circumstances",
+      "short_gloss": "n. phr. 相似的情形",
+      "note": "like 在此作古雅书面定语，意为“相同的、类似的”；骤然升起的既视感把她拽向那个反复纠缠多年的梦魇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p012",
+      "exact": "stealthily",
+      "short_gloss": "adv. 悄无声息地；潜行般",
+      "note": "形容像暗夜潜行者般悄悄逼近；不祥的异样感正一点点渗满她的心神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p012",
+      "exact": "eerie",
+      "short_gloss": "adj. 阴森怪诞的",
+      "note": "兼具“诡异”与“莫名熟稔”的寒意，精准传达现实街道突然像梦境重现时的毛骨悚然。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p012",
+      "exact": "As she went up the hill, her chest tight with tears that would not come, there crept over her an unreal feeling, a feeling that she had been in this same dim chill place before, under a like set of circumstances--not once but many times before.",
+      "short_gloss": "主从嵌套与存在倒装长句",
+      "note": "句首 `As` 时间状语后夹入独立主格 `her chest tight with tears...`（内嵌定语从句），主句以 `there crept over her an unreal feeling` 倒装引出诡异感，再以同位语 `a feeling that...` 层层追逼既视感的来源，节奏由缓入紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p014",
+      "exact": "nameless dread",
+      "short_gloss": "n. phr. 莫名的恐惧",
+      "note": "nameless 意为“说不出名状的、难以归因的”；未知比具体危险更令人崩坏，催动她在浓雾中盲目拔足狂奔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p015",
+      "exact": "stays",
+      "short_gloss": "n. 鲸骨紧身胸衣",
+      "note": "19世纪女性内穿的鲸须骨或硬衬束腰胸衣（常系紧到几近窒息）；此刻狂奔急喘，硬邦邦的束腰直接把肋骨勒向心脏，身体窒息与心悸叠成一体。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p015",
+      "exact": "Up the dim street she fled, her head down, her heart hammering, the night air wet on her lips, the trees overhead menacing.",
+      "short_gloss": "地点倒装与四连独立主格",
+      "note": "起首 `Up the dim street` 地点状语提前形成倒装，先把仓皇逃窜的动作推到眼前；随后连续四组独立主格（低头、心跳、湿冷夜气、狰狞树影）如急促镜头快切，把奔逃中的压迫感拉满。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p017",
+      "exact": "carriage block",
+      "short_gloss": "n. 上马车踏脚石",
+      "note": "19世纪美洲街边人行道外沿常见的石墩或木阶，专供穿着蓬裙的女士踩踏上下高轮马车；惊魂未定的斯嘉丽就这么狼狈地瘫坐在路边石墩上喘气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p017",
+      "exact": "She sank down panting on a carriage block, clutching at her nerves as though they were ropes slipping swiftly through her hands.",
+      "short_gloss": "修辞点睛：神思失控如滑脱绳索",
+      "note": "将虚无飘渺的“情绪自控”比作从掌心飞速抽走的粗绳，写出拼死抓握却留不住的焦灼触感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "具象明喻",
+        "动作张力"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "抽象情绪具象化",
+            "触觉动词clutch/slip对比"
+          ],
+          "plain_rewrite": "She sat down out of breath on the stone step and tried hard to calm herself down.",
+          "why_it_works": "clutching at（死命抓捞）与 slipping swiftly（飞速滑走）构成反向拉力，让“神经紧绷失控”变成手心磨灼的物理挣扎，比“冷静下来”鲜活得多。",
+          "takeaway": "描写内心濒临失控时，可用“抓住正在滑脱的绳索/缰绳”等具象动作替代抽象心理名词。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p021",
+      "exact": "bulwark",
+      "short_gloss": "n. 堡垒；坚实屏障",
+      "note": "原指抵御攻城的土垒防波堤，引申为遮风挡雨的精神靠山；母亲埃伦在斯嘉丽少女时代正是这样一座不倒的城墙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p021",
+      "exact": "At the end of the road to Tara she had found security gone, all strength, all wisdom, all loving tenderness, all understanding gone--all those things which, embodied in Ellen, had been the bulwark of her girlhood.",
+      "short_gloss": "复合宾补与同位定从长句",
+      "note": "主干用 `found + O + gone` 复合宾补连续砸出四项 `all...` 排比，突显战火与丧母后的一无所有；破折号后以 `all those things` 总括前文，并接含插入语 `embodied in Ellen` 的定语从句，庄重收束整段童年挽歌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p022",
+      "exact": "marsh light",
+      "short_gloss": "n. 鬼火；沼泽磷火",
+      "note": "民俗与文学中指湿地夜晚飘忽闪烁的磷火，看似温暖引路，实则冰冷虚幻、诱人堕入泥潭——斯嘉丽以此比喻阿什利徒有微光却毫无暖意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p022",
+      "exact": "pillow",
+      "short_gloss": "v. 用作枕头；轻托",
+      "note": "熟词僻义：名词活用为及物动词，与前文“宽阔的胸膛”连用，把瑞德冷嘲背后的温柔托举写得极具画面感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p022",
+      "exact": "pull her affairs into proper perspective",
+      "short_gloss": "v. phr. 摆正轻重缓急",
+      "note": "put/pull sth. in(to) perspective 的地道变体；指瑞德总能用一句戏谑大笑刺破她的钻牛角尖，帮她看清事情真正的分量。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p022",
+      "exact": "for all",
+      "short_gloss": "prep. phr. 尽管；虽有",
+      "note": "高频文学介词短语，等同于 in spite of；“尽管他满嘴净是讽刺挖苦的言辞”，点破瑞德长期用毒舌掩饰深情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p022",
+      "exact": "There was no more warmth in him than in a marsh light, no more security than in quicksand.",
+      "short_gloss": "修辞点睛：双险境喻彻底祛魅",
+      "note": "用“鬼火”与“流沙”两组荒野陷阱一并判死刑，干脆利落地清算了对阿什利十余年的浪漫错觉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "双重否定比较",
+        "对偶比喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "no more... than...句式",
+            "排比双喻",
+            "冷暖意象反讽"
+          ],
+          "plain_rewrite": "He gave her neither real warmth nor real safety.",
+          "why_it_works": "no more warmth... than in a marsh light 专攻阿什利看似温和儒雅的伪装，no more security... than in quicksand 则直击他遇事只知逃避虚无的本质，结构齐整而斩钉截铁。",
+          "takeaway": "否定某人虚假的正面特质时，用“他身上有的X并不比[虚幻险境]更多”远比直接贬低更有文学锋芒。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "exact": "bazaar",
+      "short_gloss": "n. 慈善义卖集市",
+      "note": "呼应第一部亚特兰大募捐舞会：当年身着重孝寡服的斯嘉丽被礼教禁锢，正是瑞德在慈善义卖会上砸重金拍下她的第一支舞，震惊四座。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "exact": "reel",
+      "short_gloss": "n. 里尔舞（欢快民间舞）",
+      "note": "流行于苏格兰及美国南方的八拍欢快集体舞（如 Virginia Reel）；瑞德牵着年轻寡妇起舞，等于公然帮她撕开守寡礼教的闷局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "exact": "bondage",
+      "short_gloss": "n. 束缚；奴役",
+      "note": "宗教及政治色彩浓重的词汇，这里把维多利亚式南方严苛的守寡礼俗直接比作牢笼与奴役。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "exact": "convoying",
+      "short_gloss": "v. 护送；护航",
+      "note": "多用于战舰或军需车队护航；此处写亚特兰大陷落火海之夜，瑞德盗马套车护送她和产后虚弱的梅兰妮冲出绝境，极具战地英雄气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "exact": "to distraction",
+      "short_gloss": "adv. phr. 发疯似的；魂牵梦萦",
+      "note": "经典情感搭配 love sb. to distraction，意为爱到神魂颠倒、几近失常；回望一桩桩旧事，这个迟到太久的答案豁然砸进她心底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "exact": "Rhett at the bazaar, reading her impatience in her eyes and leading her out in the reel, Rhett helping her out of the bondage of mourning, Rhett convoying her through the fire and explosions the night Atlanta fell, Rhett lending her the money that gave her her start, Rhett who comforted her when she woke in the nights crying with fright from her dreams-- why, no man did such things without loving a woman to distraction!",
+      "short_gloss": "修辞点睛：五叠往事蒙太奇",
+      "note": "以五个“瑞德……”一口气串联横跨十年的守护切片，破折号后陡然收束成一声恍然叹息。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "首语重复排比",
+        "记忆蒙太奇"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "Anaphora首语重复",
+            "时间跨度压缩",
+            "破折号情绪引爆"
+          ],
+          "plain_rewrite": "Rhett had danced with her at the bazaar, freed her from mourning, saved her during the fall of Atlanta, lent her money, and comforted her after nightmares, which proved he loved her deeply.",
+          "why_it_works": "五次反复点名 Rhett，从分词短语渐次升级至定语从句，仿佛一帧帧快闪倒带压得她喘不过气；蓄势到顶点时以 -- why 截断，将积压多年的钝感瞬间劈成顿悟。",
+          "takeaway": "写人物对多年旧情的突然醒悟，可用首语重复的高频小切片一口气堆满，最后再用短促感叹收口。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p025",
+      "exact": "paid it no heed",
+      "short_gloss": "v. phr. 毫不在意；置若罔闻",
+      "note": "pay heed to 的否定书面搭配；刚才还吓得她狂奔的阴冷迷雾，此刻已丝毫动摇不了她。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p025",
+      "exact": "swarthy",
+      "short_gloss": "adj. 皮肤黝黑健硕的",
+      "note": "全书贯穿瑞德外貌的标志性形容词，带有野生、危险而又热烈的男性魅力，与白面阴柔的阿什利截然不同。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p027",
+      "exact": "blackguard",
+      "short_gloss": "n. 无耻之徒；恶棍",
+      "note": "19世纪重度贬义词（读音如 blaggard），本指卑鄙流氓；斯嘉丽口中带着这串“恶名”念他，却句句都是狂热倾慕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p027",
+      "exact": "scruple",
+      "short_gloss": "n. 道德顾忌；良心忌惮",
+      "note": "指行事时内心踌躇的道德底线；她嘲讽阿什利那套害人害己的“体面与顾忌”，反倒庆幸瑞德从不受此捆绑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p027",
+      "exact": "She loved him, scamp, blackguard, without scruple or honor--at least, honor as Ashley saw it.",
+      "short_gloss": "关键转折：彻底认爱同类之人",
+      "note": "斯嘉丽不再替爱恋披上高尚外衣，反而痛快地爱上瑞德的“无赖与不择手段”，宣告精神世界从旧南方贵族幻象彻底转向真实欲望。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p028",
+      "exact": "unscrupulous",
+      "short_gloss": "adj. 肆无忌惮的；无所顾忌的",
+      "note": "由 un- + scruple 派生，呼应上一段的 without scruple；在世人眼中这是大恶，在斯嘉丽眼里却正是与自己血脉相通的生命力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p028",
+      "exact": "earthy",
+      "short_gloss": "adj. 尘世的；热辣本真的",
+      "note": "意为“属于泥土与肉身尘世的”，毫不矫饰清高；斯嘉丽第一次承认瑞德与自己同根同源，爱得热烈而扎实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 61,
+      "paragraph_id": "c62-p030",
+      "exact": "briskly",
+      "short_gloss": "adv. 轻快有力地",
+      "note": "与前文逃窜时的慌乱喘息形成鲜明对照，脚步立刻变得轻捷昂扬，浑身重新注满希望。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "同在雾夜奔跑，恐惧翻转为奔赴",
+      "line_style": "solid",
+      "from_chapter": 61,
+      "from_pid": "c62-p013",
+      "from_exact": "In a hundred nightmares, she had fled through fog like this, through a haunted country without landmarks, thick with cold cloaking mist, peopled with clutching ghosts and shadows.",
+      "to_chapter": 61,
+      "to_pid": "c62-p030",
+      "to_exact": "But this time she was not running from fear. She was running because Rhett's arms were at the end of the street.",
+      "note": "短短十余段之间，同一场阴冷大雾中的奔跑完成了彻底反转：前半程是被丧亲噩梦追赶的亡命逃窜，结尾则变成知道归宿在哪里的欣喜奔赴。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "梦魇盲奔的终点揭晓：奔向瑞德",
+      "line_style": "solid",
+      "from_chapter": 61,
+      "from_pid": "c62-p018",
+      "from_exact": "\"But where was I running?\"",
+      "to_chapter": 61,
+      "to_pid": "c62-p020",
+      "to_exact": "Home to Rhett!",
+      "note": "逃到桃树街路灯下惊魂初定的一问，在望见山顶整幢亮着灯的大宅后骤然落定——多年来无数次逃亡噩梦所寻找的避风港，原来一直就是瑞德。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 61,
+      "paragraph_id": "c62-p009",
+      "summary_zh": "护身魔咒失灵：在寂静门廊直面双塔崩塌",
+      "note": "斯嘉丽半生逃避痛苦的秘诀“明天再想”在这一刻失效。失去了梅兰妮的真情兜底，又亲手拆穿了阿什利的虚伪脆弱，她终于无处可躲。",
+      "tags": [
+        "魔咒失效",
+        "双塔坍塌"
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "paragraph_id": "c62-p021",
+      "summary_zh": "解开十年噩梦之谜：从失去埃伦到重新寻得庇护",
+      "note": "全书反复出现的浓雾噩梦在此给出心理学答案：斯嘉丽并非铁石心肠，她只是在塔拉失去了作为精神支柱的母亲后，一直在潜意识里寻觅一个能接住自己的大人。",
+      "tags": [
+        "噩梦溯源",
+        "心理觉醒"
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "paragraph_id": "c62-p024",
+      "summary_zh": "迟来的顿悟：十年相伴的切片拼出瑞德的深情",
+      "note": "紧扣前章梅兰妮“善待他”的临终叮嘱，斯嘉丽终于在五个关键历史切片中认出，一直站在阴影里替她遮风挡雨的从来不是阿什利，而是瑞德。",
+      "tags": [
+        "情感反转",
+        "前情呼应"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 61,
+      "title": "第 62 章导读：穿过浓雾，奔向归宿",
+      "note_type": "summary",
+      "content": "### 本章脉络\n强忍失控走出威尔克斯家的屋门后，斯嘉丽独自站在细雨刚歇的黑暗门廊里，第一次发现“明天再想”的护身符彻底失灵。无心面对阿什利与众人哭泣的她独自步行回家，却在漫天浓雾中坠入伴随多年的噩梦——直到爬上桃树街长坡、撞见煤气路灯与山顶灯火通明的自家大宅，她才骤然惊醒自己究竟在奔向何方。\n\n在街边踏脚石上喘息定神的片刻，困扰斯嘉丽十年的浓雾梦魇忽然豁然开朗：她要寻找的避风港从来不是鬼火般冰冷的阿什利，而是一直站在她身后撑住整片天、同样强烈而尘世的瑞德。笃定了这份迟来的爱意，斯嘉丽撩起长裙，满怀希望地跑向家的方向。\n\n### 核心看点\n- **从“逃避”到“清醒”**：梅兰妮之死夺走了斯嘉丽最后一道心理遮蔽，逼她同时清算对挚友的亏欠与对阿什利的十年痴妄。\n- **浓雾噩梦的心理溯源**：自塔拉丧母之夜埋下的失依恐惧，一直把她困在“找不到安稳归处”的梦境里；而真正承接她全部脆弱与野性的，自始至终都是瑞德。\n- **奔跑意象的对称反转**：本章前半段是被无名恐惧追赶的亡命奔逃，结尾则是怀揣笃定与热望的轻快飞奔，一惧一喜之间把全章推向极具感染力的情感高潮。"
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p001",
+      "exact": "There would never again be an afternoon as long as this one. Or as hot. Or as full of lazy insolent flies.",
+      "short_gloss": "修辞点睛：断句阶梯与感官焦躁",
+      "note": "开篇一个绝望的绝对判断，紧接两个逐步收短的残句排比，把漫长酷暑与赶不走的苍蝇直压到读者脸上。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "断句排比",
+        "感官压迫"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "阶梯式短残句（Or as...）",
+            "拟人定语（lazy insolent flies）",
+            "主观时间拉长"
+          ],
+          "plain_rewrite": "This afternoon seemed endlessly long, unbearably hot, and full of bothersome flies.",
+          "why_it_works": "作者故意把一个长并列句拆成句号隔开的三个断片，读起来仿佛气喘吁吁、每一秒都粘连滞重；再以“懒洋洋又嚣张”的拟人形容苍蝇，立刻把产房闷热烦躁的窒息感推到顶点。",
+          "takeaway": "描写酷热与烦躁时，用句号切碎并列短语能制造喘不过气的顿挫节奏。"
+        }
+      },
+      "prefix": "",
+      "suffix": " They swarmed on Melanie",
+      "context_sentence": "There would never again be an afternoon as long as this one. Or as hot. Or as full of lazy insolent flies. They swarmed on Melanie despite the fan Scarlett kept in constant motion."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p001",
+      "exact": "insolent",
+      "short_gloss": "adj. 嚣张无礼的",
+      "note": "原指人傲慢放肆，此处用来形容怎么赶都赶不走、贴着汗湿皮肤打转的苍蝇，极具恼人的拟人色彩。",
+      "sentence_zh": "",
+      "prefix": "hot. Or as full of lazy ",
+      "suffix": " flies. They swarmed on ",
+      "context_sentence": "Or as full of lazy insolent flies."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p001",
+      "exact": "palmetto",
+      "short_gloss": "n. 矮棕榈叶（作扇）",
+      "note": "美国东南沿海常见的矮棕榈；19世纪南方人常将晒干编织的棕榈宽叶当夏扇使用，轻便却要手摇不停。",
+      "sentence_zh": "",
+      "prefix": " from swinging the wide ",
+      "suffix": " leaf. All her efforts s",
+      "context_sentence": "Her arms ached from swinging the wide palmetto leaf."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p001",
+      "exact": "futile",
+      "short_gloss": "adj. 徒劳无功的",
+      "note": "与后句此消彼长的“赶走脸上又爬上脚面”呼应，写出斯嘉丽在酷暑与忙碌中的彻底无力感。",
+      "sentence_zh": "",
+      "prefix": " All her efforts seemed ",
+      "suffix": ", for while she brushed ",
+      "context_sentence": "All her efforts seemed futile, for while she brushed them from Melanie's moist face, they crawled on her clammy feet and legs and made her jerk them weakly and cry: \"Please!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p001",
+      "exact": "clammy",
+      "short_gloss": "adj. 湿冷黏腻的",
+      "note": "精准描绘产妇高热出汗又发虚时皮肤上又湿又黏、泛着凉意的触感。",
+      "sentence_zh": "",
+      "prefix": "ce, they crawled on her ",
+      "suffix": " feet and legs and made ",
+      "context_sentence": "All her efforts seemed futile, for while she brushed them from Melanie's moist face, they crawled on her clammy feet and legs and made her jerk them weakly and cry: \"Please!"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p002",
+      "exact": "semigloom",
+      "short_gloss": "n. 半昏暗，微暗",
+      "note": "前缀 semi-（半）加 gloom（幽暗），既交代拉下遮光帘避暑后的室内光线，也烘托产房压抑氛围。",
+      "sentence_zh": "",
+      "prefix": "The room was in ",
+      "suffix": ", for Scarlett had pulle",
+      "context_sentence": "The room was in semigloom, for Scarlett had pulled down the shades to shut out the heat and brightness."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p002",
+      "exact": "minute",
+      "short_gloss": "adj. 极其微小的",
+      "note": "熟词僻义：作形容词时重音在第二音节（/maɪˈnjuːt/），意为“极微小的”，指窗帘破损处透进针尖般的光斑。",
+      "sentence_zh": "",
+      "prefix": "unlight came in through ",
+      "suffix": " holes in the shades and",
+      "context_sentence": "Pin points of sunlight came in through minute holes in the shades and about the edges."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p002",
+      "exact": "abominably",
+      "short_gloss": "adv. 恶臭难忍地，极糟地",
+      "note": "语气强烈的贬义副词，写尽高温密闭房间里汗臭熏人的生理不适，也暗含斯嘉丽对普里茜的嫌恶。",
+      "sentence_zh": "",
+      "prefix": "ing too, and smelled so ",
+      "suffix": " Scarlett would have sen",
+      "context_sentence": "Prissy was crouched in a corner, sweating too, and smelled so abominably Scarlett would have sent her from the room had she not feared the girl would take to her heels if once out of sight."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p002",
+      "exact": "take to her heels",
+      "short_gloss": "撒腿逃跑，溜之大吉",
+      "note": "固定习语，指脚底抹油开溜；斯嘉丽深知普里茜胆小滑头，一旦支开就绝不会回来帮忙。",
+      "sentence_zh": "",
+      "prefix": "t feared the girl would ",
+      "suffix": " if once out of sight. M",
+      "context_sentence": "Prissy was crouched in a corner, sweating too, and smelled so abominably Scarlett would have sent her from the room had she not feared the girl would take to her heels if once out of sight."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p002",
+      "exact": "Prissy was crouched in a corner, sweating too, and smelled so abominably Scarlett would have sent her from the room had she not feared the girl would take to her heels if once out of sight.",
+      "short_gloss": "结果省略+虚拟倒装+紧缩条件",
+      "note": "句中嵌套三重高密度语法：so abominably 后省略了 that；had she not feared 是省略 if 的与过去/持续假设虚拟倒装；末尾 if once out of sight 又省略了主语与系动词（she were），紧凑推进斯嘉丽进退两难的心理。",
+      "sentence_zh": "",
+      "prefix": "r as the hours went by. ",
+      "suffix": " Melanie lay on the bed ",
+      "context_sentence": "Prissy was crouched in a corner, sweating too, and smelled so abominably Scarlett would have sent her from the room had she not feared the girl would take to her heels if once out of sight. Melanie lay on the bed on a sheet dark with perspiration and splotched with dampness where Scarlett had spilled water."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p002",
+      "exact": "splotched",
+      "short_gloss": "adj. 染成一片片斑渍的",
+      "note": "与前文的 dark with perspiration 并列，细致勾勒床单上汗渍水迹交错的狼藉画面。",
+      "sentence_zh": "",
+      "prefix": "k with perspiration and ",
+      "suffix": " with dampness where Sca",
+      "context_sentence": "Melanie lay on the bed on a sheet dark with perspiration and splotched with dampness where Scarlett had spilled water."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p004",
+      "exact": "wore on",
+      "short_gloss": "（时间）缓缓熬过",
+      "note": "wear on 专指时间、午后等沉重而缓慢地流逝，契合产房里分秒如年的煎熬感。",
+      "sentence_zh": "",
+      "prefix": "As the afternoon ",
+      "suffix": ", Melanie moaned whether",
+      "context_sentence": "As the afternoon wore on, Melanie moaned whether she wanted to be brave or not, and sometimes she screamed."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p005",
+      "exact": "matrons",
+      "short_gloss": "n. 已婚妇人，主妇们",
+      "note": "多指端庄年长的已婚女性；旧时代南方未婚少女与新娘在闺中极少正经获知生育知识，全靠主妇间耳语。",
+      "sentence_zh": "",
+      "prefix": "spered conversations of ",
+      "suffix": " on the subject of child",
+      "context_sentence": "She fervently wished she had paid more attention to the whispered conversations of matrons on the subject of childbirth."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p005",
+      "exact": "in labor",
+      "short_gloss": "在分娩阵痛中，临盆",
+      "note": "熟词僻义：labor 在医学与日常语境中常指产妇“临产阵痛、分娩”，be in labor 即正在生产。",
+      "sentence_zh": "",
+      "prefix": "ies of a friend who was ",
+      "suffix": " for two days and died w",
+      "context_sentence": "She had a vague memory of one of Aunt Pitty's stories of a friend who was in labor for two days and died without ever having the baby."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p006",
+      "exact": "clamped down on",
+      "short_gloss": "死死钳住，猛力攥紧",
+      "note": "原指用铁钳夹紧，此处形容梅兰妮阵痛袭来时爆发的惊人抓力，几乎捏碎斯嘉丽的指骨。",
+      "sentence_zh": "",
+      "prefix": "he pain was bad but she ",
+      "suffix": " it so hard she nearly b",
+      "context_sentence": "At first, Melanie wanted to hold Scarlett's hand when the pain was bad but she clamped down on it so hard she nearly broke the bones."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p006",
+      "exact": "taut",
+      "short_gloss": "adj. 绷紧的，拉直的",
+      "note": "与紧随其后的 slackening 形成一紧一松的动作对比，写活产妇随阵痛起伏拼命拽紧“救命毛巾”的挣扎。",
+      "sentence_zh": "",
+      "prefix": ", straining, pulling it ",
+      "suffix": ", slackening it, tearing",
+      "context_sentence": "Melanie hung onto it as though it were a life line, straining, pulling it taut, slackening it, tearing it."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p006",
+      "exact": "slackening",
+      "short_gloss": "v. 放松，松弛下来",
+      "note": "源自 slack（松弛的），现在分词作伴随状语，与 straining、pulling、tearing 构成一连串剧痛周期动作。",
+      "sentence_zh": "",
+      "prefix": "ining, pulling it taut, ",
+      "suffix": " it, tearing it. Through",
+      "context_sentence": "Melanie hung onto it as though it were a life line, straining, pulling it taut, slackening it, tearing it."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p007",
+      "exact": "writhing",
+      "short_gloss": "v. 剧痛翻滚，扭曲身体",
+      "note": "专指因剧痛或煎熬而蜷缩扭动，比一般的 twisting 更强调难以承受的痛苦。",
+      "sentence_zh": "",
+      "prefix": "he knot and again began ",
+      "suffix": ".",
+      "context_sentence": "Please talk to me,\" she whispered and Scarlett would gabble something until Melanie again gripped the knot and again began writhing."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p008",
+      "exact": "droning",
+      "short_gloss": "adj. 低沉嗡嗡作响的",
+      "note": "把苍蝇单调持续的振翅声听觉化，与热浪、痛楚一同化作让昏暗房间发晕的粘稠介质。",
+      "sentence_zh": "",
+      "prefix": " with heat and pain and ",
+      "suffix": " flies, and time went by",
+      "context_sentence": "The dim room swam with heat and pain and droning flies, and time went by on such dragging feet Scarlett could scarcely remember the morning."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p008",
+      "exact": "She wanted very much to scream every time Melanie did, and only by biting her lips so hard it infuriated her could she restrain herself and drive off hysteria.",
+      "short_gloss": "only状语倒装+嵌套结果",
+      "note": "前半句用 every time 引导时间状语从句（did 替代 scream 避免重复）；后半句将“only + 介词短语 by biting...”提前引发部分倒装（could she restrain...），介词短语中又省略 that 嵌入 so hard [that] it infuriated her，精准呈现她压抑崩溃的生理极限。",
+      "sentence_zh": "",
+      "prefix": "ing place all her life. ",
+      "suffix": "",
+      "context_sentence": "She wanted very much to scream every time Melanie did, and only by biting her lips so hard it infuriated her could she restrain herself and drive off hysteria."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p011",
+      "exact": "hominy",
+      "short_gloss": "n. 碎玉米糊（南方主食）",
+      "note": "美国南方传统主食，以碱水泡脱壳后的玉米粒或粗玉米糁煮成粥糊；亚特兰大围城后期物资匮乏，早饭剩玉米糊已是顶饿口粮。",
+      "sentence_zh": "",
+      "prefix": "o warm up the breakfast ",
+      "suffix": " and feed him. For herse",
+      "context_sentence": "So Scarlett sent Prissy down to warm up the breakfast hominy and feed him."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p012",
+      "exact": "mantel",
+      "short_gloss": "n. 壁炉架",
+      "note": "美式常用拼写（英式亦作 mantelpiece），19世纪中产家庭常将座钟摆放在卧室或客厅壁炉架中央。",
+      "sentence_zh": "",
+      "prefix": "The clock on the ",
+      "suffix": " had stopped and she had",
+      "context_sentence": "The clock on the mantel had stopped and she had no way of telling the time but as the heat in the room lessened and the bright pin points of light grew duller, she pulled the shade aside."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p012",
+      "exact": "broiling",
+      "short_gloss": "adj. 炙烤般酷热的",
+      "note": "本义为“明火烧烤”，作副词/形容词修饰 hot noon，传神写出如置身烤炉般令时间都停滞的烈日。",
+      "sentence_zh": "",
+      "prefix": "magined it would remain ",
+      "suffix": " hot noon forever.",
+      "context_sentence": "Somehow, she had imagined it would remain broiling hot noon forever."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p013",
+      "exact": "sick dropping in her stomach",
+      "short_gloss": "心头猛地一沉发凉",
+      "note": "形象的生理感官表达，指恐惧或绝望袭来时腹中猛然下坠、反胃发虚的瞬间感受。",
+      "sentence_zh": "",
+      "prefix": "n she remembered with a ",
+      "suffix": " how few Confederates th",
+      "context_sentence": "Then she remembered with a sick dropping in her stomach how few Confederates there were and how many men Sherman had and how well fed they were."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p014",
+      "exact": "When twilight came on and Prissy, scurrying like a black wraith, lit a lamp, Melanie became weaker. She began calling for Ashley, over and over, as if in a delirium until the hideous monotony gave Scarlett a fierce desire to smother her voice with a pillow.",
+      "short_gloss": "修辞点睛：暗夜鬼影与黑暗冲动",
+      "note": "用“黑影幽灵”的视觉明喻配“无休止呼唤”的听觉强迫，逼出护理者崩溃边缘最阴暗却真实的瞬间冲动。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "心理张力"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "明暗意象比喻（black wraith）",
+            "叠词听觉轰炸（over and over）",
+            "人性阴影坦白（smother her voice）"
+          ],
+          "plain_rewrite": "At dusk, Prissy hurried around to light a lamp while Melanie grew weaker and kept calling Ashley's name repeatedly until Scarlett could barely stand the noise.",
+          "why_it_works": "暮色降临点亮孤灯时，把黑人女仆比作乱窜的鬼影（wraith）先定下诡谲氛围；随后不直写“吵得烦”，而是借梅兰妮谵妄般的反复呼唤逼出“想拿枕头捂死这声音”的凶狠闪念，毫不粉饰人类在极端高压下的自私与濒临失控。",
+          "takeaway": "写长期照护或高压煎熬时，敢于揭示瞬间闪过的“不道德念头”，人物立刻摆脱圣母套路而显得真实骇人。"
+        }
+      },
+      "prefix": "",
+      "suffix": " Perhaps the doctor woul",
+      "context_sentence": "When twilight came on and Prissy, scurrying like a black wraith, lit a lamp, Melanie became weaker. She began calling for Ashley, over and over, as if in a delirium until the hideous monotony gave Scarlett a fierce desire to smother her voice with a pillow. Perhaps the doctor would come after all."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p014",
+      "exact": "scurrying",
+      "short_gloss": "v. 小步急匆匆窜过",
+      "note": "常用来形容受惊鼠虫或鬼祟身影快速碎步奔走，贴合普里茜慌张又鬼魅的身形。",
+      "sentence_zh": "",
+      "prefix": "ght came on and Prissy, ",
+      "suffix": " like a black wraith, li",
+      "context_sentence": "When twilight came on and Prissy, scurrying like a black wraith, lit a lamp, Melanie became weaker."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p014",
+      "exact": "wraith",
+      "short_gloss": "n. 幽灵，鬼影",
+      "note": "文学高频词，指人死前或黄昏浮现的虚幻鬼影；暮色中点油灯的黑人女仆恍若幽灵晃动。",
+      "sentence_zh": "",
+      "prefix": " scurrying like a black ",
+      "suffix": ", lit a lamp, Melanie be",
+      "context_sentence": "When twilight came on and Prissy, scurrying like a black wraith, lit a lamp, Melanie became weaker."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p017",
+      "exact": "Sont wud",
+      "short_gloss": "方言：传话来说",
+      "note": "19世纪南方非裔方言音变拼写：sont = sent，wud = word，句中 mout = might、sojers = soldiers，再现底层口传战讯的混乱口吻。",
+      "sentence_zh": "",
+      "prefix": "ain' been home all day. ",
+      "suffix": " he mout go off wid de s",
+      "context_sentence": "Sont wud he mout go off wid de sojers."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p017",
+      "exact": "'ceased",
+      "short_gloss": "方言缩略：亡故了",
+      "note": "普里茜略去词首音节 de-，模仿体面人家报告死讯的庄重词汇，带出她既是传噩耗又隐隐自得神气的微妙滑稽感。",
+      "sentence_zh": "",
+      "prefix": " Scarlett, Mist' Phil's ",
+      "suffix": ".\"",
+      "context_sentence": "Miss Scarlett, Mist' Phil's 'ceased.\""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p021",
+      "exact": "Cookie say Miss Meade she washin' him an' fixin ter buhy him fo' de Yankees gits hyah.",
+      "short_gloss": "关键剧情：最后外援彻底断绝",
+      "note": "米德医生随军失联、独子菲尔阵亡待葬，意味着全城最后一家能指望的医疗与长辈依靠彻底坍塌，斯嘉丽只能独自顶住接生。",
+      "sentence_zh": "",
+      "prefix": "Ah din' see Miss Meade. ",
+      "suffix": " Cookie say effen de pai",
+      "context_sentence": "Cookie say Miss Meade she washin' him an' fixin ter buhy him fo' de Yankees gits hyah. Cookie say effen de pain get too bad, jes' you put a knife unner Miss Melly's bed an' it cut de pain in two.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p021",
+      "exact": "put a knife unner Miss Melly's bed",
+      "short_gloss": "民间巫术：床底放刀“切痛”",
+      "note": "19世纪美国南方非裔及部分民间流传的产科迷信，相信在产妇床下暗置铁刀或斧头，能以交感巫术把剧烈阵痛“一劈为二”。",
+      "sentence_zh": "",
+      "prefix": "n get too bad, jes' you ",
+      "suffix": " an' it cut de pain in t",
+      "context_sentence": "Cookie say effen de pain get too bad, jes' you put a knife unner Miss Melly's bed an' it cut de pain in two.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p025",
+      "exact": "undeceived",
+      "short_gloss": "adj. 心里明镜似的",
+      "note": "否定前缀 un- + deceived，形容温顺的梅兰妮虽嘴上顺从，其实一眼就看穿了斯嘉丽强装镇定的善意谎言。",
+      "sentence_zh": "",
+      "prefix": "ing,\" whispered Melanie ",
+      "suffix": " and buried her face in ",
+      "context_sentence": "\"They're coming,\" whispered Melanie undeceived and buried her face in the pillow."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p030",
+      "exact": "banisters",
+      "short_gloss": "n. 楼梯扶手栏杆",
+      "note": "常用复数，指楼梯侧面的扶手及立柱；斯嘉丽靠扶手摸索下楼，活脱脱像失血耗尽的老妪。",
+      "sentence_zh": "",
+      "prefix": "er way, clinging to the ",
+      "suffix": " lest she fall. Her legs",
+      "context_sentence": "Scarlett came down the dark stairs slowly, like an old woman, feeling her way, clinging to the banisters lest she fall."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p030",
+      "exact": "basque",
+      "short_gloss": "n. 女式紧身胸衣",
+      "note": "19世纪维多利亚女装的收腰紧身短上衣，纽扣细密难解；斯嘉丽在门廊解开半排衣襟，象征死里逃生后顾不得矜持的狼狈释放。",
+      "sentence_zh": "",
+      "prefix": "ing hand unbuttoned her ",
+      "suffix": " halfway down her bosom.",
+      "context_sentence": "She sprawled back against a pillar of the porch and with a shaking hand unbuttoned her basque halfway down her bosom."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p031",
+      "exact": "midwifery",
+      "short_gloss": "n. 接生，助产术",
+      "note": "由 midwife（助产婆）加后缀 -ery 构成，此处加上 ignorant 痛斥自己与普里茜一知半解、险些害死梅兰妮的粗暴接生。",
+      "sentence_zh": "",
+      "prefix": "aming pain and ignorant ",
+      "suffix": " that hurt more than it ",
+      "context_sentence": "How could she sleep after that nightmare of screaming pain and ignorant midwifery that hurt more than it helped?"
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p031",
+      "exact": "Her mind was a vacuum; the world was a vacuum; there had been no life before this endless day and there would be none hereafter--only a heavily hot night, only the sound of her hoarse tired breathing, only the sweat trickling coldly from armpit to waist, from hip to knee, clammy, sticky, chilling.",
+      "short_gloss": "修辞点睛：虚空排比与汗迹特写",
+      "note": "先以“真空”抹平一切过往与未来，再用三重 only 把全部世界缩窄成喘息声与身上流动的冷汗，写绝精疲力竭后的麻木感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比递降",
+        "身体感知"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同词复沓（vacuum / vacuum）",
+            "三叠排比（only...）",
+            "三连尾词骤冷（clammy, sticky, chilling）"
+          ],
+          "plain_rewrite": "Her mind felt completely empty, and she was conscious only of the hot night, her heavy breathing, and the cold sweat running down her body.",
+          "why_it_works": "分号把脑海、世界与时间感一层层抽空，破折号后却突然切入极其具体的感官微距——从腋下到腰际、从胯部到膝盖的汗水轨迹，结尾三个短促分词如三滴冷水连落，将劫后虚脱的冰凉触觉钉进读者的皮肤里。",
+          "takeaway": "写人物筋疲力尽到麻木时，先“清空宏观时间”，再“放大微观体感”，反差张力最强。"
+        }
+      },
+      "prefix": " She forgot everything. ",
+      "suffix": "",
+      "context_sentence": "Her mind was a vacuum; the world was a vacuum; there had been no life before this endless day and there would be none hereafter--only a heavily hot night, only the sound of her hoarse tired breathing, only the sweat trickling coldly from armpit to waist, from hip to knee, clammy, sticky, chilling."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p032",
+      "exact": "spasmodic",
+      "short_gloss": "adj. 痉挛般一阵阵的",
+      "note": "来自 spasm（痉挛），形容劫后压抑不住、一抽一抽的干噎哭声，与前文的 loud evenness 形成呼吸节律对比。",
+      "sentence_zh": "",
+      "prefix": "s from loud evenness to ",
+      "suffix": " sobbing but her eyes we",
+      "context_sentence": "She heard her own breath pass from loud evenness to spasmodic sobbing but her eyes were dry and burning as though there would never be tears in them again."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p032",
+      "exact": "drawers",
+      "short_gloss": "n. 旧式女用灯笼衬裤",
+      "note": "熟词僻义：非“抽屉”，在19世纪服饰中指穿在裙撑和衬裙最里面的及膝白色衬裤；把裙子掀到露出衬裤在当年淑女礼仪中堪称奇耻，更反衬斯嘉丽此刻彻底麻木。",
+      "sentence_zh": "",
+      "prefix": "h her skirts up and her ",
+      "suffix": " showing, but she did no",
+      "context_sentence": "She thought dully what Aunt Pitty would say, if she could see her sprawled here on the front porch with her skirts up and her drawers showing, but she did not care."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p035",
+      "exact": "rail",
+      "short_gloss": "v. 厉声斥骂，咆哮数落",
+      "note": "熟词僻义：此处作不及物动词，意为“怒骂、痛斥”（常与 against/at 连用），并非名词“栏杆/铁轨”。",
+      "sentence_zh": "",
+      "prefix": "ed at her, too tired to ",
+      "suffix": ", too tired to upbraid, ",
+      "context_sentence": "From the shadows, Scarlett glared at her, too tired to rail, too tired to upbraid, too tired to enumerate Prissy's offenses--her boastful assumption of experience she didn't possess, her fright, her blundering awkwardness, her utter inefficiency when the emergency was hot, the misplacing of the scissors, the spilling of the basin of water on the bed, the dropping of the new born baby."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p035",
+      "exact": "upbraid",
+      "short_gloss": "v. 严厉责备，申斥",
+      "note": "文学高频动词，与前面的 rail、后面的 enumerate 构成三重“累到懒得算账”的同义递进。",
+      "sentence_zh": "",
+      "prefix": "d to rail, too tired to ",
+      "suffix": ", too tired to enumerate",
+      "context_sentence": "From the shadows, Scarlett glared at her, too tired to rail, too tired to upbraid, too tired to enumerate Prissy's offenses--her boastful assumption of experience she didn't possess, her fright, her blundering awkwardness, her utter inefficiency when the emergency was hot, the misplacing of the scissors, the spilling of the basin of water on the bed, the dropping of the new born baby."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p035",
+      "exact": "From the shadows, Scarlett glared at her, too tired to rail, too tired to upbraid, too tired to enumerate Prissy's offenses--her boastful assumption of experience she didn't possess, her fright, her blundering awkwardness, her utter inefficiency when the emergency was hot, the misplacing of the scissors, the spilling of the basin of water on the bed, the dropping of the new born baby.",
+      "short_gloss": "三重结果结构+七项同位",
+      "note": "主干为 Scarlett glared at her；后接三组并列 too tired to... 作状语；破折号后以七个偏正名词短语和动名词短语作 offenses 的同位语清单，从虚张声势一路落到“摔了新生儿”，把憋在胸口的怒火列成铁证。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": " And now she bragged abo",
+      "context_sentence": "From the shadows, Scarlett glared at her, too tired to rail, too tired to upbraid, too tired to enumerate Prissy's offenses--her boastful assumption of experience she didn't possess, her fright, her blundering awkwardness, her utter inefficiency when the emergency was hot, the misplacing of the scissors, the spilling of the basin of water on the bed, the dropping of the new born baby. And now she bragged about how good she had been."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p037",
+      "exact": "came abreast",
+      "short_gloss": "并排走到齐头处",
+      "note": "航海与行军常用搭配，abreast 表示“并肩、并排”，此处指黑暗中列队撤退的士兵走到宅院门前齐平位置。",
+      "sentence_zh": "",
+      "prefix": "n the darkness. As they ",
+      "suffix": " the house, an indetermi",
+      "context_sentence": "As they came abreast the house, an indeterminate number, passing like shadows, she called to them."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p039",
+      "exact": "disengaged itself",
+      "short_gloss": "从队伍中抽身脱离",
+      "note": "disengage 常指交战双方脱离接触或从群体中脱身；夜色看不清人脸，只见一个“黑影”自行从大团黑影里分出来，画面感极强。",
+      "sentence_zh": "",
+      "prefix": "A shadow ",
+      "suffix": " from the mass and came ",
+      "context_sentence": "A shadow disengaged itself from the mass and came to the gate."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p045",
+      "exact": "merged itself with",
+      "short_gloss": "融入，汇入其中",
+      "note": "与前文 disengaged itself 首尾呼应，士兵如一滴暗影离开又重新融回撤军洪流，强化深夜退兵的幽灵般疏离感。",
+      "sentence_zh": "",
+      "prefix": " The shadow moved away, ",
+      "suffix": " the other shadows and t",
+      "context_sentence": "The shadow moved away, merged itself with the other shadows and the feet tramped off into the darkness."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p045",
+      "exact": "\"The Yankees are coming! The Yankees are coming!\" That was what the rhythm of their feet said, that was what her suddenly bumping heart thudded out with each beat.",
+      "short_gloss": "修辞点睛：足音心跳同频",
+      "note": "把撤军齐步声和惊恐心跳声强行压成同一句口号节拍，将“城将破”的冷酷倒计时直接敲进主人公胸膛。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感节奏",
+        "声画共振"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "叠唱警句（The Yankees are coming!）",
+            "内外节奏同频（feet vs. heart）",
+            "拟声动词（thudded out）"
+          ],
+          "plain_rewrite": "The marching footsteps and her pounding heartbeat both seemed to repeat the warning that the Yankees were coming.",
+          "why_it_works": "先用双呼号定下急促的二拍子重音，接着用两句对称的 That was what... 把外界渐行渐远的皮靴声与体内狂跳的心脏声叠印成同一记鼓点，恐惧不再是抽象念头，而是全身共鸣的物理节拍。",
+          "takeaway": "让环境声响的节奏直接接管人物的心跳或呼吸，能瞬间制造出无法逃遁的压迫感。"
+        }
+      },
+      "prefix": " off into the darkness. ",
+      "suffix": " The Yankees are coming!",
+      "context_sentence": "\"The Yankees are coming! The Yankees are coming!\" That was what the rhythm of their feet said, that was what her suddenly bumping heart thudded out with each beat. The Yankees are coming!"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p045",
+      "exact": "thudded out",
+      "short_gloss": "咚咚闷响着敲出",
+      "note": "拟声词 thud 作动词，指重物撞击般的低沉闷响，写活心脏受惊后沉重捶打胸腔的节奏。",
+      "sentence_zh": "",
+      "prefix": " suddenly bumping heart ",
+      "suffix": " with each beat. The Yan",
+      "context_sentence": "That was what the rhythm of their feet said, that was what her suddenly bumping heart thudded out with each beat."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p046",
+      "exact": "baynits",
+      "short_gloss": "方言：刺刀",
+      "note": "黑人方言拼写，同句 stummicks 即 stomachs；普里茜把战时流传的北军暴行传闻用最直白血腥的口语喊出，瞬间点燃恐慌。",
+      "sentence_zh": "",
+      "prefix": " us all! Dey'll run dey ",
+      "suffix": " in our stummicks! Dey'l",
+      "context_sentence": "Dey'll run dey baynits in our stummicks!"
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p048",
+      "exact": "Suddenly she thought of Rhett Butler and calm dispelled her fears.",
+      "short_gloss": "关键转折：绝境中本能想起瑞特",
+      "note": "所有正统体面的亲友与军队全都指望不上时，斯嘉丽危机时刻脑中浮现的唯一靠山竟是她嘴上“痛恨”的瑞特，点破两人危难相托的深层纽带。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": " Why hadn't she thought ",
+      "context_sentence": "Suddenly she thought of Rhett Butler and calm dispelled her fears. Why hadn't she thought of him this morning when she had been tearing about like a chicken with its head off?"
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p048",
+      "exact": "like a chicken with its head off",
+      "short_gloss": "像无头苍蝇般团团乱转",
+      "note": "生动的美式俗语（字面义“像断了头的鸡一样狂奔”），斯嘉丽自嘲白天慌得毫无章法，却偏偏忘了找最强硬也最有门路的瑞特。",
+      "sentence_zh": "",
+      "prefix": " had been tearing about ",
+      "suffix": "? She hated him, but he ",
+      "context_sentence": "Why hadn't she thought of him this morning when she had been tearing about like a chicken with its head off?"
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p057",
+      "exact": "gumption",
+      "short_gloss": "n. 机灵劲，主见与胆识",
+      "note": "地道口语高频词，指随机应变、敢拿主意的实干魄力，正是斯嘉丽最看重也最恨普里茜全无的品质。",
+      "sentence_zh": "",
+      "prefix": " he is. Haven't you any ",
+      "suffix": "? If he isn't at the hot",
+      "context_sentence": "Haven't you any gumption?"
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p058",
+      "exact": "weah me out wid a cotton stalk",
+      "short_gloss": "南方俚语：拿棉秆狠揍我一顿",
+      "note": "南方黑人方言：wear someone out 指把人狠打教训一顿；秋后枯硬的棉花秸秆常被穷苦人家或父母顺手抽作惩罚孩子的鞭子。",
+      "sentence_zh": "",
+      "prefix": "iss Scarlett, Maw would ",
+      "suffix": ", did Ah go in a bahroom",
+      "context_sentence": "\"Miss Scarlett, Maw would weah me out wid a cotton stalk, did Ah go in a bahroom or a ho' house.\""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p058",
+      "exact": "ho' house",
+      "short_gloss": "方言俚语：妓院",
+      "note": "即 whorehouse 的南方缩音拼写；受过奥哈拉家严格家教的丫鬟，在生死逃难夜仍下意识恐惧踏入酒吧与风月地段。",
+      "sentence_zh": "",
+      "prefix": "Ah go in a bahroom or a ",
+      "suffix": ".\"",
+      "context_sentence": "\"Miss Scarlett, Maw would weah me out wid a cotton stalk, did Ah go in a bahroom or a ho' house.\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p061",
+      "exact": "mouthing",
+      "short_gloss": "v. 嘟囔抱怨，嘴里嘀咕",
+      "note": "熟词作动词，指拖延不前时嘴唇嘟囔着小声抗议，与 shuffling her feet 一起勾勒出普里茜磨蹭抗拒的姿态。",
+      "sentence_zh": "",
+      "prefix": " shuffling her feet and ",
+      "suffix": ", Scarlett gave her anot",
+      "context_sentence": "When Prissy still lingered, shuffling her feet and mouthing, Scarlett gave her another push which nearly sent her headlong down the front steps."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p062",
+      "exact": "sell you down the river",
+      "short_gloss": "把你卖到下游去（最狠出卖）",
+      "note": "著名习语的历史源头：19世纪南方若要把弗吉尼亚或佐治亚的家仆严厉发卖，便顺水卖往密西西比河下游炎热严酷的深南大种植园，死生难还；后引申为“彻底出卖、背叛”。",
+      "sentence_zh": "",
+      "prefix": "\"You'll go or I'll ",
+      "suffix": ". You'll never see your ",
+      "context_sentence": "\"You'll go or I'll sell you down the river."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p062",
+      "exact": "field hand",
+      "short_gloss": "n. 田间苦力农奴",
+      "note": "种植园奴隶体系内等级森严，在宅邸伺候主人的家仆（house servant）地位与待遇远高于烈日下翻土摘棉的大田农奴（field hand），因此这是最致命的恐吓。",
+      "sentence_zh": "",
+      "prefix": "and I'll sell you for a ",
+      "suffix": " too. Hurry!\"",
+      "context_sentence": "You'll never see your mother again or anybody you know and I'll sell you for a field hand too."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 21,
+      "paragraph_id": "c22-p065",
+      "exact": "She heard the patter of Prissy's feet as she broke into a trot, and then the sound died away on the soft earth.",
+      "short_gloss": "修辞点睛：渐行渐寂的听觉留白",
+      "note": "全章以一串轻急跑动声渐次淹没在松软夜土中收束，把孤屋独守的悬念拉得悠长冰凉。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "听觉收束",
+        "留白悬念"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟声渐弱（patter -> died away）",
+            "触觉质感收尾（soft earth）",
+            "视觉让位听觉"
+          ],
+          "plain_rewrite": "She listened to Prissy running away until she could no longer hear her footsteps in the dark.",
+          "why_it_works": "黑暗里看不见人影，作者只留下细碎急促的脚步声（patter）由近及远，最后被夜晚松软的泥地吸走消音；这记静默比任何大喊更显空旷——唯一跑腿的人也消失在夜色里，只剩斯嘉丽守着产妇与婴儿等待未知命运。",
+          "takeaway": "章节结尾以声音“从急促到消逝”收拢镜头，比直白交代结果更有余韵与悬念。"
+        }
+      },
+      "prefix": "",
+      "suffix": "",
+      "context_sentence": "She heard the patter of Prissy's feet as she broke into a trot, and then the sound died away on the soft earth."
+    }
+  ],
+  "links": [
+    {
+      "link_type": "coreference",
+      "label": "善意谎言与残酷实锤的对照",
+      "line_style": "solid",
+      "from_chapter": 21,
+      "from_pid": "c22-p023",
+      "from_exact": "\"No,\" said Scarlett stoutly. \"Prissy's a liar.\"",
+      "to_chapter": 21,
+      "to_pid": "c22-p045",
+      "to_exact": "The Yankees are coming! She had forgotten that.",
+      "note": "暮色产房里，斯嘉丽还强硬斥责普里茜撒谎来稳住梅兰妮，随后又在精疲力竭中暂时遗忘战火；直到夜里听见最后一批撤退士兵的亲口证实，“北军来了”才彻底化作震耳欲聋的心跳现实。",
+      "from_prefix": "",
+      "from_suffix": "",
+      "to_prefix": "",
+      "to_suffix": " Her throat suddenly con"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "从被动干等到冲破礼教求援",
+      "line_style": "solid",
+      "from_chapter": 21,
+      "from_pid": "c22-p004",
+      "from_exact": "Waiting, when for all she knew the Yankees were actually at Five Points.",
+      "to_chapter": 21,
+      "to_pid": "c22-p057",
+      "to_exact": "If he isn't at the hotel, go to the barrooms on Decatur Street and ask for him. Go to Belle Watling's house.",
+      "note": "白昼里斯嘉丽困在产房干等未知厄运，恨不能逃之夭夭；入夜后孤立无援的她迅速完成心理硬壳蜕变，为了找到瑞特救命，不惜打破一切淑女禁忌，指令丫鬟去酒馆与妓院地段找人。",
+      "from_prefix": "uch a long time coming. ",
+      "from_suffix": "",
+      "to_prefix": "ven't you any gumption? ",
+      "to_suffix": " Hunt for him. You fool,"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 21,
+      "paragraph_id": "c22-p005",
+      "summary_zh": "少女无知与重诺压顶：绝望接生的双重焦虑",
+      "note": "曾经沉迷舞会虚荣、不屑旁听已婚妇人闲话的斯嘉丽，此刻第一次痛恨自己的无知。更把她钉在原地的，是对阿什利许下的那句“照顾好梅兰妮”的诺言——既怕梅兰妮挺不过去，又不知如何向生还归来的阿什利交代。",
+      "tags": [
+        "心理压迫",
+        "阿什利之诺"
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "paragraph_id": "c22-p032",
+      "summary_zh": "礼教外壳剥落：门廊上不顾仪态的劫后瘫坐",
+      "note": "撩起裙摆、露出贴身衬裤瘫在门廊台阶上吹夜风——这副若让皮蒂姑妈撞见足以昏厥的失仪模样，此刻却让斯嘉丽觉得“什么都不在乎了”。生死接生的炼狱第一次剥下了她身上的维多利亚淑女束缚。",
+      "tags": [
+        "人物蜕变",
+        "礼教崩解"
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "paragraph_id": "c22-p062",
+      "summary_zh": "狠辣求生本能觉醒：威逼普里茜夜奔寻瑞特",
+      "note": "面对吓呆不肯迈步的普里茜，斯嘉丽直接搬出“卖往密西西比下游做苦力农奴”的终极威胁。这不是娇小姐的任性撒泼，而是认清一切外援断绝后，为保住一屋人性命而爆发出的冷酷果决。",
+      "tags": [
+        "生存意志",
+        "性格硬核化"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 21,
+      "title": "第 22 章导读：暗室炼狱迎新命，孤城午夜托瑞特",
+      "note_type": "summary",
+      "content": "### 本章脉络\n整章完全压缩在皮蒂姑妈宅邸的闷热卧室与黑暗门廊之间，时间从酷热难耐的午后一直熬到撤军之夜。斯嘉丽与一问三不知、只顾吹牛和发抖的普里茜被困在室内，陪着梅兰妮度过漫长而凶险的临盆阵痛。\n\n黄昏时分普里茜跑去米德家求援，带回的却是毁灭性的消息：米德医生随部队下落不明，小儿子菲尔阵亡，米德太太正赶在北军进城前草草收殓儿子。孤立无援之下，斯嘉丽硬着头皮熬过一场噩梦般的接生，保住了梅兰妮和一个如小猫般啼哭的男婴。然而她刚瘫倒在门廊喘息片刻，就听见门外道路传来最后一批南方兵悄悄撤离亚特兰大的脚步声——城已成空城。惊恐之际，她忽然想到全城唯一不怕北军又有马车的瑞特·巴特勒，立刻撕破一切体面顾忌，狠心连推带吓把普里茜赶进夜色去寻瑞特。\n\n### 核心看点\n- **密闭空间的极端心理写实**：从苍蝇嗡鸣、汗湿床单、掐断手指般的握力，到劫后大脑一片“真空”只感冷汗滑落，作者用近乎窒息的生理细节写活了战争大背景下的私人煎熬。\n- **体面旧世界的彻底崩塌**：菲尔之死切断了邻里长辈的庇护网，斯嘉丽自己在门廊掀裙解衣、又派丫鬟闯酒馆与风月地段找人，标志着她已亲手抛弃旧南方的淑女规训。\n- **危难本能与瑞特的特殊位置**：平时自诩痛恨的投机分子，偏偏成了绝境里第一个带给她镇定感的人，这一念之转直接决定了全书接下来的逃亡走向。"
+    }
+  ],
+  "verification": {
+    "total_raw": 58,
+    "verified_count": 58,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "21": 56
+    }
+  }
+}

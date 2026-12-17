@@ -1,0 +1,1167 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p001",
+      "exact": "concocted",
+      "short_gloss": "v. 凑合调制，拼凑做出",
+      "note": "常带“东拼西凑”的意味，这里写嬷嬷只能用玉米粉、干越橘和高粱糖浆勉强做出战时粗陋甜点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p001",
+      "exact": "huckleberries",
+      "short_gloss": "n. 越橘果（北美野生浆果）",
+      "note": "美洲南方常见的野生酸甜浆果，战时物资匮乏，晒干后用来替代昂贵干果做布丁甜品。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p001",
+      "exact": "sorghum",
+      "short_gloss": "n. 高粱糖浆（战时蔗糖代用品）",
+      "note": "由于北军封锁导致白糖断供，南方家庭普遍用甜高粱熬制深色糖浆来调味，风味粗粝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p001",
+      "exact": "glee",
+      "short_gloss": "n. 雀跃，由衷的欢喜",
+      "note": "多指像孩子般藏不住的快活，与下文陡然降临的北军警报形成鲜明反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p002",
+      "exact": "chitlins",
+      "short_gloss": "n. 炸猪大肠（南方黑人传统菜）",
+      "note": "源自 chitterlings 的南方黑人口语拼写；杀猪季里主家吃肉，猪下水则是仆役最盼望的美味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p005",
+      "exact": "hollerin'",
+      "short_gloss": "v. 大声呼喊（方言略音）",
+      "note": "hollering 去掉词尾 g 的南方口语写法，透出波克听出远处喊声不对劲时的紧绷神经。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p006",
+      "exact": "thudding",
+      "short_gloss": "v. 发出沉闷急促的咚咚声",
+      "note": "拟声动词，贴切模拟马蹄踏在秋日硬土路上由远及近的闷响。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p006",
+      "exact": "On the crisp autumn air came clear the sound of horse's hooves, thudding as swiftly as a frightened heart, and a woman's voice, high pitched, screaming: \"Scarlett! Scarlett!\"",
+      "short_gloss": "修辞点睛：倒装造势与惊心比喻",
+      "note": "介词短语前置倒装先把听觉悬念拉满，再将狂奔的马蹄比作受惊狂跳的心脏，瞬间把寒秋午后的宁静撕裂。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "倒装聚焦"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "听觉先导",
+            "比喻惊心",
+            "全倒装节奏"
+          ],
+          "plain_rewrite": "In the crisp autumn air, they clearly heard fast hoofbeats and a woman screaming Scarlett's name.",
+          "why_it_works": "平铺写法只交代“听见马蹄和尖叫”；原句将 `On the crisp autumn air` 置于句首并倒装 `came clear`，让声音先于人影撞入室内，再用 `as swiftly as a frightened heart` 将马蹄声直接接通人类恐慌的心跳。",
+          "takeaway": "写突发危机逼近时，先用环境介词短语倒装延迟主语出场，并用人体生理反应作喻，代入感会成倍放大。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p007",
+      "exact": "pell-mell",
+      "short_gloss": "adv. 慌乱地，一窝蜂地",
+      "note": "叠韵拟态词，生动写出全家人听见呼救后推开椅子、拥向大门的混乱急迫。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p007",
+      "exact": "lathered",
+      "short_gloss": "adj. 狂奔后浑身汗沫的",
+      "note": "马匹剧烈奔驰后汗水会起白泡沫，这一词无需交代路程就点明萨莉一路拼命狂奔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p007",
+      "exact": "draw rein",
+      "short_gloss": "勒马停步",
+      "note": "骑术常用表达，指拉紧缰绳让马停下；萨莉连停马的时间都没有，可见敌军近在咫尺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p007",
+      "exact": "Now, as they all rushed pell-mell to crowd the front door, they saw her coming up the drive like the wind on a lathered horse, her hair streaming behind her, her bonnet dangling by its ribbons.",
+      "short_gloss": "长句：从句+双独立主格",
+      "note": "`as` 引导众人的仓惶动作作铺垫，主句 `saw her coming...` 抓拍飞驰身影，句末连用 `her hair streaming...` 与 `her bonnet dangling...` 两个独立主格作特写，画面感极强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p009",
+      "exact": "sawed savagely",
+      "short_gloss": "猛力来回拉扯（马嚼子）",
+      "note": "`saw` 在骑马语境中指像拉锯一样左右急扯缰绳以逼停失控或狂奔的坐骑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p009",
+      "exact": "swerve",
+      "short_gloss": "v. 猛然转向，急拐避开",
+      "note": "指高速行进中突然偏离方向，差点冲上台阶的战马在最后一秒被硬生生掰转。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p009",
+      "exact": "quarters",
+      "short_gloss": "n. 奴隶木屋区（劳工居所）",
+      "note": "南方种植园常见专词，常与 `cabin` 连用，指远离主宅成排修建的奴隶住处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p013",
+      "exact": "hitched",
+      "short_gloss": "adj. 拴好套牢的（马匹）",
+      "note": "指马已经套上鞍具、系在拴马柱上待命，这也让下文梅兰妮能立刻翻身上马。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p013",
+      "exact": "litter",
+      "short_gloss": "n. 一窝（同胎幼畜）",
+      "note": "除“垃圾”外，作动物名词特指母猪、母犬等一次产下的一整窝崽子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p013",
+      "exact": "setting hens",
+      "short_gloss": "n. 正在孵蛋的抱窝母鸡",
+      "note": "美国南方农家口语用法（标准书面多作 sitting hen），指伏在窝里孵蛋、关系来年鸡群香火的母鸡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p013",
+      "exact": "yams",
+      "short_gloss": "n. 美洲红薯，甘薯",
+      "note": "美国南部民众习惯将橙肉甜甘薯称为 `yams`，是塔拉劫后撑过寒冬的核心口粮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p014",
+      "exact": "tidings",
+      "short_gloss": "n. 消息，坏音信（偏书面）",
+      "note": "带有庄重甚至古雅色彩的复数名词，形容萨莉带来的噩耗像惊雷般砸在众人头上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p017",
+      "exact": "huddled",
+      "short_gloss": "v. 惊恐地挤作一团",
+      "note": "既写物理上缩在门口的动作，也精准传达仆人们无处可逃的慌乱心境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p017",
+      "exact": "ashen",
+      "short_gloss": "adj. 灰白无血色的",
+      "note": "极度恐惧让深色皮肤失去光泽、泛出死灰般的质感，写实感极强。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p021",
+      "exact": "bluecoats",
+      "short_gloss": "n. 蓝衣兵（北军士兵）",
+      "note": "南北战争时期南方对身穿深蓝军服的联邦军士兵的俗称（相对南军的灰衣军服）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p021",
+      "exact": "wavering",
+      "short_gloss": "adj. 恍惚游移的，神智不稳的",
+      "note": "杰拉尔德丧妻后神智时清时糊，若再见北军上门，仅存的一线清醒可能彻底崩溃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p021",
+      "exact": "wrung her hands",
+      "short_gloss": "焦虑绝望地绞紧双手",
+      "note": "`wring`（拧、绞）的过去式；一贯强硬的斯佳丽在多重夹击下也难得露出无助动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p022",
+      "exact": "scurrying",
+      "short_gloss": "adj. 仓惶急奔的，乱窜的",
+      "note": "原多指小动物受惊后碎步快跑，这里把楼上楼下慌乱逃窜的脚步声写得一片嘈杂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p024",
+      "exact": "clapped her heels",
+      "short_gloss": "猛夹马腹（催马急行）",
+      "note": "指骑手用力把双脚后跟磕向马腹两侧，督促马匹立刻起跑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p026",
+      "exact": "pommel",
+      "short_gloss": "n. 马鞍前桥（鞍头突起处）",
+      "note": "骑手上下马时手扶借力的马鞍前部隆起部分，梅兰妮刚抓住鞍头准备跳下来救儿子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p029",
+      "exact": "straddling",
+      "short_gloss": "v. 两腿跨骑（在马背上）",
+      "note": "19世纪南方淑女必须用侧鞍（sidesaddle）优雅骑马；温顺守礼的梅兰妮竟然跨骑飞奔，在斯佳丽眼中简直破天荒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p029",
+      "exact": "split-oak baskets",
+      "short_gloss": "n. 劈栎木条编成的农家大筐",
+      "note": "将白栎木劈成韧性极强的薄木条编织的传统南方农筐，结实耐用，通常用来盛棉花或粮食。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p029",
+      "exact": "querulously",
+      "short_gloss": "adv. 委屈抱怨地，唠叨地",
+      "note": "源自 `querulous`（爱发牢骚的），精准写出神智倒退的老父亲被管家强行拽走时的执拗无力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p030",
+      "exact": "strident",
+      "short_gloss": "adj. 尖声刺耳的，高亢急躁的",
+      "note": "形容声音高亢、带着紧迫威严，嬷嬷哪怕逃命也要把家规嗓门端得死死的。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p030",
+      "exact": "shoats",
+      "short_gloss": "n. 刚断奶的小猪仔",
+      "note": "美国南方农业词汇，特指一岁以内的半大猪崽，体积尚小还能夹在腋下抱进沼泽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p030",
+      "exact": "lattices",
+      "short_gloss": "n. 木格栅（屋底通风栏）",
+      "note": "南方老宅多架空防潮，地板下方围一圈交叉木条栅栏，正好被斯佳丽拿来权当猪圈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p032",
+      "exact": "solitaire ring",
+      "short_gloss": "n. 单颗宝石戒指（蓝宝婚戒）",
+      "note": "`solitaire` 原指单颗镶嵌宝石；这是第一任丈夫查尔斯送给她的订婚蓝宝石戒指。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p032",
+      "exact": "earbobs",
+      "short_gloss": "n. 耳坠，悬垂耳环",
+      "note": "美国南部方言词，指垂挂式耳环；这里是杰拉尔德当年送给艾伦的结婚石榴石耳坠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p032",
+      "exact": "basque",
+      "short_gloss": "n. 紧身束腰女式短上衣",
+      "note": "19世纪常见女装款式，剪裁贴合胸腰曲线，所以钱包若塞在怀里会立刻鼓出轮廓露馅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p036",
+      "exact": "waddling",
+      "short_gloss": "v. 摇摇摆摆地快走",
+      "note": "通常形容鸭子或胖人左右摇晃的步态；身材丰腴的嬷嬷左右胳膊各夹一头小猪跑过棉田，既滑稽又见忠勇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p036",
+      "exact": "stumping",
+      "short_gloss": "v. 迈着僵硬沉重的步子走",
+      "note": "动词 `stump` 指像木桩一样顿地硬走，配合挥舞拐杖写尽杰拉尔德老迈失神的状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p039",
+      "exact": "penned up",
+      "short_gloss": "被围困住，堵在里面出不来",
+      "note": "`pen` 作动词意为“圈禁牲口”；大母猪反而咬伤普里西把她堵在了房子底下，狼狈又解气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p039",
+      "exact": "trinkets",
+      "short_gloss": "n. 小件首饰，零碎珠宝",
+      "note": "指小巧值钱但不算大型重器的小件饰品（手镯、胸针、肖像盒等），后文都被北军士官搜走。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p040",
+      "exact": "set up a wail",
+      "short_gloss": "突然放声大哭起来",
+      "note": "`set up` 在此意为“发出（喊叫、哭声）”，婴儿小博刚离开怀抱就扯开嗓子号哭。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p040",
+      "exact": "threshing",
+      "short_gloss": "adj. 乱蹬乱踢的，扑腾的",
+      "note": "由“打谷脱粒”（thresh）引申为像打谷子般猛烈乱踢挥舞，常见于 `thrash` 的变体拼写。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p043",
+      "exact": "banisters",
+      "short_gloss": "n. 楼梯扶手栏杆",
+      "note": "楼上走廊俯瞰大厅的木栏杆，吓破胆的小韦德正像小兽一样缩在栏杆边被人遗忘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p045",
+      "exact": "hampered",
+      "short_gloss": "v. 妨碍，拖曳绊住",
+      "note": "指行动受到外力牵绊而迟滞，韦德死拽裙摆让她每下级台阶都格外艰难。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p045",
+      "exact": "Turn me loose",
+      "short_gloss": "放开我，松手（南部口语）",
+      "note": "美国南部地道日常口语，相当于标准英语的 `Let go of me`，语气更急切生硬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p046",
+      "exact": "awry",
+      "short_gloss": "adv. 歪斜地，东倒西歪地",
+      "note": "众人刚才急忙离席逃命，餐厅椅子全被推得歪七扭八，盘中还剩残羹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p046",
+      "exact": "rag rugs",
+      "short_gloss": "n. 手工碎布条编织地毯",
+      "note": "将旧衣物裁成布条手工编织或勾织的地毯，是南方主妇持家俭朴与手巧的象征，也是后文救火的武器。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p046",
+      "exact": "All the homely, well-loved articles of furniture seemed to whisper: \"Good-by! Good-by!\"",
+      "short_gloss": "修辞点睛：旧物拟人低语告别",
+      "note": "不直写她有多舍不得家产，而让一屋熟悉温暖的旧家具开口轻声道别，瞬间击穿她奔逃的决心。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人",
+        "恋家情结"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人倾诉",
+            "以物寄情",
+            "细节留白"
+          ],
+          "plain_rewrite": "Looking at all the familiar old furniture made her feel like she was leaving her home forever.",
+          "why_it_works": "普通写法只做心理概括；原句用 `homely, well-loved` 先赋予家具家人般的体温，再借 `whisper: \"Good-by! Good-by!\"` 把千丝万缕的成长记忆外化为一声轻唤，比直接哭诉更有穿透力。",
+          "takeaway": "写人与空间或旧物的依恋时，不妨让物体主动发出声音告别，读者会立刻共情主体的不舍。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p049",
+      "exact": "He told them they'd have to burn you over his head. Then, they'll burn you over my head for I can't leave you either. You're all I've got left.",
+      "short_gloss": "转折点：立誓与塔拉共存亡",
+      "note": "面对随时会被付之一炬的老宅，斯佳丽决定留下迎接北军——她真正接过了父亲“死守土地与家园”的衣钵，完成了从避难者到塔拉主人的精神加冕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p050",
+      "exact": "congealed",
+      "short_gloss": "adj. 凝结冻硬的，冷硬麻木的",
+      "note": "原指液体冷却凝结（如油脂、血液），用来形容情绪在绝境中彻底冻结后的奇异镇定。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p050",
+      "exact": "bridle bits",
+      "short_gloss": "n. 马勒嚼子（金属马口铁）",
+      "note": "套在战马口中的金属件，与马刀鞘碰撞出叮当清脆却令人毛骨悚然的骑兵逼近声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p050",
+      "exact": "scabbards",
+      "short_gloss": "n. 军刀鞘，剑鞘",
+      "note": "骑兵马刀在金属鞘内晃动撞击发出的铿锵声，是南方平民闻之色变的入侵信号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p050",
+      "exact": "With the decision, some of her fear fell away and there remained only a congealed feeling in her breast, as if all hope and fear had frozen.",
+      "short_gloss": "修辞点睛：绝境后情感冰封",
+      "note": "把“不再害怕”写成“恐惧与希望一并冻结成块”，避开俗套的英勇口号，反而写出破釜沉舟后森冷沉静的真实心理。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "隐喻",
+        "心理刻画"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "触觉隐喻",
+            "冷峻抒情",
+            "反高潮心理"
+          ],
+          "plain_rewrite": "Once she made up her mind, she stopped being afraid and felt completely numb inside.",
+          "why_it_works": "“麻木”一词太过抽象扁平；原句先让恐惧 `fell away`（剥落），再用 `congealed`（凝固）与 `frozen` 形成冷硬的质地叠加——当希望和恐惧同时冻住，人在悬崖边反而站得稳如磐石。",
+          "takeaway": "写极度紧张后的反常镇定，可以用“液体凝冻”等物理质感来具象化情绪的零度状态。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p052",
+      "exact": "appalled",
+      "short_gloss": "adj. 骇然的，惊痛交加的",
+      "note": "程度深于 `shocked`，连心肠日渐冷硬的斯佳丽都被儿子眼神里的绝望狠狠刺痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p053",
+      "exact": "convulsion",
+      "short_gloss": "n. 惊厥抽搐（极度惊恐）",
+      "note": "医学词汇，指突发剧烈痉挛；斯佳丽宁死也不愿让北军在孩子身上看到半分怯懦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p053",
+      "exact": "passel",
+      "short_gloss": "n. 一伙，一群（南方方言）",
+      "note": "由 `parcel` 音变而来的美国南部乡土口语，常带轻蔑意味，此处用来压低北军的气焰、给儿子壮胆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p052",
+      "exact": "At the change in her tone, the boy looked up and Scarlett was appalled at the look in his eyes, like a baby rabbit in a trap.",
+      "short_gloss": "修辞点睛：战火下的幼兽意象",
+      "note": "母亲突然软下来的声音反而印证了灭顶之灾，孩子眼底像“落入捕兽夹的幼兔”般无声待宰，令人心碎。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动物明喻",
+        "铁血柔情"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "弱小意象",
+            "反差震慑",
+            "眼神特写"
+          ],
+          "plain_rewrite": "Hearing her gentle voice, the boy looked up with a terrified, helpless expression that shocked Scarlett.",
+          "why_it_works": "“terrified, helpless”只是贴标签；`a baby rabbit in a trap` 瞬间勾出茸毛颤抖、无处可逃的画面——甚至无需写男孩哭喊，就让读者直观感到他以为大难临头的死寂恐惧。",
+          "takeaway": "刻画弱者在强敌压境下的无助时，选用“困兽/幼禽”类具体意象比抽象形容词更有共情杀伤力。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p055",
+      "exact": "Home Guard",
+      "short_gloss": "n. 地方自卫民兵",
+      "note": "内战后期南方青壮年几乎战死或在前线，后方只剩白发老人与少年组成的地方民兵，无力阻挡舍曼大军。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p056",
+      "exact": "swath",
+      "short_gloss": "n. 狭长地带，焦土掠过区",
+      "note": "原指镰刀割麦扫出的一条窄带；舍曼大军实行焦土政策，在佐治亚州硬生生烧出八十英里宽的焦土带。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p056",
+      "exact": "Here lay the fertile state, dotted with plantations, sheltering the women and children, the very old and the negroes.",
+      "short_gloss": "句式盒：全倒装+双分词定语",
+      "note": "主干为 `Here lay the fertile state` 的地点副词完全倒装，随后并用过去分词短语 `dotted with...` 与现在分词短语 `sheltering...` 交代这片富饶土地上全是无力抵抗的妇孺老弱，与后文的烧杀掠夺形成强烈历史反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p057",
+      "exact": "upholstery",
+      "short_gloss": "n. 家具软垫包面与填充物",
+      "note": "指沙发、扶手椅的布面及内部软垫，北军士兵用刺刀和匕首划破家具搜刮暗藏财宝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p057",
+      "exact": "Impotent rage",
+      "short_gloss": "n. 无力反抗的憋屈狂怒",
+      "note": "`impotent`（无力阻止的）精准点出她只能袖手旁观的耻辱感，却也奇异地压倒了恐惧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p058",
+      "exact": "bow-legged",
+      "short_gloss": "adj. 罗圈腿的，O型腿的",
+      "note": "长期骑马的骑兵常见特征，三言两语勾勒出这名北军老兵油滑粗鄙的外形。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p058",
+      "exact": "grizzled",
+      "short_gloss": "adj. 须发灰白夹杂的",
+      "note": "形容灰白相间、饱经风霜的毛发，暗示他早已是个久经沙场、老练油滑的军士。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p058",
+      "exact": "wad",
+      "short_gloss": "n. 一团（嚼烟烟草）",
+      "note": "旧时士兵习惯把嚼烟叶揉成一团含在腮帮里，边嚼边四处乱吐烟汁，极显粗野。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p060",
+      "exact": "rapacious",
+      "short_gloss": "adj. 贪婪掠夺的，像抢食的",
+      "note": "常用于形容强盗或猛禽般的贪得无厌，写这群士兵扑在地上争抢首饰的丑态入木三分。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p060",
+      "exact": "She had forgotten the trinkets she had intended to hide and, with a sneer which she hoped was as eloquent as that pictured on Grandma Robillard's face, she flung the articles to the floor and almost enjoyed the rapacious scramble that ensued.",
+      "short_gloss": "修辞点睛：高傲冷笑下的心理反制",
+      "note": "把被抢夺的屈辱化作贵族式俯视——借外祖母画像的冷笑为盾，看着匪兵像野狗般趴地抢夺，反而在精神上夺回上风。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人物弧光",
+        "场景反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "家族意象呼应",
+            "动作羞辱",
+            "心理主客倒置"
+          ],
+          "plain_rewrite": "She threw the jewelry on the floor with a proud sneer and felt pleased watching the soldiers fight over it.",
+          "why_it_works": "原句借 `as eloquent as that pictured on Grandma Robillard's face` 接通前面楼梯口的肖像伏笔，用无声的 `sneer` 与猛甩的 `flung` 形成居高临下的傲慢，让 `almost enjoyed` 显出斯佳丽骨子里那股不服输的泼辣。",
+          "takeaway": "让人物在被迫妥协时用轻蔑动作把施舍感抛给对方，能瞬间完成强者与弱者的尊严反转。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p067",
+      "exact": "squawks",
+      "short_gloss": "n. （家禽受惊时的）嘎嘎哀鸣",
+      "note": "拟声词，与下文鸡鸭鹅的叫声交织，听觉上还原院子里被洗劫一空的惨状。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p068",
+      "exact": "boiled about",
+      "short_gloss": "像沸水般四处翻涌喧闹",
+      "note": "把大厅里四处乱窜、大喊大叫的北军比作滚沸翻腾的开水，动态感和压迫感十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p068",
+      "exact": "lumbering",
+      "short_gloss": "v. 沉重笨拙地挪步走下",
+      "note": "暗示士兵们浑身挂满抢来的赃物，下楼时脚步沉重摇晃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p068",
+      "exact": "But when a squad of bearded men came lumbering down the steps, laden with an assortment of stolen articles and she saw Charles' sword in the hands of one, she did cry out.",
+      "short_gloss": "长句：并列从句+插入+强调谓语",
+      "note": "`when` 引导两个并列事件（匪兵下楼、她看见佩剑），中间插入 `laden with...` 描绘满载赃物，最后主句用助动词 `did` 强调前文一直死忍不发的她终于破防惊呼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p072",
+      "exact": "impudently",
+      "short_gloss": "adv. 放肆轻佻地，厚颜地",
+      "note": "源自 `impudent`（无礼傲慢的），刻画小兵仗着抢到金柄佩剑而得意忘形的嘴脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p075",
+      "exact": "Bub",
+      "short_gloss": "n. 小子，小兄弟（美式口语）",
+      "note": "年长男性或上级对年轻小伙子的随口称呼，军士用这声称呼瞬间摆出压一头的长官架势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p076",
+      "exact": "hilt",
+      "short_gloss": "n. 剑柄，刀把",
+      "note": "冷兵器专词，这把佩剑因纯金打造的剑柄而引起小兵死盯着不放的贪欲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p078",
+      "exact": "deciphered",
+      "short_gloss": "v. 辨认识读（花体铭文）",
+      "note": "原指破译密码，这里指老军士对着阳光逐字辨认剑柄上刻着的花体铭文。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p078",
+      "exact": "Gallantry",
+      "short_gloss": "n. 战场英勇，忠勇勋绩",
+      "note": "军事勋奖用语，指面对敌火表现出的非凡胆识（常用于嘉奖铭文 `For Gallantry`）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p078",
+      "exact": "\"'To Colonel William R. Hamilton,'\" he deciphered. \"'From His Staff. For Gallantry. Buena Vista. 1847.'\"",
+      "short_gloss": "转折点：美墨战争荣光保住遗剑",
+      "note": "昔日老兵在“布埃纳维斯塔战役”共同的战争记忆面前起敬，斯佳丽趁机奉承一句“Captain”巧妙保下韦德的传家剑；但这一退让也彻底激怒了失宝的小兵，埋下厨房纵火的直接祸根。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p081",
+      "exact": "tyke",
+      "short_gloss": "n. 小家伙，小娃儿",
+      "note": "口语指顽皮惹人疼的小男孩，显示这名老军士在看到佩剑铭文后态度已悄然软化。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p091",
+      "exact": "Paul Revere",
+      "short_gloss": "典故：保罗·里维尔（报信人）",
+      "note": "美国独立战争著名人物，曾连夜骑马奔驰向各处民兵报警“英军来了”；北军用这个典故调侃刚刚策马飞报的萨莉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p092",
+      "exact": "pickin's",
+      "short_gloss": "n. 挑剩的油水，微薄战利品",
+      "note": "pickings 的口语略音，`You got the pickin's` 意为“好货色（首饰）全被军士你挑走啦”，流露手下士兵的心有不甘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p093",
+      "exact": "smokehouse",
+      "short_gloss": "n. 熏肉房（庄园藏宝旧址）",
+      "note": "传统南方庄园用来熏制腌肉的小砖木屋；战时南方人常把银器埋在熏肉房土地下，北军显然对此经验老到。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p098",
+      "exact": "for a fac'",
+      "short_gloss": "说实在的，确实（略音）",
+      "note": "for a fact 的口语吞音拼写，士兵望着空空如也的庄园忍不住感叹一声，却不知9月刚被自家大军洗劫过一次。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p101",
+      "exact": "fancy work",
+      "short_gloss": "n. 精致刺绣活，闺秀女红",
+      "note": "特指有教养的南方贵妇在闲暇时做的刺绣、蕾丝等手工针线活，此刻金顶针沦落敌手，成了整章最刺痛斯佳丽的一幕。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p104",
+      "exact": "rigid as a pointer",
+      "short_gloss": "像猎犬锁定猎物般全身僵直",
+      "note": "`pointer` 指嗅到猎物后瞬间定住身形、用鼻尖朝向目标的指示猎犬；精准捕捉她忽然嗅到异样浓烟的警觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p105",
+      "exact": "reeled",
+      "short_gloss": "v. 被浓烟呛得踉跄退回",
+      "note": "形容遭受重击或眩晕后脚步不稳、摇晃后退，写出厨房内浓烟呛人的窒息强度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p106",
+      "exact": "tinder-dry",
+      "short_gloss": "adj. 像火绒般干透易燃的",
+      "note": "老宅的松木地板经年干透，一点火星落上去就会瞬间猛烈窜烧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p106",
+      "exact": "spewing",
+      "short_gloss": "v. 猛烈喷吐出（火舌）",
+      "note": "常指火山或水管猛烈向外喷吐，这里用来写干燥木板反常地向四周泼洒烈焰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p106",
+      "exact": "Someone had scattered the blazing logs in the open fireplace across the whole room and the tinder-dry pine floor was sucking in the flames and spewing them up like water.",
+      "short_gloss": "修辞点睛：活物吞吐火焰",
+      "note": "把干松木地板写得像口渴的活物般猛“吸”进火苗，又反过来像水流般向外“喷涌”，将火势蔓延的恐怖动感写活。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟物动态",
+        "反常通感"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动词反差",
+            "水火互喻",
+            "空间压迫"
+          ],
+          "plain_rewrite": "Someone had spread burning logs all over the room, and the dry pine floor caught fire quickly.",
+          "why_it_works": "`caught fire quickly` 毫无画面；原句用 `sucking in` 和 `spewing them up` 一吸一吐两个生理动作赋予木地板生命，再用 `like water` 以流体比火，瞬间让火势显出不可遏制的淹没感。",
+          "takeaway": "描写自然灾害或失控景象时，可以用对立物质（如水与火）的流动动作做隐喻，极具视觉冲击。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p111",
+      "exact": "soused",
+      "short_gloss": "v. 把……猛地浸入水中浸透",
+      "note": "比 `soaked` 动作更急促粗暴，写出她来不及细浸、抓起布毯端头往饮水桶里猛按的慌急。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p111",
+      "exact": "writhed",
+      "short_gloss": "v. 扭曲蠕动，蜿蜒翻腾",
+      "note": "常用在蛇类爬行或人痛苦翻滚，紧扣前文的 `fiery snakes`，让火线宛如成群活蛇乱窜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p111",
+      "exact": "The flames raced ever beyond her, toward the walls of the covered runway, fiery snakes that writhed and leaped and, exhaustion sweeping her, she knew that it was hopeless.",
+      "short_gloss": "修辞点睛：火蛇与绝望节奏",
+      "note": "同位语 `fiery snakes` 将火舌与蛇的扭动合二为一，后接独立主格 `exhaustion sweeping her`，把力竭认命的一瞬推到顶点。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "隐喻",
+        "节奏陡转"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "意象变形",
+            "同位语扩张",
+            "独立主格收束"
+          ],
+          "plain_rewrite": "The fire kept spreading toward the passageway walls, and she felt too exhausted to stop it.",
+          "why_it_works": "前半句用 `raced`, `writhed`, `leaped` 连续三个急促动词追赶读者的呼吸，但就在此时插入慢速裹挟感的 `exhaustion sweeping her`，一动一瘫之间把孤身救火的绝望压得喘不过气。",
+          "takeaway": "动作高潮即将崩盘时，先用一串动态动词推高节奏，再用独立主格切入身体虚脱感，情绪坠落极具戏剧张力。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p112",
+      "exact": "She saw her staggering, heard her coughing, caught a lightning-flash glimpse of her set white face and eyes narrow to slits against the smoke, saw her small body curving back and forth as she swung her rug up and down.",
+      "short_gloss": "句式盒：四连感官+伴随从句",
+      "note": "全句以 `She saw... heard... caught... saw...` 四个并列动作构成快剪蒙太奇，借宾补 `staggering / coughing / curving` 配合 `as` 时间从句，在浓烟一明一灭间定格梅兰妮纤瘦却拼命的救火剪影。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p115",
+      "exact": "hiccoughing",
+      "short_gloss": "n. 哭后一抽一抽地打嗝",
+      "note": "`hiccuping` 的传统拼写；听见儿子哭过头后打嗝的熟悉声音，斯佳丽悬着的心才落回实处。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p115",
+      "exact": "singed",
+      "short_gloss": "adj. 被火燎焦卷曲的",
+      "note": "特指毛发、布边等表面被火焰轻微烧焦但未彻底烧毁，见证了两人刚才离死亡多近。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p115",
+      "exact": "smut",
+      "short_gloss": "n. 烟灰，黑煤烟",
+      "note": "此处的古老常用义为煤烟灰迹（注意不要与现代口语里的“下流黄腔”混淆），将梅兰妮抹成大花脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p117",
+      "exact": "minstrel show",
+      "short_gloss": "n. 黑脸滑稽歌舞秀",
+      "note": "19世纪美国极流行的喜剧表演形式，白人演员会涂黑脸庞扮演夸张搞笑的“台角丑角”（end man）；梅兰妮机智自嘲把劫后惨状化作玩笑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p117",
+      "exact": "equably",
+      "short_gloss": "adv. 平和从容地",
+      "note": "来自 `equable`（性情平稳的），面对斯佳丽带刺的打趣，刚从火场救出她的梅兰妮笑得从容大度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p121",
+      "exact": "lilt",
+      "short_gloss": "n. 轻快悦耳的语调",
+      "note": "形容声音里天然带出的欢愉节奏，在万物尽毁的废墟之上显得不可思议又极具感染力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p122",
+      "exact": "peal on peal",
+      "short_gloss": "一串又一串（连绵不断的笑声）",
+      "note": "`peal` 原指钟声齐鸣或雷声轰响，形容梅兰妮发现尿布里的钱包后发出清脆连绵、毫无歇斯底里的笑声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p122",
+      "exact": "mirth",
+      "short_gloss": "n. 由衷的欢笑，爽朗的愉悦",
+      "note": "偏文学的经典名词，强调发自肺腑的纯真笑意，与劫后重压下的崩溃形成强烈治愈感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p124",
+      "exact": "balm",
+      "short_gloss": "n. 抚慰心灵的良药，安慰",
+      "note": "原指止痛芳香油膏，常比喻温暖话语给疲惫精神带来的疗愈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p124",
+      "exact": "comradeship",
+      "short_gloss": "n. 患难与共的袍泽情谊",
+      "note": "不再是礼节性的妯娌客套，而是并肩搏命后结成的真正战友之情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p124",
+      "exact": "Scarlett permitted the embrace because she was too tired to struggle, because the words of praise brought balm to her spirit and because, in the dark smoke-filled kitchen, there had been born a greater respect for her sister-in-law, a closer feeling of comradeship.",
+      "short_gloss": "转折点：火场结盟重塑妯娌关系",
+      "note": "三个 `because` 排比层层推进：从身体的疲惫妥协，到灵魂的被肯定，最终升华为“共同上过战场”般的敬重与结盟，彻底改写了二人日后的情感底色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 26,
+      "paragraph_id": "c27-p125",
+      "exact": "grudgingly",
+      "short_gloss": "adv. 勉强不情愿地承认",
+      "note": "精准保留斯佳丽嘴硬心服的真实性格——即便经历生死相托，她的认可依然带着熟悉的傲气，绝不肉麻。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "小兵狠话成真：从口头报复到厨房纵火",
+      "line_style": "solid",
+      "from_chapter": 26,
+      "from_pid": "c27-p087",
+      "from_exact": "\"By God, I'll give these damn Rebels something to remember me by,\" shouted the private finally",
+      "to_chapter": 26,
+      "to_pid": "c27-p108",
+      "to_exact": "This was what that little wretch meant when he said he'd give me something to remember him by!",
+      "note": "第87段小兵因金柄佩剑被军士判还而怒吼放狠话；当时斯佳丽以为北军只烧了棉屋就要撤离，直到第108段厨房蹿出火蛇，她才惊觉那句狠话正是纵火预告。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "尿布藏金首尾呼应：急中生智化作劫后笑声",
+      "line_style": "solid",
+      "from_chapter": 26,
+      "from_pid": "c27-p040",
+      "from_exact": "What better hiding place could there be than a baby's diaper? She quickly turned him over, pulled up his dress and thrust the wallet down the diaper next to his backside.",
+      "to_chapter": 26,
+      "to_pid": "c27-p122",
+      "to_exact": "She thrust a suddenly frightened hand down the baby's back and brought up the wallet.",
+      "note": "第40段生死关头把钱袋与钻戒塞进婴儿尿布，成功骗过搜身老兵；第122段梅兰妮换尿布时摸出这笔救命巨款，把整章的窒息紧张瞬间化作畅快大笑。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "危机见真章：从暗自期盼到火场盖棺定论",
+      "line_style": "dashed",
+      "from_chapter": 26,
+      "from_pid": "c27-p034",
+      "from_exact": "Melly was worth three of the others.",
+      "to_chapter": 26,
+      "to_pid": "c27-p125",
+      "to_exact": "\"I'll say this for her,\" she thought grudgingly, \"she's always there when you need her.\"",
+      "note": "敌兵未至时斯佳丽慌乱中便下意识觉得“一个梅兰妮顶三个姐妹”；历经冲进火场相救后，这一判断在章末沉淀为她对梅兰妮一生最笃定的评价。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Colonel William R. Hamilton",
+      "entity_type": "Character",
+      "summary": "梅兰妮与查尔斯的已故父亲，生前曾参加美墨战争并立下战功；刻有他名字的金柄荣誉佩剑意外赢得了北军军士的敬意，保住了小韦德的传家宝。",
+      "first_paragraph_id": "c27-p078"
+    },
+    {
+      "name": "Buena Vista",
+      "entity_type": "Location",
+      "summary": "布埃纳维斯塔（墨西哥北部战场），1847年美墨战争激战之地；佩剑铭文提及此役，意外唤醒北军军士昔日并肩作战的回忆。",
+      "first_paragraph_id": "c27-p078"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 26,
+      "paragraph_id": "c27-p046",
+      "summary_zh": "塔拉客厅的无声告别：斯佳丽拒绝弃家逃亡的根源",
+      "note": "楼梯转角俯瞰一楼的镜头把母亲办公室、餐桌残席、手工布毯与外祖母画像连成一道不可割舍的精神血脉——正是这股对根基的眷恋，让她在下一秒推翻逃跑念头，独自留下直面北军。",
+      "tags": [
+        "空间记忆",
+        "人物抉择"
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "paragraph_id": "c27-p055",
+      "summary_zh": "历史广角与私人视角切换：焦土行军压向塔拉",
+      "note": "第55—56段罕见地拉高镜头俯瞰舍曼大军横扫佐治亚州八十英里焦土，随即一转写回斯佳丽眼中“这纯粹是针对我个人的恶意侵犯”，用宏观史笔反衬女主角极度个人化的求生本能。",
+      "tags": [
+        "战争背景",
+        "视角切换"
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "paragraph_id": "c27-p112",
+      "summary_zh": "浓烟救火场：柔弱表象下的钢骨梅兰妮",
+      "note": "本段堪称全章最高光动作戏：一向温顺弱小的梅兰妮不仅骑马藏好牲畜赶回，更独自踹开浓烟厨房、挥毯扑火，并在发现斯佳丽后背着火时果断一击把她打倒扑灭，展现惊人魄力。",
+      "tags": [
+        "人物高光",
+        "动作群像"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 26,
+      "title": "第 27 章导读：北军复临塔拉，火场淬炼生死盟友",
+      "note_type": "summary",
+      "content": "### 时代与场景坐标\n- **时间**：1864年11月中旬正午（萨莉·方丹骑马飞报，舍曼大军正从亚特兰大向萨凡纳推进，实施著名的“向大海进军”焦土战略）。\n- **地点**：塔拉庄园主宅门厅、楼梯转角、奴隶木屋区及起火的厨房。\n\n### 本章四幕推进\n1. **惊变藏宝与分兵突围（p001–p042）**：刚盼来第一场秋寒准备杀猪过冬，萨莉便狂奔报信北军再至。斯佳丽一秒接管指挥，让众人携猪、牛、老父往沼泽避难，自己匆忙把钱袋与蓝宝钻戒藏进小博的尿布中。\n2. **诀别失败与死守老宅（p043–p054）**：正要抱娃逃出大厅时，楼梯口的旧家具与艾伦遗物无声挽留。斯佳丽瞬间下定决心——父亲说过死也要烧在头顶，她同样一步不退，把吓僵的小韦德护在裙摆后独自迎敌。\n3. **周旋匪兵与保剑埋祸（p055–p103）**：北军翻箱倒柜抢走饰品、牲口与艾伦的金顶针，又放火烧毁木屋里辛苦摘下的棉花。唯独查尔斯的佩剑因刻有父亲汉密尔顿上校在1847年布埃纳维斯塔战役的战功铭文，赢得老军士网开一面；但失算的小兵怀恨在心，临走前丢下狠话。\n4. **浴火搏斗与妯娌结盟（p104–p125）**：厨房浓烟骤起，斯佳丽孤身扑火几近昏厥，全靠及时赶回的梅兰妮冲入火场并肩挥毯扑灭，甚至果断击倒后背着火的斯佳丽。劫后后廊相拥、从尿布翻出钱袋引发的一阵纯真欢笑，终于在两人之间铸成超越嫉妒的战友情谊。\n\n### 阅读小贴士\n注意对比本章“两把火”与“两个女人”：第一把火烧光了农奴木屋里赖以缴税的棉花（物质根基重创），第二把火险些吞噬主宅却淬炼出斯佳丽与梅兰妮之间的真正联结；阅读时可留意作者如何用极简的感官词汇（如马蹄、烟味、尿布、碎布毯）把生死惊险拉回柴米油盐的日常质感。"
+    }
+  ]
+}

@@ -1,0 +1,1191 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p001",
+      "exact": "pervasive",
+      "short_gloss": "adj. 弥漫的，遍布的",
+      "note": "形容1864年初笼罩全南方的阴郁与沮丧如寒雨冷风般无孔不入。",
+      "sentence_zh": "",
+      "prefix": " wild winds, clouded by ",
+      "suffix": " gloom and depression. I",
+      "context_sentence": "January and February of 1864 passed, full of cold rains and wild winds, clouded by pervasive gloom and depression."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p001",
+      "exact": "caved",
+      "short_gloss": "v. 塌陷，崩溃（防线失守）",
+      "note": "原指矿井或地面坍塌，此处喻指邦联中部防线在惨败后全线崩溃。",
+      "sentence_zh": "",
+      "prefix": "f the Southern line had ",
+      "suffix": ". After hard fighting, n",
+      "context_sentence": "In addition to the defeats at Gettysburg and Vicksburg, the center of the Southern line had caved."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p001",
+      "exact": "find a silver lining in the cloud",
+      "short_gloss": "idiom. 在逆境中寻得一线亮色",
+      "note": "源自“乌云背后总有银边”的谚语，指南方人在连遭败绩后仍竭力寻找一丝安慰。",
+      "sentence_zh": "",
+      "prefix": " but people could still ",
+      "suffix": ". For one thing, the Yan",
+      "context_sentence": "True, grim determination had taken the place of high-hearted hopes, but people could still find a silver lining in the cloud."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p001",
+      "exact": "repulsed",
+      "short_gloss": "v. 击退，逼退（进攻）",
+      "note": "军事高频词，指前一年九月北军企图乘胜南下佐治亚时遭到迎头痛击。",
+      "sentence_zh": "",
+      "prefix": "ankees had been stoutly ",
+      "suffix": " in September when they ",
+      "context_sentence": "For one thing, the Yankees had been stoutly repulsed in September when they had tried to follow up their victories in Tennessee by an advance into Georgia."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p003",
+      "exact": "corps",
+      "short_gloss": "n. （陆军）军，兵团",
+      "note": "军事编制词（单复同形，读音中 p 与 s 均不发音），指朗斯特里特将军率领的整支兵团。",
+      "sentence_zh": "",
+      "prefix": "e, General Longstreet's ",
+      "suffix": " had been rushed to the ",
+      "context_sentence": "Over the railroads that led down from Virginia to Atlanta and then northward to Tennessee, General Longstreet's corps had been rushed to the scene of the battle."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p003",
+      "exact": "rolling stock",
+      "short_gloss": "n. （铁路）机车车辆总称",
+      "note": "铁路专有集合名词，囊括全东南部所能征调的一切火车头与车厢。",
+      "sentence_zh": "",
+      "prefix": "d and all the available ",
+      "suffix": " in the Southeast had be",
+      "context_sentence": "Along the entire route of several hundred miles, the tracks had been cleared and all the available rolling stock in the Southeast had been assembled for the movement."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p004",
+      "exact": "box cars",
+      "short_gloss": "n. 棚车，有篷货运车厢",
+      "note": "南北战争时期兵力吃紧，士兵不得不挤在原本拉货的密闭闷罐车厢里星夜驰援前线。",
+      "sentence_zh": "",
+      "prefix": "our, passenger coaches, ",
+      "suffix": ", flat cars, filled with",
+      "context_sentence": "Atlanta had watched while train after train rolled through the town, hour after hour, passenger coaches, box cars, flat cars, filled with shouting men."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p004",
+      "exact": "supply trains",
+      "short_gloss": "n. 军需补给辎重车队",
+      "note": "熟词僻义：此处的 train 并非“火车”，而是与马匹、救护马车并列的“马拉辎重补给队”。",
+      "sentence_zh": "",
+      "prefix": "r horses, ambulances or ",
+      "suffix": " and, without waiting fo",
+      "context_sentence": "They had come without food or sleep, without their horses, ambulances or supply trains and, without waiting for the rest, they had leaped from the trains and into the battle."
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p004",
+      "exact": "They had come without food or sleep, without their horses, ambulances or supply trains and, without waiting for the rest, they had leaped from the trains and into the battle.",
+      "short_gloss": "长句：三重 without 紧凑递进",
+      "note": "连用三个 without 短语先写轻装急行军的狼狈与神速，再以 leaped from the trains and into the battle 收束，用词极简却把孤注一掷的战场张力拉满。",
+      "sentence_zh": "",
+      "prefix": "lled with shouting men. ",
+      "suffix": " And the Yankees had bee",
+      "context_sentence": "They had come without food or sleep, without their horses, ambulances or supply trains and, without waiting for the rest, they had leaped from the trains and into the battle. And the Yankees had been driven out of Georgia, back into Tennessee."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p005",
+      "exact": "feat",
+      "short_gloss": "n. 壮举，惊人功绩",
+      "note": "指依靠铁路网完成跨州大调兵这一整个战争中最令人称奇的后勤奇迹。",
+      "sentence_zh": "",
+      "prefix": "It was the greatest ",
+      "suffix": " of the war, and Atlanta",
+      "context_sentence": "It was the greatest feat of the war, and Atlanta took pride and personal satisfaction in the thought that its railroads had made the victory possible."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p006",
+      "exact": "slaughtered",
+      "short_gloss": "v. 屠戮，白白断送性命",
+      "note": "在南方人眼中，格兰特是不惜拿士兵性命去硬换胜利的“屠夫”。",
+      "sentence_zh": "",
+      "prefix": "ot care how many men he ",
+      "suffix": " for a victory, but vict",
+      "context_sentence": "Grant was a butcher who did not care how many men he slaughtered for a victory, but victory he would have."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p006",
+      "exact": "risen to prominence",
+      "short_gloss": "idiom. 崭露头角，声名鹊起",
+      "note": "书面惯用表达，指谢尔曼在田纳西及西部战事中逐步崛起为北军核心将领。",
+      "sentence_zh": "",
+      "prefix": " and more often. He had ",
+      "suffix": " in the campaigns in Ten",
+      "context_sentence": "He had risen to prominence in the campaigns in Tennessee and the West, and his reputation as a determined and ruthless fighter was growing."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p006",
+      "exact": "ruthless",
+      "short_gloss": "adj. 冷酷无情的，狠辣果决的",
+      "note": "修饰谢尔曼毫不手软的作战声名，也为后来佐治亚即将面临的战火埋下不祥底色。",
+      "sentence_zh": "",
+      "prefix": "ion as a determined and ",
+      "suffix": " fighter was growing.",
+      "context_sentence": "He had risen to prominence in the campaigns in Tennessee and the West, and his reputation as a determined and ruthless fighter was growing."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p007",
+      "exact": "dragging out",
+      "short_gloss": "v. 拖延，没完没了地耗下去",
+      "note": "短语动词用进行时态，精准传达战事陷入消耗战泥潭的窒息感。",
+      "sentence_zh": "",
+      "prefix": "avered. But the war was ",
+      "suffix": " so long. There were so ",
+      "context_sentence": "But the war was dragging out so long."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p007",
+      "exact": "maimed",
+      "short_gloss": "v./adj. 重伤致残（的）",
+      "note": "常与 for life 搭配，比单纯的 wounded 更显战争在肉体上留下的永久残缺。",
+      "sentence_zh": "",
+      "prefix": "ad, so many wounded and ",
+      "suffix": " for life, so many widow",
+      "context_sentence": "There were so many dead, so many wounded and maimed for life, so many widowed, so many orphaned."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p008",
+      "exact": "denunciation",
+      "short_gloss": "n. 公开痛斥，严厉抨击",
+      "note": "正式名词，指多家报纸毫不留情地发文指责戴维斯总统及其战争方略。",
+      "sentence_zh": "",
+      "prefix": "were outspoken in their ",
+      "suffix": " of President Davis hims",
+      "context_sentence": "Many newspapers were outspoken in their denunciation of President Davis himself and the manner in which he prosecuted the war."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p008",
+      "exact": "prosecuted",
+      "short_gloss": "v. 推进，主持进行（战争）",
+      "note": "熟词僻义：并非“起诉”，在正式文体中 prosecute a war 指统筹并推进战事。",
+      "sentence_zh": "",
+      "prefix": " the manner in which he ",
+      "suffix": " the war. There were dis",
+      "context_sentence": "Many newspapers were outspoken in their denunciation of President Davis himself and the manner in which he prosecuted the war."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p008",
+      "exact": "dissensions",
+      "short_gloss": "n. 内讧，派系分歧",
+      "note": "指邦联内阁内部互相掣肘、难以弥合的权力裂痕。",
+      "sentence_zh": "",
+      "prefix": "ted the war. There were ",
+      "suffix": " within the Confederate ",
+      "context_sentence": "There were dissensions within the Confederate cabinet, disagreements between President Davis and his generals."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p008",
+      "exact": "ordnance",
+      "short_gloss": "n. 军械，重武器及弹药",
+      "note": "军需专词（注意拼写无 i，区别于 ordinance“法令”），与药品并列体现前线补给见底。",
+      "sentence_zh": "",
+      "prefix": "r the army were scarce, ",
+      "suffix": " supplies and drugs were",
+      "context_sentence": "Shoes and clothing for the army were scarce, ordnance supplies and drugs were scarcer."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p008",
+      "exact": "state militia",
+      "short_gloss": "n. 州民兵（各州自保武装）",
+      "note": "体现邦联体制的致命内伤：各州州长以“州权”为由扣留本州民兵与军械，拒绝调往中央主力战场。",
+      "sentence_zh": "",
+      "prefix": ", were refusing to send ",
+      "suffix": " troops and arms out of ",
+      "context_sentence": "Worst of all, some of the state governors, Governor Brown of Georgia among them, were refusing to send state militia troops and arms out of their borders."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p009",
+      "exact": "prohibitive",
+      "short_gloss": "adj. 贵得令人望而却步的",
+      "note": "熟词僻义：经济语境中不表“禁止性的”，而指物价高到普通人根本无力问津。",
+      "sentence_zh": "",
+      "prefix": " all, had risen to such ",
+      "suffix": " prices that Atlanta lad",
+      "context_sentence": "Warm clothing, when it was obtainable at all, had risen to such prohibitive prices that Atlanta ladies were lining their old dresses with rags and reinforcing them with newspapers to keep out the wind."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p009",
+      "exact": "gaiters",
+      "short_gloss": "n. 护踝短靴，布面鞋套",
+      "note": "19世纪常见女式高帮护踝鞋；皮革断绝后，贵妇们竟只能用旧毛披肩、碎地毯配木底来缝制。",
+      "sentence_zh": "",
+      "prefix": "eather. Ladies now wore ",
+      "suffix": " made of their old wool ",
+      "context_sentence": "Ladies now wore gaiters made of their old wool shawls and cut-up carpets."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p010",
+      "exact": "state of siege",
+      "short_gloss": "n. 围困状态，全面封锁",
+      "note": "军事与政治用语，指北方炮艇把整个南方海岸线死死围住、令其孤立无援。",
+      "sentence_zh": "",
+      "prefix": " the South in a virtual ",
+      "suffix": ", though many did not re",
+      "context_sentence": "The truth was that the North was holding the South in a virtual state of siege, though many did not realize it."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p011",
+      "exact": "gin house",
+      "short_gloss": "n. 轧棉坊（脱籽加工棚）",
+      "note": "南方棉花种植园的核心工坊；棉花轧好却运不出海，堆在棚下形同废纸。",
+      "sentence_zh": "",
+      "prefix": "under the shed near the ",
+      "suffix": " at Tara, but little goo",
+      "context_sentence": "Gerald O'Hara had three years' crops of cotton stored under the shed near the gin house at Tara, but little good it did him."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p012",
+      "exact": "in the same fix",
+      "short_gloss": "idiom. 陷入同样的窘境",
+      "note": "口语化的地道短语，此处指整个南方的棉花种植园主都面对同样无解的死局。",
+      "sentence_zh": "",
+      "prefix": "he cotton planters were ",
+      "suffix": ". With the blockade clos",
+      "context_sentence": "Throughout the South, most of the cotton planters were in the same fix."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p012",
+      "exact": "money crop",
+      "short_gloss": "n. 经济作物，创汇作物",
+      "note": "南方农庄经济命脉：只种用来换现金的单一作物棉花，工业日用品却全赖英美输入。",
+      "sentence_zh": "",
+      "prefix": " way to get the South's ",
+      "suffix": " to its market in Englan",
+      "context_sentence": "With the blockade closing tighter and tighter, there was no way to get the South's money crop to its market in England, no way to bring in the necessaries which cotton money had brought in years gone by."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p012",
+      "exact": "necessaries",
+      "short_gloss": "n. 日用必需品",
+      "note": "较古雅的复数名词用法（现代多用 necessities），指过去靠卖棉换来的各类基本生活物资。",
+      "sentence_zh": "",
+      "prefix": " no way to bring in the ",
+      "suffix": " which cotton money had ",
+      "context_sentence": "With the blockade closing tighter and tighter, there was no way to get the South's money crop to its market in England, no way to bring in the necessaries which cotton money had brought in years gone by."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p013",
+      "exact": "made to order",
+      "short_gloss": "idiom. 量身定制，正中下怀",
+      "note": "喻指物资匮乏与恶性通胀的乱世局势简直就是为投机奸商“量身打造”的温床。",
+      "sentence_zh": "",
+      "prefix": "It was a situation ",
+      "suffix": " for speculators and pro",
+      "context_sentence": "It was a situation made to order for speculators and profiteers, and men were not lacking to take advantage of it."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p013",
+      "exact": "venomous",
+      "short_gloss": "adj. 恶毒的，充满恨意的",
+      "note": "本义“有毒液的”，此处形容民间对囤积居奇者的咒骂越来越咬牙切齿。",
+      "sentence_zh": "",
+      "prefix": "rs grew louder and more ",
+      "suffix": ". In those early days of",
+      "context_sentence": "As food and clothing grew scarcer and prices rose higher and higher, the public outcry against the speculators grew louder and more venomous."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p013",
+      "exact": "scathing",
+      "short_gloss": "adj. 尖锐痛斥的，猛烈抨击的",
+      "note": "多与 criticism / editorials 连用，指报纸社论把投机客骂作吸血蝗虫与秃鹫。",
+      "sentence_zh": "",
+      "prefix": "ened that did not carry ",
+      "suffix": " editorials denouncing t",
+      "context_sentence": "In those early days of 1864, no newspaper could be opened that did not carry scathing editorials denouncing the speculators as vultures and bloodsucking leeches and calling upon the government to put them down with a hard hand."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p013",
+      "exact": "harried",
+      "short_gloss": "v. 被逼得焦头烂额，困窘不堪",
+      "note": "准确刻画邦联政府在军事、财政与舆论多线危机下无暇肃清投机的窘态。",
+      "sentence_zh": "",
+      "prefix": " for the government was ",
+      "suffix": " by many things.",
+      "context_sentence": "The government did its best, but the efforts came to nothing, for the government was harried by many things."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p014",
+      "exact": "hazardous",
+      "short_gloss": "adj. 风险极大的，九死一生的",
+      "note": "指闯关走私的风险已高到令精明的瑞德果断卖船退场、改行倒卖粮食。",
+      "sentence_zh": "",
+      "prefix": "hen blockading grew too ",
+      "suffix": ", and he was now openly ",
+      "context_sentence": "He had sold his boats when blockading grew too hazardous, and he was now openly engaged in food speculation."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p015",
+      "exact": "tribulations",
+      "short_gloss": "n. 磨难，深重苦难",
+      "note": "与 trials 并列组成常见双词叠韵搭配，烘托战时百姓承受的种种艰辛。",
+      "sentence_zh": "",
+      "prefix": "of all these trials and ",
+      "suffix": ", Atlanta's ten thousand",
+      "context_sentence": "In spite of all these trials and tribulations, Atlanta's ten thousand population had grown to double that number during the war."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p015",
+      "exact": "From time immemorial",
+      "short_gloss": "idiom. 自古以来，自远古起",
+      "note": "正式书面套语，强调沿海老城在南方商业与文化版图上的传统霸主地位。",
+      "sentence_zh": "",
+      "prefix": " to Atlanta's prestige. ",
+      "suffix": ", the coast cities had d",
+      "context_sentence": "From time immemorial, the coast cities had dominated the South, commercially and otherwise."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p015",
+      "exact": "Atlanta, the heart of the Confederacy, was still beating full and strong, the railroads that were its arteries throbbing with the never-ending flow of men, munitions and supplies.",
+      "short_gloss": "修辞点睛：城市化身的生命搏动",
+      "note": "把亚特兰大与铁路网比作奔涌供血的心脏与动脉，写出战火中内陆枢纽反倒勃兴的奇观。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人体隐喻",
+        "动态意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "系统隐喻",
+            "独立主格节奏",
+            "拟人化搏动"
+          ],
+          "plain_rewrite": "Atlanta had become the vital center of the Confederacy, with its railroads constantly transporting soldiers, weapons, and supplies.",
+          "why_it_works": "先用同位语把亚特兰大定格为“心脏”，再用独立主格结构把铁路延展为“动脉”，beating 与 throbbing 两个连续的搏动分词让冰冷的钢铁运输线活出了血肉脉搏，也衬出它“不可或缺却随时可能中箭”的战略宿命。",
+          "takeaway": "描写枢纽城市或交通网络时，可用“器官+体液循环”的系统隐喻取代枯燥的数据铺陈。"
+        }
+      },
+      "prefix": "as a result of the war. ",
+      "suffix": "",
+      "context_sentence": "Atlanta, the heart of the Confederacy, was still beating full and strong, the railroads that were its arteries throbbing with the never-ending flow of men, munitions and supplies."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p016",
+      "exact": "avowal",
+      "short_gloss": "n. 坦白表白，公开承认",
+      "note": "书面词，指思嘉把阿什利临别时那绝望的一瞥当成胜过千言万语的“爱情宣言”。",
+      "sentence_zh": "",
+      "prefix": " which was more open an ",
+      "suffix": " than any words could be",
+      "context_sentence": "seen that despairing look on his face which was more open an avowal than any words could be?"
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p016",
+      "exact": "Had she not felt the start of Ashley's heart when her arms went round his neck? seen that despairing look on his face which was more open an avowal than any words could be?",
+      "short_gloss": "长句：倒装反问与省略平行",
+      "note": "首句采用 Had she not felt... 的书面修辞疑问倒装句，次句省略主助动词 Had she not 直接以 seen 衔接，再用 more open an avowal 强调“无需言语的表白”，把思嘉沉浸在自我确信中的狂喜步步推高。",
+      "sentence_zh": "",
+      "prefix": " she had been in years. ",
+      "suffix": " He loved her. She was s",
+      "context_sentence": "Had she not felt the start of Ashley's heart when her arms went round his neck? seen that despairing look on his face which was more open an avowal than any words could be? He loved her."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p018",
+      "exact": "dart",
+      "short_gloss": "n. 骤然刺来的一阵（恐惧）",
+      "note": "本义“飞镖/猛冲”，这里把一闪而过的不安比作扎进心头的细针。",
+      "sentence_zh": "",
+      "prefix": "he thought with a small ",
+      "suffix": " of fear: \"What then?\" B",
+      "context_sentence": "Sometimes she thought with a small dart of fear: \"What then?\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p019",
+      "exact": "staunch",
+      "short_gloss": "adj. 虔诚坚定的，忠贞不渝的",
+      "note": "常用于形容信仰、党派或立场，突显埃伦和杰拉尔德作为天主教徒在离婚问题上绝无通融的底线。",
+      "sentence_zh": "",
+      "prefix": "; and Ellen and Gerald, ",
+      "suffix": " Catholics that they wer",
+      "context_sentence": "But then, a divorce was unthinkable; and Ellen and Gerald, staunch Catholics that they were, would never permit her to marry a divorced man."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p019",
+      "exact": "under the ban",
+      "short_gloss": "idiom. 遭到禁绝，被放逐排斥",
+      "note": "指离婚者在当时的教会戒律与南方上流社交圈中皆被视为“不可接触的禁忌”。",
+      "sentence_zh": "",
+      "prefix": "l! Divorced people were ",
+      "suffix": " not only of the Church ",
+      "context_sentence": "Divorced people were under the ban not only of the Church but of society."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p021",
+      "exact": "hideous",
+      "short_gloss": "adj. 骇人的，极其惨重的",
+      "note": "在思嘉自私的情感视角下，梅兰妮怀孕的消息竟被形容为一场“狰狞的打击”。",
+      "sentence_zh": "",
+      "prefix": "g everyone indoors, the ",
+      "suffix": " blow fell. Melanie, her",
+      "context_sentence": "Then, when the sleets of March were keeping everyone indoors, the hideous blow fell."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p021",
+      "exact": "ducked",
+      "short_gloss": "v. 害羞地低垂（脑袋）",
+      "note": "极其传神的动词，写出梅兰妮谈起有孕时既骄傲又羞怯的少女情态。",
+      "sentence_zh": "",
+      "prefix": "ning with joy, her head ",
+      "suffix": " with embarrassed pride,",
+      "context_sentence": "Melanie, her eyes shining with joy, her head ducked with embarrassed pride, told her she was going to have a baby."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p021",
+      "exact": "Melanie, her eyes shining with joy, her head ducked with embarrassed pride, told her she was going to have a baby.",
+      "short_gloss": "转折：梅兰妮怀孕粉碎思嘉幻想",
+      "note": "全章第一重急转：思嘉正沉溺在“阿什利只爱自己、战后必会离婚相守”的幻梦中，梅兰妮毫无防备的喜讯瞬间戳破了她的自我欺骗。",
+      "sentence_zh": "",
+      "prefix": " the hideous blow fell. ",
+      "suffix": "",
+      "context_sentence": "Melanie, her eyes shining with joy, her head ducked with embarrassed pride, told her she was going to have a baby."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p024",
+      "exact": "Then there suddenly leaped to her mind the closed door of Melanie's bedroom and a knifelike pain went through her, a pain as fierce as though Ashley had been her own husband and had been unfaithful to her.",
+      "short_gloss": "修辞点睛：闭门意象与被背叛幻觉",
+      "note": "用“紧闭的卧室门”这一具象画面代替露骨心理描写，把思嘉荒诞却真实的“正室被背叛感”写得令人刺痛。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "具象细节",
+        "心理反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "倒装突现意象",
+            "触觉比喻",
+            "荒诞类比"
+          ],
+          "plain_rewrite": "She suddenly pictured Melanie's closed bedroom door and felt an intense pain of betrayal, even though Ashley was not her husband.",
+          "why_it_works": "主语 the closed door 被倒装到动词 leaped 之后，像一道闪回镜头猛然撞进脑海；紧接着用 knifelike pain 与同位语重复 a pain as fierce as though... 放大醋意，不动声色地暴露出思嘉在占有欲面前的盲目与悖谬。",
+          "takeaway": "写人物隐秘的嫉妒或创伤，不妨用一个突然闪回的“物件/空间镜头”取代直接的心理独白。"
+        }
+      },
+      "prefix": "alization did not come. ",
+      "suffix": " A baby. Ashley's baby. ",
+      "context_sentence": "Then there suddenly leaped to her mind the closed door of Melanie's bedroom and a knifelike pain went through her, a pain as fierce as though Ashley had been her own husband and had been unfaithful to her. A baby."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p025",
+      "exact": "rattled on",
+      "short_gloss": "v. 兴冲冲地说个没完",
+      "note": "与下一秒思嘉几乎哭喊出声的崩溃形成冷暖对照：梅兰妮越天真欣喜，思嘉越如坐针毡。",
+      "sentence_zh": "",
+      "prefix": "'re surprised,\" Melanie ",
+      "suffix": ", breathlessly. \"And isn",
+      "context_sentence": "\"I know you're surprised,\" Melanie rattled on, breathlessly."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p025",
+      "exact": "caught at",
+      "short_gloss": "v. 一把扶住，勉强抓住",
+      "note": "与 drop the comb 构成连续生理失控动作，展现思嘉站立不稳的剧烈冲击。",
+      "sentence_zh": "",
+      "prefix": "he dropped the comb and ",
+      "suffix": " the marble top of the d",
+      "context_sentence": "said Scarlett, almost sobbing, as she dropped the comb and caught at the marble top of the dresser for support."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p026",
+      "exact": "narrow",
+      "short_gloss": "adj. 骨盆偏窄的（委婉产科语）",
+      "note": "19世纪淑女难以启齿身体构造，梅兰妮红着脸只敢用“窄”来暗指米德医生对她难产风险的担忧。",
+      "sentence_zh": "",
+      "prefix": "Melanie blushed, \"quite ",
+      "suffix": " but that perhaps I shou",
+      "context_sentence": "Meade said I was-- was,\" Melanie blushed, \"quite narrow but that perhaps I shouldn't have any trouble and--Scarlett, did you write Charlie and tell him when you found out about Wade, or did your mother do it or maybe Mr."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p030",
+      "exact": "tactful",
+      "short_gloss": "adj. 善解人意的，说话得体的",
+      "note": "平时最顾及他人感受的梅兰妮，竟以为思嘉是被勾起亡夫查理的伤心事，反过来痛悔自己“太粗心”。",
+      "sentence_zh": "",
+      "prefix": "Melanie, the most ",
+      "suffix": " of women, had tears in ",
+      "context_sentence": "Melanie, the most tactful of women, had tears in her eyes at her own cruelty."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p032",
+      "exact": "self-condemnation",
+      "short_gloss": "n. 自责，深深的内疚",
+      "note": "与思嘉内心的怨毒妒火形成剧烈道德反差：梅兰妮哭着责怪自己，思嘉却恨不得立刻搬离此地。",
+      "sentence_zh": "",
+      "prefix": " bursting into tears of ",
+      "suffix": ", fled the room, leaving",
+      "context_sentence": "And Melanie, bursting into tears of self-condemnation, fled the room, leaving Scarlett to a tearless bed, with wounded pride, disillusionment and jealousy for bedfellows."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p032",
+      "exact": "disillusionment",
+      "short_gloss": "n. 幻灭，美梦彻底破灭",
+      "note": "考研核心名词（dis- + illusion + -ment），精准概括思嘉发现阿什利依然与妻子同床共枕后的精神坍塌。",
+      "sentence_zh": "",
+      "prefix": "ed, with wounded pride, ",
+      "suffix": " and jealousy for bedfel",
+      "context_sentence": "And Melanie, bursting into tears of self-condemnation, fled the room, leaving Scarlett to a tearless bed, with wounded pride, disillusionment and jealousy for bedfellows."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p032",
+      "exact": "And Melanie, bursting into tears of self-condemnation, fled the room, leaving Scarlett to a tearless bed, with wounded pride, disillusionment and jealousy for bedfellows.",
+      "short_gloss": "修辞点睛：无泪之床的拟人同眠",
+      "note": "一逃一留、一哭一枯，将“受挫的自尊、幻灭与嫉妒”化作思嘉整夜同眠的冰冷枕边人。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人隐喻",
+        "对比反衬"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反义对称",
+            "抽象情感拟人",
+            "句末点睛"
+          ],
+          "plain_rewrite": "Melanie ran out crying in guilt, while Scarlett lay awake alone in bed, feeling deeply hurt, disillusioned, and jealous.",
+          "why_it_works": "bursting into tears 与 tearless bed 形成湿润与干涸的感官对撞；更妙的是用 with ... for bedfellows（“以……为同床伴侣”）收束长句，把无形的三种毒绪压实成夜里躲不开的躯体压迫感。",
+          "takeaway": "描写失眠或孤寂时，可把煎熬主人公的心绪直接拟人为“同床共枕者”或“夜半访客”。"
+        }
+      },
+      "prefix": "t, her face like stone. ",
+      "suffix": "",
+      "context_sentence": "And Melanie, bursting into tears of self-condemnation, fled the room, leaving Scarlett to a tearless bed, with wounded pride, disillusionment and jealousy for bedfellows."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p034",
+      "exact": "body servant",
+      "short_gloss": "n. 随军贴身黑人男仆",
+      "note": "旧南方种植园主少爷上战场时常带一名忠仆照料起居，莫斯便是阿什利最亲近的贴身仆人。",
+      "sentence_zh": "",
+      "prefix": "o Melanie from Ashley's ",
+      "suffix": ", Mose.",
+      "context_sentence": "It was to Melanie from Ashley's body servant, Mose."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p037",
+      "exact": "scouting expedition",
+      "short_gloss": "n. 敌后侦察行动",
+      "note": "军队派少数精干骑兵深入敌境刺探布防的危险任务，稍有不慎便会落单被俘或阵亡。",
+      "sentence_zh": "",
+      "prefix": "or Wilkes missing since ",
+      "suffix": " three days ago. Will ke",
+      "context_sentence": "\"Regret to inform you Major Wilkes missing since scouting expedition three days ago."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p038",
+      "exact": "ghastly",
+      "short_gloss": "adj. 惨痛不堪的，死气沉沉的",
+      "note": "不仅指可怕，更带有噩耗降临后马车内令人窒息的死寂与惨白气息。",
+      "sentence_zh": "",
+      "prefix": "It was a ",
+      "suffix": " trip home, with Aunt Pi",
+      "context_sentence": "It was a ghastly trip home, with Aunt Pitty crying into her handkerchief, Melanie sitting erect and white and Scarlett slumped, stunned in the corner of the carriage."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p038",
+      "exact": "Rosary",
+      "short_gloss": "n. （天主教）玫瑰经念珠",
+      "note": "天主教徒祈祷时拨动的十字架串珠；思嘉平时疏于宗教，此刻骇极之下本能抓起念珠求赦。",
+      "sentence_zh": "",
+      "prefix": "room and, clutching her ",
+      "suffix": " from the table, dropped",
+      "context_sentence": "Once in the house, Scarlett stumbled up the stairs to her bedroom and, clutching her Rosary from the table, dropped to her knees and tried to pray."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p038",
+      "exact": "abysmal",
+      "short_gloss": "adj. 深渊般的，无底洞似的",
+      "note": "源自 abyss（深渊），形容思嘉认定“上帝因惩罚自己的邪念而夺走阿什利性命”时的绝望黑洞。",
+      "sentence_zh": "",
+      "prefix": "ere only fell on her an ",
+      "suffix": " fear, a certain knowled",
+      "context_sentence": "There only fell on her an abysmal fear, a certain knowledge that God had turned His face from her for her sin."
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p039",
+      "exact": "Her face was like a heart cut from white paper, framed against black hair, and her eyes were wide, like those of a frightened child lost in the dark.",
+      "short_gloss": "修辞点睛：黑白剪纸与暗夜惊童",
+      "note": "极简的纯白面庞与黑发反差，加上黑暗中迷途幼童的眼神，令平日端庄坚忍的梅兰妮瞬间脆弱不堪。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "色彩反差",
+        "双重明喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "高对比视觉构图",
+            "质地明喻",
+            "弱小化反差"
+          ],
+          "plain_rewrite": "Her face looked extremely pale against her dark hair, and her wide eyes showed great fear.",
+          "why_it_works": "不说 pale，而说“像白纸剪出的心形”衬在黑发里，立刻把苍白写出了单薄易碎的纸质感；后半句以“黑夜里走失的受惊孩童”接续，直击读者怜惜本能，也顺理成章地融化了思嘉一夜的硬石心肠。",
+          "takeaway": "刻画极度惊惶苍白的面容时，可借助“高反差底色+单薄材质”的视觉剪影来放大脆弱感。"
+        }
+      },
+      "prefix": "ed and Melanie entered. ",
+      "suffix": "",
+      "context_sentence": "Her face was like a heart cut from white paper, framed against black hair, and her eyes were wide, like those of a frightened child lost in the dark."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p044",
+      "exact": "casualty list",
+      "short_gloss": "n. 伤亡及失踪官兵名单",
+      "note": "战时报纸每天刊登的“生死公告栏”，决定无数后方家庭的喜悲命运。",
+      "sentence_zh": "",
+      "prefix": "so they appeared on the ",
+      "suffix": ". Melanie telegraphed Co",
+      "context_sentence": "The first reports were \"Missing--believed killed\" and so they appeared on the casualty list."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p044",
+      "exact": "skirmish",
+      "short_gloss": "n. 小规模前哨遭遇战",
+      "note": "区别于大型会战（battle），指侦察小队与敌军零星交火的短暂冲突。",
+      "sentence_zh": "",
+      "prefix": "een reports of a slight ",
+      "suffix": " within the Yankee lines",
+      "context_sentence": "There had been reports of a slight skirmish within the Yankee lines and Mose, frantic with grief, had risked his own life to search for Ashley's body but had found nothing."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p045",
+      "exact": "reanimated",
+      "short_gloss": "v. 使重燃生机，振作起来",
+      "note": "词根 re- + anim（生命/气息），指“失踪恐被俘”的消息让死气沉沉的家重新活了过来。",
+      "sentence_zh": "",
+      "prefix": "lty lists, joy and hope ",
+      "suffix": " the sad household. Mela",
+      "context_sentence": "When \"Missing--believed captured\" appeared on the casualty lists, joy and hope reanimated the sad household."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p046",
+      "exact": "hither and yon",
+      "short_gloss": "idiom. 四处奔忙，东奔西走",
+      "note": "带古典韵味的习语，传神写出梅兰妮晕倒后全家人乱作一团找热砖、毯子和威士忌的慌乱。",
+      "sentence_zh": "",
+      "prefix": " alarmed household fled ",
+      "suffix": " for hot bricks, blanket",
+      "context_sentence": "He carried her up the stairs to her bedroom and while the alarmed household fled hither and yon for hot bricks, blankets and whisky, he propped her on the pillows of her bed."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p048",
+      "exact": "heartsore",
+      "short_gloss": "adj. 心碎欲绝的，悲伤煎熬的",
+      "note": "合成文学形容词，把身体晕眩（faint）、孕吐（sick）与内心煎熬（heartsore）三重叠加。",
+      "sentence_zh": "",
+      "prefix": "n so faint, so sick, so ",
+      "suffix": ", she would have collaps",
+      "context_sentence": "Had Melanie not been so faint, so sick, so heartsore, she would have collapsed at his question."
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p048",
+      "exact": "Had Melanie not been so faint, so sick, so heartsore, she would have collapsed at his question.",
+      "short_gloss": "句法框：省略 if 的过去虚拟倒装",
+      "note": "典型的文学书面虚拟条件倒装句（等于 If Melanie had not been...），前设三个平行 so... 表语，与主句“反而因麻木而挺住了”构成奇妙悖论。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": " Even with women friends",
+      "context_sentence": "Had Melanie not been so faint, so sick, so heartsore, she would have collapsed at his question. Even with women friends she was embarrassed by any mention of her condition, while visits to Dr."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p049",
+      "exact": "Federal",
+      "short_gloss": "adj. 北方联邦政府的",
+      "note": "美国内战语境下首字母大写的 Federal 特指林肯领导的北方合众国（Union）一方。",
+      "sentence_zh": "",
+      "prefix": "oner, he will be on the ",
+      "suffix": " lists, and if he isn't-",
+      "context_sentence": "If he is a prisoner, he will be on the Federal lists, and if he isn't--well, there's nothing worse than uncertainty."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p049",
+      "exact": "turn a hand",
+      "short_gloss": "idiom. 动手帮忙，出半分力",
+      "note": "瑞德罕见地用严厉发誓的口吻（before God, I won't turn a hand）逼梅兰妮保重身体，暴露他冷面下的真切关切。",
+      "sentence_zh": "",
+      "prefix": "or, before God, I won't ",
+      "suffix": ".\"",
+      "context_sentence": "Take care of yourself or, before God, I won't turn a hand.\""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p051",
+      "exact": "as good as his word",
+      "short_gloss": "idiom. 言出必行，说话算话",
+      "note": "地道赞誉习语，指瑞德虽名声狼藉，答应梅兰妮的事却一诺千金。",
+      "sentence_zh": "",
+      "prefix": "He was ",
+      "suffix": ". They never knew what w",
+      "context_sentence": "He was as good as his word."
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p051",
+      "exact": "wires he pulled",
+      "short_gloss": "idiom. 暗中牵线动用的关系",
+      "note": "源自 pull wires（操控木偶线），指瑞德通过不可告人的华盛顿门路查出敌后战俘名单。",
+      "sentence_zh": "",
+      "prefix": "d. They never knew what ",
+      "suffix": ". They feared to ask, kn",
+      "context_sentence": "They never knew what wires he pulled."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p051",
+      "exact": "gnawing",
+      "short_gloss": "adj. 啃噬心头的，折磨不休的",
+      "note": "原指啮齿动物啃咬，喻指“知道人活着却身陷死狱”所带来的持续不断的心焦。",
+      "sentence_zh": "",
+      "prefix": "it, but later created a ",
+      "suffix": " anxiety in their hearts",
+      "context_sentence": "It was a month before he had news, news that raised them to the heights when they first heard it, but later created a gnawing anxiety in their hearts."
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p052",
+      "exact": "Ashley was not dead! He had been wounded and taken prisoner, and the records showed that he was at Rock Island, a prison camp in Illinois.",
+      "short_gloss": "转折：确认生还却囚于死地石岛",
+      "note": "全章第二重跌宕：死讯化作生还的狂喜，但“石岛战俘营”四个字随即把一家人拖入比阵亡更漫长残酷的噩梦。",
+      "sentence_zh": "",
+      "prefix": "",
+      "suffix": " In their first joy, the",
+      "context_sentence": "Ashley was not dead! He had been wounded and taken prisoner, and the records showed that he was at Rock Island, a prison camp in Illinois. In their first joy, they could think of nothing except that he was alive."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p053",
+      "exact": "bluecoats",
+      "short_gloss": "n. 蓝衣军（北军士兵俗称）",
+      "note": "因联邦军制服为深蓝色而得名，是南方人语境中对北军官兵的习惯性指代。",
+      "sentence_zh": "",
+      "prefix": "there were thousands of ",
+      "suffix": " at Andersonville, Georg",
+      "context_sentence": "When Lincoln refused to exchange prisoners, believing it would hasten the end of the war to burden the Confederacy with the feeding and guarding of Union prisoners, there were thousands of bluecoats at Andersonville, Georgia."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p053",
+      "exact": "ravages",
+      "short_gloss": "n. 肆虐摧残，毁灭性破坏",
+      "note": "常作复数，专门用于战争、饥荒或天花肺炎等疫病对生命的无情吞噬。",
+      "sentence_zh": "",
+      "prefix": " for three men, and the ",
+      "suffix": " of smallpox, pneumonia ",
+      "context_sentence": "Food was scanty, one blanket for three men, and the ravages of smallpox, pneumonia and typhoid gave the place the name of a pest-house."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p053",
+      "exact": "pest-house",
+      "short_gloss": "n. 瘟疫隔离所，死亡疫窟",
+      "note": "旧时隔离传染病人的简陋院所，此处形容死亡率高达四分之三的石岛战俘营如同有去无回的鬼门关。",
+      "sentence_zh": "",
+      "prefix": "the place the name of a ",
+      "suffix": ". Three-fourths of all t",
+      "context_sentence": "Food was scanty, one blanket for three men, and the ravages of smallpox, pneumonia and typhoid gave the place the name of a pest-house."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p054",
+      "exact": "delirious",
+      "short_gloss": "adj. 高烧说胡话的，神志昏迷的",
+      "note": "精准写出家属悬心阿什利在冰天雪地的北方营房里染上肺炎却连一床毯子都没有的惨景。",
+      "sentence_zh": "",
+      "prefix": "tim to smallpox? Was he ",
+      "suffix": " with pneumonia and no b",
+      "context_sentence": "Was he delirious with pneumonia and no blanket to cover him?"
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p056",
+      "exact": "Mrs. Bixby's five boys",
+      "short_gloss": "n. 比克斯比夫人五子（林肯信典故）",
+      "note": "历史典故：林肯曾写下名传千古的信慰问“五个儿子皆战死沙场”的比克斯比夫人；瑞德用此事反讽林肯拒换战俘的冷酷算计。",
+      "sentence_zh": "",
+      "prefix": " cries large tears over ",
+      "suffix": ", hasn't any tears to sh",
+      "context_sentence": "Lincoln, the merciful and just, who cries large tears over Mrs. Bixby's five boys, hasn't any tears to shed about the thousands of Yankees dying at Andersonville,\" said Rhett, his mouth twisting."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p058",
+      "exact": "frontier service",
+      "short_gloss": "n. 边疆驻防（赴西部印第安前线）",
+      "note": "内战后期北军推出的“镀锌佬”（Galvanized Yankees）政策：允诺南军战俘只要宣誓效忠并去西部驻防两年即可免死。",
+      "sentence_zh": "",
+      "prefix": " are recruiting men for ",
+      "suffix": " to fight the Indians, r",
+      "context_sentence": "The Yankees are recruiting men for frontier service to fight the Indians, recruiting them from among Confederate prisoners."
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p058",
+      "exact": "oath of allegiance",
+      "short_gloss": "n. 效忠誓言（降北入伍宣誓）",
+      "note": "要求南方战俘发誓效忠美国联邦，在荣誉至上的传统南方骑士看来，这比死在狱中更不可饶恕。",
+      "sentence_zh": "",
+      "prefix": "soner who will take the ",
+      "suffix": " and enlist for Indian s",
+      "context_sentence": "Any prisoner who will take the oath of allegiance and enlist for Indian service for two years will be released and sent West."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p059",
+      "exact": "desert",
+      "short_gloss": "v. 当逃兵，临阵开溜",
+      "note": "熟词僻义：重音在第二音节，军事语境下指“逃离军队”，暴露思嘉毫无军国荣誉包袱的绝对实用主义。",
+      "sentence_zh": "",
+      "prefix": " take the oath and then ",
+      "suffix": " and come home as soon a",
+      "context_sentence": "\"Why didn't he take the oath and then desert and come home as soon as he got out of jail?\""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p060",
+      "exact": "fury",
+      "short_gloss": "n. 复仇女神般的狂怒化身",
+      "note": "此处加不定冠词 a small fury，将平日温顺如水的梅兰妮在底线被触犯时爆发的凛然怒火比作希腊神话复仇女神。",
+      "sentence_zh": "",
+      "prefix": "ned on her like a small ",
+      "suffix": ".",
+      "context_sentence": "Melanie turned on her like a small fury."
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p061",
+      "exact": "vile",
+      "short_gloss": "adj. 卑劣无耻的，肮脏可鄙的",
+      "note": "情感极度强烈的贬义词，表明梅兰妮视“背叛邦联或背叛誓言”为比死亡更污秽的奇耻大辱。",
+      "sentence_zh": "",
+      "prefix": "federacy by taking that ",
+      "suffix": " oath and then betray hi",
+      "context_sentence": "Betray his own Confederacy by taking that vile oath and then betray his word to the Yankees!"
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 15,
+      "paragraph_id": "c16-p065",
+      "exact": "\"He's a gentleman,\" said Rhett, and Scarlett wondered how it was possible to convey such cynicism and contempt in that one honorable word.",
+      "short_gloss": "修辞点睛：高尚字眼里的双重反讽",
+      "note": "全章余韵最深的一笔——用最体面的“绅士”二字，一次性完成对荣誉枷锁的嘲弄与对自我的自贬。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "语调反讽",
+        "人物留白"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "词汇反差反讽",
+            "视角折射",
+            "开放式收尾"
+          ],
+          "plain_rewrite": "\"Because he is a gentleman,\" Rhett replied in a surprisingly sarcastic and scornful tone.",
+          "why_it_works": "不直接描摹瑞德的表情，而是借困惑的思嘉之眼去称量 gentleman 这个高贵词汇里塞进的巨大轻蔑（既讽刺阿什利抱守虚名找死，也暗含对自己和思嘉这类“不择手段求生者”的清醒自嘲），让全章在三人价值观的剧烈撕裂中戛然而止。",
+          "takeaway": "写高明对话反讽时，可让角色吐出一个正面词汇，再由旁观者的惊诧点破其中包裹的冷嘲与复杂心绪。"
+        }
+      },
+      "prefix": "",
+      "suffix": "",
+      "context_sentence": "\"He's a gentleman,\" said Rhett, and Scarlett wondered how it was possible to convey such cynicism and contempt in that one honorable word."
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "叙事落差：痴等归人却闻孕讯",
+      "line_style": "solid",
+      "from_chapter": 15,
+      "from_pid": "c16-p020",
+      "from_exact": "The thing that mattered was for the war to finish quickly and for Ashley to come home.",
+      "to_chapter": 15,
+      "to_pid": "c16-p021",
+      "to_exact": "Then, when the sleets of March were keeping everyone indoors, the hideous blow fell.",
+      "note": "思嘉上一秒还在编织“战后阿什利便会回到自己身边”的独白美梦，紧接着三月冷雨便降下梅兰妮怀孕的“骇人打击”，急转直下的结构将讽刺感拉到极致。",
+      "from_prefix": "the Yankees won or not. ",
+      "from_suffix": "",
+      "to_prefix": "",
+      "to_suffix": " Melanie, her eyes shini"
+    },
+    {
+      "link_type": "coreference",
+      "label": "暗线呼应：华盛顿人脉与通敌嫌疑",
+      "line_style": "dashed",
+      "from_chapter": 15,
+      "from_pid": "c16-p049",
+      "from_exact": "what influence I have in Washington",
+      "to_chapter": 15,
+      "to_pid": "c16-p051",
+      "to_exact": "his too close affiliations with the Yankees",
+      "note": "瑞德主动承诺动用“华盛顿的关系”替梅兰妮打听阿什利下落，正与第51段一家人不敢追问、生怕坐实他“与北方人过从甚密”的隐讳猜忌前后照应。",
+      "from_prefix": "Mrs. Wilkes, I will use ",
+      "from_suffix": " to learn about Mr. Wilk",
+      "to_prefix": "involve an admission of ",
+      "to_suffix": ". It was a month before "
+    }
+  ],
+  "entities": [
+    {
+      "name": "Chickamauga",
+      "entity_type": "Location",
+      "summary": "佐治亚州西北角重镇奇卡莫加，1863年9月南军在此重创北军，是战事首次延烧至佐治亚本土的重大战役发生地。",
+      "first_paragraph_id": "c16-p002"
+    },
+    {
+      "name": "Chattanooga",
+      "entity_type": "Location",
+      "summary": "田纳西州南部交通要冲查塔努加，北军攻占此地后曾试图经山隘大举南侵佐治亚。",
+      "first_paragraph_id": "c16-p002"
+    },
+    {
+      "name": "General Longstreet",
+      "entity_type": "Character",
+      "summary": "邦联重要将领朗斯特里特，率部乘火车经亚特兰大日夜兼程驰援奇卡莫加，促成南军大捷。",
+      "first_paragraph_id": "c16-p003"
+    },
+    {
+      "name": "Sheridan",
+      "entity_type": "Character",
+      "summary": "北方联邦军将领菲利普·谢里登，以冷峻凌厉的战法成为令南方人闻风色变的名字。",
+      "first_paragraph_id": "c16-p006"
+    },
+    {
+      "name": "Sherman",
+      "entity_type": "Character",
+      "summary": "威廉·特库姆塞·谢尔曼，在田纳西与西部战役中崭露头角的北军将领，以果决冷酷闻名，在本章初登历史舞台。",
+      "first_paragraph_id": "c16-p006"
+    },
+    {
+      "name": "Governor Brown",
+      "entity_type": "Character",
+      "summary": "佐治亚州长约瑟夫·布朗，以州权为由拒绝将本州民兵和武器调往州外支援邦联主力，与戴维斯总统矛盾尖锐。",
+      "first_paragraph_id": "c16-p008"
+    },
+    {
+      "name": "Rock Island",
+      "entity_type": "Location",
+      "summary": "位于伊利诺伊州的北军战俘营“石岛”，因严寒、缺粮及天花、肺炎、伤寒等瘟疫肆虐，被南方人视为有去无回的鬼门关。",
+      "first_paragraph_id": "c16-p052"
+    },
+    {
+      "name": "Andersonville",
+      "entity_type": "Location",
+      "summary": "位于佐治亚州的邦联战俘营安德森维尔，因南方物资断绝、病饿交加，致使北军战俘大量死亡而在北方臭名昭著。",
+      "first_paragraph_id": "c16-p053"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 15,
+      "paragraph_id": "c16-p008",
+      "summary_zh": "1864年初邦联内部的四重危机白描",
+      "note": "这一段几乎就是南方大厦将倾的病历表：高层政见内耗、货币通胀狂跌、军械医药枯竭、州长拒交民兵。米切尔把前线军威尚存与后方政经溃烂并置，点破了战局不可逆转的深层根源。",
+      "tags": [
+        "历史背景",
+        "内忧外患"
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "paragraph_id": "c16-p038",
+      "summary_zh": "失踪噩耗下思嘉的宗教惊惧与情感破防",
+      "note": "自私任性的思嘉从未真正忏悔，直到“失踪恐阵亡”的电报击碎幻想，天主教罪罚观瞬间压倒了她——她抓起玫瑰念珠却张不开嘴祷告，胸腔被流不出的滚烫泪水灼烧，刻画出道德愧疚与痛失挚爱的双重窒息。",
+      "tags": [
+        "心理崩溃",
+        "宗教愧疚"
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "paragraph_id": "c16-p065",
+      "summary_zh": "门廊收笔：三个灵魂的价值观终极分道",
+      "note": "面对石岛炼狱与“立誓归降再开小差”的生路，阿什利选择宁死不屈，梅兰妮宁愿做烈士遗孀也绝不容忍背信，而思嘉与瑞德则异口同声选择“先活下来再说”。全章结尾那句带刺的 gentleman，把理想主义与实用主义的永恒鸿沟钉在读者眼前。",
+      "tags": [
+        "价值观碰撞",
+        "点睛收尾"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 15,
+      "title": "第 16 章导读：奇卡莫加后的寒冬、孕讯惊雷与石岛炼狱",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1. **大胜表象下的千疮百孔（第 1—15 段）**：1864 年初寒潮阴霾中，南方虽借奇卡莫加战役与亚特兰大铁路奇迹重振士气，但葛底斯堡与维克斯堡失利后遗症深重；北军格兰特、谢里登、谢尔曼三强压境，邦联内部却陷入政争、通胀飙升、州长扣兵与投机横行的困局，瑞德·巴特勒更因倒卖粮食遭舆论唾骂。\n2. **一念天堂，一念冰窟（第 16—33 段）**：思嘉沉醉在“阿什利深爱自己”的臆想中，甚至妄想战后不惜触犯教规与社会禁忌也要长相厮守。三月冷雨夜，梅兰妮羞怯吐露已怀有身孕，一记重锤将思嘉打入妒火与幻灭的冰窖，连夜决定逃回塔拉。\n3. **生死未卜间的相拥取暖（第 34—45 段）**：次晨一封来自仆人莫斯的电报揭开阿什利在敌后侦察失踪的惊变。思嘉在绝望罪疚中跪地祈祷却无泪可流，反而是同样濒临崩溃的梅兰妮敲门扑进她怀里，两个深爱同一男人的女人在泪水中暂时消弭了隔阂。\n4. **瑞德援手与石岛试金石（第 46—65 段）**：梅兰妮拖着病孕之躯奔波晕倒，瑞德出手相助并动用华盛顿暗线查出阿什利负伤被俘、囚于死亡率骇人的石岛战俘营。面对“宣誓效忠北军赴西疆防印第安人便可出狱”的诱降条件，阿什利拒绝背叛誓言，梅兰妮引以为傲，思嘉与瑞德却对这种宁死不屈的“绅士气节”无法苟同。\n\n### 时代与历史看点\n- **铁路与内陆中枢的崛起**：沿海港口被北军封锁后，亚特兰大凭借铁路枢纽将朗斯特里特兵团千里投送至奇卡莫加，一跃成为“邦联的心脏”，也预示其必然成为北军兵锋所指。\n- **战俘交换僵局与南北炼狱**：林肯政府叫停战俘交换以消耗南方人手，物资枯竭的南军在安德森维尔难以供养北军俘虏，北方随之在石岛等战俘营报复性严苛对待南军俘虏，形成双方战俘营瘟疫横行的惨剧。\n- **“镀锌佬”（Galvanized Yankees）**：北军招募南军战俘宣誓归顺并派往西部边疆作战以换取自由的真实历史政策，成为拷问阿什利、梅兰妮、思嘉与瑞德各自底线的试金石。\n\n### 人物关系与叙事赏析\n本章前半段以宏阔冷峻的历史全景铺陈“山雨欲来”，后半段急转直下切入幽暗逼仄的闺房情绪风暴。思嘉从自鸣得意的暗恋者，瞬间跌落为妒火中烧的局外人，又在共同的丧夫恐惧下与梅兰妮抱头痛哭；而章末门廊上关于“为什么不当逃兵”的三方问答，以一个饱含嘲讽的 `gentleman` 精准定格了旧南方绅士守则与乱世生存本能之间的根本裂痕。"
+    }
+  ],
+  "verification": {
+    "total_raw": 82,
+    "verified_count": 82,
+    "corrected_count": 0,
+    "dropped_count": 0,
+    "pass_rate": 1.0,
+    "dropped_items": [],
+    "per_chapter_counts": {
+      "15": 80
+    }
+  }
+}

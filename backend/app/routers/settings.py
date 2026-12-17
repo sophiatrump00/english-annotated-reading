@@ -44,6 +44,7 @@ class SettingsPatchRequest(BaseModel):
 
     pdf_engine: Literal["pymupdf4llm", "docling"] | None = None
     default_generation_mode: Literal["article", "novel"] | None = None
+    gemini_prompt_template: str | None = None
 
 
 class TestLLMRequest(BaseModel):

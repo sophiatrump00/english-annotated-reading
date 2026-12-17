@@ -1,0 +1,1479 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p001",
+      "exact": "amiss",
+      "short_gloss": "adj. 出岔子，不对劲的",
+      "note": "只作表语或后置定语用；黑人奶妈眼睛毒辣，一眼就能看出斯佳丽神色不对劲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p001",
+      "exact": "parrot-like",
+      "short_gloss": "adv. 鹦鹉学舌般麻木重复",
+      "note": "写出被艾希礼彻底拒绝后，斯佳丽大脑一片空白，只能机械喃喃重复手中还有红土。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p002",
+      "exact": "gullies",
+      "short_gloss": "n. 雨水冲刷出的沟壑",
+      "note": "佐治亚州红土丘陵经暴雨长期水土流失冲出的深沟，南方乡村地貌极具辨识度的一笔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p002",
+      "exact": "gaunt",
+      "short_gloss": "adj. 瘦削苍劲的，孤直的",
+      "note": "常形容人骨瘦如柴或树木枝干稀疏挺拔，这里写出塔拉冬日老黑松历经战火后的苍凉风骨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p002",
+      "exact": "bring her to her senses",
+      "short_gloss": "习语：使她清醒过来",
+      "note": "相当于 make her realize the truth；艾希礼抓起一把湿红泥按进她掌心，一下子把她从私奔妄念里拽回现实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p002",
+      "exact": "Had Ashley yielded, she could have gone away with him and left family and friends without a backward look but, even in her emptiness, she knew it would have torn her heart to leave these dear red hills and long washed gullies and gaunt black pines.",
+      "short_gloss": "修辞点睛：真爱归属土地而非人",
+      "note": "用与过去事实相反的虚拟条件句切开内心：她舍得弃亲别友，唯独割舍不下塔拉的红丘沟壑与黑松。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "虚拟对比",
+        "土地主题"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "虚拟让步对比",
+            "地貌意象三连"
+          ],
+          "plain_rewrite": "Even if Ashley had agreed to run away with her, leaving Tara's landscape would still have broken her heart.",
+          "why_it_works": "先用 without a backward look 极言她对家人朋友的冷硬决绝，紧接着以 torn her heart 急转直下，再用“红丘、水蚀长沟、瘦黑松林”三个粗粝具体的南方地貌收尾，胜过一切抽象的“爱家乡”。",
+          "takeaway": "写人物对故土的依恋时，用两三个带颜色与肌理的具体景物代替“故乡”二字，感情立刻扎实可触。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p004",
+      "exact": "turn-out",
+      "short_gloss": "文化：全套华丽马车排场",
+      "note": "19世纪英美上流社会用语，指马车、骏马、马具乃至驭手衣着一整套体面行头，战后塔拉周围已无人出得起这份排场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p005",
+      "exact": "alighted",
+      "short_gloss": "v. 下马车，降落",
+      "note": "略带庄重古典气息的动词（alight），刻意衬出昔日穷工头威尔克森如今摇身一变、派头十足地步下车厢。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p005",
+      "exact": "rig",
+      "short_gloss": "文化：马车及马具总称",
+      "note": "美国旧口语中对“套好马的轻便马车”的统称，与下文的 greatcoat 共同勾勒出暴发户的新派行头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p005",
+      "exact": "greatcoat",
+      "short_gloss": "文化：男式厚呢长外套",
+      "note": "19世纪绅士冬日御寒穿的及膝重磅羊毛大衣，穿在靠政治投机发财的前工头身上格外刺眼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p005",
+      "exact": "swindling",
+      "short_gloss": "v. 诈骗，坑蒙拐骗钱财",
+      "note": "指在自由民局任上两头通吃、趁乱诈骗黑人与联邦政府钱财的卑劣勾当。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p005",
+      "exact": "one or tuther",
+      "short_gloss": "方言：非此即彼，二者之一",
+      "note": "南方乡土口音对 one or the other 的缩合拼写，原汁原味复现威尔·本廷质朴的田间口吻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p006",
+      "exact": "dressed within an inch of her life",
+      "short_gloss": "习语：打扮得花枝招展到极致",
+      "note": "略带讽刺的习语，意为“往死里捯饬”，全身上下恨不得堆满最时髦贵重的行头，却流露暴发户俗气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p006",
+      "exact": "hoops",
+      "short_gloss": "文化：女裙撑，克里诺林裙箍",
+      "note": "指1860年代支撑大蓬裙的鲸须或钢丝裙撑；战争末期连裙撑流行度都在缩小，长期穿旧衣的斯佳丽立刻敏锐捕捉到了时髦风向。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p006",
+      "exact": "paletot",
+      "short_gloss": "服装史：19世纪女式短外衣",
+      "note": "源自法语，指宽松或半合身的短款女外套；在南方贵妇穿破衣的年代，黑天鹅绒短外套堪称奢侈时尚风向标。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p006",
+      "exact": "cunning",
+      "short_gloss": "熟词僻义：小巧别致、俏皮的",
+      "note": "19世纪美式英语常用义，不指“狡猾”，而是夸物件精巧可爱、招人稀罕（常用于女帽、饰品）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p006",
+      "exact": "perched",
+      "short_gloss": "v. 斜栖于，高踞在",
+      "note": "原指飞鸟栖息枝头，此处形容那顶滑稽的硬煎饼状红丝绒小帽歪扣在脑袋顶上的轻佻模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p006",
+      "exact": "The ribbons did not tie under the chin as bonnet ribbons tied but in the back under the massive bunch of curls which fell from the rear of the hat, curls which Scarlett could not help noticing did not match the woman's hair in either color or texture.",
+      "short_gloss": "长句：同位复指+双定语从句",
+      "note": "主干为 `not... as... but...` 对比系法；句尾以同位语 `curls` 接续两个 `which` 定语从句，第二个从句中还嵌着插入式主谓 `Scarlett could not help noticing`，不动声色揭穿假发片的破绽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p007",
+      "exact": "rabbity",
+      "short_gloss": "adj. 兔子般尖削怯相的",
+      "note": "以动物特征造形容词，精准点出艾米厚粉之下依旧藏不住的怯懦寒酸门牙相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p009",
+      "exact": "ingratiating",
+      "short_gloss": "adj. 讨好献媚的",
+      "note": "既想攀附昔日高不可攀的庄园小姐，又掩饰不住炫耀得意之情，笑容显得卑微又虚伪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p010",
+      "exact": "tow-headed",
+      "short_gloss": "方言：亚麻色淡黄乱发的",
+      "note": "tow 原指粗麻纤维，在美国南方常用来形容贫苦白人家孩子一头枯黄乱蓬蓬的浅色头发。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p010",
+      "exact": "slut",
+      "short_gloss": "旧词贬义：邋遢放荡的贱妇",
+      "note": "在19世纪至20世纪初语境中兼具“不修边幅、懒散肮脏”与“不守妇道”的双重鄙夷，与未婚生私生子的背景正相呼应。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p010",
+      "exact": "bridling",
+      "short_gloss": "v. 昂首摆架子，佯作矜持",
+      "note": "原指给马勒上缰绳，引申为女子受宠或故作端庄时昂起下巴、扭捏作态的神气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p010",
+      "exact": "ague",
+      "short_gloss": "n. 疟疾般的剧烈寒战",
+      "note": "昔日南方湿地常见的疟疾发冷颤抖；此处喻指杀父弑母般的滔天恨意令她浑身打颤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p010",
+      "exact": "Scarlett thought of Ellen and, in a rush, feeling came back into the emptiness of her mind, a murderous rage so strong it shook her like the ague.",
+      "short_gloss": "修辞点睛：麻木冰点骤燃杀意",
+      "note": "以 `in a rush` 打破整段前文的空洞麻木，将对母亲艾伦之死的痛恨化作寒战般的生理震颤，情绪反差极强。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "情绪逆转",
+        "疾病比喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空虚到暴怒的骤变",
+            "寒战通感"
+          ],
+          "plain_rewrite": "Remembering Ellen instantly filled Scarlett's numb mind with violent anger that made her tremble.",
+          "why_it_works": "先用 emptiness 铺垫冰冷麻木的底色，再用 in a rush 写情感如决堤般涌回，最后用南方人最熟悉的疟疾寒战（ague）把抽象的“愤怒”落到牙齿打战、骨骼发抖的身体反应上。",
+          "takeaway": "写极致的怒意时，把“发怒”替换成类似发烧打摆子的生理颤抖，往往比大喊大叫更有压迫感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p011",
+      "exact": "wench",
+      "short_gloss": "古旧贬义：贱婢，粗鄙女子",
+      "note": "早年指乡下少女，到19世纪在南方白人口中常带居高临下的侮辱性，斥其低贱无耻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p012",
+      "exact": "lowering",
+      "short_gloss": "adj. 阴沉紧锁的",
+      "note": "此义读作 /ˈlaʊərɪŋ/，常形容暴风雨前乌云密布或人眉头紧锁、面色阴鸷逼人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p018",
+      "exact": "scrambling",
+      "short_gloss": "v. 慌乱手脚并用地爬上",
+      "note": "与先前故意摆出来的阔太太矜持形成鲜明反讽：几句斥责便打回原形，狼狈跌撞逃回马车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p019",
+      "exact": "sallow",
+      "short_gloss": "adj. 蜡黄病态的",
+      "note": "他平时本就蜡黄缺血的皮肤在暴怒下瞬间涨成猪肝红，前后脸色反差极富喜剧与丑角感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p019",
+      "exact": "turkey gobbler's",
+      "short_gloss": "文化比喻：气胀脸红的公火鸡",
+      "note": "南方庄园最熟悉的禽畜意象：雄火鸡暴躁时肉冠肉垂充血发紫发红，用来嘲讽小人得志却当众涨红脸的丑态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p020",
+      "exact": "high and mighty",
+      "short_gloss": "习语：趾高气扬，盛气凌人",
+      "note": "带讽刺语气的日常习语，威尔克森以此反唇相讥斯佳丽家道中落还敢摆大小姐架子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p022",
+      "exact": "hankering",
+      "short_gloss": "n. 朝思暮想，垂涎渴望",
+      "note": "口语味浓郁的名词，透出昔日穷白人姑娘对塔拉大宅多年积攒的窥伺与眼馋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p022",
+      "exact": "bog-trotting",
+      "short_gloss": "民族贬称：泥塘跑腿的爱尔兰佬",
+      "note": "19世纪美国本土新教徒对爱尔兰裔移民的刻薄蔑称，讥讽其祖先在泥炭沼泽里讨生活、不比贫苦白人高贵多少。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p022",
+      "exact": "lock, stock and barrel",
+      "short_gloss": "习语：连锅端，全部彻底",
+      "note": "原指老式火枪的枪机、枪托和枪管三大整件，后转指“连人带物、从里到外一并买断”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p022",
+      "exact": "And I'll buy this place, lock, stock and barrel--furniture and all--and I'll live in it.",
+      "short_gloss": "冲突爆点：威尔克森扬言吞并塔拉",
+      "note": "彻底撕破“友好拜访”的伪装，把税务拍卖的威胁赤裸裸甩到斯佳丽脸上，逼出她随后破釜沉舟的抉择。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p023",
+      "exact": "even past slights",
+      "short_gloss": "搭配：报复昔日所受的轻蔑",
+      "note": "even 作及物动词用，意为“扯平、清算”；这正是低阶层投机者在战后权力倒置中畸形的报复心理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p023",
+      "exact": "All her nerves hummed with hate, as they had hummed that day when she shoved the pistol barrel into the Yankee's bearded face and fired.",
+      "short_gloss": "修辞点睛：神经嗡鸣叠印枪杀记忆",
+      "note": "用琴弦震颤般的 `hummed with hate` 唤醒昔日楼梯口手刃北军逃兵的杀伐记忆，宣示斯佳丽绝不会束手就擒。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感隐喻",
+        "前史回响"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "神经嗡鸣听觉通感",
+            "旧创记忆互文"
+          ],
+          "plain_rewrite": "She felt the same intense hatred she had felt when she shot the Union soldier.",
+          "why_it_works": "不说“极其痛恨”，而让全身神经像绷紧的金属丝般“嗡嗡鸣响”（hummed），并立刻闪回扣动扳机那一秒的暴力触感，瞬间把文戏拉进生死搏杀的张力里。",
+          "takeaway": "在情绪高潮处用一根绷紧的神经或旧日类似危机作呼应，能迅速立住人物的狠劲。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p024",
+      "exact": "sow every acre with salt",
+      "short_gloss": "典故：撒盐毁地，绝不留活路",
+      "note": "源自古罗马攻陷迦太基等古代战争传说及《圣经》典故，在土地上撒盐使其寸草不生，极言宁为玉碎不为瓦全的烈性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p026",
+      "exact": "flaunt",
+      "short_gloss": "v. 张扬炫耀，显摆刺眼",
+      "note": "常带“厚颜无耻地把财富或傲慢摆到别人鼻尖下”的贬义，直指威尔克森此行纯属上门羞辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p027",
+      "exact": "God's nightgown!",
+      "short_gloss": "时代感叹：天哪！（南方旧惊呼）",
+      "note": "19世纪美国南部乡间妇女避讳直接亵渎神名而拐弯用的惊叹语，类似“老天爷呀”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p027",
+      "exact": "levying on",
+      "short_gloss": "法律短语：依法查封抵债",
+      "note": "司法执达官强行扣押财产以抵偿税款的法律动作，意味着母亲珍爱的家私都将被贴封条拍卖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p027",
+      "exact": "There was nothing she could do to keep them from buying Tara, nothing to keep them from levying on every mirror and table and bed, on Ellen's shining mahogany and rosewood, and every bit of it precious to her, scarred though it was by the Yankee raiders.",
+      "short_gloss": "句式盒：nothing 排比+让步倒装",
+      "note": "两重 `nothing... to keep them from...` 层层压紧无力感；随后连用介词短语细数家珍，末尾 `scarred though it was`（尽管已被北军骑兵砍砸出伤痕）用形容词前置让步倒装，点出残破器物背后的深情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p029",
+      "exact": "scarcely",
+      "short_gloss": "adv. 几乎不，简直难以",
+      "note": "比 hardly 更具书面紧迫感，写出愤怒与恐惧交加时胸口闷得几乎喘不上气的窒息瞬间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p031",
+      "exact": "earbobs",
+      "short_gloss": "方言：耳坠，耳环",
+      "note": "美国南方老派口语对吊坠式耳环的称呼，此处正是她父母留下的最后一对钻石值钱首饰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p032",
+      "exact": "relentless",
+      "short_gloss": "adj. 残酷无情、紧追不舍的",
+      "note": "理智像冷面追债人一样紧跟在短暂松口气的幻想后面，毫不留情地戳破“只借三百块”的天真。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p033",
+      "exact": "stopgap",
+      "short_gloss": "n. 权宜之计，临时补漏",
+      "note": "原指堵住篱笆或堤坝缺口的木桩，喻指只能应付今年税单、却保不住明年田产的暂时办法。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p033",
+      "exact": "scoundrels",
+      "short_gloss": "n. 无赖，恶棍",
+      "note": "斯佳丽对所有和北军占领军勾结谋利的南方投机派与北方政客的统称，咬牙切齿之情溢于言表。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p033",
+      "exact": "fix",
+      "short_gloss": "熟词僻义：窘境，难关",
+      "note": "口语中作名词常指“进退两难的死局”（in a fix），她要的不是临时救火，而是彻底跳出穷困的陷阱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p034",
+      "exact": "sardonic",
+      "short_gloss": "adj. 讥诮玩世的，冷嘲的",
+      "note": "瑞德·巴特勒招牌式的眼神气质——既看透一切人性的世故嘲弄，又藏着危险的审视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p034",
+      "exact": "caressing",
+      "short_gloss": "v. 爱抚，轻拂（目光）",
+      "note": "目光竟带皮肤触觉般的炽热占有欲，与冷嘲（sardonic）同框，恰是瑞德迷人又令她憎恶的根源。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p035",
+      "exact": "\"I'll marry him,\" she thought coolly. \"And then I'll never have to bother about money again.\"",
+      "short_gloss": "命运抉择：决意嫁给瑞德脱困",
+      "note": "暗室中冰冷逻辑推演出的唯一出路：她明知自己恨瑞德，仍为了钱与塔拉的永世安全决定主动出击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p037",
+      "exact": "If all her capacity to feel had not been utterly exhausted, something in her would have protested against the plan taking form in her mind, for she hated Rhett as she hated no other person in all the world.",
+      "short_gloss": "长句：虚拟条件+分词定语+原因",
+      "note": "主句与从句以 `If... had not been..., ... would have protested...` 揭示她道德警报失灵的心理真相；`taking form in her mind` 作后置定语，`for` 引出最核心的反讽原因——她原本恨透了瑞德。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p038",
+      "exact": "Butter won't melt in my mouth",
+      "short_gloss": "习语：装得温顺乖巧，佯作无辜",
+      "note": "经典英美俗语，原指嘴冷得连黄油都化不开，引申为假装纯洁温柔、言听计从以麻痹对方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p038",
+      "exact": "straits",
+      "short_gloss": "n. 窘迫绝境（常用复数）",
+      "note": "原指狭窄水道，复数常指财力或生计上的极度捉襟见肘（in desperate straits）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p042",
+      "exact": "wiles",
+      "short_gloss": "n. 媚态手段，娇柔心计",
+      "note": "多指女性用来迷住或哄骗男人的巧计与风情招数，与 charms 并列凸显她把魅力当武器使。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p046",
+      "exact": "binding ties",
+      "short_gloss": "n. 牢牢拴住灵魂的羁绊",
+      "note": "指母教记忆、宗教戒律与对艾希礼的爱恋这三重从内里束缚住少女良知的道德绳索。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p046",
+      "exact": "fornication",
+      "short_gloss": "n. 私通，婚外苟合",
+      "note": "天主教与传统社会语境中严肃严厉的宗教罪名，斯佳丽脑中甚至未加粉饰便直呼其名，可见她清醒得近乎冷血。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p046",
+      "exact": "mortal sin",
+      "short_gloss": "天主教义：致死的大罪",
+      "note": "天主教神学中与“小罪”（venial sin）相对，指明知不可为而故意犯下的重罪，若未忏悔灵魂将永堕地狱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p047",
+      "exact": "goad",
+      "short_gloss": "n. 刺棒；逼人铤而走险的驱策",
+      "note": "原指农夫赶牛用的尖刺长棍，此处比喻绝望从背后狠狠捅她一步步跨越道德底线。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p047",
+      "exact": "on pain of",
+      "short_gloss": "习语：违者必受……之罚",
+      "note": "正式的律法或宗教书面表达，意为“以……为惩罚代价”，教会以地狱之火严禁越界。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p047",
+      "exact": "leave one stone unturned",
+      "short_gloss": "习语：千方百计，竭尽一切手段",
+      "note": "出自典故“翻遍每块石头找宝藏”；这里用于否定语境，言下之意是为救塔拉哪怕卖身她也在所不惜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p048",
+      "exact": "untried",
+      "short_gloss": "adj. 未经世事磨砺的",
+      "note": "原指“未经审判或考验”，回忆亚特兰大陷落那夜的她，还是个娇纵、天真、没吃过苦头的女孩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p048",
+      "exact": "About the core of her being, a shell of hardness had formed and, little by little, layer by layer, the shell had thickened during the endless months.",
+      "short_gloss": "修辞点睛：心灵一层层结出硬壳",
+      "note": "以 `little by little, layer by layer` 的缓慢节拍，把战后无数个日夜的煎熬具象为珍珠或岩壳般的冷硬甲胄。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "递进节奏",
+        "成长意象"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空间前置倒装",
+            "叠词渐进节奏"
+          ],
+          "plain_rewrite": "Over those long months, she gradually became emotionally hard and tough inside.",
+          "why_it_works": "将 `About the core of her being` 放在句首，先把视线聚拢到生命最柔嫩的核芯，再用双联副词短语 `little by little, layer by layer` 拉慢时间流速，让读者亲眼看见这层防御硬壳是怎样在饥寒里一毫米一毫米长厚的。",
+          "takeaway": "描写性格的长期蜕变时，用“外包硬壳”之类的器物生长过程配合双联叠词节奏，比概括“她变坚强了”更有重量。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p050",
+      "exact": "crevice",
+      "short_gloss": "n. 裂缝，细小缝隙",
+      "note": "承接前文的“硬壳”意象：这同一天里和平幻想与艾希礼双双破灭，宛如焊死了外壳上最后一丝裂缝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p051",
+      "exact": "pervaded",
+      "short_gloss": "v. 弥漫充溢，渗透全身",
+      "note": "常用于气味、情绪缓缓浸透整个空间或身心；斩断所有道德顾忌后，她反倒感到一种奇异的轻快与自由。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p052",
+      "exact": "coax",
+      "short_gloss": "v. 柔声哄劝，诱哄",
+      "note": "精准拿捏她的策略——对自负的瑞德只能用女人的温柔巧言去“哄”他步入婚姻，硬逼只会适得其反。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p052",
+      "exact": "impersonal",
+      "short_gloss": "adj. 不带私情的，冷眼抽离的",
+      "note": "明明在盘算自己是否去当情妇，她的好奇心却冷静得像在打量一桩外人的生意买卖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p054",
+      "exact": "dictate terms",
+      "short_gloss": "习语：单方面开条件，发号施令",
+      "note": "原属战场上胜者对败军下达投降条款的政治用语，如今情场主客易位，她已成了讨钱的一方。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p056",
+      "exact": "pier glass",
+      "short_gloss": "建筑文化：两窗间墙柱上的落地镜",
+      "note": "19世纪豪华宅邸客厅常见的高大窄长全身镜，专门镶在两扇高窗之间的墙柱（pier）上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p056",
+      "exact": "gilt molding",
+      "short_gloss": "装修细节：镀金木质装饰框",
+      "note": "镀金饰条已然开裂，恰与镜中同样饱经风霜、消瘦憔悴的塔拉女主人互为映照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p056",
+      "exact": "coquettish",
+      "short_gloss": "adj. 卖弄风情的，娇俏撩人的",
+      "note": "回忆里那个一颦一笑都带着南方名媛傲娇媚态的昔日斯佳丽，如今已在镜中消失无踪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p056",
+      "exact": "swooped",
+      "short_gloss": "v. 骤然掠起上扬",
+      "note": "原指猛禽俯冲掠过天际，此处以动态极强的动词写她双眉斜挑的凌厉弧度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p056",
+      "exact": "It was white and strained and the black brows above slanting green eyes swooped up startlingly against the white skin like frightened bird's wings.",
+      "short_gloss": "修辞点睛：白面惊眉如受惊飞鸟",
+      "note": "黑眉、绿眸、惨白肤色撞出强烈冷色调；用“受惊鸟翼”比喻骤然上挑的眉峰，写出苦熬后野性警觉的面相。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "色彩对比",
+        "肖像比喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "黑白绿高反差",
+            "动植物意象拟态"
+          ],
+          "plain_rewrite": "Her face was pale and tense, with dark eyebrows rising sharply above her green eyes.",
+          "why_it_works": "先用 white and strained 定格苍白紧绷的画布，再用 swooped up（俯冲掠起）赋予静态眉毛以飞鸟振翅的瞬间动感，把她内心深处“被饥饿与恐惧追猎”的警惕感直接刻到了眉眼之间。",
+          "takeaway": "刻画人经历沧桑后的面容变化，抓住“眉眼线条+肤色反差+一个受惊动物动作”即可一笔入魂。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p058",
+      "exact": "basque",
+      "short_gloss": "服装史：19世纪女式紧身短衣",
+      "note": "源于西班牙巴斯克地区服饰，指贴合腰身的紧身女上衣；因胸骨消瘦突出，她甚至得往里塞荷叶边撑场面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p058",
+      "exact": "subterfuges",
+      "short_gloss": "n. 掩饰伎俩，花招",
+      "note": "过去丰腴骄傲的她最鄙视别的姑娘靠塞衬垫作假，如今为了救塔拉却也不得不向现实低头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p058",
+      "exact": "flounced",
+      "short_gloss": "adj. 缀有荷叶边褶裥的",
+      "note": "flounce 指裙摆上一层层飘逸的荷叶边褶饰，寄托着她对昔日瑞德所赠绿色风帽与盛装年华的深切怀念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p058",
+      "exact": "gaudy",
+      "short_gloss": "adj. 俗丽花哨的",
+      "note": "指颜色过于鲜艳刺眼、缺几分优雅却极具招摇视觉冲击力，嫉妒之余她也不得不承认新衣确实抢眼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p059",
+      "exact": "scrawny",
+      "short_gloss": "adj. 干瘦骨感的",
+      "note": "带毫不留情的自嘲口吻，形容营养不良、脖子细长露筋骨的狼狈模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p059",
+      "exact": "pry",
+      "short_gloss": "v. 撬出，费劲套取",
+      "note": "用铁撬棍翘起石头般的动词形象写她想从狡猾情场老手嘴里硬撬出一句求婚有多难。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p059",
+      "exact": "tackily",
+      "short_gloss": "adv. 寒酸俗气地",
+      "note": "源自南方口语 tacky（老土寒酸、破落不像样），写出穿打补丁旧衣服上街的窘态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p059",
+      "exact": "had his pick of",
+      "short_gloss": "习语：尽可任其挑选",
+      "note": "形容挑花眼的主动权：亚特兰大传言发了大财的瑞德有的是环肥燕瘦任他挑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p059",
+      "exact": "If she hadn't been able to pry a proposal from him at the height of her beauty, when she had her prettiest clothes, how could she expect to get one now when she was ugly and dressed tackily?",
+      "short_gloss": "句式盒：条件反问+双时间对照",
+      "note": "条件从句内的 `at the height of her beauty, when...`（昔日巅峰）与主句尾的 `now when...`（今朝寒酸）形成刺目今昔对比，用反问句把“必须搞到一件新裙子”的逻辑逼进死角。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p061",
+      "exact": "disconsolately",
+      "short_gloss": "adv. 沮丧郁闷地",
+      "note": "形容人彻底失去安慰与盼头、垂首丧气的神情；眼角一低，恰好扫到脚下磨破的地毯与窗帘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p061",
+      "exact": "sash",
+      "short_gloss": "n. 推拉窗框",
+      "note": "美式老住宅常见的上下推拉式木窗框（window sash），她推开窗户想放进最后一线冬日残阳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p062",
+      "exact": "prickly",
+      "short_gloss": "adj. 微扎手又带绒感的",
+      "note": "精准写实天鹅绒绒毛摩擦脸颊时那股细密微刺却厚实柔软的双重触感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p062",
+      "exact": "The moss-green velvet curtains felt prickly and soft beneath her cheek and she rubbed her face against them gratefully, like a cat.",
+      "short_gloss": "修辞点睛：蹭绒如猫的温情一闪",
+      "note": "先用 `prickly and soft` 调动极微细的皮肤触觉，写出疲惫兽类般的撒娇依恋；短短两秒后灵光乍现，温柔立刻变成撕扯窗帘的利落果决。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "触觉描写",
+        "动物拟喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "矛盾触感并置",
+            "猫性比喻转折"
+          ],
+          "plain_rewrite": "The green velvet curtains felt soft on her cheek, and she pressed her face against them with relief.",
+          "why_it_works": "prickly（微刺）与 soft（柔滑）看似相悖，却最真实地还原老丝绒厚重密实的织物感；再用“像猫一样感恩地蹭脸”把她冷硬武装下残留的一点动物式疲惫与恋家情结悄悄放出。",
+          "takeaway": "把看似矛盾的两个触感形容词拼在一起（如“微刺却柔软”），能瞬间写出器物的真实质感。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p063",
+      "exact": "castors",
+      "short_gloss": "n. 家具脚轮",
+      "note": "重型大理石面茶几腿下的铁制小滚轮，生锈后在地板上拖行发出刺耳尖叫，仿佛老宅器物都在惊呼抗议。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p063",
+      "exact": "It was almost out of her reach and she jerked at it so impatiently the nails came out of the wood, and the curtains, pole and all, fell to the floor with a clatter.",
+      "short_gloss": "名场面触发：扯下母亲的丝绒窗帘",
+      "note": "全书最著名的瞬间之一：她急不可耐连杆带钉扯下艾伦的苔绿窗帘，既象征彻底砸碎体面旧规，也为“丝绒战袍”备好布料。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p064",
+      "exact": "poised",
+      "short_gloss": "adj. 稳稳悬停、蓄势欲跃的",
+      "note": "定格斯佳丽提起裙角踩在桌面上的灵巧架势，与下一秒对质奶妈时的顽劣神采一脉相承。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p065",
+      "exact": "po'teers",
+      "short_gloss": "方言借词：门帘，帷幔",
+      "note": "法语词 portières（厚重门帘/窗帷）在黑人奶妈口中的南方化读音，足见这副昂贵天鹅绒帷幔在旧宅中的尊贵地位。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p066",
+      "exact": "nimbly",
+      "short_gloss": "adv. 敏捷灵巧地",
+      "note": "虽瘦削疲惫，跳下桌面一把捞起沉重天鹅绒时仍保留着昔日女孩的矫健利落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p067",
+      "exact": "Dat ain' needer hyah no dar",
+      "short_gloss": "黑人方言：那无关紧要/扯不上边",
+      "note": "标准英语为 That is neither here nor there，奶妈一眼撇开“是不是在偷听”的反诘，把火力牢牢锁回窗帘上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p067",
+      "exact": "girding herself for combat",
+      "short_gloss": "习语：束带披甲，准备迎战",
+      "note": "古风浓郁的《圣经》式习语，喻指把衣裙勒紧、严阵以待，足见黑人奶妈护卫女主人遗物的那股庄严斗志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p067",
+      "exact": "set gret sto' by",
+      "short_gloss": "方言习语：极看重，宝贝得紧",
+      "note": "即 set great store by（极度珍视），体现米切尔在黑人方言与古老英语习语之间的娴熟融合。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p067",
+      "exact": "muss",
+      "short_gloss": "v. 弄皱，揉乱",
+      "note": "偏口语及旧式美语用词，指把原本平整垂顺的织物或头发揉得一团乱麻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p068",
+      "exact": "feverishly",
+      "short_gloss": "adv. 狂热躁动地",
+      "note": "既像发烧般泛起异样红光，又带着绝境求生时孤注一掷的亢奋，并非单纯的少女淘气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p069",
+      "exact": "Scoot",
+      "short_gloss": "v. 麻溜跑去，快步溜",
+      "note": "带着顽皮撒娇催促的口语动词，故意对两百磅重的胖奶妈喊“快飞奔上楼”，试探着打圆场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p070",
+      "exact": "monumental",
+      "short_gloss": "adj. 如纪念碑般庞硕的",
+      "note": "褒贬交织的大词小用：形容奶妈山丘般巍峨厚实的胸怀，凸显她护住主母遗物时不可动摇的忠义气场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p070",
+      "exact": "relics",
+      "short_gloss": "n. 圣物，神圣遗存",
+      "note": "原指宗教圣徒遗骨或圣迹；奶妈把艾伦生前的门帘当作供奉在祭坛上的圣物搂在怀里，敬畏之心天地可鉴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p072",
+      "exact": "wont",
+      "short_gloss": "adj. 惯常的，一向……的",
+      "note": "古雅书面短语 `be wont to do`（习惯于做某事），写出奶妈几十年来把小小姐的脾气摸得门儿清。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p072",
+      "exact": "flitted",
+      "short_gloss": "v. 一闪而过",
+      "note": "原指小鸟或影子轻捷飞掠，指“倔牛脾气”只一闪就迅速切换成笑眯眯讨好的狐狸面具。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p072",
+      "exact": "get around",
+      "short_gloss": "短语：花言巧语摆布，哄过关",
+      "note": "口语高频短语，意为“绕开某人的防线、把某人哄顺服”，但这一次奶妈铁了心不上当。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p082",
+      "exact": "ponderous",
+      "short_gloss": "adj. 沉重庞硕的",
+      "note": "原指体积和分量极为沉重，每走一步木地板都颤抖，与后文的无声潜行构成幽默张力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p082",
+      "exact": "stealth",
+      "short_gloss": "n. 悄无声息的潜行",
+      "note": "与 savage（野兽般的）连用，把两百磅胖老太太门外偷听的敏捷写活成丛林老猎手。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p082",
+      "exact": "Scarlett wondered how that ponderous body which shook the floors could move with such savage stealth when its owner wished to eavesdrop.",
+      "short_gloss": "修辞点睛：泰山之躯与猫科潜行",
+      "note": "一面是踩塌地板的沉重体量，一面是野性无声的潜行窃听，一语写活奶妈既笨重又无比敏锐的奇特威严。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "动静反差",
+        "幽默描摹"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "体量与灵敏反差",
+            "头韵强调"
+          ],
+          "plain_rewrite": "Scarlett was amazed that such a heavy woman could move so quietly when eavesdropping.",
+          "why_it_works": "shook the floors（震颤地板）把视觉体量转化为听觉巨响，紧接着却用带有双 s 轻擦音头韵的 savage stealth（野兽般的鬼祟静悄）骤然消音，一重一轻让人忍俊不禁。",
+          "takeaway": "刻画身材高大胖硕的配角时，赋予她一项反差极强的灵巧小动作（如悄无声息听墙角），角色立刻鲜活立体。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p085",
+      "exact": "fixing to",
+      "short_gloss": "南方方言：正打算，准备要",
+      "note": "美国南方极地道的生活方言（相当于 planning to / about to），斯佳丽急火攻心时连乡音也脱口而出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p086",
+      "exact": "restive",
+      "short_gloss": "adj. 焦躁不安、不肯驯服的",
+      "note": "原指拒绝前进、原地踢踏的骡马，借来形容一头左右晃蹄的老象般动摇犹豫的奶妈，颇具喜感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p089",
+      "exact": "piercingly",
+      "short_gloss": "adv. 目光如锥般犀利穿透地",
+      "note": "写老奶妈像小时候审问顽童偷嘴一样直刺灵魂的注视，让刚刚自以为冷硬无畏的斯佳丽也忍不住垂下眼帘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p089",
+      "exact": "palm off",
+      "short_gloss": "短语：拿假话蒙混过关",
+      "note": "原指魔术师或骗子把劣货藏在掌心（palm）硬塞给别人，意为用拙劣借口瞒天过海。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p089",
+      "exact": "plausible",
+      "short_gloss": "adj. 看似有理、实则敷衍的",
+      "note": "考研核心高频词；表面编得像模像样，实则骗不过深谙小姐脾性的老奶妈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p090",
+      "exact": "spang new",
+      "short_gloss": "南部俚语：崭新崭新的",
+      "note": "19世纪美国南部口语加强语气的表达，相当于 brand-new，透出奶妈对“借钱何须新裙子”的敏锐警觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p092",
+      "exact": "capitulating",
+      "short_gloss": "v. 突然屈服，让步妥协",
+      "note": "军事词汇“交出城池投降”；奶妈先前誓死护帘，此刻却干脆利落缴械帮忙改衣，必有后招。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p092",
+      "exact": "pantalets",
+      "short_gloss": "服装史：19世纪露花边女式衬裤",
+      "note": "维多利亚时期穿在蓬裙底下、裤脚缀满蕾丝花边并露出脚踝的长衬裤；奶妈竟主动献出缎面衬里与蕾丝窗帘改制贴身内衣，可谓倾囊相助。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p096",
+      "exact": "\"Dat's whut you thinks,\" said Mammy firmly, \"but Ah is gwine wid you an' dat new dress. Yas, Ma'm, eve'y step of de way.\"",
+      "short_gloss": "剧情反转：奶妈强行押阵进城",
+      "note": "揭晓奶妈突然妥协做衣裳的真正条件——寸步不离陪同进城，既护了姑娘体面，也堵死她原本单枪匹马冒险找瑞德的打算。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p097",
+      "exact": "envisaged",
+      "short_gloss": "v. 设想，在脑海勾勒画面",
+      "note": "脑海中瞬间浮现出一幕荒诞喜剧画卷：自己在情场卖弄风情，背后黑面门神冷眼旁观。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p097",
+      "exact": "glowering",
+      "short_gloss": "adj. 阴沉怒视、虎视眈眈的",
+      "note": "此处作定语修饰陪护（chaperonage），写黑人奶妈板着黑脸在暗处死死盯场的强悍气势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p097",
+      "exact": "chaperonage",
+      "short_gloss": "n. 社交陪护，寸步盯防",
+      "note": "19世纪未婚或年轻女子外出见男宾必须有的长辈监护陪同；对想密谈交易的斯佳丽而言无异于贴身监视。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p097",
+      "exact": "Cerberus",
+      "short_gloss": "神话典故：地狱三头看门犬",
+      "note": "希腊神话中守卫冥界入口的三头恶犬；斯佳丽又恨又无奈地把严防死守的奶妈比作一只庞大黑皮肤守门犬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p099",
+      "exact": "sweet talk",
+      "short_gloss": "短语：说甜言蜜语哄骗",
+      "note": "美式南方常见动宾词组，奶妈一句话戳穿：从穿第一条尿布起我就看着你长大，这套哄人把戏少对我使。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p101",
+      "exact": "fotch",
+      "short_gloss": "方言：取来，拿来",
+      "note": "南部黑人方言对 fetch 的传统读音，奶妈发号施令时雷厉风行、震得地板发抖，彻底接管了客厅战场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p102",
+      "exact": "dejectedly",
+      "short_gloss": "adv. 垂头丧气地，泄气地",
+      "note": "此前暗室里所有精心算计的筹码全被奶妈一记反手棋打乱，斯佳丽难得露出一丝真切的沮丧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p103",
+      "exact": "emanate",
+      "short_gloss": "v. 散发流露而出",
+      "note": "常指气味、光芒或情绪从中心向四周自然扩散，斯佳丽硬撑出来的虚假亢奋一时感染了全家男女老少。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p103",
+      "exact": "basted",
+      "short_gloss": "v. 粗针大码疏缝（暂固定）",
+      "note": "裁缝专业词汇（baste），正式密缝前先用长针脚大线码把布片大致拼接起来试穿；几个姑娘齐上阵宛如备战舞会。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p104",
+      "exact": "Layovers catch meddlers",
+      "short_gloss": "南方俗语：少管闲事，少打听",
+      "note": "又作 Laroes catch meddlers，19世纪英语区长辈用来俏皮挡回孩子追问的顺口溜，意为“多管闲事要挨板子”，斯佳丽用来卖关子逗乐全家。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p105",
+      "exact": "skunk",
+      "short_gloss": "俚语贬称：臭鼬，无赖浑蛋",
+      "note": "北美常见骂人俚语，指臭不可闻、卑鄙无耻之徒；梅兰妮的玩笑越是天真畅快，就越刺痛斯佳丽心底的隐秘羞耻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p106",
+      "exact": "guarded",
+      "short_gloss": "adj. 充满戒备、审慎遮掩的",
+      "note": "一屋子人都在笑闹，唯有奶妈向斯佳丽投来一道飞快且警觉的一瞥，而这一切刚好落进旁观的艾希礼眼里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p107",
+      "exact": "took to the swamp",
+      "short_gloss": "短语：逃进沼泽躲命",
+      "note": "`take to` 表“逃往某地藏身”；梅兰妮打趣说老公鸡要是不赶紧钻沼泽躲起来，那身青铜绿黑的漂亮尾羽就要被拔光做帽饰了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p109",
+      "exact": "Melly can dress in rags and pick cotton and even help me murder a man but it doesn't change her. She's still the shy well-bred Mrs. Wilkes, the perfect lady!",
+      "short_gloss": "修辞点睛：极端列举衬出本色未改",
+      "note": "将“穿破衣、摘棉花、甚至协同杀人”三个渐强极端动词并置，反衬“依然害羞文雅的完美淑女”，道尽斯佳丽与旧南方的格格不入。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "极端递进",
+        "人物反差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "荒诞三连动递进",
+            "反差定性"
+          ],
+          "plain_rewrite": "Even after working in the fields and helping me kill a soldier, Melanie remains a gentle lady.",
+          "why_it_works": "从日常辛劳（dress in rags, pick cotton）一路陡升到血腥重罪（murder a man），读者的心理预期已被拉到彻底黑化，却被一个平静的 `but it doesn't change her` 稳稳接住，越发显出梅兰妮灵魂的神奇定力与斯佳丽内心的冷寂。",
+          "takeaway": "写人物性格“矢志不渝”时，列举她经历过的最反差、最出格的事，再落回原本的温和头衔，张力远胜正面赞美。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p110",
+      "exact": "ruminant",
+      "short_gloss": "adj. 反刍动物（牛羊）般的",
+      "note": "精准白描威尔嚼烟草时下巴缓慢匀速磨动的憨厚样貌，却偏偏借次句反手点破他脸上其实毫无平静可言。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p112",
+      "exact": "ominous",
+      "short_gloss": "adj. 不祥的，山雨欲来的",
+      "note": "空气里弥漫着无从言说却让人心惊肉跳的不祥预感，将全章从欢闹缝衣的气氛瞬间拉入沉重的悬疑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p112",
+      "exact": "forfeited",
+      "short_gloss": "v. 丧失，断送（资格）",
+      "note": "原指违约或犯罪而被没收财产权利；艾希礼痛悔今天在果园拒绝并推开她之后，已永远丧失了质问或搭救她的立场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p112",
+      "exact": "At least, Ashley did not think he could know these things, but since coming back to Tara he had realized that Will, like Mammy, seemed to know things without being told, to sense them before they happened.",
+      "short_gloss": "长句：否定转移+并列不定式",
+      "note": "前半句用 `did not think` 作否定转移（认为他不可能知道）；后半句 `but` 转折后在 `realized that` 宾语从句中嵌入对比状语 `like Mammy`，并以 `to know..., to sense...` 两个平行不定式揭示威尔沉默外表下惊人的直觉力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p114",
+      "exact": "wrenched",
+      "short_gloss": "v. 猛然揪紧，绞痛",
+      "note": "原指猛力扭拧，此处与 torn（撕裂）形成二重重击：他心头既被无力感扯碎，又被深沉的敬佩狠狠揪紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p114",
+      "exact": "gallantry",
+      "short_gloss": "n. 侠气，无畏的骑士风度",
+      "note": "南部骑士文化最高崇尚的美德；艾希礼把这顶只属于沙场男儿的桂冠悄悄戴在了从不识字眼却死战到底的斯佳丽头上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p114",
+      "exact": "tough-fibered",
+      "short_gloss": "adj. 质地坚韧如钢丝的",
+      "note": "把她的心智比作拉不断、折不弯的硬质植物或麻绳纤维，恰恰是艾希礼自己最欠缺的生命质地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p114",
+      "exact": "He knew that she took life as it came, opposed her tough-fibered mind to whatever obstacles there might be, fought on with a determination that would not recognize defeat, and kept on fighting even when she saw defeat was inevitable.",
+      "short_gloss": "句式盒：四连谓语递进写韧性",
+      "note": "`that` 宾语从句内连续排开四个递进动词短语 `took..., opposed..., fought on..., and kept on fighting...`，最后从“不肯认输”推向“明知必败仍死战”，层层垒出她百折不挠的英雄气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 31,
+      "paragraph_id": "c32-p116",
+      "exact": "He thought as he stared at Will in the shadowy hall that he had never known such gallantry as the gallantry of Scarlett O'Hara going forth to conquer the world in her mother's velvet curtains and the tail feathers of a rooster.",
+      "short_gloss": "修辞点睛：窗帘尾羽的悲壮出征",
+      "note": "全章压轴名句：将史诗般崇高的 `gallantry` 与“丝绒窗帘、公鸡尾羽”这身拼凑寒酸的行头并置，笑中带泪铸就绝代战袍。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "崇高与寒酸并置",
+        "章末升华"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差式史诗并置",
+            "出征隐喻"
+          ],
+          "plain_rewrite": "Looking at Will in the dim hall, he felt Scarlett was remarkably brave to face the world in a dress made from curtains and rooster feathers.",
+          "why_it_works": "going forth to conquer the world（挥师征服世界）与 gallantry（骑士英勇）本是气吞山河的英雄词汇，作者却偏偏让这位骑士披挂“母亲的门帘”与“老雄鸡的屁股毛”去上战场；寒酸的物质与滚烫的孤勇撞在一起，生出整部小说最动人的悲喜交响。",
+          "takeaway": "写普通人的悲壮时，把“征服世界”之类的大词刻意嫁接到极接地气、甚至有点滑稽的日常道具上，能瞬间击中泪点。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "妒意催生战袍：从艾米的俗艳新装到改造窗帘的执念",
+      "line_style": "solid",
+      "from_chapter": 31,
+      "from_pid": "c32-p006",
+      "from_exact": "a woman dressed within an inch of her life",
+      "to_chapter": 31,
+      "to_pid": "c32-p058",
+      "to_exact": "She remembered, too, with hate sharpened by envy the red plaid dress, the red-topped boots with tassels and the pancake hat of Emmie Slattery.",
+      "note": "第6段斯佳丽强抑饥渴打量艾米·斯莱特里俗艳时髦的新装，第58段照镜见自己形销骨立时这股恨意夹着妒火猛地回涌，直接成为她下一刻扯下母亲绿窗帘做战袍的心理导火索。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "底线层层退守：从“嫁给瑞德”到“必要时做他的情妇”",
+      "line_style": "solid",
+      "from_chapter": 31,
+      "from_pid": "c32-p035",
+      "from_exact": "\"I'll marry him,\" she thought coolly.",
+      "to_chapter": 31,
+      "to_pid": "c32-p045",
+      "to_exact": "And, if he would not marry her but still wanted her, there was a way to get the money. After all, he had once asked her to be his mistress.",
+      "note": "暗室盘算短短十段间，斯佳丽的求生算计从第35段“嫁给他一劳永逸”迅速滑向第45段“不娶我也照样能换钱”，彻底撕碎了传统淑女的全部道德防线。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "反常妥协藏杀招：奶妈一口答应做衣裳，实为寸步不离跟去押阵",
+      "line_style": "dashed",
+      "from_chapter": 31,
+      "from_pid": "c32-p092",
+      "from_exact": "\"Yas'm,\" said Mammy softly, capitulating with a suddenness which aroused all the suspicion in Scarlett's mind.",
+      "to_chapter": 31,
+      "to_pid": "c32-p096",
+      "to_exact": "\"Dat's whut you thinks,\" said Mammy firmly, \"but Ah is gwine wid you an' dat new dress. Yas, Ma'm, eve'y step of de way.\"",
+      "note": "第92段奶妈一反常态顺从地献出缎面衬里与蕾丝花边，果然令斯佳丽生疑；第96段谜底立刻揭开——陪着你和那条新裙子寸步不离进城，才是老奶妈的真正杀招。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "无心玩笑刺破真相：众人哄笑“瑞德·巴特勒”，唯有奶妈与艾希礼察觉不祥",
+      "line_style": "dashed",
+      "from_chapter": 31,
+      "from_pid": "c32-p105",
+      "from_exact": "\"It must be Captain Rhett Butler,\" said Melanie slyly and they exploded with mirth at this absurdity, knowing how Scarlett hated him and never failed to refer to him as \"that skunk, Rhett Butler.\"",
+      "to_chapter": 31,
+      "to_pid": "c32-p112",
+      "to_exact": "Will couldn't have noticed Mammy's face when Rhett Butler's name was mentioned and, besides, Will didn't know about Rhett's money or his foul reputation.",
+      "note": "第105段梅兰妮脱口而出的玩笑引来满堂大笑，唯有奶妈的戒备目光和第112段艾希礼暗中串联的“瑞德的金钱与恶名”，共同点破了这场欢笑背后令人窒息的险棋。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 31,
+      "paragraph_id": "c32-p028",
+      "summary_zh": "比战火更恐怖的羞辱：旧仆登堂入室的阶级颠覆",
+      "note": "斯佳丽宁愿谢尔曼烧毁塔拉，也绝不能容忍昔日贫苦白人艾米·斯莱特里与被辞退的工头威尔克森占领母亲心爱的红木家具。这份耻辱感成为她彻底抛弃旧道德底线的直接催化剂。",
+      "tags": [
+        "心理催化",
+        "战后冲突"
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "paragraph_id": "c32-p048",
+      "summary_zh": "暗室蜕变：从亚特兰大逃亡夜至今的心灵结壳",
+      "note": "全书极重要的人物成长定格段。米切尔回顾自亚特兰大陷落之夜以来，饥饿、劳作与绝望如何一层层替斯佳丽铸就冷硬外壳；今天在艾希礼与平和岁月双双失约后，旧日娇小姐正式死去。",
+      "tags": [
+        "人物弧光",
+        "心理转折"
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "paragraph_id": "c32-p109",
+      "summary_zh": "孤独的清醒者：斯佳丽眼中“永远不变”的旧南方",
+      "note": "一段极具残酷冷静感的独白：她看穿梅兰妮、艾希礼和妹妹们依然活在“特权与体面能护佑自己”的旧梦里，唯有自己被迫在泥泞中改头换面，背负全家存活的脏活。",
+      "tags": [
+        "主题碰撞",
+        "性格对比"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 31,
+      "title": "第 32 章导读：暗室结壳、旧仆逼宫与苔绿丝绒战袍",
+      "note_type": "summary",
+      "content": "### 时代与场景坐标\n- **时间**：紧接第 31 章同一天傍晚至入夜（1866 年 1 月，寒冬暮色与灯影下的塔拉）。\n- **地点**：塔拉庄园门廊、昏暗客厅与晚饭后的餐厅及前厅。\n\n### 本章四幕推进\n1. **旧仆上门逼宫（p001–p029）**：斯佳丽握着果园的红泥走回家门，恰逢暴发户前工头威尔克森携新娶的艾米·斯莱特里坐崭新马车耀武扬威而来。斯佳丽痛斥害死母亲的“白人渣滓”，威尔克森索性撕破脸扬言要在税务拍卖上连屋带家具买下塔拉。恐惧之下，艾希礼无意中提起“只有瑞德·巴特勒有钱”成了她脑中唯一抓手。\n2. **暗室决绝与丝绒灵感（p030–p063）**：躲进幽暗客厅，斯佳丽算清三百块只够应付今年、唯有嫁给（甚至必要时不惜委身于）瑞德才能永绝后患。她一寸寸跨过母亲、宗教与艾希礼三道心灵锁链，却在落地镜中惊见自己瘦削憔悴、衣衫褴褛。绝望中瞥见母亲艾伦的苔绿丝绒窗帘，她拖过茶几一把将其连杆扯落。\n3. **奶妈交锋与强行押阵（p064–p102）**：视窗帘为“圣物”的黑人奶妈循声闯入，一眼看穿“参加范妮婚礼”的借口和“打扮见男人借钱”的猫腻。奶妈骤然妥协亲自帮忙改衣，却反手甩出一记狠招——寸步不离跟去亚特兰大。\n4. **笑闹缝衣与英雄背影（p103–p116）**：入夜后全家人欢呼着裁改缎衬与荷叶边，梅兰妮无心拿“瑞德·巴特勒”和“大公鸡尾羽”打趣；唯有暗自清醒的斯佳丽冷眼俯视家人“仍活在旧世界里”。散场后前厅灯下，威尔深表忧虑，无力阻拦的艾希礼在绝望中忽然悟出：披着母亲窗帘与公鸡尾羽去征服世界的斯佳丽，才拥有他此生见过最孤勇的侠气（`gallantry`）。\n\n### 阅读小贴士\n本章是《飘》全书最经典的名场面之一——“窗帘礼服”的诞生地。阅读时可留意作者对人物心理“冷与热”的极速切换：外有乔纳斯羞辱与奶妈的方言斗智，内有暗室里几乎冷酷的利益权衡；而结尾借艾希礼之眼把荒诞滑稽的“窗帘配鸡毛”升华为战后南方的悲壮骑士礼赞，堪称神来之笔。"
+    }
+  ]
+}

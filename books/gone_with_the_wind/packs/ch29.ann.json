@@ -1,0 +1,1280 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p001",
+      "exact": "traveling abroad",
+      "short_gloss": "旧义：离开家门出远门",
+      "note": "19世纪英语及美国南方口语中，`abroad` 不必指“出国”，常仅指离开自家院门外出走动或走亲访友。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "dress goods",
+      "short_gloss": "时代词：成衣布匹，衣料",
+      "note": "指尚未裁剪缝制成衣服的整匹布料；战时封锁下布料奇缺，波克从梅肯带回这批衣料宛如救命物资。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "taken shame to himself",
+      "short_gloss": "短语：感到羞愧，觉得丢脸",
+      "note": "带古旧南方语气的表达；波克觉得沿路明明有现成鸡舍和熏肉屋可顺手牵羊，若还花女主人的现钱简直丢人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "bypaths",
+      "short_gloss": "n. 偏僻小路，僻径",
+      "note": "与后文 `unfrequented roads` 呼应，写出波克一路避开大路盘查、专门钻乡间小道回家的谨慎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "pens",
+      "short_gloss": "n. 牲畜圈，围栏",
+      "note": "熟词僻义，此处并非“钢笔”，而是指关养猪羊等家畜的木栏圈；它们连同几英里长的篱笆都被北军随手烧毁了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "snares",
+      "short_gloss": "n. 捕兽套索，陷阱",
+      "note": "用细绳或铁丝挽成的活套陷阱，波克每天去巡两趟套野兔，贴补战后紧缺的肉食。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "rebaited",
+      "short_gloss": "v. 重新放上诱饵",
+      "note": "`re- + bait`，指定期检查河里的钓鱼线并换上新的鱼饵，是塔拉自给自足求生日常的一环。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p002",
+      "exact": "She had a shrewd suspicion that the reason he had so much money left over was that he had not bought the fowls or most of the food.",
+      "short_gloss": "长句：同位语从句套表语从句",
+      "note": "`that the reason...` 作 `suspicion` 的同位语从句，其内部又嵌套 `the reason (why)... was that...` 表语从句，把斯佳丽对波克沿途“顺手牵羊”的心照不宣写得精准又诙谐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p003",
+      "exact": "swarthier",
+      "short_gloss": "adj. 更黝黑的",
+      "note": "`swarthy`（皮肤黝黑的）的比较级，写尽方丹兄弟经历四年风吹日晒后的沧桑外貌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p003",
+      "exact": "wiry",
+      "short_gloss": "adj. 精瘦结实的，强健的",
+      "note": "由 `wire`（金属丝）派生，专指人虽瘦削却像钢丝般筋骨紧实、耐力惊人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p004",
+      "exact": "cleared their hedge",
+      "short_gloss": "短语：腾空跃过树篱",
+      "note": "马术与日常动词 `clear` 的地道及物用法，表示一跃越过障碍物而不触碰，回顾萨莉飞马护庄园的英姿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p005",
+      "exact": "chewing tobacco",
+      "short_gloss": "文化事物：嚼烟（烟草块）",
+      "note": "19世纪美国南方男性极普遍的嗜好，将加味压制的烟草块含在口中咀嚼而不点燃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p006",
+      "exact": "rabbit tobacco",
+      "short_gloss": "文化事物：兔烟草（野草）",
+      "note": "内战物资断绝时，南方乡间晒干一种野生鼠曲草（sweet everlasting）充当烟丝代用品，味道粗糙呛人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p006",
+      "exact": "corn cob",
+      "short_gloss": "文化事物：玉米芯烟斗",
+      "note": "用挖空的干玉米棒芯做成的廉价土烟斗，昔日讲究体面的庄园主杰拉尔德如今竟只能靠它解烟瘾。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p012",
+      "exact": "stock",
+      "short_gloss": "n. 牲畜，家畜",
+      "note": "熟词僻义，农业语境中作 `livestock` 的简省，指农庄里拉车耕地或食用的骡马猪牛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p014",
+      "exact": "tan my hide",
+      "short_gloss": "短语：狠狠揍我一顿",
+      "note": "美国南方常见俗语，原指“鞣制兽皮”，口语里夸张地比喻挨长辈一顿狠打。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p014",
+      "exact": "pauper",
+      "short_gloss": "n. 穷光蛋，赤贫者",
+      "note": "文学高频词，亚历克斯自嘲如今身无长物，没脸让心仪的姑娘嫁给一个穷光蛋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p015",
+      "exact": "beggared",
+      "short_gloss": "v. 使一贫如洗，使赤贫",
+      "note": "`beggar` 的及物动词用法，精准写出“南方大业”不仅夺走了亲友性命，还彻底掏空了各家世代积累的家产。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p016",
+      "exact": "silver",
+      "short_gloss": "n. 银质餐具，银器",
+      "note": "熟词僻义，指家族传家的银刀叉与银茶具；北军过境前塔拉人把它们沉进水井里藏匿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p017",
+      "exact": "bits",
+      "short_gloss": "n. 马嚼子，马勒铁口",
+      "note": "熟词僻义，套在马嘴里控制方向的金属横杆，半夜院子里清脆的铁器碰撞声曾是斯佳丽最大的梦魇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p018",
+      "exact": "starry eyed",
+      "short_gloss": "短语：盲目痴迷的，狂热的",
+      "note": "形容人像眼里闪着星光般被理想冲昏头脑，反衬斯佳丽对爱国口号和战旗一向清醒冷漠。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p018",
+      "exact": "Dixie",
+      "short_gloss": "文化专词：《迪克西》军歌",
+      "note": "美国内战期间南方最著名的爱国进行曲，一奏响便能令无数南方民众激动得背脊发凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p018",
+      "exact": "She had not been sustained through privations, the sickening duties of nursing, the fears of the siege and the hunger of the last few months by the fanatic glow which made all these things endurable to others, if only the Cause prospered.",
+      "short_gloss": "长句：长距离被动+嵌套从句",
+      "note": "被动主干 `had not been sustained ... by the fanatic glow` 中间横插四组长并列灾难状语，句尾 `which` 定语从句又套 `if only` 条件从句，层次极清晰地拉出斯佳丽与旁人的精神落差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p019",
+      "exact": "unbidden",
+      "short_gloss": "adj. 不请自来的",
+      "note": "`un- + bidden`（`bid` 的过去分词），带有强烈的诗意与宿命感，指战争未曾受邀却强行闯入她的青春。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p019",
+      "exact": "cleavage",
+      "short_gloss": "n. 分裂，断裂，鸿沟",
+      "note": "原指岩石裂隙或劈裂，此处隐喻战争像利刃般把她的人生硬生生劈成毫不相干的上下半场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p019",
+      "exact": "morocco",
+      "short_gloss": "材质词：摩洛哥软羊革",
+      "note": "小写 `morocco` 指以植物鞣制、细腻轻软著称的高档山羊皮，常用于制作贵女精致的舞鞋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p019",
+      "exact": "to do her bidding",
+      "short_gloss": "短语：听凭她差遣，照吩咐做",
+      "note": "略带古典色彩的书面短语，一百名奴隶任她使唤，写出昔日大小姐众星捧月般的排场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p019",
+      "exact": "The war which had seemed so endless, the war which, unbidden and unwanted, had cut her life in two, had made so clean a cleavage that it was difficult to remember those other care-free days.",
+      "short_gloss": "修辞点睛：双定语与利刃隐喻",
+      "note": "连用两个 `the war which...` 形成压迫感极强的复沓，再以“劈成两半、切口齐整”的利刃意象写出战前战后彻底割裂的痛感。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比",
+        "隐喻"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同构复沓",
+            "头韵节奏",
+            "利刃隐喻"
+          ],
+          "plain_rewrite": "The long, unwanted war had completely separated her past carefree life from her present.",
+          "why_it_works": "普通写法只说“战争分隔了过去和现在”；原句用两重 `the war which` 追述时间绵延与强行闯入，配合 `unbidden and unwanted` 的双否定头韵，最后落在 `cut her life in two` 和 `clean a cleavage` 的锐利意象上，仿佛能听见人生被拦腰斩断的脆响。",
+          "takeaway": "写某个重大事件彻底改写人生时，可用同构定语从句叠出压迫感，再配一个具体物理切割动词。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p020",
+      "exact": "counted pennies",
+      "short_gloss": "短语：精打细算，抠每一分钱",
+      "note": "不再挥金如土，而是像守财奴般把一分一厘都算到骨头里，浓缩她战后被逼出来的市井精明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p020",
+      "exact": "menial",
+      "short_gloss": "adj. 卑微劳苦的，粗重的",
+      "note": "高阶阅读高频词，原指家仆干的杂役，此刻她那双娇生惯养的手也不得不包揽一切粗活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p020",
+      "exact": "Somewhere, on the long road that wound through those four years, the girl with her sachet and dancing slippers had slipped away and there was left a woman with sharp green eyes, who counted pennies and turned her hands to many menial tasks, a woman to whom nothing was left from the wreckage except the indestructible red earth on which she stood.",
+      "short_gloss": "修辞点睛：双影对照与长路隐喻",
+      "note": "把四年战争化作一条蜿蜒长路，让佩戴香囊舞鞋的少女悄然走失，留下眼底冷锐、脚踩红土的新生妇人。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "意象对照",
+        "人物蜕变"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "时空隐喻",
+            "意象对照",
+            "同位收束"
+          ],
+          "plain_rewrite": "During the four years of war, Scarlett changed from a carefree young girl into a practical woman who owned nothing but Tara's land.",
+          "why_it_works": "作者没有干巴巴地总结“斯佳丽成熟了”，而是先用香囊、舞鞋和“悄悄溜走”定格旧我之柔美虚幻，再以锐利绿眼、算分毫、做粗活和脚下坚不可摧的红土四重实体意象托出新我之刚硬，最后落定在土地上，极有史诗感。",
+          "takeaway": "刻画人物历经沧桑后的脱胎换骨，可用“旧日饰物悄然滑落＋今日具体劳作眼神”来做前后对照。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p022",
+      "exact": "sky high",
+      "short_gloss": "短语：暴涨，飙升到天价",
+      "note": "斯佳丽第一时间算计的不是国仇家恨，而是战后棉价必定暴涨，显露惊人的商业敏锐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p023",
+      "exact": "balance",
+      "short_gloss": "v. 核算，盘算收支对比",
+      "note": "熟词僻义，在账务语境中指将买棉籽的支出与手头所剩现金两相对比盘算。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p024",
+      "exact": "\"The war is over,\" she thought and suddenly she dropped the quill as a wild happiness flooded her. The war was over and Ashley--if Ashley was alive he'd be coming home!",
+      "short_gloss": "转折点：骤盼艾希礼生还归来",
+      "note": "斯佳丽刚还冷静地打算买棉籽赚钱，下一秒却猛然反应过来“仗打完了意味着艾希礼要回家了”。这一声鹅毛笔落地，揭示她冷硬算盘底下依然滚烫跳动的执念。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p027",
+      "exact": "smoldered",
+      "short_gloss": "v. 暗暗闷烧，蓄积怨气",
+      "note": "原指火堆无明火却在灰烬里持续冒烟，完美隐喻姐妹俩围绕那匹马一触即发的长期暗斗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p027",
+      "exact": "bad off",
+      "short_gloss": "短语：境况拮据，穷困潦倒",
+      "note": "地道口语，苏伦想出门无非是想亲眼确认全县邻居是不是都和塔拉一样惨，好求个心理平衡。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p027",
+      "exact": "adamant",
+      "short_gloss": "adj. 铁石心肠的，坚决的",
+      "note": "考研阅读高频形容词，无论苏伦怎么哭闹，斯佳丽就是咬定牲口只能用来干农活和歇息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p030",
+      "exact": "convalescing",
+      "short_gloss": "v. 逐渐康复，休养复原",
+      "note": "医学及文学高阶词，老方丹医生截去一臂后，正处在漫长缓慢的术后休养期。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p030",
+      "exact": "ex-dandies",
+      "short_gloss": "n. 昔日的纨绔公子",
+      "note": "`dandy` 指战前极讲究衣着风度的花花公子；如今这群昔日阔少正一本正经地围着篱笆讨论死猪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p031",
+      "exact": "greenback",
+      "short_gloss": "历史专词：美国联邦绿背美钞",
+      "note": "南北战争期间联邦政府发行的背面印绿墨的法定纸币；比起作废的南方邦联钞票，这是战后唯一管用的硬通货，方丹家却仍骄傲拒收。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p031",
+      "exact": "buoyancy",
+      "short_gloss": "n. 轻快的心气，生机活力",
+      "note": "原指物理浮力，比喻人心里那股能浮起来不被苦难压沉的生机与盼头；投降令萨莉连这最后一点心气也熄了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p034",
+      "exact": "courtly",
+      "short_gloss": "adj. 彬彬有礼的，有风度的",
+      "note": "原指宫廷贵族般的优雅礼节，浑身破烂却仍风度翩翩地扶淑女上车，反衬出令人心酸的落差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p034",
+      "exact": "destitution",
+      "short_gloss": "n. 赤贫，穷困绝境",
+      "note": "程度比 `poverty` 更冷酷的书面词，指家徒四壁、连下一顿饭都没着落的绝境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p034",
+      "exact": "pinching",
+      "short_gloss": "n. 省吃俭用，抠搜度日",
+      "note": "熟词僻义，由“掐捏”引申为在金钱开销上处处勒紧裤腰带、一分钱掰两半花。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p035",
+      "exact": "lend a hand",
+      "short_gloss": "短语：搭把手，帮一把",
+      "note": "肺病晚期的凯德强撑着病体说“过阵子就好了，就能帮着干活”，越显乐观越叫人心碎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p036",
+      "exact": "straggly",
+      "short_gloss": "adj. 杂乱蔓生的，荒芜的",
+      "note": "形容昔日体面的松花庄园如今荒草疯长、参差凌乱，毫无主心骨照料。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p036",
+      "exact": "seedling pines",
+      "short_gloss": "物象：松树幼苗（荒田返林）",
+      "note": "佐治亚红土地一旦停止耕作，野生松树幼苗便会迅速占领田垄；这是种植园文明濒临吞噬的危险信号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p037",
+      "exact": "servility",
+      "short_gloss": "n. 奴颜婢膝，卑躬屈膝",
+      "note": "由 `servile` 派生的名词；从前监工希尔顿在主人面前总是既谄媚又暗藏傲慢，如今男人死绝，他连装都不装了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p037",
+      "exact": "compel respect",
+      "short_gloss": "短语：令人敬重，压住下人",
+      "note": "`compel` 在此不是“强迫”，而是指凭主母自身威严与气度自然赢来仆人的敬畏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p039",
+      "exact": "under obligations to",
+      "short_gloss": "短语：受恩于，欠某人人情",
+      "note": "指欠下对方恩情而不得不低头看人脸色，这对自尊心极强的凯尔弗特兄妹而言是比贫穷更难堪的折磨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p039",
+      "exact": "blunder",
+      "short_gloss": "n. 愚蠢失言，失态大错",
+      "note": "指无意中踩中别人痛处的笨拙过失；北方继母在南方生活二十年仍处处犯忌讳，更逼紧了家里的僵局。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p039",
+      "exact": "A flush went over Cade's white face and Cathleen's long lashes veiled her eyes as her mouth hardened. Scarlett knew their souls were writhing in helpless rage at being under obligations to their Yankee overseer.",
+      "short_gloss": "修辞点睛：微表情与内心绞痛",
+      "note": "表面只有惨白脸上一阵涨红、长睫垂帘与嘴角绷硬三个克制动作，底层却是灵魂在无助狂怒中剧烈扭曲，写出旧贵族受制于“下人”的窒息羞耻。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "神态白描",
+        "心理张力"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "外冷内烈",
+            "动作微雕",
+            "灵魂具象"
+          ],
+          "plain_rewrite": "Cade blushed and Cathleen looked cold and angry because they hated owing a favor to their Yankee overseer.",
+          "why_it_works": "普通写法直白说出“生气”二字，力道全泄；原句先以“病容泛红、睫毛遮眼、嘴唇变硬”定格贵族在继母面前的隐忍教养，随即剖开表皮，放进“灵魂在无力狂怒中翻滚绞痛”的强烈动词 `writhing`，内外反差瞬间绷紧。",
+          "takeaway": "写有教养者的极端屈辱与愤怒，外在动作越微弱克制，内在心理意象就越可写得翻江倒海。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p040",
+      "exact": "cramped",
+      "short_gloss": "adj. 局促挤迫的，狭小的",
+      "note": "大宅被焚后，原本住惯宽敞庄园的塔尔顿一家只能挤进狭小的监工小屋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p040",
+      "exact": "bring herself to",
+      "short_gloss": "短语：狠下心去做，鼓起勇气",
+      "note": "常用于否定句 `could not bring herself to...`，准确传达心里明明知道该去却始终跨不过那道心理门槛的挣扎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p042",
+      "exact": "crop",
+      "short_gloss": "n. 短马鞭",
+      "note": "熟词僻义！此处并非“庄稼”，而是指骑手挟在腋下的短柄皮马鞭，塔尔顿太太全副骑装坐在空栏杆上，仿佛还在守望死去的良驹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p042",
+      "exact": "glum",
+      "short_gloss": "adj. 闷闷不乐的，阴郁的",
+      "note": "简练精准的单音节形容词，写主仆二人并排坐在马栏上一声不吭的愁苦神态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p042",
+      "exact": "paddock",
+      "short_gloss": "n. 马栏，小牧场",
+      "note": "农场或大宅旁围起用来放养、训练马匹的草地围场，曾是全县闻名的塔尔顿名马摇篮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p042",
+      "exact": "frolicking",
+      "short_gloss": "v. 嬉戏欢跳",
+      "note": "`frolic` 的现在分词，追忆往日小马驹满栏撒欢奔跑的热闹，与眼前只剩一头瘦骡形成扎心对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p042",
+      "exact": "brood mares",
+      "short_gloss": "畜牧词：繁育母马，种母马",
+      "note": "专指用于配种繁殖纯血马匹的优质母马；战前塔尔顿家靠培育赛马和骑兵战马享誉全州。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p044",
+      "exact": "blooded",
+      "short_gloss": "adj. 纯血统的，良种的",
+      "note": "熟词僻义，在赛马和育马语境中指血统纯正的名贵马匹（`blooded stock`）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p044",
+      "exact": "misbegotten",
+      "short_gloss": "adj. 畸形的，低劣不伦的",
+      "note": "带古雅怒气的贬义词，原指“私生或畸胎的”，塔尔顿太太气愤马与驴杂交出骡子是对纯血良马的侮辱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p044",
+      "exact": "critters",
+      "short_gloss": "方言：畜生（creatures）",
+      "note": "美国南方乡土口语中 `creatures` 的俚俗拼读，立刻烘托出塔尔顿太太说话直率泼辣的乡绅本色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p045",
+      "exact": "black and tan",
+      "short_gloss": "犬种词：黑褐猎犬",
+      "note": "美国南方种植园最受宠的猎浣熊与猎狐犬毛色及犬种（Black and Tan Coonhound），连成群猎犬也和主人一起挤在小屋里。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p045",
+      "exact": "studied",
+      "short_gloss": "adj. 刻意装出的，有心营造",
+      "note": "熟词僻义！绝对不是“学习过的”，而是指塔尔顿一家刻意端出来招待客人、强颜欢笑的体面神气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p045",
+      "exact": "brooding",
+      "short_gloss": "n. 阴沉哀思，压抑沉郁",
+      "note": "由 `brood`（孵蛋/沉思）转作名词，形容松花庄园笼罩着仿佛等死般的阴郁窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p045",
+      "exact": "Jim Tarleton, completely disguised by a bushy beard, came out of the overseer's house to welcome and kiss the girls and his four red-haired daughters in mended dresses streamed out behind him, tripping over the dozen black and tan hounds which ran barking to the door at the sound of strange voices.",
+      "short_gloss": "长句：主谓插入语+伴随+定从",
+      "note": "前分句主谓之间插入过去分词短语 `completely disguised...`；后分句用 `streamed out` 承接，末尾接 `tripping over...` 现在分词伴随状语及 `which` 定语从句，把一大家子挤在破屋里仍热热闹闹迎客的画面写活。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p047",
+      "exact": "skimpy",
+      "short_gloss": "adj. 寒酸少得可怜的",
+      "note": "形容餐桌上那点咸猪肉和干豌豆少得捉襟见肘，可大家偏能笑着打趣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p047",
+      "exact": "met them halfway",
+      "short_gloss": "短语：积极迎合，顺着话头接",
+      "note": "指梅兰妮敏锐接住塔尔顿姐妹苦中作乐的玩笑，也拿塔拉的窘境自嘲，替主人保住体面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p047",
+      "exact": "offering a smiling front",
+      "short_gloss": "短语：笑脸硬撑场面",
+      "note": "`front` 指“对外展示的门面/阵线”，连失四子的父母却向邻里摆出微笑阵线，更觉悲凉刺骨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p047",
+      "exact": "The room seemed so empty without the four great Tarleton boys, lounging and smoking and teasing. And if it seemed empty to her, what must it seem to the Tarletons who were offering a smiling front to their neighbors?",
+      "short_gloss": "修辞点睛：动作复现与反问",
+      "note": "用“闲晃、抽烟、打趣”三个鲜活的日常动词唤醒四兄弟满屋生风的记忆，再用递进反问把“客人的空落”猛然推向“双亲心底的荒原”。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "空白对比",
+        "反问递进"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "三连分词",
+            "视角推深",
+            "强颜反衬"
+          ],
+          "plain_rewrite": "The room felt empty without the four Tarleton boys, and it must have felt even emptier to their parents.",
+          "why_it_works": "原句先用 `lounging and smoking and teasing` 三个 `and` 相连的动作把屋子“塞满”昔日男孩的体热与笑声，衬出此刻“empty”的分量；第二句则借“若连外人斯佳丽都觉得空，那强颜欢笑的父母心头又是何等空洞”的设问，直击读者泪腺。",
+          "takeaway": "写“物是人非”的空荡感，先列两三个逝者生前最具生活气的小动作，再由旁观者视角推及至亲内心。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p049",
+      "exact": "funereal",
+      "short_gloss": "adj. 葬礼般的，阴森的",
+      "note": "由 `funeral` 派生，形容墓园四周终年墨绿阴暗的雪松木仿佛列队送葬。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p052",
+      "exact": "They were lovely and pleasant in their lives, and in their death they were not divided.",
+      "short_gloss": "典故：圣经《撒母耳记下》挽歌",
+      "note": "引自旧约大卫悼念扫罗与约拿单的著名挽歌（2 Samuel 1:23），恰合生死相依、战死同一战场的双胞胎布伦特与斯图尔特。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p053",
+      "exact": "Dulce et--",
+      "short_gloss": "典故：贺拉斯爱国拉丁名言",
+      "note": "古罗马诗人贺拉斯名句 *Dulce et decorum est pro patria mori*（为国捐躯既甜美又光荣）的开头；务实的斯佳丽当年逃掉了拉丁文课，此刻满眼只有墓碑刻字费。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p054",
+      "exact": "squandered",
+      "short_gloss": "v. 挥霍，白白浪费",
+      "note": "斯佳丽如今对钱斤斤计较到了骨子里，看别人买两块石头竟气得仿佛自己的钱被人糟蹋了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p059",
+      "exact": "well-tended",
+      "short_gloss": "adj. 照料得井井有条的",
+      "note": "`tend` 在农业中表“打理、照料”，回望战前繁茂规整的万顷棉田。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p060",
+      "exact": "encircling",
+      "short_gloss": "adj. 环绕合围的，包抄的",
+      "note": "森林不再是温柔的背景，而仿佛在田边步步合围、伺机反扑吞掉耕地的野性势力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p060",
+      "exact": "keep body and soul together",
+      "short_gloss": "短语：勉强糊口，保住性命",
+      "note": "经典英语习语，指耗尽全力才勉强凑够一口吃食，保住肉体与灵魂不至于饿散架。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p060",
+      "exact": "pioneers",
+      "short_gloss": "n. 拓荒者，第一代垦荒人",
+      "note": "斯佳丽最恐惧的并非吃苦，而是几代人好不容易建立起的庄园文明一朝倒退回搭木屋刨薄地的原始拓荒时代。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p060",
+      "exact": "Nobody can run a big plantation without the darkies, and lots of the fields won't be cultivated at all and the woods will take over the fields again.",
+      "short_gloss": "修辞点睛：丛林反扑的荒凉拟人",
+      "note": "用 `take over`（接管、占领）把荒林写活成耐心等待人类退场后重新收复失地的冷酷占领者。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人",
+        "自然反扑"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动词拟人",
+            "去修辞简笔",
+            "末世预感"
+          ],
+          "plain_rewrite": "Without workers, many fields will stay unplanted and slowly fill up with trees.",
+          "why_it_works": "普通写法只说“田里会长出树”；原句以口语化的连词连续推进，最终落到 `the woods will take over the fields again`——仿佛整片佐治亚红土原本就属于蛮荒密林，种植园文明不过是短暂借居。",
+          "takeaway": "表现文明衰退或家园荒废，不妨用 `take over`、`reclaim` 等主权动词让杂草树林主动“接管”场域。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p061",
+      "exact": "section",
+      "short_gloss": "n. 地区，乡里一带",
+      "note": "熟词僻义，美国南部口语常以 `this whole section` 指代周围这一大片乡县地区。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p061",
+      "exact": "make out",
+      "short_gloss": "短语：勉强撑过去，维持生计",
+      "note": "熟词僻义，此处并非“辨认/理解”，而是美式口语“硬着头皮熬下去、过得下去”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p062",
+      "exact": "appalling",
+      "short_gloss": "adj. 骇人的，令人绝望的",
+      "note": "一想到万一想再嫁却全县已无适龄青年可选，斯佳丽不禁感到一阵冷脊背的恐慌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p065",
+      "exact": "old maids",
+      "short_gloss": "时代称谓：老姑娘，未嫁女",
+      "note": "19世纪带有明显社会轻视色彩的称呼；战后南方整整一代适龄青年阵亡，造就了大批无夫可嫁的女性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p067",
+      "exact": "trifled with",
+      "short_gloss": "短语：玩弄（感情），轻浮对待",
+      "note": "`trifle with sb.'s affections` 是维多利亚时期小说常见表达，指男子随口求婚却并不认真负责，事后一走了之。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p067",
+      "exact": "The latter would have been infinitely preferable to his forgetting her, for at least there was some dignity about a dead love, such as Carreen and India Wilkes had, but none about a deserted fiancee.",
+      "short_gloss": "句式盒：因果从句与省略对比",
+      "note": "前半句用虚拟语气比较“战死”与“被遗忘”；`for` 原因分句中插入 `such as...` 举例，末尾 `but none` 承前省略了 `there was (no) dignity`，将旧礼教下女性宁要烈士遗孀之名也怕当弃妇的心理剖析得辛辣透彻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p069",
+      "exact": "throw it up to",
+      "short_gloss": "短语：当面翻旧账刺痛某人",
+      "note": "美国南方口语习语，字面义是“把难堪事甩到人面前”，指故意拿对方的痛处来冷嘲热讽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p070",
+      "exact": "Ginger Whiskers",
+      "short_gloss": "绰号：姜黄络腮胡（弗兰克）",
+      "note": "斯佳丽给妹妹那位年长木讷、蓄着橘黄色长胡须的未婚夫弗兰克·肯尼迪起的刻薄外号，嫌他窝囊好拿捏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p072",
+      "exact": "What would the South have been if they had lived? We could use their courage and their energy and their brains. Scarlett, all of us with little boys must raise them to take the places of the men who are gone, to be brave men like them.",
+      "short_gloss": "修辞点睛：虚设遗憾与代际托孤",
+      "note": "从对死者的“如果他们活着”的虚拟追问，过渡到三组并列名词的深切渴求，最后化为南方母亲把幼子培养成英魂替身的庄严誓词。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比递进",
+        "家国悲情"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "虚拟设问",
+            "三叠并列",
+            "代际接力"
+          ],
+          "plain_rewrite": "If our young men had lived, the South would have been stronger. Now we have to raise our sons to be like them.",
+          "why_it_works": "普通写法平淡无力；原句先以“如果他们还活着”悬起整代人的幻灭，再连用 `their courage and their energy and their brains` 三重多连词排比放大失去的分量，最终让所有苦痛落到下一代小男孩的肩头，悲壮而沉重。",
+          "takeaway": "使用 `A and B and C` 的多连词结构（polysyndeton），能让读者逐一停顿掂量每一项失去的宝贵价值。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p075",
+      "exact": "sidesaddle",
+      "short_gloss": "器物词：女式侧鞍",
+      "note": "19世纪淑女骑乘时双腿必须合拢斜放在马身同一侧的专用鞍具，凯瑟琳落魄到骑一头瘸骡仍死守侧鞍体统。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p075",
+      "exact": "sorry",
+      "short_gloss": "adj. 寒碜破败的，凄惨的",
+      "note": "熟词僻义！放在名词前作定语时绝不是“抱歉”，而是指这头耷拉耳朵的跛骡惨不忍睹、寒酸到了极点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p075",
+      "exact": "flop-eared",
+      "short_gloss": "adj. 耷拉着大耳朵的",
+      "note": "活画出老骡子毫无神气的衰败模样，更衬出昔日全县数一数二的名媛此刻的凄凉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p075",
+      "exact": "gingham",
+      "short_gloss": "面料词：廉价格子粗棉布",
+      "note": "战前种植园里只用来给黑人家仆做衣裳的粗布料，昔日穿真丝薄纱的凯瑟琳如今竟穿它出门。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p076",
+      "exact": "How pretty and fresh Cathleen had been that day in a swirl of blue organdie with fragrant roses at her sash and little black velvet slippers laced about her small ankles. And now there was not a trace of that girl in the stiff figure sitting on the mule.",
+      "short_gloss": "修辞点睛：十二橡树今昔对照",
+      "note": "前句用蓝纱旋转、玫瑰暗香与天鹅绒舞鞋极尽战前少女的轻盈曼妙，后句只剩骡背上一个僵硬灰暗的轮廓，判若隔世。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "今昔蒙太奇",
+        "盛衰对照"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "感官记忆",
+            "动静对撞",
+            "零度落差"
+          ],
+          "plain_rewrite": "Cathleen used to look very pretty in her party dress, and now she looked completely different on the mule.",
+          "why_it_works": "原句不发一句议论，只把十二橡树园烤肉宴上流动的蓝纱、嗅得到的花香与纤细脚踝全数展开，再用 `And now` 一刀斩断，置换成毫无生气的 `stiff figure sitting on the mule`，让读者亲眼目睹战争如何碾碎一个时代的少女。",
+          "takeaway": "制造强烈沧桑感，不必直呼“往事不堪回首”，只需把最鲜活多感官的旧日切片直接并置在干瘪的当下之前。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p083",
+      "exact": "digested",
+      "short_gloss": "v. 消化，细细领会（消息）",
+      "note": "熟词僻义，喻指被突如其来的“明天结婚”震懵之后，在沉默里一点点咀嚼消化这句重磅消息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p088",
+      "exact": "find voice to",
+      "short_gloss": "短语：喉咙发得出声音来",
+      "note": "惊愕过度以至于连一句感叹词都卡在喉咙里吐不出来，生动刻画斯佳丽听到“新郎是希尔顿”瞬间的失语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p088",
+      "exact": "savage",
+      "short_gloss": "adj. 凶狠绝望的，野性的",
+      "note": "凯瑟琳并非真恨梅兰妮，而是明白一旦看到朋友落泪，自己苦苦支撑的体面防线就会当场决堤，所以厉声制止。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p092",
+      "exact": "mask",
+      "short_gloss": "n. 强装出的神情伪装",
+      "note": "熟词僻义，指刚才那一瞬几乎溃堤后重新戴回脸上的“苍白易碎的冷漠面具”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p093",
+      "exact": "fumbling for",
+      "short_gloss": "短语：慌乱摸索，结巴找词",
+      "note": "原指手指在暗处笨拙摸索，此处传神写出斯佳丽脑子一片空白、手忙脚乱抓一句客套话来打破死寂的窘态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p094",
+      "exact": "for good",
+      "short_gloss": "短语：永远地，一去不返地",
+      "note": "地道常用习语，并非“为了好事”，而是彻底离开再也不回来了——北方继母带着孩子一走，松花庄园就真的孤立无援了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p094",
+      "exact": "And he is going to die in some comfort and peace if I can manage it, without worry about who will take care of me when he's gone. You see, my stepmother and the children are going North for good, tomorrow.",
+      "short_gloss": "真相：嫁监工换哥哥临终安心",
+      "note": "短短两句话翻出整场荒诞婚事的苦心：凯瑟琳并非自甘堕落，而是被继母抛弃后，甘愿拿自己一生的体面与幸福去换垂死兄长临终前的片刻安心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p095",
+      "exact": "bewildering",
+      "short_gloss": "adj. 令人茫然费解的",
+      "note": "写斯佳丽虽然嘴上也讲实用主义，却仍然被昔日门当户对的贵族闺秀竟下嫁监工一事冲击得头晕目眩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p095",
+      "exact": "There were bright tears on Melanie's lashes and understanding in her eyes, and before them, Cathleen's lips curved into the crooked smile of a brave child who tries not to cry.",
+      "short_gloss": "修辞点睛：一滴懂事泪融化硬壳",
+      "note": "全章最动人的一笔：梅兰妮眼底那份无需言语的懂得，终于让紧绷硬撑的凯瑟琳露出了“拼命忍泪的勇敢孩子”般歪斜凄美的微笑。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "女性共情"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "特写聚焦",
+            "赤子明喻",
+            "刚柔反转"
+          ],
+          "plain_rewrite": "Seeing Melanie's tears and sympathy, Cathleen smiled sadly while trying not to cry.",
+          "why_it_works": "前面一直把凯瑟琳塑造成戴着硬壳面具的冷面女子，唯有在梅兰妮纯粹的理解面前，她才褪回成一个强装勇敢的委屈孩子；`crooked smile`（歪斜的笑）一词将忍泪时嘴角微微抽搐的真实肌肉动态捕捉得入木三分。",
+          "takeaway": "写硬撑的人被真正理解所击中，把他们还原成“想哭却硬忍着的孩子”，比直接写痛哭更有杀伤力。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p095",
+      "exact": "It was all very bewildering to Scarlett who was still trying to grasp the idea that Cathleen Calvert was going to marry an overseer--Cathleen, daughter of a rich planter, Cathleen who, next to Scarlett, had had more beaux than any girl in the County.",
+      "short_gloss": "句式盒：多层定从与同位重锤",
+      "note": "主干之后先由 `who` 定语从句套出 `that` 同位语从句点出惊人事实，破折号后连续复指两次 `Cathleen`，层层抬高她昔日的高贵身世，将阶层跌落的戏剧冲突敲得震耳欲聋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p096",
+      "exact": "tiptoed",
+      "short_gloss": "v. 踮起脚尖",
+      "note": "身材娇小的梅兰妮踮脚仰脸去吻骑在骡上的凯瑟琳，画面极富戏剧张力与温柔告别意味。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p096",
+      "exact": "flapped",
+      "short_gloss": "v. 啪地拍打，甩动",
+      "note": "凯瑟琳猛甩马笼头缰绳催骡离去，动作干脆决绝，不容自己再回头多看一眼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p100",
+      "exact": "Fiddle-dee-dee!",
+      "short_gloss": "口头禅：胡说八道！得了罢！",
+      "note": "斯佳丽在全书中标志性的轻蔑感叹词，她每当觉得自己不如梅兰妮体察人心、心里恼羞成怒时便会用这句岔开。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p100",
+      "exact": "plight",
+      "short_gloss": "n. 悲惨境地，艰难处境",
+      "note": "考研阅读高频词；在务实的斯佳丽眼里，凯瑟琳不过是处境有点意外狼狈，远谈不上世界末日。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p100",
+      "exact": "catastrophic",
+      "short_gloss": "adj. 灾难性的，毁灭性的",
+      "note": "与 `plight` 构成斯佳丽视角下的强烈程度对比——梅兰妮视之为家族倾覆的灭顶之灾，斯佳丽只当是权宜之计。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p103",
+      "exact": "matter-of-fact",
+      "short_gloss": "adj. 理所当然的，平淡的",
+      "note": "复合形容词，写梅兰妮张口就把塔拉的粮食分给外人的那种“天经地义”语气，气得斯佳丽直跳脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p103",
+      "exact": "halted",
+      "short_gloss": "v. 使止住，打断",
+      "note": "熟词僻义，及物用法表示强行刹住已经涌到嘴边的刻薄拒绝对白。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p104",
+      "exact": "amended",
+      "short_gloss": "v. 改口修正，补充说",
+      "note": "本想脱口而出“我可养不起别人”，话到嘴边见梅兰妮一脸悲戚，连忙圆滑地改口把锅推给凯瑟琳的自尊心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p105",
+      "exact": "distractedly",
+      "short_gloss": "adv. 心乱如麻地，恍惚地",
+      "note": "梅兰妮凝望着红尘消逝的方向，整颗心都被朋友的惨剧牵走了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p106",
+      "exact": "rich as Croesus",
+      "short_gloss": "典故：富可敌国（克罗伊斯）",
+      "note": "克罗伊斯（Croesus）是公元前6世纪以黄金财富闻名古希腊的吕底亚国王，英语中常用来比喻富得流油。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p106",
+      "exact": "on my neck",
+      "short_gloss": "短语：甩不掉的累赘包袱",
+      "note": "`have sb. on one's neck` 生动比喻一个人像沉重枷锁般挂在自己脖子上甩不掉，收束全章斯佳丽既认命又决绝的冷硬心态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 28,
+      "paragraph_id": "c29-p106",
+      "exact": "You're one of those people the war didn't change and you go right on thinking and acting just like nothing had happened--like we were still rich as Croesus and had more food than we know what to do with and guests didn't matter.",
+      "short_gloss": "点题收束：新旧南方的根本分裂",
+      "note": "全章最后一段将斯佳丽与梅兰妮（乃至生存本能与旧日优雅礼法）的深层对立和盘托出：战火重铸了斯佳丽，却从未撼动梅兰妮半分，两人注定在同一屋檐下背道而驰又生死相依。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "盼归的狂喜与音讯断绝的煎熬",
+      "line_style": "solid",
+      "from_chapter": 28,
+      "from_pid": "c29-p024",
+      "from_exact": "if Ashley was alive he'd be coming home!",
+      "to_chapter": 28,
+      "to_pid": "c29-p026",
+      "to_exact": "But the days passed into weeks and there was no news from Ashley.",
+      "note": "第24段听闻停战后骤然涌起的“艾希礼要回家了”的狂喜，立刻在第26段撞上战后南方邮政瘫痪、杳无音信的冰冷现实，把斯佳丽的希望悬在半空。",
+      "from_chapter_index": 28,
+      "to_chapter_index": 28
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "眼底绝望伏笔与兄长死讯揭晓",
+      "line_style": "solid",
+      "from_chapter": 28,
+      "from_pid": "c29-p036",
+      "from_exact": "Cade might not know but Cathleen knew.",
+      "to_chapter": 28,
+      "to_pid": "c29-p094",
+      "to_exact": "\"He is dying,\" said Cathleen shortly.",
+      "note": "第36段斯佳丽早从凯瑟琳与自己对视的眼底读出哥哥凯德命不久矣的绝望；等到第94段凯瑟琳骑骡来道别时，她才用毫无波澜的短句亲口证实死讯并道出牺牲自己下嫁监工的苦衷。",
+      "from_chapter_index": 28,
+      "to_chapter_index": 28
+    },
+    {
+      "link_type": "coreference",
+      "label": "今昔衣饰映照下的名媛陨落",
+      "line_style": "dashed",
+      "from_chapter": 28,
+      "from_pid": "c29-p075",
+      "from_exact": "Her dress was of faded gingham of the type once worn only by house servants",
+      "to_chapter": 28,
+      "to_pid": "c29-p076",
+      "to_exact": "a swirl of blue organdie with fragrant roses at her sash",
+      "note": "第75段骡背上穿仆人粗棉布裙的瘦硬身影，与第76段记忆里十二橡树园宴会上蓝纱曳地、玫瑰别腰的鲜活美人形成强烈互文，两件衣裙同属一人却隔着整个旧世界的崩塌。",
+      "from_chapter_index": 28,
+      "to_chapter_index": 28
+    }
+  ],
+  "entities": [
+    {
+      "name": "North Carolina",
+      "entity_type": "Location",
+      "summary": "美国东南沿海州份；1865年4月约瑟夫·约翰斯顿将军在此向北军投降，标志着南北战争战事终结。",
+      "first_paragraph_id": "c29-p001"
+    },
+    {
+      "name": "Pine Bloom",
+      "entity_type": "Location",
+      "summary": "凯尔弗特家族所在的松花庄园；战后荒草丛生、男丁死绝，凯德病重待毙，凯瑟琳为护兄长只得委身下嫁北方监工希尔顿。",
+      "first_paragraph_id": "c29-p035"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 28,
+      "paragraph_id": "c29-p020",
+      "summary_zh": "四年战火重塑的斯佳丽定妆照",
+      "note": "本段堪称全书上下卷分水岭：戴香囊穿绿舞鞋的娇小姐已经在四年坎坷路上彻底死去，站在这片红色土地上的是一位眼神锋利、事事算账、只抓得住土地本身的铁血女家长。",
+      "tags": [
+        "人物蜕变",
+        "土地母题"
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "paragraph_id": "c29-p061",
+      "summary_zh": "墓园刺痛后的务实生存宣言",
+      "note": "目睹塔尔顿家省吃俭用还花重金刻拉丁文墓碑，斯佳丽非但不感动反而怒不可遏。这一瞬她彻底与南方沉溺悼亡的旧传统切割：任凭全州长满荒林，她只要死守塔拉、绝不再把活命钱砸在死人石头上。",
+      "tags": [
+        "价值决裂",
+        "实用主义"
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "paragraph_id": "c29-p095",
+      "summary_zh": "一滴理解的眼泪融化屈辱防线",
+      "note": "凯瑟琳骑骡来道别时本已筑起坚冰硬壳，斯佳丽震撼得手足无措，唯有梅兰妮眼中那份“我懂你为何这么做”的亮泪真正击穿了她的防线——在所有人只看得见门第羞辱时，只有梅兰妮看见她为哥哥做的牺牲。",
+      "tags": [
+        "梅兰妮微光",
+        "女性悲情"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 28,
+      "title": "第 29 章导读：停战钟声下的乡邻众生相与冷血新秩序",
+      "note_type": "summary",
+      "content": "### 时代与场景坐标\n- **时间**：1865年4月下旬至5月初（约翰斯顿将军在北卡罗来纳投降后两周起至其后数周）。\n- **地点**：塔拉庄园、金合欢庄园（Mimosa）、松花庄园（Pine Bloom）及塔尔顿家残破的监工小屋。\n\n### 本章四幕推进\n1. **停战喜讯与各自悲欢（p001–p028）**：方丹兄弟归来带来南方投降的消息，三个姑娘抱头痛哭“南方大业”破灭，斯佳丽却长舒一口气——母牛和塔拉保住了，棉价必涨，而且艾希礼可能要回来了！唯独在等信期间，她因马匹归属彻底打哭爱抱怨的苏伦，正式确立家中铁腕权威。\n2. **重访三邻尽显凋敝（p029–p058）**：斯佳丽驾破车巡访邻里，看见昔日花花公子方丹兄弟一本正经聊死猪、病重的凯德受制于北方监工希尔顿、而失却四子的塔尔顿夫妇挤在小屋里却仍花钱买大理石墓碑。斯佳丽对这种“打肿脸充胖子”式的守旧感到既窒息又恼火。\n3. **荒林危机与“老姑娘”恐慌（p059–p074）**：回程马车上，斯佳丽惊觉没有劳力的耕地明年就会长满松树幼苗，也敏锐意识到适龄男丁死绝后“南方女孩无夫可嫁”的残酷困局；苏伦为此怕成被遗弃的笑柄，而梅兰妮与凯琳则活在为烈士守望的悲壮回忆里。\n4. **名媛下嫁与新旧裂痕（p075–p106）**：昔日红极一时的名媛凯瑟琳穿着仆人粗棉布衣骑瘸骡而来，冷硬宣布明天嫁给北方监工希尔顿，只为让临终的哥哥安稳闭眼。梅兰妮痛彻心扉，竟脱口要邀凯瑟琳来塔拉白住；斯佳丽暗中冷笑——她早已看清梅兰妮还是那个活在旧世界富裕梦里的人，而自己早已变成了斤斤计较的乱世家长。\n\n### 阅读小贴士\n注意对比本章两组核心反差：一是各家在废墟上的不同活法（方丹家的自尊苦笑、塔尔顿家的强颜欢笑与奢华墓碑、凯瑟琳的忍辱牺牲、斯佳丽的务实算计）；二是第106段斯佳丽在心里对梅兰妮的那番独白，为下文两人在新世界里的分道与羁绊埋下极深的伏笔。"
+    }
+  ]
+}

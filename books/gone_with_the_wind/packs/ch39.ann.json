@@ -1,0 +1,1582 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p001",
+      "exact": "alighted",
+      "short_gloss": "v. 下车，落脚",
+      "note": "较为典雅的旧式书面动词，指从火车、马车上走下来，自带一丝旅途风尘落地之感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p001",
+      "exact": "shelled",
+      "short_gloss": "v. 遭炮弹轰击",
+      "note": "由名词 shell（炮弹）转化而来的动词，指亚特兰大战役期间琼斯伯勒镇经历的猛烈炮火摧残。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p001",
+      "exact": "hitched",
+      "short_gloss": "v. 拴住（马匹车辆）",
+      "note": "美国西部与南方常见动作词，指将马缰绳系在商店门外的木柱或栓马杆上。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p001",
+      "exact": "Ruined houses with shell holes in their roofs and half the walls torn away stared at her, silent and dark.",
+      "short_gloss": "修辞点睛：废墟拟人凝视",
+      "note": "让千疮百孔的残垣断壁“沉默而阴沉地凝视”归人，开篇便把战败后故乡的荒凉与不祥压迫感推到读者眼前。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "拟人",
+        "氛围营造"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人",
+            "尾置形容词定语"
+          ],
+          "plain_rewrite": "Scarlett saw many damaged, empty houses that had been hit by shells during the war.",
+          "why_it_works": "将主语从“斯嘉丽看见废墟”反转为“废墟凝视着她”，并用尾置的 silent and dark 放慢句末节奏，使战火遗骸带着幽灵般的注目感。",
+          "takeaway": "描写荒凉场景时，可把无生命建筑化作“回望主角的眼睛”，并把核心情绪词置於句尾收束。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p002",
+      "exact": "depot",
+      "short_gloss": "n. 火车站（美式旧称）",
+      "note": "19世纪及20世纪初美国常指小型市镇的客货两用火车站；战火焚毁后仅剩无墙木棚，足见战后重建之艰难。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p002",
+      "exact": "kegs",
+      "short_gloss": "n. 小木桶",
+      "note": "原用于装钉子、火药或酒水的木桶，车站候车椅全被毁去后，只能拿空桶权充坐具。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p003",
+      "exact": "carpetbag",
+      "short_gloss": "n. 绒毯面旅行袋",
+      "note": "19世纪用旧地毯布缝制的硬柄手提包，亦是战后北方投机者“提包客”（Carpetbaggers）一词的由来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p003",
+      "exact": "puffy",
+      "short_gloss": "adj. 浮肿的",
+      "note": "形容临产期孕妇面部与脚踝因水肿而显出的臃肿感，精准映衬斯嘉丽对自己容貌失色的焦躁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p003",
+      "exact": "Heretofore",
+      "short_gloss": "adv. 此前，在此之前",
+      "note": "较正式的书面副词，把时间一刀切在“此刻即将重逢阿什利”之前，突出心理转折。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p003",
+      "exact": "infidelity",
+      "short_gloss": "n. 不忠，背叛",
+      "note": "考研高阶词汇；斯嘉丽明明名正言顺怀着丈夫弗兰克的骨肉，内心却视之为对阿什利真爱的“背叛”，可见其执念之扭曲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p003",
+      "exact": "But much as she disliked having him see her with the slenderness gone from her waist and the lightness from her step, it was something she could not escape now.",
+      "short_gloss": "让步倒装+with复合结构",
+      "note": "much as 引导让步状语从句置于句首；介词 with 后接两组平行独立结构，第二组承前省略了 gone；句尾 something 后省去关系代词 that。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p004",
+      "exact": "accentuated",
+      "short_gloss": "v. 使更显眼，凸显",
+      "note": "常用在服饰或对比语境中，指过紧的丧服非但没能遮掩身孕，反而把大腹便便的体态勾勒得一览无遗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p004",
+      "exact": "terrible tears that tore her heart and could not be stopped.",
+      "short_gloss": "修辞点睛：头韵撕裂悲恸",
+      "note": "terrible—tears—tore 连续三个 /t/ 音头韵如重锤敲击，将亚特兰大陷落夜失控崩溃的剧痛重现于耳畔。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "头韵",
+        "回忆闪回"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "头韵",
+            "动宾喻痛"
+          ],
+          "plain_rewrite": "She would cry uncontrollably in deep sorrow just as she had done when Atlanta fell.",
+          "why_it_works": "相比抽象的 deep sorrow，tore her heart 把哭泣具象为撕裂心脏的物理冲击，辅以密集爆破音 /t/，紧绷感十足。",
+          "takeaway": "刻画强忍不哭的恐惧时，可借爆破音头韵配合身体撕裂感动词来传递情绪烈度。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p005",
+      "exact": "lump in her throat",
+      "short_gloss": "喉头哽咽感",
+      "note": "极具画面感的英文惯用语，形容强忍悲伤欲哭未哭时喉咙像堵了团硬块似的发紧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p005",
+      "exact": "ailing",
+      "short_gloss": "adj. 抱恙的，体弱多病的",
+      "note": "略带书卷气的形容词，多指老年人长久缠绵不愈的虚弱或病痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p006",
+      "exact": "fidgety",
+      "short_gloss": "adj. 坐立不安的",
+      "note": "与前文的 twisted about（扭来扭去）呼应，活现她焦躁等人的小动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p006",
+      "exact": "scrunching",
+      "short_gloss": "n. 嘎吱踩压声",
+      "note": "拟声词，精准模拟鞋底踩在铁路碎煤渣上发出的粗糙摩擦声。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p006",
+      "exact": "cinders",
+      "short_gloss": "n. 煤渣，炉灰渣",
+      "note": "蒸汽机车时代铺在铁轨枕木间的煤渣碎砾，常见于老式火车站描写。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p007",
+      "exact": "swarthy",
+      "short_gloss": "adj. 皮肤黝黑的",
+      "note": "方丹家兄弟源自法国克里奥尔血统，一贯面色偏深、轮廓阴沉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p007",
+      "exact": "shod",
+      "short_gloss": "v. 给（马）钉蹄铁",
+      "note": "shoe 的过去分词，get the horse shod 为“让铁匠给马钉马掌”，是乡村出行前的紧要差事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p010",
+      "exact": "florid",
+      "short_gloss": "adj. 面色红润泛赤的",
+      "note": "多形容爱饮酒、脾气豪爽的红脸汉子，精准勾勒杰拉尔德往日气色旺盛的模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p010",
+      "exact": "bellowing",
+      "short_gloss": "adj. 震耳咆哮般的",
+      "note": "原指公牛吼叫，作者屡用此词形容杰拉尔德中气十足的大嗓门。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p012",
+      "exact": "Scallawags",
+      "short_gloss": "n. 南方变节白人（贬称）",
+      "note": "历史文化专词，指内战重建期依附北方占领军、加入共和党牟利的南方本地白人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p014",
+      "exact": "rawhide whip",
+      "short_gloss": "生牛皮鞭",
+      "note": "未经硝制的生牛皮拧成的硬鞭，抽在身上极痛；绅士素来忌讳对女性出恶言，亚历克斯此语足见众怒难平。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p016",
+      "exact": "takes up for",
+      "short_gloss": "替……说话袒护",
+      "note": "美国南方常见口语短语，意为在众人批评时出面维护、替对方开脱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p017",
+      "exact": "rebuffed",
+      "short_gloss": "v. 遭冷脸回绝",
+      "note": "考研阅读高频动词，指好意搭话或进言时被冷冰冰地顶回来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p017",
+      "exact": "tidings",
+      "short_gloss": "n. 消息，音讯",
+      "note": "常以复数形式出现，多见于文学或略带庄重色彩的坏消息语境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p018",
+      "exact": "three square meals",
+      "short_gloss": "一日三餐饱饭",
+      "note": "square meal 源自早期海军方形木餐盘，意为“像样管饱的一顿正餐”，在饥荒年代是极罕见的体面标志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p018",
+      "exact": "hunted-animal",
+      "short_gloss": "如受惊猎物般的",
+      "note": "复指战后初期众人濒临挨饿破产时的仓皇神色，对比之下更显斯嘉丽此刻的强硬脱胎换骨。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p018",
+      "exact": "Now, the eyes which had been fearful and desperate were hard. There was an air of command, assurance and determination about her, even when she smiled.",
+      "short_gloss": "人物蜕变：乱世女掌柜的气场",
+      "note": "借阔别重逢的亚历克斯的旁观视线点明：战后在亚特兰大拼杀求生的斯嘉丽已褪去怯懦，生出不容置疑的发号施令之威。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p018",
+      "exact": "Bet she led old Frank a merry life",
+      "short_gloss": "准保把老弗兰克折腾够呛",
+      "note": "lead someone a merry life/dance 为地道反讽习语，表面说“热闹日子”，实指让配偶天天疲于应付、被管得服服帖帖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p018",
+      "exact": "all that pretty, sweet softness had gone from her face and that flattering way of looking up at a man, like he knew more than God Almighty, had utterly vanished.",
+      "short_gloss": "修辞点睛：辛辣解构旧日娇态",
+      "note": "用“仰望男人仿佛他比全能上帝还懂得多”这一接地气又带刺的通俗比喻，一下戳破了战前南方淑女装憨卖娇的社交假面。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "今昔对比",
+        "幽默反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "夸饰比喻",
+            "口语讽刺"
+          ],
+          "plain_rewrite": "She no longer looked gentle or pretended to admire men as she used to before the war.",
+          "why_it_works": "先用 pretty, sweet softness 铺垫旧时柔媚，随即抛出一句带泥土味的口语夸张 like he knew more than God Almighty，反差出斯嘉丽伪装的彻底剥落。",
+          "takeaway": "写人物性格剧变，可用今昔细微神态的强烈反差，比抽象议论更见笔力。"
+        }
+      }
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p019",
+      "exact": "Sometimes at night when he lay awake, wondering how his mother was going to get that operation and how poor dead Joe's little boy was going to get an education and how he was going to get money for another mule, he wished the war was still going on, wished it had gone on forever.",
+      "short_gloss": "三重how排比+wish虚拟递增",
+      "note": "wondering 后连缀三个 how 引导的平行宾语从句，层层堆高战后退伍军人的生计重压；主句连用两个 wished，从一般过去时（was）滑向过去完成时（had gone on），把沉重的绝望感推至极致。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p020",
+      "exact": "in a roundabout way",
+      "short_gloss": "辗转间接地",
+      "note": "指未敢直接通音信、只能通过旁人拐弯抹角打听到的确切消息。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p024",
+      "exact": "wobbly-wheeled",
+      "short_gloss": "adj. 车轮摇晃打飘的",
+      "note": "复合形容词，一听那吱呀摇晃的车轮声，便知是当年逃出亚特兰大的破马车来了。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p025",
+      "exact": "stumped",
+      "short_gloss": "v. 拖着木腿笨重行走",
+      "note": "威尔在战场上失去一条小腿、装了木制假肢，stump 精准写出假肢叩地的步态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p025",
+      "exact": "rickety",
+      "short_gloss": "adj. 摇摇欲坠的，散架似的",
+      "note": "常用来形容年久失修的旧家具或老马车，一颠簸就仿佛随时要散架。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p026",
+      "exact": "lank",
+      "short_gloss": "adj. 瘦长干瘪的",
+      "note": "与后词 gangling 同义连用，描画威尔这名贫农子弟瘦骨嶙峋、毫不体面的庄稼汉身材。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p026",
+      "exact": "gangling",
+      "short_gloss": "adj. 瘦高略显笨拙的",
+      "note": "指四肢修长却不协调，反而透出一种笨拙却可靠的踏实感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p026",
+      "exact": "draft animal",
+      "short_gloss": "拉重活的挽畜",
+      "note": "农牧用语，draft 在此指“牵引拉车”，常指耕牛或驮马，隐喻威尔任劳任怨的性情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "tinged",
+      "short_gloss": "v. 略微染上色彩",
+      "note": "比 dyed 或 colored 轻柔得多，精确形容晚霞在云絮边缘抹出的浅金淡绿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "honeysuckle",
+      "short_gloss": "n. 忍冬藤，金银花",
+      "note": "美国南方乡野路旁极茂盛的野生藤本香花，雨后夜色里清香扑鼻，常唤起游子乡愁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "gullied",
+      "short_gloss": "adj. 被雨水冲出沟壑的",
+      "note": "佐治亚红黏土路边常被暴雨冲刷出深沟，这一细节极具南方地貌真实感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "piercingly",
+      "short_gloss": "adv. 浓烈沁人地",
+      "note": "字面为“刺透般地”，这里移觉用于嗅觉，写花香浓郁得直透肺腑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "scurried",
+      "short_gloss": "v. 碎步疾窜",
+      "note": "形容兔子受马车惊扰时贴着地面急促跑过的细碎动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "eiderdown",
+      "short_gloss": "n. 绒鸭羽绒",
+      "note": "19世纪淑女常用极软的绒鸭毛扑粉扑，这里将野兔蓬松白尾比作梳妆台上的粉扑，精致而灵动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "Above their heads a flock of chimney swallows whirled suddenly on swift wings and now and then a rabbit scurried startled across the road, his white tail bobbing like an eiderdown powder puff.",
+      "short_gloss": "修辞点睛：暮野灵动比喻",
+      "note": "头顶雨燕疾旋、脚边惊兔窜过，尾句独立主格配以“鸭绒粉扑”的俏皮明喻，一洗前文丧父的窒息压抑。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "明喻",
+        "动静映衬"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "明喻",
+            "独立主格",
+            "视听动感"
+          ],
+          "plain_rewrite": "Swallows flew quickly overhead and rabbits sometimes ran across the road in front of the wagon.",
+          "why_it_works": "whirled 与 scurried startled 捕捉瞬间惊跃，而“白尾晃如绒鸭粉扑”的女性化视角，更是贴合斯嘉丽骨子里的闺阁审美。",
+          "takeaway": "在写景中融入符合观察者身份的比喻意象（如淑女眼中的粉扑），能一笔兼写景与人。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "stood well",
+      "short_gloss": "（庄稼）长势旺盛，出苗齐整",
+      "note": "美国南方农事惯用表达，指棉株长势挺拔饱满、大有收成。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "swampy bottoms",
+      "short_gloss": "沼泽冲积低地",
+      "note": "美国南方地理词，bottoms 特指河谷两岸湿润茂密的洼地滩涂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "sable",
+      "short_gloss": "adj. 漆黑如玄貂的",
+      "note": "古典诗歌及纹章学常用词，指黑貂皮般的深邃墨黑，比 black 更具厚重质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p027",
+      "exact": "The soft gray mist in the swampy bottoms, the red earth and growing cotton, the sloping fields with curving green rows and the black pines rising behind everything like sable walls.",
+      "short_gloss": "修辞点睛：塔拉暮色油画",
+      "note": "灰雾、红土、绿垄、墨松，四个名词意象依色块由近及远层层推开，用玄貂高墙收束天际，将斯嘉丽对故土的眷恋凝成画卷。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "色彩排比",
+        "空间构图"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "名词意象排比",
+            "色彩透视",
+            "明喻"
+          ],
+          "plain_rewrite": "There was mist in the low land, green cotton in the red fields, and dark pine trees behind them.",
+          "why_it_works": "全句省去谓语动词，纯粹以四组高饱和色块并置（soft gray / red / curving green / black...sable），宛如一幅由浅入深的南方风景油画。",
+          "takeaway": "抒发浓郁乡愁时，用纯名词短语群叠加色彩与纵深感，能制造屏息凝视的静止美。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p028",
+      "exact": "figger",
+      "short_gloss": "v. 盘算，觉得（方言）",
+      "note": "figure 的南方乡土语音拼写，贯穿威尔的台词，彰显他质朴务实的贫农出身。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p030",
+      "exact": "sober",
+      "short_gloss": "adj. 沉稳严肃的（熟词僻义）",
+      "note": "此处并非“未醉”，而是指目光沉静审慎、毫无轻佻之意，暗示威尔开口前的慎重。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p035",
+      "exact": "taken my breath away",
+      "short_gloss": "令人大吃一惊，怔住了",
+      "note": "地道的口语习语，表现斯嘉丽听到威尔要娶二妹时惊得半晌合不拢嘴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p035",
+      "exact": "sweet on",
+      "short_gloss": "倾心暗恋（旧式口语）",
+      "note": "19至20世纪初美式民间口语，指悄悄喜欢、钟情于某位异性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p042",
+      "exact": "flared",
+      "short_gloss": "v. 骤然发火",
+      "note": "原指火焰突然蹿高，引申为脾气一点就着、猛地呛声反击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p042",
+      "exact": "coach and four",
+      "short_gloss": "四匹骏马拉的豪华大马车",
+      "note": "战前最体面的贵族出行排场，斯嘉丽用来反讽自己绝非在亚特兰大享福游乐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p043",
+      "exact": "fly off the handle",
+      "short_gloss": "暴跳如雷，大发脾气",
+      "note": "源自伐木时斧头铁刃从木柄上飞脱的意象，比喻人瞬间失控发火。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p043",
+      "exact": "get your Irish up",
+      "short_gloss": "爱尔兰倔脾气上来，动怒",
+      "note": "地道美式俚语，调侃爱尔兰裔人一点就着的火爆性情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p043",
+      "exact": "imperturbably",
+      "short_gloss": "adv. 不动声色、淡定地",
+      "note": "词根 perturb（扰乱）加否定前缀，精准刻画威尔面对斯嘉丽炸毛时泰山崩于前而不变色的镇定。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p045",
+      "exact": "Well, you've kept the roof over us and food in the pantry and I ain't denyin' that, but you ain't given much thought to what's been goin' on in anybody's head here at Tara.",
+      "short_gloss": "对比并列+what宾语从句",
+      "note": "前半句用 kept the roof... and food... 肯定物质支柱，but 转折后接 what 引导的介词宾语从句，锋利点破斯嘉丽“只管赚钱寄回、却从不体察家人内心”的性格盲点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p047",
+      "exact": "take you back",
+      "short_gloss": "使你吃一惊（南方方言）",
+      "note": "此处系南方口语对标准搭配 take you aback（使措手不及、吃惊）的俗化用法。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p048",
+      "exact": "God's nightgown",
+      "short_gloss": "我的天爷啊（奥哈拉家口头禅）",
+      "note": "杰拉尔德父女一脉相承的滑稽惊叹语，用以替代直呼神名的粗俗誓言，透着一股天主教爱尔兰式的诙谐。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p049",
+      "exact": "took the wind out of her",
+      "short_gloss": "使她泄气哑口（源自航海）",
+      "note": "完整习语为 take the wind out of someone's sails（抢了船的风头使帆瘪下），形容一句话直击要害、令对方无言反驳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p049",
+      "exact": "unpalatable",
+      "short_gloss": "adj. 刺耳难接受的",
+      "note": "本义为“难以下咽的”，常用来比喻实话难听却不得不咽下，是斯嘉丽少数可贵的诚实底色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p050",
+      "exact": "fuss at",
+      "short_gloss": "冲……唠叨责备",
+      "note": "美国南方口语常用介词 at 搭配 fuss，指没完没了地数落、干涉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p051",
+      "exact": "retreat",
+      "short_gloss": "n. 避世隐退（熟词僻义）",
+      "note": "军事中常指“撤退”，此处用作宗教与心理义，指卡琳远离尘嚣、遁入修道院的退隐归宿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p053",
+      "exact": "surveying",
+      "short_gloss": "v. 仔细端详（熟词僻义）",
+      "note": "此处并非“测绘调查”，而是幽默描写威尔捏着草茎装作专注审视，借此掩饰谈论隐衷时的局促。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p054",
+      "exact": "rutty",
+      "short_gloss": "adj. 车辙坑洼的",
+      "note": "由 rut（车辙）派生的形容词，写出战后乡间泥土公路失修颠簸的路况。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p054",
+      "exact": "nagger",
+      "short_gloss": "n. 爱唠叨埋怨的人",
+      "note": "nag 加后缀 -er，一词定性苏埃伦自私狭隘、整天抱怨不停的讨厌性格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p056",
+      "exact": "I can't leave Tara. It's home to me, Scarlett, the only real home I ever knew and I love every stone of it.",
+      "short_gloss": "人物内核：土地筑成的归属感",
+      "note": "威尔直白道出娶苏埃伦的真正动因并非爱情，而是为了名正言顺留在唯一视作故乡的塔拉；他与斯嘉丽在此刻完成了精神共鸣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p060",
+      "exact": "unfathomable",
+      "short_gloss": "adj. 深不可测、难以捉摸的",
+      "note": "词根 fathom 为航海测深单位“英寻”，形容威尔那双淡色眼睛虽温和却什么都看得通透。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p060",
+      "exact": "censure",
+      "short_gloss": "v. 谴责，指责",
+      "note": "考研核心动词，强调道德或立场上的严正批评；威尔“既不谴责也不赞成”的旁观态度令斯嘉丽格外敬重。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p063",
+      "exact": "eatin' on",
+      "short_gloss": "啃噬心头，暗自折磨",
+      "note": "美式口语用法（eat on someone），形象写出阿什利寄人篱下的自尊焦灼日夜煎熬着他。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p063",
+      "exact": "earnin' his keep",
+      "short_gloss": "挣回自己的食宿，自食其力",
+      "note": "keep 作名词指“衣食供养”，此习语道尽阿什利作为南方绅士却沦为干不好农活的“食客”之痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p063",
+      "exact": "cut out for",
+      "short_gloss": "天生适合做……",
+      "note": "源自裁缝剪裁衣料，比喻一个人的秉性与才干是否适合某种行当。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p063",
+      "exact": "kindlin'",
+      "short_gloss": "n. 引火用的细柴火",
+      "note": "kindling 的口语省音拼写，指劈来生火的细碎木片，连这等小活阿什利都能险些伤着脚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p063",
+      "exact": "furrow",
+      "short_gloss": "n. 犁沟",
+      "note": "农耕核心词；“犁沟都耕不直”直观坐实阿什利在田地里完全是个外行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p063",
+      "exact": "He can't no more keep a plow straight in a furrow than little Beau can, and what he don't know about makin' things grow would fill a book.",
+      "short_gloss": "修辞点睛：乡俚俏皮对比",
+      "note": "把大男人耕地比作襁褓幼儿小博，再用“不懂种地的事能写成一本书”夸张补刀，于善意调侃中说尽阿什利的书生窘态。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "幽默夸张",
+        "方言对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "滑稽类比",
+            "否定夸张",
+            "方言语法"
+          ],
+          "plain_rewrite": "Ashley is completely inexperienced at plowing and knows almost nothing about farming.",
+          "why_it_works": "威尔用双重否定 can't no more...than 与儿童拉齐水平，再以 would fill a book 反衬“无知之浩瀚”，语气宽厚却一针见血。",
+          "takeaway": "借民间“能写成一本书”等夸张套语形容某人的外行，比平淡说“不懂”鲜活得多。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p065",
+      "exact": "sittin' up with",
+      "short_gloss": "通宵守灵陪伴（丧葬习俗）",
+      "note": "美国南方传统丧俗：亲友彻夜守在遗体旁陪伴守灵，往往也是互通心事的静夜时刻。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p065",
+      "exact": "feelin' like a dog",
+      "short_gloss": "自惭形秽，感觉窝囊透顶",
+      "note": "比喻像条摇尾讨食的狗般低三下四、抬不起头，点透阿什利寄食妇人屋檐下的自尊溃败。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p071",
+      "exact": "fateful",
+      "short_gloss": "adj. 决定命运的，宿命般的",
+      "note": "指果园里那场决定两人关系走向的痛苦对峙，余震至今未消。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p071",
+      "exact": "split rails",
+      "short_gloss": "劈木条筑篱笆",
+      "note": "战后南方庄园篱笆毁尽、人手枯竭，昔日贵族少爷也得拎着斧楔干起最粗重的劈柴建篱活计。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p071",
+      "exact": "He was born to rule, to live in a large house, ride fine horses, read books of poetry and tell negroes what to do.",
+      "short_gloss": "修辞点睛：贵族幻梦排比",
+      "note": "五个并列动作（统治、住大宅、骑骏马、读诗书、差遣仆役）连成一气，恰反衬出斯嘉丽对阿什利那份不切实际的滤镜迷恋。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "不定式排比",
+        "人物心理"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "动词排比",
+            "反讽滤镜"
+          ],
+          "plain_rewrite": "She believed Ashley belonged to the comfortable upper-class life of the pre-war South.",
+          "why_it_works": "紧接着后句就点破“大宅、好马、黑奴、诗集如今皆已化为乌有”，前一句愈是工整华丽，后一句现实拆台便愈显荒诞悲凉。",
+          "takeaway": "用一串工整动作罗列角色的旧梦清单，再在下一句冷冷戳破，能制造极强的讽刺与沧桑感。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p072",
+      "exact": "turn off",
+      "short_gloss": "解雇，辞退（旧式美语）",
+      "note": "19世纪美式商铺口语中，turn off someone 意为“把伙计打发走/辞掉”，而非现代常用的“关掉开关”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p072",
+      "exact": "She would discharge Mr. Johnson and put Ashley in charge of the old mill while Hugh operated the new one.",
+      "short_gloss": "情节转折：锯木厂留住阿什利",
+      "note": "斯嘉丽灵机一动，决定拿自家的锯木厂做诱饵把阿什利调回亚特兰大；这一算盘彻底拦下了他北上纽约的计划，也将改写三人的后续纠葛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p072",
+      "exact": "discharge",
+      "short_gloss": "v. 正式辞退（熟词僻义）",
+      "note": "此处并非“放电/出院/履行”，而是商界正式用语“解雇雇员”，可见斯嘉丽行事冷酷果断，说撤人就撤人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p073",
+      "exact": "unguarded",
+      "short_gloss": "adj. 毫无防备、流露真情的",
+      "note": "形容不经意间卸下防备而泄露的爱意眼神，是斯嘉丽苦苦守候的一点心理念想。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p073",
+      "exact": "prod",
+      "short_gloss": "v. 逼迫，催促诱导",
+      "note": "原指用尖棍轻戳牲畜使之前进，喻指她从前总是步步紧逼阿什利开口吐露爱意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p073",
+      "exact": "anything just to have him near her, anything to see that bright smile light up his face, anything for the chance of catching an unguarded look in his eyes that showed he still cared.",
+      "short_gloss": "三重anything递进同位句",
+      "note": "破折号后以三个 anything 逐层收紧渴求（只要在身边→看见笑容→捕捉真情眼神），末尾由 that 定语从句修饰 look，再嵌套省略 that 的宾语从句 he still cared，痴念一往情深。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p075",
+      "exact": "snatchin' her baldheaded",
+      "short_gloss": "揪着头发痛扁一顿（夸张俗语）",
+      "note": "美国南方鲜活的夸张俚语，形容大打出手、把人头发都拽秃的泼辣架势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p077",
+      "exact": "riled up",
+      "short_gloss": "火冒三丈，群情激愤",
+      "note": "rile 原指搅浑水，在美式口语中常指惹毛某人、掀起公愤。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p077",
+      "exact": "cut her dead",
+      "short_gloss": "当面装不认识，彻底绝交",
+      "note": "19世纪英美上流社交界最严厉的制裁手段：迎面撞见也目不斜视，视其如无物。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p079",
+      "exact": "gulping",
+      "short_gloss": "adj. 抽噎哽咽的",
+      "note": "原指大口吞咽，此处修饰 sobs，精准还原人放声大哭时大口倒气的窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "askew",
+      "short_gloss": "adj./adv. 歪斜地",
+      "note": "形容小帽歪斜在耳侧，展现斯嘉丽卸下女强人防备、伏在威尔肩头痛哭的狼狈与脆弱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "virile",
+      "short_gloss": "adj. 阳刚硬朗、精力充沛的",
+      "note": "考研高阶词汇，与前一句的 vague（神思恍惚）形成痛彻心扉的今昔对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "She was remembering the vital, virile old man with his mane of crisp white hair, his bellowing cheerfulness, his stamping boots, his clumsy jokes, his generosity.",
+      "short_gloss": "修辞点睛：五重白描追忆父影",
+      "note": "白发如鬃、洪声如雷、重靴跺地、笨拙玩笑、慷慨慈爱——五组并列细节从视觉、听觉到性情，瞬间复生出一位活生生的老父亲。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "五感排比",
+        "追悼群像"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "头韵",
+            "五重名词排比",
+            "细节白描"
+          ],
+          "plain_rewrite": "She remembered how lively, loud, playful, and generous her father used to be.",
+          "why_it_works": "vital, virile 头韵起势，随后四个 his... 短语把抽象性格拆成“鬃毛般白发”与“跺靴声”等具体感官碎片，哀思不言自明。",
+          "takeaway": "追忆故人时，用“外貌特征+声音动作+性格小物”的短语连缀，最能瞬间立起鲜活人格。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "blustering",
+      "short_gloss": "adj. 虚张声势、大嗓门脾气急的",
+      "note": "精准定格杰拉尔德“嘴硬心软”的性情：表面吹胡子瞪眼，转头就心软落泪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "She remembered how, as a child, he had seemed the most wonderful man in the world, this blustering father who carried her before him on his saddle when he jumped fences, turned her up and paddled her when she was naughty, and then cried when she cried and gave her quarters to get her to hush.",
+      "short_gloss": "长同位语+四重定语并列从句",
+      "note": "how 引导宾语从句后，以 this blustering father 作同位语复指主语 he；who 引导定语从句内部连缀四个过去时并列动作（carried / turned...and paddled / cried / gave），且前三组各自带出 when 时间状语从句，节奏如儿歌般欢畅又催泪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "wee hours",
+      "short_gloss": "深夜凌晨时分",
+      "note": "苏格兰及爱尔兰英语常用表达，wee 意为“极小”，指一点、两点这类数字很小的凌晨钟点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "rollicking",
+      "short_gloss": "adj. 欢快放浪、无拘无束的",
+      "note": "极具音乐律动感的形容词，仿佛能听见杰拉尔德醉后骑马跃篱、放声高歌爱尔兰民谣的豪迈声浪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p080",
+      "exact": "abashed",
+      "short_gloss": "adj. 局促羞愧、不知所措的",
+      "note": "天不怕地不怕的老汉，一觉醒来面对妻子艾伦时却像做错事的小男孩般腼腆窘迫，爱意溢于言表。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p083",
+      "exact": "crook",
+      "short_gloss": "n. 手肘弯曲处（熟词僻义）",
+      "note": "此处并非“骗子/拐杖”，而是“臂弯”，即人在靠入他人肩臂时那道温暖妥帖的弧度。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p084",
+      "exact": "folderols",
+      "short_gloss": "n. 华而不实的饰物与消遣",
+      "note": "略带土气的旧词，指非必需的漂亮衣裳、零嘴与虚荣排场，正是苏埃伦日夜耿耿于怀之物。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p085",
+      "exact": "stick in her craw",
+      "short_gloss": "咽不下这口气，心怀芥蒂",
+      "note": "craw 原指鸟类的嗉囊，事物卡在嗉囊里下不去，即指令人极其憋屈怨恨、久久难平之事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p085",
+      "exact": "Carpetbaggers'",
+      "short_gloss": "n. 提包客（重建期北方投机者）",
+      "note": "美国重建史核心贬称，指战后拎着一只地毯包南下掌管政务、发国难财的北方政客与官僚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p085",
+      "exact": "flouncin'",
+      "short_gloss": "v. 晃着裙摆耀武扬威地走",
+      "note": "兼有“大裙摆荷叶边”与“故意扭摆招摇过市”双重意味，透出威尔对那帮新贵女眷的鄙夷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p085",
+      "exact": "trimmin's",
+      "short_gloss": "n. 花边配饰",
+      "note": "trimmings 的方言省音，指衣裙帽檐上的蕾丝缎带与精致点缀。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p085",
+      "exact": "point of honor",
+      "short_gloss": "气节所在，面子底线",
+      "note": "战败后南方淑女把穿最破旧的衣裙上街视作无声抗议，借以捍卫族群尊严。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p087",
+      "exact": "scurvy trick",
+      "short_gloss": "卑劣下作的勾当",
+      "note": "scurvy 本义为“坏血病”，引申为极其下作无耻；向来厚道的威尔也直言不讳指责斯嘉丽抢妹夫的手段。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p089",
+      "exact": "keep a civil tongue in your head",
+      "short_gloss": "说话客气点，放尊重点",
+      "note": "英美传统训斥用语，被戳中痛处的斯嘉丽立刻端起东家小姐的架子喝止威尔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p090",
+      "exact": "takin'",
+      "short_gloss": "adj. 极有手段、迷人讨喜的",
+      "note": "taking 的口语缩略与旧义，形容女人很会拿捏人心、叫男人百依百顺的魅力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p091",
+      "exact": "sit in judgment",
+      "short_gloss": "以审判者自居指责他人",
+      "note": "带有法庭审判的庄重色彩，斯嘉丽原以为忠厚老实的威尔绝不会评判自己的品行。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p093",
+      "exact": "teched",
+      "short_gloss": "v. 刺痛，触动（方言拼写）",
+      "note": "touched 的南方乡土语音拼写，意为“戳中她的虚荣痛处”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p094",
+      "exact": "pusillanimous",
+      "short_gloss": "adj. 怯懦卑劣的",
+      "note": "高阶文学词汇（源自拉丁语“心胸狭小”），极少用于乡下人口中，反衬连威尔对希尔顿都厌恶至极。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p096",
+      "exact": "devilin'",
+      "short_gloss": "v. 折磨，纠缠骚扰",
+      "note": "devil（恶魔）作动词的口语缩略，意为像小鬼般缠着年迈糊涂的父亲没完。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p096",
+      "exact": "rubbin' it in",
+      "short_gloss": "专挑痛处戳，揭人伤疤",
+      "note": "完整意象为往伤口上撒盐揉搓，指责苏埃伦故意把亡母之痛一次次往老人心窝里捅。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p099",
+      "exact": "drew rein",
+      "short_gloss": "勒住马缰停步",
+      "note": "旧时驾车与骑马的经典动作词；威尔刻意在到家前把马停在冷清荒宅边，好把最难堪的噩耗交代清楚。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p099",
+      "exact": "mock-orange",
+      "short_gloss": "n. 山梅花（常见绿篱灌木）",
+      "note": "美国南方庄园常用来当天然围墙的灌木，战后无人修剪而野蛮蔓生，正映照邻家战火后的荒芜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p099",
+      "exact": "Glancing under the dark trees Scarlett could just discern the tall ghostly chimneys still rearing above the silent ruin.",
+      "short_gloss": "修辞点睛：幽灵残垣造境",
+      "note": "麦金托什家被焚后唯余矗立暗林的高耸烟囱如“幽灵”守望废墟，恰与接下来揭晓的叛卖阴谋形成阴冷不祥的视觉共谋。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "阴郁意象",
+        "环境衬托"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "幽灵喻体",
+            "动静反差",
+            "场景预兆"
+          ],
+          "plain_rewrite": "Through the dark trees, Scarlett could faintly see the tall chimneys of the burned house.",
+          "why_it_works": "ghostly 赋予残垣鬼气，rearing（高高昂起）则将死物写活，加上 silent ruin 收尾，令这处中途停车地点平添几分阴森忌讳。",
+          "takeaway": "揭开丑闻或噩耗前，不妨把人物停在带有“废墟/残垣”意象的环境里，让景物替情绪提前铺垫寒意。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p100",
+      "exact": "stock",
+      "short_gloss": "n. 牲畜（熟词僻义）",
+      "note": "等同于 livestock，指种植园里被北军赶走抢光的马匹骡牛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p104",
+      "exact": "A heap",
+      "short_gloss": "大有关系，多着呢（南方口语）",
+      "note": "南方口语中常用 a heap 替代 a great deal，语气干脆利落。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p104",
+      "exact": "gave herself a lot of airs",
+      "short_gloss": "装腔作势，大摆架子",
+      "note": "air 作复数 airs 表“派头、架子”，形象描摹靠出卖邻里气节发财后洋洋得意的嘴脸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p104",
+      "exact": "aid and comfort",
+      "short_gloss": "资敌与庇护（法律固定词组）",
+      "note": "源自美国宪法叛国罪条款，重建期联邦政府赔款审查中专用来核查申请人是否曾资助过南方邦联。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p106",
+      "exact": "passel",
+      "short_gloss": "n. 一大堆，一箩筐（乡俚）",
+      "note": "parcel 在美国南方农村演变成的俚语词，常带贬义地指“一脑门子乱七八糟的主意”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p106",
+      "exact": "strain a point",
+      "short_gloss": "牵强附会，勉强变通",
+      "note": "原指把弦或绳索拉紧到极限，喻指钻法律空子、硬把杰拉尔德说成“效忠联邦派”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p106",
+      "exact": "truck",
+      "short_gloss": "n. 废话，歪门邪道（熟词僻义）",
+      "note": "此处绝非“卡车”，而是南方口语旧义“乌七八糟的货色/鬼话”，透出威尔对此事的深恶痛绝。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p108",
+      "exact": "suspicioned",
+      "short_gloss": "v. 起疑怀疑（方言动词化）",
+      "note": "把名词 suspicion 直接当及物动词用，再搭配双重否定 none of us suspicioned nothin'，是极地道的南方白人底层口语特征。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p108",
+      "exact": "reproach",
+      "short_gloss": "v. 责备，拿……羞辱人",
+      "note": "考研高频词，苏埃伦居然搬出逝去的艾伦来羞辱老父、逼他低头求财，其狠心令人发指。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p110",
+      "exact": "allegiance",
+      "short_gloss": "n. 效忠，归顺",
+      "note": "美国公民及政府宣誓中的庄严核心词（oath of allegiance），在此却被斯嘉丽轻松称作“这点小谎”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p110",
+      "exact": "And to be had for the mere signing of an oath of allegiance to the United States government, an oath stating that the signer had always supported the government and never given aid and comfort to its enemies.",
+      "short_gloss": "残句感叹+同位语分词定语",
+      "note": "主句省去 It was 后直接以不定式被动 to be had... 感叹“唾手可得”，后以同位语 an oath 接现在分词短语 stating that... 展开宣誓条款，冷峻映照巨款与气节之间的荒谬天平。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p113",
+      "exact": "rattled off",
+      "short_gloss": "连珠炮般快速念完",
+      "note": "rattle 为“咔嗒响”，指官员存心含混过关，飞快把冗长誓词一口气念完不留反应余地。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p113",
+      "exact": "rub him the wrong way",
+      "short_gloss": "逆他心意，惹他心烦",
+      "note": "源自逆着猫狗毛发抚摸会激怒动物，意指苏埃伦向来就招杰拉尔德厌烦。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p113",
+      "exact": "nervous fits",
+      "short_gloss": "急得神经过敏、抓狂",
+      "note": "口语夸张说法，形容筹划多日功亏一篑时苏埃伦急得浑身直哆嗦的失态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p113",
+      "exact": "rough side of her tongue",
+      "short_gloss": "尖刻恶语，一顿臭骂",
+      "note": "英美地道习语，指毫不留情、带刺刮人的犀利斥责。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p114",
+      "exact": "spirits",
+      "short_gloss": "n. 烈性蒸馏酒（熟词僻义）",
+      "note": "此处并非“精神/幽灵”，而是指白兰地、威士忌等高度烈酒，威力远非家酿果酒可比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p114",
+      "exact": "scuppernong",
+      "short_gloss": "n. 斯考帕农青葡萄（南方特产）",
+      "note": "美国东南部特有的野生圆叶青葡萄，战后物资匮乏，塔拉农庄便用它自酿微甜果酒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p115",
+      "exact": "Orangeman",
+      "short_gloss": "n. 爱尔兰新教徒（敌称）",
+      "note": "指信奉新教的爱尔兰北爱奥兰治党派；天主教爱尔兰人杰拉尔德生平最鄙视新教徒邻居麦金托什一家。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p116",
+      "exact": "brogue",
+      "short_gloss": "n. 浓重爱尔兰乡音",
+      "note": "爱尔兰人平日讲标准英语，但一到怒极或动真情时，一口浓得“用黄油刀都能切开”的乡音便奔涌而出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p116",
+      "exact": "And he tore the paper in two and threw it in Suellen's face and he bellowed: 'Ye're no daughter of mine!'",
+      "short_gloss": "情节高潮：撕碎誓书保气节",
+      "note": "听说斯莱特里与麦金托什都签过这等降书，糊涂多时的杰拉尔德骤然血性觉醒，宁可分文不取也绝不与卑鄙小人为伍，直接将悲剧推向爆发点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p116",
+      "exact": "before you could say Jack Robinson",
+      "short_gloss": "一眨眼功夫，说时迟那时快",
+      "note": "18世纪流传下来的英语古老口语习语，形容行动迅雷不及掩耳、转眼就冲出了门。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p117",
+      "exact": "by-your-leave",
+      "short_gloss": "n. 事先打招呼，征得同意",
+      "note": "连字符名词化用法，without a by-your-leave 意为“连声招呼都不打”，写活老人怒气冲天、跨马即走的莽撞劲儿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p118",
+      "exact": "Terrectly",
+      "short_gloss": "adv. 没过多久，随即（方言音变）",
+      "note": "directly 在南部乡音中的极度缩读（directly → d'rectly → terrectly），常见于老派南方叙事。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p119",
+      "exact": "hellfor-leather",
+      "short_gloss": "adv. 疯了似的拼命狂奔",
+      "note": "（常作 hell-for-leather）源于骑兵狠拍马鞍皮具催马狂驰的画面，形容不顾一切地全速飞奔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p119",
+      "exact": "And he come ridin' hellfor-leather up the hill, singin' at the top of his voice like he didn't have a care in the world.",
+      "short_gloss": "修辞点睛：欢歌奔向死神",
+      "note": "在绝命坠落前一秒，杰拉尔德竟像毫无牵挂般纵马放歌上山；以极致欢畅衬出随后戛然而止的死亡，悲壮而凄美。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "悲喜反衬",
+        "命运谢幕"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "乐景写哀",
+            "动感俚语",
+            "戏剧反差"
+          ],
+          "plain_rewrite": "He rode his horse as fast as he could up the hill, singing loudly and cheerfully.",
+          "why_it_works": "hellfor-leather 的狂野速率与 like he didn't have a care in the world 的无忧错觉并置，让老人重回年轻时英姿，使下一秒跃篱堕马成为一曲英雄挽歌。",
+          "takeaway": "写悲剧性死亡前，让角色短暂恢复生命巅峰时期的欢呼与狂气，反差力度远胜凄惨呻吟。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 38,
+      "paragraph_id": "c39-p119",
+      "exact": "haunches",
+      "short_gloss": "n. （四足动物的）后臀",
+      "note": "马儿在篱笆前骤然急停、后臀蹲坐下来拒绝起跳，直接将毫无防备的老人从马头前方甩飞出去。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "伏笔照应：何谓“像士兵般死去”",
+      "line_style": "solid",
+      "from_chapter": 38,
+      "from_pid": "c39-p011",
+      "from_exact": "we figure he died like a soldier and in a soldier's cause.",
+      "to_chapter": 38,
+      "to_pid": "c39-p116",
+      "to_exact": "And were ye afther thinkin' an O'Hara of Tara would be follyin' the dirthy thracks of a Goddamned Orangeman and a God-damned poor white?",
+      "note": "开篇亚历克斯赞誉杰拉尔德“死如战士”令斯嘉丽一头雾水；直到章末威尔转述老人在办公室内宁折不弯、撕毁誓书的那一声爱尔兰怒吼，才点破这位从未上过战场的老人是如何用性命守住了南方人的气节。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "前因后果：众怒所指苏埃伦",
+      "line_style": "solid",
+      "from_chapter": 38,
+      "from_pid": "c39-p014",
+      "from_exact": "personally I think somebody ought to take a rawhide whip to Suellen.",
+      "to_chapter": 38,
+      "to_pid": "c39-p114",
+      "to_exact": "They got the oath out again and just as he was about to put pen to paper, Suellen made her mistake.",
+      "note": "亚历克斯起初恨不能用生牛皮鞭抽打苏埃伦，全郡人也扬言见了她要彻底绝交；真相层层剥开后，正是她拿亡母刺激老父又灌醉诱签，才一步步酿成了大祸。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "指代回溯：不合身的黑丧服",
+      "line_style": "dashed",
+      "from_chapter": 38,
+      "from_pid": "c39-p004",
+      "from_exact": "this poorly fitting black dress which accentuated rather than hid her figure.",
+      "to_chapter": 38,
+      "to_pid": "c39-p003",
+      "to_exact": "the tight black dress she had borrowed from Mrs. Meade",
+      "note": "斯嘉丽不愿走进布拉德商店见人，正因身上这件“反而把身孕衬得更明显”的紧身黑衣——它便是上一段仓促间向瘦削的米德太太借来的丧服。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "主谓跨越：长定语后的系表结构",
+      "line_style": "dotted",
+      "from_chapter": 38,
+      "from_pid": "c39-p027",
+      "from_exact": "The honeysuckle",
+      "to_chapter": 38,
+      "to_pid": "c39-p027",
+      "to_exact": "was piercingly fragrant",
+      "note": "主语 The honeysuckle 后紧跟长达十余词的 which 定语从句，读者需跨过“垂挂在红土沟壑路旁绿荫中”的修饰成分，才接上核心系表谓语 was piercingly fragrant。"
+    }
+  ],
+  "entities": [],
+  "paragraph_notes": [
+    {
+      "chapter_index": 38,
+      "paragraph_id": "c39-p018",
+      "summary_zh": "旁观者之眼：亚历克斯视线下的斯嘉丽蜕变",
+      "note": "玛格丽特·米切尔高明地借久别重逢的邻居之眼，完成斯嘉丽的阶段性人物画像：战争饥荒的惊惶眼神已经退去，取而代之的是养家掌柜的硬朗与决断；往日取悦男子的柔顺假面则彻底剥落无余。",
+      "tags": [
+        "人物弧光",
+        "旁观视角"
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "paragraph_id": "c39-p049",
+      "summary_zh": "威尔的冷面拆穿：一语点破斯嘉丽的自我感动",
+      "note": "斯嘉丽拿自己“也失去过丈夫”来类比卡琳伤心出家，却被平时温吞沉默的威尔一句话戳穿：“可你的心并没有碎。”本段凸显威尔极高明的洞察力，以及斯嘉丽面对赤裸真相时难得的诚实。",
+      "tags": [
+        "人物对照",
+        "真相拆穿"
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "paragraph_id": "c39-p119",
+      "summary_zh": "英雄式谢幕：杰拉尔德策马奔向艾伦的最后一跃",
+      "note": "自艾伦去世后行尸走肉般的杰拉尔德，终于在拒绝背叛尊严的暴怒中重新活了过来。他放声高歌昔日爱曲、呼唤亡妻见证跃篱——这致命一跌既终结了他的苦痛，也宣告老派南方庄园主时代在塔拉正式落幕。",
+      "tags": [
+        "全章高潮",
+        "时代挽歌"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 38,
+      "title": "第 39 章导读：夜归红土路，老塔拉的最后谢幕",
+      "note_type": "summary",
+      "content": "### 本章脉络\n接到威尔·本廷“杰拉尔德去世”的简短电报后，怀有身孕的斯嘉丽仓促借来黑衣，独自乘夜车回到战火摧残的琼斯伯勒。她在车站偶遇神情苦涩的亚历克斯·方丹，隐约听闻全郡人对二妹苏埃伦恨之入骨，却不知其中内情。\n\n随威尔乘着当年逃出亚特兰大的破马车驶上归乡红土路，在暮色与金银花香中，威尔逐一揭开塔拉近况：卡琳决定入修道院，阿什利因不擅农事、自觉寄人篱下而准备远赴纽约银行谋生，威尔自己则为了留守并护住挚爱的塔拉土地，决定迎娶苏埃伦。斯嘉丽焦急之下，当即盘算起撤换锯木厂工头、把阿什利调回亚特兰大掌管老厂的妙计。\n\n行至荒废的麦金托什庄园外，威尔终于道出杰拉尔德骤逝的惨痛始末：贪图奢华的苏埃伦受希尔顿蛊惑，妄图利用神志恍惚的父亲签下“铁甲效忠誓言”骗取联邦十五万美元赔款；直至她得意忘形提及斯莱特里与麦金托什两家，老奥哈拉猛然清醒，当众撕毁誓书、怒斥苏埃伦并策马狂奔回塔拉，在呼唤亡妻艾伦跃过牧场篱笆时坠马折颈而亡。\n\n### 核心看点\n- **归乡途中的双重视角**：前半程在马车摇晃与暮色中完成斯嘉丽与塔拉诸人的命运重排；后半程以线性倒叙层层剥出悲剧真相，节奏张弛有度。\n- **两代人的价值撕裂**：杰拉尔德宁死不签卖魂誓书，全郡乡邻宁穿破衣亦守气节；唯独斯嘉丽听到“十五万美元”时瞬间动摇，反衬出她彻头彻尾的乱世实用主义底色。\n- **威尔·本廷的道德分量**：看似最木讷的“贫农外人”，却最懂卡琳的心碎、阿什利的煎熬与塔拉每一块石头的分量，成为维系奥哈拉家最后的定海神针。"
+    }
+  ]
+}

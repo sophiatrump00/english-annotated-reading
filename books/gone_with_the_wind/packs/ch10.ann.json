@@ -1,0 +1,1149 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p001",
+      "exact": "lachrymose",
+      "short_gloss": "adj. 泪眼汪汪的，爱哭的",
+      "note": "源自拉丁语 lacrima（眼泪）的书面高阶词，精准讽刺皮蒂帕特姑妈动辄哽咽拭泪的娇弱作态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p001",
+      "exact": "Over the waffles next morning, Pittypat was lachrymose, Melanie was silent and Scarlett defiant.",
+      "short_gloss": "修辞点睛：三连定格晨餐桌",
+      "note": "以“华夫饼早餐”的日常场景起笔，用三个并列形容词速写三人截然不同的情绪站位，一句立住全章初段的风暴氛围。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "三段并列",
+        "神态定格"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "极简白描",
+            "三元性格对照",
+            "省略系动词"
+          ],
+          "plain_rewrite": "At breakfast the next morning, Aunt Pittypat kept crying, Melanie said nothing, and Scarlett acted stubborn and unashamed.",
+          "why_it_works": "先用 Over the waffles 锚定家常餐桌的琐碎感，随后三组主系表排比（末句省去 was 形成紧促收尾）将惊慌、隐忍与叛逆同时摆上台面，反差锋利而克制。",
+          "takeaway": "开场交代多方冲突时，可用同一日常物件作前景，再用三组极简状态词拉开人物立场。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p003",
+      "exact": "conspicuous",
+      "short_gloss": "adj. 招摇扎眼的，惹人非议的",
+      "note": "在19世纪南方淑女礼教中，被男人“弄得引人注目”比做错事本身更令家族蒙羞。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p003",
+      "exact": "the black sheep of",
+      "short_gloss": "……中的害群之马/败类",
+      "note": "西方传统习语，源自黑羊毛难以染色而被牧羊人嫌弃，指名门望族里离经叛道的逆子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p004",
+      "exact": "running the blockade",
+      "short_gloss": "偷越海上封锁线",
+      "note": "南北战争历史专指：北方海军严密封锁南方港口后，冒险高速驶过封锁线走私军火与奢侈品的商船行动。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p005",
+      "exact": "get licked",
+      "short_gloss": "挨揍，吃败仗",
+      "note": "口语俚语（原指“被打得舔地”），斯嘉丽故意用这么粗俗直白的字眼转述瑞德的唱衰，气得姑嫂俩目瞪口呆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p008",
+      "exact": "patly",
+      "short_gloss": "adv. 恰到好处地，正中下怀地",
+      "note": "副词形式罕见而精妙，写出瑞德灌输给她的“反正名声已毁不如随心所欲”念头如何严丝合缝地契合了她自己的叛逆心理。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p010",
+      "exact": "qualm",
+      "short_gloss": "n. 突如其来的愧疚，不安",
+      "note": "多指良心隐痛或心头突袭的一阵怯意，搭配 cold 更显在狂妄过后骤然脊背发凉的瞬间。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p010",
+      "exact": "assailed",
+      "short_gloss": "v. 猛烈袭来，纠缠困扰",
+      "note": "本义为“武装突袭”，此处转喻内心愧疚与恐惧猝不及防地扑面而来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p010",
+      "exact": "A cold qualm of guilt assailed Scarlett at the thought of Ellen's consternation, should she ever learn of her daughter's scandalous conduct.",
+      "short_gloss": "句法：省略if虚拟条件倒装",
+      "note": "句尾 should she ever learn... 为省略 if 的倒装虚拟条件句，相当于 if she should ever learn...，把斯嘉丽最畏惧的“母亲得知真相”这一假设推向前景。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p011",
+      "exact": "tattle",
+      "short_gloss": "v. 告密，打小报告",
+      "note": "偏幼童口语词，暗示在母亲面前斯嘉丽依然把皮蒂帕特看作同一战壕里不敢招惹家长的“共犯”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p014",
+      "exact": "tend to them",
+      "short_gloss": "收拾他们，替你出头对付",
+      "note": "美国南方口语中“handle/deal with”的强硬说法，从温顺怯弱的梅兰妮口中说出颇具反差感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p014",
+      "exact": "convalescents",
+      "short_gloss": "n. 伤病康复期军人，休养员",
+      "note": "指伤势初愈但尚不能重返前线、需要民间家庭寄宿照料的战时伤兵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p015",
+      "exact": "fiddle-dee-dee",
+      "short_gloss": "int. 胡说八道，去你的",
+      "note": "旧南方千金小姐的经典口头禅，用来轻蔑驳斥繁文缛节，亦是全书首句之后斯嘉丽的标志性叛逆话语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p015",
+      "exact": "squall",
+      "short_gloss": "v. 尖声叫嚷，撒泼吵闹",
+      "note": "承接前文 the old cats（老母猫），刻意用母猫夜晚嘶叫一词贬损亚特兰大长舌贵妇团的闲言碎语。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p017",
+      "exact": "brung",
+      "short_gloss": "v. 带来了（非标准方言过去式）",
+      "note": "19世纪南方黑人方言中对 brought 的口语化变体，真实还原奴隶仆役的日常语调。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p022",
+      "exact": "smelling salts",
+      "short_gloss": "n. 嗅盐（氨水醒神瓶）",
+      "note": "维多利亚时代淑女手包或裙袋必备品，内装碳酸铵刺激气味，专门用来急救因束腰过紧或情绪受惊而晕厥的女士。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p025",
+      "exact": "redeemed",
+      "short_gloss": "v. 赎回，花重金买回",
+      "note": "熟词僻义：非宗教“救赎”，此处按典当拍卖本义指瑞德以十倍捐款额把梅兰妮捐出的结婚金戒赎出寄还。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p025",
+      "exact": "The Confederacy may need the lifeblood of its men but not yet does it demand the heart's blood of its women.",
+      "short_gloss": "修辞点睛：双关倒装的伪骑士辞令",
+      "note": "瑞德亲笔信中的平衡对偶与血脉双关，辅以否定副词前置倒装，把一场居心叵测的社交试探包装得如诗如画。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "对偶",
+        "部分倒装"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "整句对偶",
+            "词义双关",
+            "否定词前置倒装"
+          ],
+          "plain_rewrite": "The Confederacy needs its men to fight and die, but it does not yet ask its women to give up their most treasured possessions.",
+          "why_it_works": "将 lifeblood（战场鲜血）与 heart's blood（心头挚爱之物）形成对称呼应，后半句用 not yet does it demand... 庄重倒装营造出史诗演说般的仪式感，让不谙世事的梅兰妮瞬间折服。",
+          "takeaway": "塑造老练圆滑的角色信函时，运用“大词对称+否定状语倒装”极易营造出滴水不漏的礼貌与戏剧反讽。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p028",
+      "exact": "unerringly",
+      "short_gloss": "adv. 毫厘不爽地，精准无误地",
+      "note": "形容瑞德极擅揣摩人心软肋，一击即中梅兰妮的感动点从而顺利敲开汉密尔顿家大门。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p028",
+      "exact": "It was that he intended to be asked into Pittypat's house and knew unerringly how to get the invitation.",
+      "short_gloss": "关键剧情：斯嘉丽识破瑞德算计",
+      "note": "当姑嫂二人为“绅士风度”感动落泪时，唯有与瑞德同样精明利己的斯嘉丽一眼穿透糖衣，看清他只为谋取登门邀请。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p029",
+      "exact": "scowled",
+      "short_gloss": "v. 沉下脸，皱眉怒视",
+      "note": "比 frown 更显恼怒不服，写斯嘉丽读到母亲远方来信时的抗拒与阴郁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p029",
+      "exact": "quaking in her number-three shoes",
+      "short_gloss": "吓得在三码小鞋里直哆嗦",
+      "note": "在习语 quake in one's boots 上巧妙戏仿，嵌入维多利亚贵妇以“三码小脚”为荣的细节，喜剧感十足。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p029",
+      "exact": "Poor Pittypat had been quaking in her number-three shoes for fear of being blamed for Scarlett's forward conduct and would be the last to notify Ellen of her own inadequate chaperonage.",
+      "short_gloss": "框式：完成进行时与否定习语",
+      "note": "had been quaking 刻画义卖舞会以来持续三天的提心吊胆；for fear of doing 表动因，并列谓语 would be the last to... 意为“绝对最不可能去……”，语气幽默笃定。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p030",
+      "exact": "rearing",
+      "short_gloss": "n. 家教，抚养教化",
+      "note": "旧南方上流社会惯用词（原指养育马匹或子女），埃伦信中连用两次 forget yourself and your rearing，尽显家风训诫之严。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p030",
+      "exact": "impropriety",
+      "short_gloss": "n. 失礼之举，有违体统",
+      "note": "正式社交辞令，专指服丧期间抛头露面等违背礼教规范的越轨行为。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p030",
+      "exact": "bad repute",
+      "short_gloss": "恶劣名声，声名狼藉",
+      "note": "repute 为偏书面名词，a man of bad repute 相当于“名声坏透了的浪荡子”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p031",
+      "exact": "pursed",
+      "short_gloss": "v. 噘起，缩紧嘴唇",
+      "note": "源自“拉紧钱袋口”，生动定格皮蒂帕特姑妈因心虚惶恐而缩成一团的小嘴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p031",
+      "exact": "ward it off",
+      "short_gloss": "挡开，避开（责罚）",
+      "note": "常用动词短语，指用讨好或示弱提前化解即将落下的训斥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p031",
+      "exact": "her fat little mouth was pursed in a frightened way, like a baby who fears a scolding and hopes to ward it off by tears.",
+      "short_gloss": "修辞点睛：巨婴式怯懦明喻",
+      "note": "将一位德高望重的汉密尔顿家老小姐直比作企图用撒娇眼泪躲避挨骂的胖娃娃，讽刺中带着一丝滑稽怜悯。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "反差明喻",
+        "喜剧白描"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差明喻",
+            "长幼倒错",
+            "心理投射"
+          ],
+          "plain_rewrite": "Her plump little mouth tightened in fear, just as a young child tries to avoid punishment by starting to cry.",
+          "why_it_works": "先用 fat little mouth 铺垫稚气感，再借 like a baby... 的定语从句完整展开心理动机，把皮蒂帕特逃避监护责任的幼态本质一下子剥露无遗。",
+          "takeaway": "刻画色厉内荏或推卸责任的长辈角色时，将其神态比作“怕挨训的小孩”最具讽刺穿透力。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p032",
+      "exact": "discretion",
+      "short_gloss": "n. 酌情处置权，自行裁断",
+      "note": "埃伦虽心碎却克制地把“是否押回塔拉”的裁决权交给丈夫，展现传统南方家庭的礼法分工。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p033",
+      "exact": "in the same vein",
+      "short_gloss": "同样的口吻，同一基调",
+      "note": "vein 原指矿脉或叶脉，延伸指文风、谈吐的连续脉络。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p033",
+      "exact": "wiggle out of",
+      "short_gloss": "撒娇开脱，设法溜掉",
+      "note": "原意为“扭动身躯钻出去”，传神写出斯嘉丽往常靠坐上父亲膝头撒娇就蒙混过关的伎俩。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p033",
+      "exact": "pert",
+      "short_gloss": "adj. 俏皮大胆的，娇憨放肆的",
+      "note": "兼具褒义的“灵动俏皮”与贬义的“不知天高地厚”，正是父女平日互动的惯常套路。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p034",
+      "exact": "quavered",
+      "short_gloss": "v. 声音发颤地说",
+      "note": "多形容年迈或惊恐时颤巍巍的嗓音，贴合皮蒂帕特此刻草木皆兵的惊弓之态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p035",
+      "exact": "land on me like a duck on a June bug",
+      "short_gloss": "像鸭子扑六月虫般狠批我",
+      "note": "极具佐治亚乡村生活气息的民间谚喻：六月金龟子笨拙多汁，鸭子见了飞扑啄食，喻指杰拉尔德将雷霆猛扑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p035",
+      "exact": "dolorously",
+      "short_gloss": "adv. 悲苦地，愁眉苦脸地",
+      "note": "拉丁词根 dolor 表“悲痛”，在口语俗谚之后反用高雅书面副词，营造斯嘉丽既惶恐又夸张讨援的戏剧效果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p037",
+      "exact": "kinky",
+      "short_gloss": "adj. 卷曲紧缩的（发质）",
+      "note": "19世纪及南北战争时期常用语，特指非裔黑人紧密卷曲的发质。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p040",
+      "exact": "glowering",
+      "short_gloss": "v. 怒目而视，冷脸瞪视",
+      "note": "指压抑怒火、从眉梢下阴森森盯住对方的眼神，斯嘉丽对装病逃跑的姑妈满心鄙夷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p046",
+      "exact": "recall",
+      "short_gloss": "v. 撤回，收回（请帖）",
+      "note": "熟词僻义：此处并非“回忆”，而是正式社交用法“收回已经发出的邀请”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p049",
+      "exact": "upbraid",
+      "short_gloss": "v. 严厉斥责，训斥",
+      "note": "正式书面动词，比 scold 更具道德权威与长辈威严，写杰拉尔德顾及绅士礼仪绝不当众训女。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p049",
+      "exact": "Melanie clung to Scarlett's skirts like a small rustling shadow",
+      "short_gloss": "修辞点睛：沙沙作响的小影子",
+      "note": "用视听通感的明喻写活梅兰妮的忠诚守护——身材瘦小却寸步不离，黑丝绸丧服摩擦出细微却坚定的声响。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "通感明喻",
+        "人物侧写"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "视听通感",
+            "贴身明喻",
+            "柔中带刚"
+          ],
+          "plain_rewrite": "Melanie stayed right beside Scarlett in her black silk dress, quietly protecting her.",
+          "why_it_works": "shadow 写出梅兰妮体格娇小且紧贴斯嘉丽寸步不离的依附感，rustling（丝绸沙沙声）却赋予这道影子实体质感与存在感，把怯懦少女拼尽全力护友的勇气写得细腻动人。",
+          "takeaway": "在抽象比喻（如影子）前嵌入一个具象感官动词分词（如 rustling），能瞬间唤醒读者对衣料质感与人物处境的共情。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p051",
+      "exact": "furlough",
+      "short_gloss": "n. 军官士兵准假探亲",
+      "note": "军队专有词汇，指战时批准士兵短期离队返乡休假；战事吃紧时假期往往只有区区数日。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p051",
+      "exact": "chit",
+      "short_gloss": "n. 小妮子，黄毛丫头",
+      "note": "带些微调侃或长辈轻视意味的旧词，称呼身材娇小、年纪尚轻的姑娘。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p056",
+      "exact": "minie ball",
+      "short_gloss": "n. 米涅弹（内战锥形枪弹）",
+      "note": "美国内战标志性弹药，虽名为 ball 实为软铅锥形空心底弹，命中骨骼极易造成粉碎性骨折。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p056",
+      "exact": "mentioned in dispatches",
+      "short_gloss": "在战报中获点名嘉奖",
+      "note": "英美军史传统荣誉，指前线指挥官在呈送上级或报界的官方战报中具名表彰某位军官的英勇事迹。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p058",
+      "exact": "Hare brained",
+      "short_gloss": "adj. 鲁莽冒失的，轻率疯癫的",
+      "note": "源自“如三月野兔般胡乱冲撞的脑子”，杰拉尔德嘴上骂塔尔顿兄弟鲁莽，实则暗暗自豪。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p058",
+      "exact": "complacently",
+      "short_gloss": "adv. 得意洋洋地，自满地",
+      "note": "形容杰拉尔德硬把别家少爷的骁勇往爱尔兰血统上揽功时那种心满意足的神气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p059",
+      "exact": "redounded to",
+      "short_gloss": "v. 归功于，为……增光",
+      "note": "正式文学高频搭配 redound to one's credit，意为“最终回流并增添某人的荣耀”，犀利揭示斯嘉丽把旧情人功勋也揽为己荣的占有欲。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p062",
+      "exact": "baggage",
+      "short_gloss": "n. 顽皮丫头，轻佻小鬼",
+      "note": "熟词僻义：非“行李”，19世纪英美口语常用来爱怜又带责备地称呼爱卖弄风情的狡黠少女。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p067",
+      "exact": "pussyfoots about",
+      "short_gloss": "畏首畏尾，像猫般蹑手蹑脚",
+      "note": "美国口语贬义习语，极其形象地讽刺中年商人弗兰克·肯尼迪追求苏埃伦时瞻前顾后、迟迟不敢求婚的怯懦模样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p067",
+      "exact": "asking him his intentions",
+      "short_gloss": "质问男方的求婚意向",
+      "note": "维多利亚时期父亲维护女儿名节的正式手段：若男方久追不娶，女方家长有权当面盘问其“是否打算认真求婚”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p070",
+      "exact": "grudging",
+      "short_gloss": "v. 嫉妒，舍不得拱手让人",
+      "note": "此处作及物动词，接双宾语结构 grudge sb. sth.，父亲一针见血点破斯嘉丽占着旧情人却不许妹妹接盘的霸道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p071",
+      "exact": "cast about",
+      "short_gloss": "绞尽脑汁四下搜寻",
+      "note": "猎犬四处嗅探踪迹的意象，写梅兰妮在尴尬饭桌上急切搜肠刮肚找新话题救场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p071",
+      "exact": "Frantically she cast about in her mind for some other topic of conversation which would not be so personal but which would divert Mr. O'Hara from the purpose of his trip.",
+      "short_gloss": "框式：双并列定语从句平衡",
+      "note": "句首副词 Frantically 前置凸显焦急；核心名词 topic of conversation 后以 which would not... but which would... 构成并列转折定语从句，精准界定救场话题的两大标准。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p071",
+      "exact": "knavish",
+      "short_gloss": "adj. 卑劣狡诈的，无赖般的",
+      "note": "knave 指流氓恶棍，杰拉尔德痛骂邦联总统戴维斯“既狡诈又愚蠢”，显出其爱尔兰式直言不讳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p071",
+      "exact": "blackguardery",
+      "short_gloss": "n. 无赖行径，下流勾当",
+      "note": "源自 blackguard（地痞流氓），杰拉尔德痛斥爱尔兰同胞贪图北方征兵奖金而为联邦打仗是“数典忘祖的无赖行为”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p071",
+      "exact": "bounty money",
+      "short_gloss": "征兵现金赏金",
+      "note": "南北战争时期联邦政府及各州为鼓励新兵（尤其是爱尔兰新移民）入伍发放的高额现金补助，常引发“拿赏金当兵”的争议。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p072",
+      "exact": "cocked a severe eye",
+      "short_gloss": "吊起严厉眼神斜睨",
+      "note": "cock 本义为“耸起、歪起”，传神写小个子老头喝饭后波特酒前刻意摆出严父架势的眼神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p075",
+      "exact": "wake",
+      "short_gloss": "n. 守灵仪式（熟词僻义）",
+      "note": "熟词僻义：非“醒来”，特指爱尔兰及南方传统葬礼前夜亲友守在灵柩旁饮酒追思的守夜仪式；杰拉尔德借此痛斥女儿不知轻重。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p076",
+      "exact": "brogue",
+      "short_gloss": "n. 浓重爱尔兰英语口音",
+      "note": "平时杰拉尔德说话已有爱尔兰腔，一旦喝高便越发口齿含糊、乡音大作，让女儿一下听出破绽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p076",
+      "exact": "Court Day",
+      "short_gloss": "县法庭开庭日",
+      "note": "美国南方农村每月一次的公共盛会：乡绅农夫齐聚县城琼斯伯勒听审、赶集、赌马并狂饮到深夜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p076",
+      "exact": "The street with its over-arching trees was softly, deeply black under a dim star-studded sky.",
+      "short_gloss": "修辞点睛：柔黑夏夜与反差铺垫",
+      "note": "连用柔美修饰语描绘拱树掩映下的深沉亚特兰大夏夜，越是宁静幽暗，越烘托出随即传来的爱尔兰醉歌有多滑稽。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "环境渲染",
+        "动静反衬"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "副词叠用",
+            "复合意象词",
+            "反差铺垫"
+          ],
+          "plain_rewrite": "The tree-lined street was very dark and quiet beneath a faint, starry night sky.",
+          "why_it_works": "over-arching trees 写出枝叶交错如穹顶的包裹感，softly, deeply black 把“黑暗”写出天鹅绒般的触感，再用 star-studded 嵌出微光，刻意把气氛拉到极静，为下一句破锣嗓子的“酒歌突袭”做足戏剧落差。",
+          "takeaway": "写吵闹角色打破宁静前，不妨先用一两句质地柔和的静夜白描蓄势，对比效果立现。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p080",
+      "exact": "amicable",
+      "short_gloss": "adj. 和气融洽的，友好的",
+      "note": "多用于形容原本对立或谈判中的双方关系出乎意料地和睦，正对应本应决斗却勾肩搭背归来的二人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p081",
+      "exact": "Orangeman",
+      "short_gloss": "橙党分子（亲英新教徒）",
+      "note": "爱尔兰天主教徒眼中的死敌称号（效忠英王威廉三世的北爱尔兰新教组织），杰拉尔德借此把南卡罗来纳贵族跟爱尔兰宿敌一并辱骂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p085",
+      "exact": "carry a tune",
+      "short_gloss": "唱准曲调，不跑调",
+      "note": "英美地道口语，常见于否定或虚拟句中，吐槽杰拉尔德五音不全却偏爱一展歌喉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p087",
+      "exact": "full-blooded",
+      "short_gloss": "adj. 血气方刚的，豪放不羁的",
+      "note": "形容生命力旺盛、不拘礼教小节的刚烈男性，与畏缩怯弱的皮蒂帕特姑妈形成鲜明两极。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p089",
+      "exact": "thickset",
+      "short_gloss": "adj. 矮壮敦实的，结实粗壮的",
+      "note": "精准白描杰拉尔德体态特征，在身材高大挺拔的瑞德搀扶下更添几分醉态反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p089",
+      "exact": "swan song",
+      "short_gloss": "绝唱，谢幕之作",
+      "note": "源自古希腊“天鹅临死才唱出动听歌声”的传说，此处反讽杰拉尔德唱完《罗伯特·埃米特挽歌》便彻底瘫软如泥。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p089",
+      "exact": "cravat",
+      "short_gloss": "n. 领巾，绅士宽领结",
+      "note": "19世纪绅士正装颈部系带，醉后歪到一只耳朵底下正是酒鬼丑态的经典视觉信号。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p089",
+      "exact": "His hat was gone, his crisp long hair was tumbled in a white mane, his cravat was under one ear, and there were liquor stains down his shirt bosom.",
+      "short_gloss": "修辞点睛：自上而下醉态白描",
+      "note": "四连排比从头顶帽子一路扫视到胸前酒渍，中间嵌入“白色狮鬃”隐喻，把父亲醉归狼狈刻画得像漫画般活灵活现。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "细节排比",
+        "视觉对比"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "空间序列白描",
+            "动物隐喻",
+            "对比构图"
+          ],
+          "plain_rewrite": "He had lost his hat, his white hair was messy, his tie was crooked, and his shirt was stained with alcohol.",
+          "why_it_works": "严格按照“帽—发—领结—前胸”自上而下的烛光视线移动，既模拟了斯嘉丽深夜开门一寸寸打量父亲的过程，又以 tumbled in a white mane 保留了他如老狮般的顽固气势，与上句“纹丝不乱”的瑞德形成辛辣对位。",
+          "takeaway": "描写人物衣冠不整或惊艳出场时，让镜头顺着人物从头到脚的空间顺序逐件点描，比笼统写“很邋遢”更有画面感。"
+        }
+      }
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p089",
+      "exact": "in the wavering light she saw Rhett Butler, not a ruffle disarranged, supporting her small, thickset father.",
+      "short_gloss": "关键剧情：问罪反变醉归扶门",
+      "note": "原定去兴师问罪、准备“押女回乡”的父亲反被衣冠楚楚的瑞德灌醉扶回，力量天平在这一刻彻底倒向斯嘉丽。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p090",
+      "exact": "dishabille",
+      "short_gloss": "n. 家居便装，衣冠未整之态",
+      "note": "法语借词，专指女宾未穿束身裙撑、仅着晨衣睡袍的私密装束，在19世纪社交礼教下被陌生男人看见极其失礼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p093",
+      "exact": "cowering",
+      "short_gloss": "v. 畏缩颤抖，蜷缩害怕",
+      "note": "夸张想象楼上姑嫂正吓得缩在被窝里发抖，反衬瑞德提议上楼有多大胆冒犯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p094",
+      "exact": "settee",
+      "short_gloss": "n. 有靠背长椅，双人沙发",
+      "note": "客厅常见的长条软垫靠背椅，杰拉尔德当晚就被直接安置在上面凑合过夜。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p095",
+      "exact": "suttee",
+      "short_gloss": "n. 印度寡妇殉夫火葬",
+      "note": "瑞德的辛辣谐音双关：故意把斯嘉丽说的 settee（长椅）听成 suttee（寡妇跳火堆殉葬），暗讽她穿黑衣守活寡却又暗暗渴望自由。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p099",
+      "exact": "bitten off her tongue",
+      "short_gloss": "懊悔说漏嘴，恨不得咬断舌头",
+      "note": "斯嘉丽脱口说出“他以前也穿靴子睡过”，无意间自曝家丑给瑞德递了笑柄，气得直想咬舌自悔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p103",
+      "exact": "bullet head",
+      "short_gloss": "圆滚滚的硬脑袋",
+      "note": "形容杰拉尔德短圆结实、像铅弹一样的头颅，此刻在宿醉剧痛中仿佛快被掌心捏碎。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p103",
+      "exact": "furtively",
+      "short_gloss": "adv. 鬼鬼祟祟地，偷瞄地",
+      "note": "宿醉心虚的家长一改昨晚雄赳赳训话的威风，只敢偷偷斜眼打量女儿的脸色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p103",
+      "exact": "excruciating",
+      "short_gloss": "adj. 钻心剧痛的，难忍的",
+      "note": "词根源自十字架酷刑 crux，把杰拉尔德早晨转动一下眼珠的宿醉头痛写到极致。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p104",
+      "exact": "Wurra the day",
+      "short_gloss": "哎呀真要命，晦气透顶",
+      "note": "地道爱尔兰方言感叹语，意近“woe is the day（老天爷这一天真够呛）”，酒醒头痛时脱口而出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p110",
+      "exact": "furred",
+      "short_gloss": "adj. 覆盖厚腻舌苔的",
+      "note": "宿醉后口腔干涩、舌面泛白发厚的感觉，细节极其写实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p112",
+      "exact": "laddybuck",
+      "short_gloss": "n. 莽小子，狂妄家伙",
+      "note": "爱尔兰方言俚语，指自吹自擂、让人火大的年轻汉子或混小子。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p117",
+      "exact": "blockaders",
+      "short_gloss": "n. 破封锁走私商船及船主",
+      "note": "指专门突破北方海军封锁运进高价布匹与日用品的冒险走私商；杰拉尔德原打算带五百元替夫人置办紧俏洋货，结果输个精光。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p124",
+      "exact": "apprehension",
+      "short_gloss": "n. 忧惧，惴惴不安",
+      "note": "杰拉尔德天不怕地不怕，唯独怕温柔贤淑的妻子伤心生气；女儿一提“告诉妈妈”，他立刻垮下阵来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p133",
+      "exact": "\"No,\" said Scarlett frankly, \"I won't, if you'll let me stay here and if you'll tell Mother that 'twas nothing but a lot of gossip from old cats.\"",
+      "short_gloss": "关键剧情：父女达成封口交易",
+      "note": "斯嘉丽彻底抓牢主动权，拿父亲醉赌丢钱的丑事作筹码，逼他不仅准许自己继续留在亚特兰大，还要替她向母亲编谎兜底。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p135",
+      "exact": "blackmail",
+      "short_gloss": "n. 敲诈勒索，抓住把柄要挟",
+      "note": "杰拉尔德无奈苦笑点出女儿手段之狠——一觉醒来“遣返令”反成了“城下之盟”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p135",
+      "exact": "no less",
+      "short_gloss": "居然，竟然毫不逊色于",
+      "note": "放于句末表惊叹强调，斯嘉丽下一句紧接用相同句尾结构回敬父亲，唇枪舌剑极见机锋。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p137",
+      "exact": "wheedlingly",
+      "short_gloss": "adv. 软语央求地，谄媚讨好地",
+      "note": "父女地位彻底对调：昨夜还拍桌立威的严父，此刻只能低声下气哄着女儿去找烈酒醒脑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p137",
+      "exact": "The hair of the dog",
+      "short_gloss": "以毒攻毒的解酒酒",
+      "note": "源自古谚“被恶犬咬伤须贴那狗毛来治”（hair of the dog that bit you），西语境指宿醉次晨再喝一小口烈酒缓解头痛。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p138",
+      "exact": "unfilial",
+      "short_gloss": "adj. 不孝的，违背孝道的",
+      "note": "斯嘉丽骨子里务实无畏，拿住父亲把柄后只有胜利的得意，毫无半分传统淑女应有的忤逆惭愧。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p138",
+      "exact": "busybody",
+      "short_gloss": "n. 爱管闲事的长舌妇",
+      "note": "指那些热衷打探私隐、写信向埃伦打小报告的亚特兰大闲人。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p138",
+      "exact": "weak vessel",
+      "short_gloss": "软弱可欺之人，脆弱器皿",
+      "note": "化用《圣经·彼得前书》“软弱的器皿”（weaker vessel），斯嘉丽暗喜姑妈胆小好糊弄，往后自己在亚特兰大彻底海阔天空。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p138",
+      "exact": "cellaret",
+      "short_gloss": "n. 带锁藏酒柜，餐边酒橱",
+      "note": "南方贵族餐厅常见家具，专门带锁存放名贵洋酒与白兰地，既防仆役偷饮也供女主备用。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p138",
+      "exact": "Scarlett turned and tiptoed through the silent hall into the dining room to get the brandy bottle that she and Melly privately called the \"swoon bottle\" because Pittypat always took a sip from it when her fluttering heart made her faint--or seem to faint.",
+      "short_gloss": "句法：四层嵌套加破折号反讽",
+      "note": "主干之后依次嵌套目的不定式 to get...、定语从句 that she and Melly...、原因状语 because... 与时间状语 when...，末了以 --or seem to faint 轻巧抖出姑妈“假晕”的小秘密。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p139",
+      "exact": "vista",
+      "short_gloss": "n. 绵延远景，绚丽图景",
+      "note": "原指林荫大道尽头展开的开阔风光，此处比喻眼前豁然开朗的青春交际盛景。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p139",
+      "exact": "danceables",
+      "short_gloss": "n. 午后轻便舞会",
+      "note": "19世纪南北战争期民间流行词汇，指下午举办、不拘泥隆重礼服的小型轻快舞会。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p139",
+      "exact": "They fell into a clever girl's hand just like the ripe peaches at Tara when the trees were gently shaken.",
+      "short_gloss": "修辞点睛：轻摇桃树坠熟桃",
+      "note": "将伤愈军官的悸动芳心比作轻摇树枝便纷纷落入掌心的故乡熟桃，甜美乡土意象下隐藏着斯嘉丽作为情场猎手的清醒算计。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "田园明喻",
+        "人物本质"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "乡土明喻",
+            "反差幽默",
+            "掌控感"
+          ],
+          "plain_rewrite": "Soldiers who had been sick fell in love with a smart girl very easily, just as ripe fruit falls easily from a tree.",
+          "why_it_works": "特意指定“塔拉的熟桃”（ripe peaches at Tara）并用被动温柔动作 gently shaken 取代粗暴摘抢——既暗指男子毫无招架之力，也暴露了斯嘉丽把医院护理看作“丰收狩猎”的实用主义天性。",
+          "takeaway": "刻画精明却伪装天真的角色心理时，可用极温柔田园的意象包裹极具掌控欲的行动逻辑。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 9,
+      "paragraph_id": "c10-p140",
+      "exact": "bout",
+      "short_gloss": "n. 一场狂饮，激烈交锋",
+      "note": "既可指拳击搏斗的“回合”，也常指酣畅淋漓的一场酒局，隐隐点出昨夜实为瑞德与杰拉尔德的一场无声暗斗。",
+      "sentence_zh": ""
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "借力登门：周日晚宴邀约闭环",
+      "line_style": "solid",
+      "from_chapter": 9,
+      "from_pid": "c10-p027",
+      "from_exact": "Aunt Pittypat, you must write him a note and invite him to Sunday dinner so I can thank him.",
+      "to_chapter": 9,
+      "to_pid": "c10-p102",
+      "to_exact": "I will be seeing you Sunday at dinner",
+      "note": "瑞德巧借归还婚戒博得梅兰妮垂泪邀宴，斯嘉丽当场看穿其真实目的；果真当晚他把杰拉尔德灌醉扶回门前，临别淡定敲定“周日晚宴再会”，彻底踏入汉密尔顿家大门。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "父女攻防：遣返令变封口交易",
+      "line_style": "dashed",
+      "from_chapter": 9,
+      "from_pid": "c10-p075",
+      "from_exact": "back to Tara you'll be going tomorrow before you're disgracing the lot of us again.",
+      "to_chapter": 9,
+      "to_pid": "c10-p133",
+      "to_exact": "if you'll let me stay here and if you'll tell Mother that 'twas nothing but a lot of gossip from old cats.",
+      "note": "前一晚父权威吓还要把女儿明晨押回塔拉，短短一夜后却因酒后失态与五百元赌债反被女儿拿捏，硬生生把惩罚扭转成允许她放飞亚特兰大的通行证。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "酒局疑云：瑞德暗助斯嘉丽留城？",
+      "line_style": "dotted",
+      "from_chapter": 9,
+      "from_pid": "c10-p117",
+      "from_exact": "\"Five hundred dollars,\" he said. \"And 'twas to buy things from the blockaders for Mrs. O'Hara, and now not even fare left to Tara.\"",
+      "to_chapter": 9,
+      "to_pid": "c10-p140",
+      "to_exact": "thanking Heaven that the famous O'Hara head had not been able to survive last night's bout and wondering suddenly if Rhett Butler had had anything to do with that.",
+      "note": "杰拉尔德素来酒量惊人却偏偏在约见瑞德这夜断片输光五百元连返乡路费都不剩，章末斯嘉丽恍然生疑——这局醉酒或许正是瑞德为留住她而暗中布下的助攻。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Henry",
+      "entity_type": "Character",
+      "summary": "梅兰妮与查尔斯的亨利叔叔，亚特兰大汉密尔顿家唯一的成年男性亲属；皮蒂帕特既想请他出面斥责瑞德，又生怕孤单时被迫请他搬来同住。",
+      "first_paragraph_id": "c10-p012"
+    },
+    {
+      "name": "Mrs. Merriwether",
+      "entity_type": "Character",
+      "summary": "亚特兰大社交圈最具话语权的长舌妇主妇之一，斯嘉丽猜想正是她抢在两天之内写信向埃伦告密。",
+      "first_paragraph_id": "c10-p029"
+    },
+    {
+      "name": "Joe Fontaine",
+      "entity_type": "Character",
+      "summary": "克莱顿县方丹家子弟，从弗吉尼亚前线匆匆请假数日赶回家与萨莉·芒罗完婚，次日即返前线。",
+      "first_paragraph_id": "c10-p050"
+    },
+    {
+      "name": "Sally",
+      "entity_type": "Character",
+      "summary": "芒罗家娇小年轻的姑娘，在战时仓促嫁给乔·方丹，草率得连新娘次日巡宴礼服都没有准备。",
+      "first_paragraph_id": "c10-p051"
+    },
+    {
+      "name": "Peter",
+      "entity_type": "Character",
+      "summary": "皮蒂帕特姑妈家在亚特兰大宅邸的资深黑人男仆（彼得大叔），负责照料餐桌服侍，但斯嘉丽深知他镇不住醉酒的杰拉尔德。",
+      "first_paragraph_id": "c10-p071"
+    },
+    {
+      "name": "Jefferson Davis",
+      "entity_type": "Character",
+      "summary": "美利坚联盟国（南方邦联）总统，在餐桌闲谈中被脾气暴躁的杰拉尔德狠批为“既狡诈又愚蠢”。",
+      "first_paragraph_id": "c10-p071"
+    },
+    {
+      "name": "Peachtree Creek",
+      "entity_type": "Location",
+      "summary": "亚特兰大北郊风光清丽的桃树溪，斯嘉丽留在城里后最向往去那儿举办夏季野餐约会。",
+      "first_paragraph_id": "c10-p139"
+    },
+    {
+      "name": "Stone Mountain",
+      "entity_type": "Location",
+      "summary": "亚特兰大近郊著名的巨大花岗岩独山，战时青年男女举办户外烤肉聚会的热门胜地。",
+      "first_paragraph_id": "c10-p139"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 9,
+      "paragraph_id": "c10-p028",
+      "summary_zh": "一戒收买全屋人心，独斯嘉丽一眼看穿机关",
+      "note": "瑞德仅归还梅兰妮的婚戒却扣下斯嘉丽的戒指，既借梅兰妮的感恩之口轻松拿到登门请帖，又不动声色吊住斯嘉丽的虚荣与好奇。全屋只有斯嘉丽懂他的城府，两人势均力敌的同类博弈正式开局。",
+      "tags": [
+        "心理博弈",
+        "人物镜像"
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "paragraph_id": "c10-p089",
+      "summary_zh": "午夜玄关逆转：兴师问罪者醉倒在“反派”臂弯",
+      "note": "前夕还严词誓言明日押女回乡的严父，此刻衣衫凌乱、帽飞酒污，全靠一尘不染的瑞德搀扶而归；这一极具喜剧张力的门厅画面彻底颠覆了家长的道德制高点。",
+      "tags": [
+        "戏剧反转",
+        "喜剧高潮"
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "paragraph_id": "c10-p139",
+      "summary_zh": "从黑纱寡妇到情场猎手：亚特兰大自由蓝图展开",
+      "note": "敲诈成功后，斯嘉丽胸中瞬间铺开桃树溪野餐与石山烤肉的盛大社交远景，甚至连去医院照料伤兵也因“男人在病弱时最易动心”而变得令人雀跃——她彻底告别压抑守寡，正式开启实用主义生存法则。",
+      "tags": [
+        "心理蜕变",
+        "篇章收束"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 9,
+      "title": "第 10 章导读：婚戒攻心与父女夜话大反转",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1. **流言风波与婚戒奇招（第1—28段）**：慈善义卖共舞后的次日清晨，皮蒂帕特哭啼忧心名节，斯嘉丽却铁心打破寡妇囚笼，甚至迎合了瑞德灌输给她的反叛逻辑。瑞德派人送还梅兰妮捐出的结婚金戒并附以深情款款的骑士信函，轻而易举换来周日晚宴邀约——唯独没有退还戒指的斯嘉丽冷眼识破他算盘。\n2. **母信惊雷与严父赴城（第29—75段）**：埃伦来信痛斥女儿有辱家风并派杰拉尔德进城问罪；皮蒂帕特吓病躲入卧室，全靠温顺的梅兰妮寸步不离周旋救场。席间杰拉尔德捎来塔尔顿双胞胎立功受伤与“旧情人们转投姐妹”的郡里八卦，随后仍铁面拍板明晨带斯嘉丽回塔拉。\n3. **醉归闹剧与晨起反杀（第76—140段）**：午夜时分，原本去找瑞德理论的杰拉尔德反被瑞德灌醉扶回门前，一路高歌跑调的爱尔兰民谣；次晨五点半，杰拉尔德宿醉剧痛并发现替太太买货的五百元在牌桌上输光。斯嘉丽抓住把柄顺势倒打一耙，逼父亲答应留她驻城并对母亲掩饰流言，换得满心欢喜的自由图景，还隐隐猜到瑞德或许正是促成这场酒局的幕后推手。\n\n### 核心看点\n- **两位性格相反的护卫者**：梅兰妮看似怯弱却敢顶住脾气暴躁的杰拉尔德贴身庇护“好友”，皮蒂帕特则遇事装晕躲房；斯嘉丽一边讨厌梅兰妮的温柔防线，一边却清醒利用这层盾牌。\n- **瑞德的双重奏**：在梅兰妮眼中他是礼貌高雅的战时英雄，在斯嘉丽和读者眼中他是精准把玩社交礼教、甚至趁夜把岳父级别长辈灌醉输钱再送还门口的狡猾玩家。\n- **“小恶魔”式成长**：斯嘉丽对父亲毫无内疚地敲诈勒索，却也是全书第一次凭借自己的敏锐与胆略为自己抢回生存与社交的主动权。"
+    }
+  ]
+}

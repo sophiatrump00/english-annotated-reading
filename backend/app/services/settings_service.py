@@ -37,6 +37,7 @@ CONFIGURABLE_FIELDS: tuple[str, ...] = (
     "openai_tts_voice",
     "pdf_engine",
     "default_generation_mode",
+    "gemini_prompt_template",
 )
 
 # Capture .env / environment startup defaults so reset restores cleanly
@@ -92,6 +93,7 @@ def get_masked_settings(db: Session) -> dict[str, Any]:
         "openai_tts_api_key_masked": mask_secret(settings.openai_tts_api_key),
         "pdf_engine": settings.pdf_engine,
         "default_generation_mode": settings.default_generation_mode,
+        "gemini_prompt_template": settings.gemini_prompt_template,
         "system": {
             "database_masked": mask_database_url(settings.database_url),
             "data_dir": str(settings.data_dir),

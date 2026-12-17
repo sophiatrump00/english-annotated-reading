@@ -1,0 +1,1905 @@
+{
+  "format": "english-annotated-reading.ann.v2",
+  "book_meta": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "generation_mode": "novel"
+  },
+  "annotations": [
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p001",
+      "exact": "distaste",
+      "short_gloss": "n. 厌恶，反感",
+      "note": "不及 loathing 强烈，指打心底里提不起兴致的嫌弃与别扭，精准表达斯嘉丽对皮蒂帕特姑妈和梅兰妮的疏离感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p001",
+      "exact": "fared",
+      "short_gloss": "v. 进展，过得怎样",
+      "note": "书面动词 fare 常用于询问人或事物在某段时间里的境况与变迁，此处带出斯嘉丽对亚特兰大战时近况的好奇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p002",
+      "exact": "stretched the truth",
+      "short_gloss": "夸大其词，添油加醋",
+      "note": "生动习语，把真相“拉长变形”来讨个彩头或让故事更好听，活脱脱写出杰拉尔德爱吹嘘的爱尔兰性情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p002",
+      "exact": "placidly",
+      "short_gloss": "adv. 平静安详地",
+      "note": "形容查尔斯顿与萨凡纳如暮年祖母般悠然恬淡，与后文亚特兰大年轻躁动的气质形成对比。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p002",
+      "exact": "crudities",
+      "short_gloss": "n. 粗陋，不成熟之处",
+      "note": "由形容词 crude 派生的名词复数，指青春或新生城市尚未经过礼教打磨的原始与粗糙。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p002",
+      "exact": "Savannah and Charleston had the dignity of their years, one being well along in its second century and the other entering its third, and in her young eyes they had always seemed like aged grandmothers fanning themselves placidly in the sun.",
+      "short_gloss": "修辞点睛：老祖母明喻老城",
+      "note": "将萨凡纳与查尔斯顿两座百年名城比作晒太阳摇扇的祖母，瞬间立起它们与年轻野性的亚特兰大之间的代际鸿沟。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "人物化明喻",
+        "城与人互文"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "拟人明喻",
+            "代际对照"
+          ],
+          "plain_rewrite": "Savannah and Charleston were over a hundred and two hundred years old respectively, so to young Scarlett they felt dignified, old-fashioned, and very slow.",
+          "why_it_works": "不说“古老而沉闷”，而用独立分词结构交待年岁后，借少女视角化作“aged grandmothers fanning themselves placidly in the sun”的温吞画面，既有尊敬又藏不住年轻人对暮气的不耐。",
+          "takeaway": "写一座城市或机构的历史厚重感时，可以按它的“年龄”将其具象为某一代人的典型姿态。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p003",
+      "exact": "christened",
+      "short_gloss": "v. 命名，行洗礼取名",
+      "note": "原指基督教婴儿受洗得名，此处用于城市更名“亚特兰大”，巧妙呼应斯嘉丽的出生与受洗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p004",
+      "exact": "ceded",
+      "short_gloss": "v. 割让（领土）",
+      "note": "历史外交与法律高频词，指切罗基印第安人将佐治亚北部领地让渡给州政府。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p004",
+      "exact": "drove a stake",
+      "short_gloss": "打下木桩定界标",
+      "note": "美国拓荒史上测量师定下铁路终点或城镇起点的标志动作，亚特兰大最初正是从红泥地里的一根木桩长成。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p007",
+      "exact": "were wont to",
+      "short_gloss": "向来，习惯于（书面语）",
+      "note": "古雅文学用法（be wont to do），刻意模仿萨凡纳等老城居高临下的矜持腔调。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p007",
+      "exact": "pushy",
+      "short_gloss": "adj. 爱冒尖的，钻营有冲劲的",
+      "note": "带有几分贬抑的口语词，老城贵族用它嘲笑亚特兰大移民不知礼数、拼命向上爬的暴发户劲头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p007",
+      "exact": "The older, quieter cities were wont to look upon the bustling new town with the sensations of a hen which has hatched a duckling.",
+      "short_gloss": "修辞点睛：老母鸡孵小鸭喻",
+      "note": "用“老母鸡孵出小鸭子”的日常寓言意象，写出老派城市面对亚特兰大野蛮生长时那份惊愕又嫌弃的微妙心理。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "寓言式比喻",
+        "反讽幽默"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "生活化比喻",
+            "群体心理描摹"
+          ],
+          "plain_rewrite": "The older, quieter cities looked at the busy new town with confusion and disapproval, wondering how it had turned out so different from them.",
+          "why_it_works": "全句不着“格格不入”四字，只用“a hen which has hatched a duckling”便同时写透了两层关系：一是有渊源（同属佐治亚），二是本性完全异类（小鸭天生要扑进滚滚商潮水里）。",
+          "takeaway": "形容保守母体对异类新生事物的错愕与排斥，可以借自然界“误孵异种”的画面一语点破。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p008",
+      "exact": "sprawled",
+      "short_gloss": "v. 杂乱蔓延，四散铺开",
+      "note": "形容城镇毫无规划、像手脚大张般围绕铁路枢纽向四周野蛮生长的态势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p008",
+      "exact": "depot",
+      "short_gloss": "n. 火车站，客货站（美式）",
+      "note": "美式英语特指铁路车站或补给站（英式多用 station），也是内战期间军需集散与城市交通的核心地标。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p008",
+      "exact": "moccasined",
+      "short_gloss": "adj. 穿鹿皮软鞋的",
+      "note": "源自北美原住民的软底鹿皮鞋 moccasin，此处转化为形容词，定格印第安人踩出桃树小径的历史余韵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p008",
+      "exact": "They built their fine homes on Whitehall and Washington streets and along the high ridge of land on which countless generations of moccasined Indian feet had beaten a path called the Peachtree Trail.",
+      "short_gloss": "介词前置定语从句+过去完成时",
+      "note": "主句交代白人拓荒者沿大街与高地筑宅，on which 引导非限制性定语从句并用过去完成时 had beaten，将现代豪宅与千百年印第安古道的时空纵深叠在一起。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p009",
+      "exact": "came off second best",
+      "short_gloss": "落于下风，败下阵来",
+      "note": "竞技比喻习语，指旧传统在与新兴生命力的正面交锋中屡屡屈居劣势。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p009",
+      "exact": "self-willed",
+      "short_gloss": "adj. 任性妄为的，固执己见的",
+      "note": "兼指亚特兰大与斯嘉丽性格中不受规训、我行我素的强悍生命力。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p009",
+      "exact": "Like herself, the town was a mixture of the old and new in Georgia, in which the old often came off second best in its conflicts with the self-willed and vigorous new.",
+      "short_gloss": "关键定位：城人同构的灵魂镜像",
+      "note": "开篇即点明全书核心对照：亚特兰大如同斯嘉丽本人，都是旧南方礼法与野蛮新势力角力的战场，而未来属于后者。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p010",
+      "exact": "churned",
+      "short_gloss": "v. 被翻搅踩烂",
+      "note": "原指搅乳制黄油，此处极写无数车马轮蹄把湿软红泥地搅成一团烂粥的动态画面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p010",
+      "exact": "hog wallow",
+      "short_gloss": "猪打滚的泥坑（乡土喻）",
+      "note": "带着强烈南方乡土气息的比喻，用来形容战时车站前车马践踏后泥泞不堪的狼藉广场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p010",
+      "exact": "mired",
+      "short_gloss": "v. 陷进泥潭，动弹不得",
+      "note": "常作被动语态 be mired to the hubs（车轮一直陷到车轴毂），极具负重停滞感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p011",
+      "exact": "buggies",
+      "short_gloss": "n. 单马轻便四轮马车",
+      "note": "19世纪美国城乡常见的轻型马车，与体量更大的封闭式马车 carriages 相对。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p011",
+      "exact": "spare",
+      "short_gloss": "adj. 瘦削精干的（熟词僻义）",
+      "note": "形容人身材时并非“多余/备用”，而是清瘦结实、毫无赘肉，勾勒彼得大叔虽年迈却硬朗的体格。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p011",
+      "exact": "grizzled kinks",
+      "short_gloss": "花白蜷曲的短发",
+      "note": "grizzled 指黑白相杂的灰白，kinks 指紧贴头皮的天然小卷发，是描写年长黑人外貌的典型细节。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p012",
+      "exact": "preparatory to",
+      "short_gloss": "准备……之际",
+      "note": "正式介词短语，接动名词（preparatory to descending），写出斯嘉丽提裙欲下车时的讲究姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p012",
+      "exact": "feets",
+      "short_gloss": "双脚（方言双重复数）",
+      "note": "非裔南方口语特征，在已属不规则复数的 feet 后再加 -s，与后文 cahy（carry）共同还原彼得大叔的语音质感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p013",
+      "exact": "onlies'",
+      "short_gloss": "唯一的（方言拼写）",
+      "note": "即标准英语的 only，彼得大叔口语中尾音连读加卷舌化拼写，强调小韦德是查尔斯留下的独苗。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p013",
+      "exact": "drappin'",
+      "short_gloss": "摔掉，失手落下（方言）",
+      "note": "即 dropping，南方口音将短元音 /ɒ/ 发得更开阔，显现彼得大叔对普里西笨手笨脚的斥责。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p014",
+      "exact": "peremptory",
+      "short_gloss": "adj. 不容置疑的，专横果断的",
+      "note": "考研高频高级形容词，指说话带着发号施令的威严，竟让一向骄纵的斯嘉丽乖乖顺从。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p015",
+      "exact": "falling out",
+      "short_gloss": "闹翻，争执失和",
+      "note": "作名词短语使用（have a falling out with），指皮蒂帕特姑妈与弟弟亨利因观念不合彻底绝交。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p015",
+      "exact": "To save her life",
+      "short_gloss": "无论如何，拼了命也（办不到）",
+      "note": "地道口语习语，常与否定句连用，夸张形容皮蒂帕特姑妈软弱到连一点小事都拿不定主意。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p015",
+      "exact": "darky",
+      "short_gloss": "n. 黑人老仆（旧时南方称呼）",
+      "note": "19世纪南方白人对黑人仆役的口语称呼（现代已属冒犯性历史词汇），查尔斯口中带着依赖与亲昵。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p016",
+      "exact": "box",
+      "short_gloss": "n. 马车夫高座（熟词僻义）",
+      "note": "指古典四轮马车前方供车夫坐的高位驾驶台，彼得大叔坐上此位便如同升堂议政。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p017",
+      "exact": "in a state",
+      "short_gloss": "心神不宁，慌作一团",
+      "note": "口语极简表达（省略了 nervous/agitated 等形容词），传神写出皮蒂帕特姑妈动辄心慌的娇气样。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p017",
+      "exact": "mout",
+      "short_gloss": "可能（方言 might）",
+      "note": "南方种植园黑人英语对情态动词 might 的缩约变音。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p017",
+      "exact": "pickaninny",
+      "short_gloss": "n. 黑人小孩（旧式俚语）",
+      "note": "源自葡萄牙语 pequenino，19世纪美国南方常用指年幼黑人儿童，在彼得大叔口中是嫌普里西乳臭未干。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p018",
+      "exact": "eminence",
+      "short_gloss": "n. 显赫地位，高阶身份",
+      "note": "原指贵族或教界高位，此处带戏谑反讽，指小丫头普里西破格升任少奶奶的贴身奶妈。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p018",
+      "exact": "exigencies",
+      "short_gloss": "n. 紧急需求，危急时局",
+      "note": "考研高级名词，指战争迫使种植园缩减内宅人手、不得不让半大孩子顶缺的窘迫现实。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p018",
+      "exact": "jounced",
+      "short_gloss": "v. 颠簸摇晃，一颠一顿",
+      "note": "拟声动作动词，写出普里西东张西望、手忙脚乱把怀里婴儿颠得嚎啕大哭的窘态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p018",
+      "exact": "She would never have arrived at this eminence so early in life had not the exigencies of war and the demands of the commissary department on Tara made it impossible for Ellen to spare Mammy or Dilcey or even Rosa or Teena.",
+      "short_gloss": "倒装虚拟条件句：战时人手拮据",
+      "note": "主句用 would never have arrived 表示对过去事实的虚拟，后半句省略 if 并把 had 提前形成倒装（had not ... made it impossible for Ellen to spare...），一口气交待塔拉人手吃紧与普里西滥竽充数的因果。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p020",
+      "exact": "morass",
+      "short_gloss": "n. 泥沼，混乱泥泞的局面",
+      "note": "既实指车站外深不见底的泥塘，也隐喻令人烦躁混乱的现实泥淖。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p020",
+      "exact": "squalling",
+      "short_gloss": "n. 婴儿的尖声哭闹",
+      "note": "形容哭声尖利刺耳，与紫涨的小脸一起把斯嘉丽心底烦厌逼到顶点。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p020",
+      "exact": "sugar-tit",
+      "short_gloss": "糖奶嘴（旧时安抚婴儿布包）",
+      "note": "19世纪美国南方民间用来哄止哭闹婴儿的土法安抚物——用干净布头裹上一块糖或浸糖水让婴儿吮吸。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p022",
+      "exact": "engrossed in",
+      "short_gloss": "全神贯注于，沉溺于",
+      "note": "精确点出过去一年斯嘉丽眼中只有失恋苦恼，对翻天覆地的战时外部世界漠不关心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p022",
+      "exact": "woes",
+      "short_gloss": "n. 悲痛，烦恼（常复数）",
+      "note": "带些许文艺夸张意味的苦恼词，用来调侃十七岁少女眼里那点儿女情长。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p023",
+      "exact": "The town she was now seeing was like a baby grown overnight into a busy, sprawling giant.",
+      "short_gloss": "修辞点睛：婴儿骤长成巨人",
+      "note": "用童话式的夸张明喻（baby -> sprawling giant），让读者瞬间感知战争仅用一年便令小城畸形膨胀的魔幻速度。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "夸张明喻",
+        "城市速写"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "反差明喻",
+            "时间压缩"
+          ],
+          "plain_rewrite": "The town she saw now had expanded from a small settlement into a huge, busy city in a very short time.",
+          "why_it_works": "先用前两句“It was gone.”制造失落悬念，再用 baby 与 giant 两个体量悬殊的意象对接 overnight，把工业化与战时扩编的狂暴感浓缩成视觉奇迹。",
+          "takeaway": "表现事物的暴涨或突变时，用“幼儿一夜成巨人”式的极端体量跨度比直接给数字更有冲击力。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p024",
+      "exact": "humming like a beehive",
+      "short_gloss": "像蜂巢般喧闹繁忙",
+      "note": "极富声效的比喻，既听见机器与车马嗡嗡运转之声，又看见整座城上下协同忙碌的景象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p024",
+      "exact": "stoppered",
+      "short_gloss": "v. 被堵死，封锁严密",
+      "note": "原指给瓶口塞上木塞，此处形象写北军炮舰将南方所有出海口岸死死堵住。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p024",
+      "exact": "blockade-run",
+      "short_gloss": "冲破海上封锁偷运来的",
+      "note": "南北战争核心经济概念：北军实施“蟒蛇计划”封锁南方海岸后，冒险穿越封锁线从欧洲走私进港的稀缺物资。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p024",
+      "exact": "bounty money",
+      "short_gloss": "募兵赏金（内战史实）",
+      "note": "南北战争期间联邦政府及各州为鼓励参军发放的高额入伍奖金，吸引了大批爱尔兰和德意志新移民。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p025",
+      "exact": "pricked up their ears",
+      "short_gloss": "竖起耳朵，警觉留意",
+      "note": "动物警觉动作隐喻，反衬以往闭塞排外的南方镇民如今不得不容忍各路外籍技工。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p025",
+      "exact": "munitions",
+      "short_gloss": "n. 军火，军需物资",
+      "note": "军工专属词汇，涵盖枪炮、弹药与火药等一切作战武器补给。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p025",
+      "exact": "hard put",
+      "short_gloss": "处境艰难，难以应付",
+      "note": "常用搭配 be hard put (to it) to do，点明若无欧洲技师，邦联根本无力自造军火。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p026",
+      "exact": "ordnance-supply",
+      "short_gloss": "军械兵器补给的",
+      "note": "ordnance 专指重型火炮及军事装备，注意不要与 ordinance（法令条例）混淆。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p026",
+      "exact": "rolling mills",
+      "short_gloss": "轧钢厂，金属轧制厂",
+      "note": "战时将生铁或废铁熔炼轧制成铁轨与钢板的重工业工厂，全城铁栅栏皆被送入其中。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p026",
+      "exact": "There were no iron picket fences, iron summerhouses, iron gates or even iron statuary on the lawns of Atlanta now, for they had early found their way into the melting pots of the rolling mills.",
+      "short_gloss": "修辞点睛：四重排比写尽熔铁",
+      "note": "连用四个带 iron 的日常优美物件，用温婉的“found their way into”委婉交代它们早已化作熔炉里的冰冷铁水。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "排比列举",
+        "反差委婉"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同类排比",
+            "冷峻委婉语"
+          ],
+          "plain_rewrite": "All the decorative iron fences, summerhouses, gates, and lawn statues in Atlanta had already been melted down by the factories for war supplies.",
+          "why_it_works": "花园栅栏、凉亭、雕像都是和平时代雅致生活的象征；用优雅轻巧的“found their way into the melting pots”替代表面的“被强拆熔毁”，越轻描淡写越让人脊背发凉。",
+          "takeaway": "描写战争对日常文明的吞噬，列举几件具体的优雅旧物如何消失，远比空喊“物资匮乏”动人。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p027",
+      "exact": "provost marshal",
+      "short_gloss": "宪兵司令官，军法执法部门",
+      "note": "军中负责维持军纪、追捕逃兵与管理战俘的执法长官，其驻地象征战时戒严秩序。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p027",
+      "exact": "corrals",
+      "short_gloss": "n. 牲口围栏，畜栏",
+      "note": "美式西部及南方常见词，指圈养大批战马和军用骡子的露天木栅栏场。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p027",
+      "exact": "disgorged",
+      "short_gloss": "v. 涌出，喷吐而出",
+      "note": "本义为“呕吐出”，此处把每日运抵五点区车站的火车比作不断吐出伤病员的巨兽，冷酷沉重。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p028",
+      "exact": "undercurrent",
+      "short_gloss": "n. 潜流，暗涌的情绪",
+      "note": "表面车水马龙之下那股蠢蠢欲动的紧张与兴奋暗流，恰好契合斯嘉丽渴望刺激的天性。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p029",
+      "exact": "insignia",
+      "short_gloss": "n. 军衔徽章，标志",
+      "note": "单复数常同形，指军官肩章领章上的星杠徽记，展现大街上各兵种云集的战时景象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p029",
+      "exact": "solicitous",
+      "short_gloss": "adj. 殷勤关切的，细心搀扶的",
+      "note": "精确写出战时城里淑女们挽着柱拐伤兵左右肘部时那份充满母性与仰慕的呵护。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p029",
+      "exact": "bluecoats",
+      "short_gloss": "蓝衣兵（指北方联邦军）",
+      "note": "内战时期南军将士与平民对身穿深蓝色制式军服的北军士兵的俗称，与“gray-clad”南军形成色彩对立。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p029",
+      "exact": "shepherded",
+      "short_gloss": "v. 像赶羊群般押送、引领",
+      "note": "动词 shepherd 常用作温和看护，此处却与“上刺刀的南军（with fixed bayonets）”并置，反衬垂头丧气的北军战俘处境。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p029",
+      "exact": "entrain",
+      "short_gloss": "v. 乘火车出发（军事用语）",
+      "note": "en-（进入）+ train（火车），多用于军队调动或战俘押运登车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p029",
+      "exact": "and with her heart in her throat, Scarlett had her first sight of Yankee uniforms, as Uncle Peter pointed with his whip to a detachment of dejected-looking bluecoats being shepherded toward the depot by a squad of Confederates with fixed bayonets, to entrain for the prison camp.",
+      "short_gloss": "独立主格+时间状语从句+被动分词后置定语",
+      "note": "with her heart in her throat 烘托紧张屏息感；as 从句中嵌入被动进行分词短语 being shepherded... 作 bluecoats 的后置定语，末段不定式 to entrain 点明押送终点，画面如电影长镜头推进。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p031",
+      "exact": "bawdy houses",
+      "short_gloss": "妓院，风月场所（旧式委婉语）",
+      "note": "19世纪体面人用来指代红灯区的委婉说法，后文出场的贝尔·沃特林便与此相关。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p031",
+      "exact": "furlough",
+      "short_gloss": "n. 军人休假，探亲假",
+      "note": "军旅核心词，战时许多仓促婚礼正是趁新郎短期休假（on furlough）时草草办成的。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p031",
+      "exact": "plaintive",
+      "short_gloss": "adj. 哀怨凄婉的",
+      "note": "与前文 melancholy 呼应，形容沙龙里女高音吟唱的战时流行哀歌。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p031",
+      "exact": "plaintive ballads that brought exciting tears to soft eyes which had never known the tears of real grief.",
+      "short_gloss": "修辞点睛：浪漫泪水与真悲痛对比",
+      "note": "用矛盾修辞“exciting tears”（令人微醺激动的眼泪）对比“tears of real grief”，冷静预言娇生惯养的闺秀们尚未见识战争真正的血泪。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "矛盾修饰",
+        "悲剧反讽"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "悖论修辞",
+            "词义重现"
+          ],
+          "plain_rewrite": "sad songs that made young girls cry romantic tears, though they did not yet know what true sorrow felt like.",
+          "why_it_works": "同一句中两次出现 tears，前一次配 exciting（被战火浪漫化的多愁善感），后一次配 real grief（残酷的生离死别），反差之间流露出叙事者历尽沧桑后的怜悯与冷峻。",
+          "takeaway": "把同一个名词搭配两种截然不同的定语并置对照，往往能制造出强烈的讽刺或悲剧张力。"
+        }
+      }
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p032",
+      "exact": "bubbled over with",
+      "short_gloss": "抑制不住地连珠炮涌出",
+      "note": "像沸水咕嘟冒泡一样，活现斯嘉丽压抑许久的少女好奇心一下子满溢出来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p033",
+      "exact": "furriners",
+      "short_gloss": "外国人（方言拼写）",
+      "note": "即 foreigners，反映彼得大叔将外籍军火技师及外国商人一概视作听不懂人话的稀奇人物。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p033",
+      "exact": "cu'tsy",
+      "short_gloss": "屈膝行礼（方言拼写）",
+      "note": "即 curtsy，彼得大叔紧盯规矩，生怕少奶奶失礼于亚特兰大名流。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p034",
+      "exact": "drygoods",
+      "short_gloss": "n. 布匹绸缎等纺织百货（美式旧称）",
+      "note": "19世纪美国专指布料、花边、成衣辅料等“干货”，与杂货店 groceries（食品酒水）相对。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p034",
+      "exact": "bolts",
+      "short_gloss": "n. 整匹（布料量词）",
+      "note": "此处并非“螺栓”或“门闩”，而是绕成卷的整匹布料，阔太太坐在马车里由伙计捧出门挑选。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p034",
+      "exact": "eked out",
+      "short_gloss": "勉强凑足，拼凑弥补",
+      "note": "指梅里韦瑟太太灰白头发不够浓密，硬靠一撮假刘海儿来撑门面。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p034",
+      "exact": "imperious",
+      "short_gloss": "adj. 傲慢专横的，自带威仪的",
+      "note": "与前文修饰艾尔辛太太的 dainty（娇柔精致）形成奇妙反差，写出落魄美人犹存的霸气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p034",
+      "exact": "Mrs. Merriwether was a tall, stout woman and so tightly corseted that her bust jutted forward like the prow of a ship.",
+      "short_gloss": "修辞点睛：胸如战舰船首",
+      "note": "用“the prow of a ship（船首）”比喻紧身胸衣勒出高耸挺拔的胸脯，瞬间让这位全城女强人如破浪战舰般充满漫画喜感与气场。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "夸张漫画化",
+        "外貌刻画"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "航海意象比喻",
+            "喜剧夸张"
+          ],
+          "plain_rewrite": "Mrs. Merriwether was tall and heavy, and her tight corset pushed her chest far forward.",
+          "why_it_works": "先用 tall, stout, tightly corseted 蓄足视觉紧绷感，再落笔到“like the prow of a ship”，既有外形夸张的喜剧效果，又暗合她统领全城社交圈“一往无前、撞翻挡路者”的霸道性格。",
+          "takeaway": "刻画人物气场时，挑一个外貌特征直接嫁接“战舰”“灯塔”等力量型物象，形神能一笔兼得。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p035",
+      "exact": "parishioners",
+      "short_gloss": "n. 教区居民，教堂会友",
+      "note": "由 parish（教区）派生，连牧师、唱诗班和全堂教友都受三位贵妇遥控，尽显其威权。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p035",
+      "exact": "die-away drawl",
+      "short_gloss": "气若游丝的拖长柔腔",
+      "note": "南方上流贵妇刻意拿捏的说话腔调——尾音拖长并缓缓消散，看似娇弱却最会拿捏人心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p035",
+      "exact": "First Triumvirate of Rome",
+      "short_gloss": "古罗马前三头同盟（历史典故）",
+      "note": "指凯撒、庞培与克拉苏的政治结盟：彼此互不信任却为了瓜分权力抱团协作，借此辛辣调侃亚特兰大三位名门太后。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p035",
+      "exact": "They were authorities on the genealogies of everyone who was anyone in Georgia, South Carolina and Virginia and did not bother their heads about the other states, because they believed that no one who was anybody ever came from states other than these three.",
+      "short_gloss": "嵌套定语从句+反义词对称嘲讽",
+      "note": "everyone who was anyone（但凡算个人物的人）与 no one who was anybody（没有体面人物）前后呼应，句法环环相扣，讽刺这群老牌贵妇狭窄可笑的地域门第观。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p038",
+      "exact": "precarious",
+      "short_gloss": "adj. 摇摇晃晃的，危险难行的",
+      "note": "考研高频词，形容两位贵妇挽着绷带篮子踩垫脚石过泥街时小心翼翼、随时可能滑倒的窘态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p038",
+      "exact": "sloppy",
+      "short_gloss": "adj. 泥泞积水的（语境义）",
+      "note": "常见义为“马虎潦草”，此处用回本义，指大雨过后泥水四溅、湿滑不堪的街道。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p038",
+      "exact": "Paisley shawl",
+      "short_gloss": "佩斯利涡旋纹披肩",
+      "note": "19世纪仿克什米尔羊绒织就、带有标志性水滴涡旋花纹的苏格兰名贵披肩，艳俗配高档更显贝尔·沃特林的不凡气派。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p042",
+      "exact": "protrude",
+      "short_gloss": "v. 鼓出，撅起（嘴唇）",
+      "note": "细节刻画黑人老者心存不满又不愿当面顶撞主子时，下唇越撅越高的小动作。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p045",
+      "exact": "passel",
+      "short_gloss": "n. 一伙，一堆（南方口语）",
+      "note": "由 parcel 音变而成的美国南方乡土俚语，带轻蔑口吻泛指“乌合之众”或“一帮人”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p045",
+      "exact": "nocount",
+      "short_gloss": "adj. 没出息的，下贱无用的（方言）",
+      "note": "即 no-account 的口语合写，严守老式体面规矩的彼得大叔对这些战时新贵与风尘女子极度不屑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p046",
+      "exact": "bad woman",
+      "short_gloss": "风尘女子（19世纪闺阁委婉语）",
+      "note": "在维多利亚时期的南方闺阁语境里，“坏女人”几乎专指娼妓或情妇，连直接说出 prostitute 都有失淑女身份。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p047",
+      "exact": "She had never seen a bad woman before and she twisted her head and stared after her until she was lost in the crowd.",
+      "short_gloss": "关键伏笔：初见贝尔·沃特林",
+      "note": "斯嘉丽破天荒第一次见识体面世界之外的“坏女人”，竟忍不住扭头紧盯直到对方消失在人群里——这一眼埋下两人日后跨越阶层恩怨交集的伏笔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p048",
+      "exact": "close-lipped",
+      "short_gloss": "adj. 缄默矜持的（拟人修饰宅院）",
+      "note": "原指人守口如瓶，此处拟人修饰红砖乔治亚宅邸，形象传达麦克卢尔家族深居简出、门风森严的气质。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p048",
+      "exact": "carriage blocks",
+      "short_gloss": "上下马车用的垫脚石台",
+      "note": "19世纪大户人家门口人行道边的石阶平台，方便穿长裙的女士平稳登车或下车。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p049",
+      "exact": "clapboard",
+      "short_gloss": "n. 护墙板，搭叠木板外墙",
+      "note": "美国传统木构住宅常见的水平搭叠木板墙皮，与上流砖石宅邸相比显得朴素随和。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p049",
+      "exact": "craned her neck",
+      "short_gloss": "伸长脖子张望",
+      "note": "借仙鹤（crane）长颈拟人动作，写出米德太太急切想一睹小宝宝真容的热心劲儿。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p049",
+      "exact": "gaunt",
+      "short_gloss": "adj. 瘦削憔悴的，高瘦刚毅的",
+      "note": "考研高频词，形容米德医生高挑清癯、饱经操劳的学者兼名医身形。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p049",
+      "exact": "oracular",
+      "short_gloss": "adj. 神谕般的，故作高深权威的",
+      "note": "源自 oracle（神谕），带着几分善意调侃米德医生习惯板起面孔下断语的派头。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p050",
+      "exact": "on oath",
+      "short_gloss": "起誓担保，郑重发誓",
+      "note": "法律及正式承诺习语，这里却用于贵妇争抢慈善委员会成员，带出轻松幽默的反差。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p052",
+      "exact": "I'll be bound",
+      "short_gloss": "我敢保准，肯定没错",
+      "note": "老派英美口语习语，表示说话人胸有成竹、一眼猜透“抢人”的罪魁祸首是谁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p052",
+      "exact": "Drat",
+      "short_gloss": "int. 讨厌，真气人（委婉叹词）",
+      "note": "19世纪淑女用来替代粗口 damn 的温和骂词（源自 God rot），既宣泄不满又不失教养。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p055",
+      "exact": "destitute",
+      "short_gloss": "adj. 极度赤贫的，走投无路的",
+      "note": "考研高频强程度词，形容因丈夫阵亡或重伤而断绝生计、连饭都吃不上的伤兵家眷。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p056",
+      "exact": "bragging on",
+      "short_gloss": "当面夸赞，吹捧（南方口语）",
+      "note": "美国南方特有介词搭配（标准英语多用 brag about），体现老夫妻恩爱谦逊的斗嘴氛围。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p058",
+      "exact": "basking",
+      "short_gloss": "v. 沉醉，惬意沐浴在（赞誉中）",
+      "note": "本义为动物或人在阳光下懒洋洋地晒暖，此处写医生听着妻子当众夸奖时受用无比的神情。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p061",
+      "exact": "petulantly",
+      "short_gloss": "adv. 任性使气地，发脾气地",
+      "note": "精准刻画十三岁少年不懂战争残酷、只怕赶不上“热闹”的稚气焦躁。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p062",
+      "exact": "Over his head the eyes of the parents met and Scarlett saw the look. Darcy Meade was in Virginia and they were clinging closer to the little boy that was left.",
+      "short_gloss": "关键转折：欢歌背后的丧子暗影",
+      "note": "米德夫妇隔着小儿子的头顶交汇的凝重目光，是斯嘉丽第一次近距离窥见热火朝天的战争背后那股真实的恐惧与骨肉牵挂。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p066",
+      "exact": "exhilarating",
+      "short_gloss": "adj. 令人振奋爽快的",
+      "note": "形容亚特兰大蓬勃躁动的节奏令长期压抑的斯嘉丽重获生机。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p066",
+      "exact": "palmetto",
+      "short_gloss": "n. 矮棕榈树（美东南沿海树种）",
+      "note": "美国东南低地标志性植物，后文也指医院里用棕榈叶编成的蒲扇（palmetto fans）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p067",
+      "exact": "veneer",
+      "short_gloss": "n. 表面薄木贴面，礼教伪饰层",
+      "note": "木工术语，指廉价木胚外贴的一层高档薄木片，喻艾伦与保姆强加在斯嘉丽身上的淑女礼仪外壳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p067",
+      "exact": "There was something exciting about this town with its narrow muddy streets, lying among rolling red hills, something raw and crude that appealed to the rawness and crudeness underlying the fine veneer that Ellen and Mammy had given her.",
+      "short_gloss": "修辞点睛：双词复现剥开淑女外壳",
+      "note": "连用 raw and crude 与 rawness and crudeness 两两呼应，再用“fine veneer”对比剥开斯嘉丽精致教养外壳下的野性本真。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "同源词复现",
+        "表里反差"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "同词根叠用",
+            "贴面隐喻"
+          ],
+          "plain_rewrite": "She liked the rough and unfinished energy of this red-hill town because it matched her own true nature beneath the polite manners Ellen and Mammy had taught her.",
+          "why_it_works": "以城市本色（raw and crude）作为一面镜子，直接照见人物性格深处被压抑的原始本能（rawness and crudeness）；把礼教写成“精致贴面（fine veneer）”，一下揭穿斯嘉丽一辈子装不下去的淑女表象。",
+          "takeaway": "写两个人或人地之间的深层共鸣，可用同一组反常规形容词分别形容外界与主角内心，建立同频回响。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p068",
+      "exact": "jonquils",
+      "short_gloss": "n. 长寿花，黄水仙",
+      "note": "早春盛放的黄色水仙花，“yellow starred”写出草坪上如繁星点缀的花影。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p068",
+      "exact": "teetering",
+      "short_gloss": "v. 摇摇晃晃地碎步踩踏",
+      "note": "精准写胖乎乎的皮蒂帕特姑妈把胖身躯塞在细小脚尖上时随时要歪倒的可爱滑稽相。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p068",
+      "exact": "the fly in the ointment",
+      "short_gloss": "美中不足，美玉微瑕",
+      "note": "源自《圣经·传道书》“死苍蝇使做香的膏油发出臭气”，此处指满心欢喜的亚特兰大生活里偏偏卡着讨厌的梅兰妮。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p068",
+      "exact": "riotous",
+      "short_gloss": "adj. 蓬乱奔放的，恣意蔓生的",
+      "note": "用来形容梅兰妮平时总不听使唤的深色卷发，已婚后被“强行抚平”反而显得压抑。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p069",
+      "exact": "bereaved",
+      "short_gloss": "adj. 丧亲的，遭逢亲故的",
+      "note": "the bereaved 作名词指“丧偶或丧亲之人”，点出斯嘉丽此次远行的表面身份。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p069",
+      "exact": "Visitors presented no problem, for houses were large, servants numerous and the feeding of several extra mouths a minor matter in that land of plenty.",
+      "short_gloss": "省动词平行句：富足庄园的好客底气",
+      "note": "for 引导原因并列句，内部三组主系表排比（houses were large, servants [were] numerous, and the feeding... [was] a minor matter），后两分句干脆省去系动词，节奏明快地铺陈出战前南方物阜民丰、留客数月不厌的底气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p070",
+      "exact": "kindred",
+      "short_gloss": "n. 宗亲，血脉亲族",
+      "note": "文学及宗族用语，比 relatives 更强调同血缘、理应相依为命的家族纽带。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "irascible",
+      "short_gloss": "adj. 脾气暴躁的，一点就着的",
+      "note": "GRE/考研高阶词，立住亨利舅舅急脾气、厌烦矫情老太太的直男律师形象。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "a shock of",
+      "short_gloss": "一头浓密蓬乱的（头发）",
+      "note": "shock 此处作集合名词（原指捆在一起的庄稼垛），极其生动地描绘一头银发蓬松如狮鬃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "barely on speaking terms",
+      "short_gloss": "几乎互不理睬，见面说不上话",
+      "note": "经典人际关系习语，形容兄妹二人关系剑拔弩张到只剩勉强维持体面的客套。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "reticence",
+      "short_gloss": "n. 缄默讳言，克制闭口",
+      "note": "形容皮蒂帕特姑妈一提弟弟便噤若寒蝉、宛如藏着血海深仇的夸张姿态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "June bug",
+      "short_gloss": "六月金龟子（美俗喻蠢笨胡撞）",
+      "note": "美国南方习惯用“no more sense than a June bug”挖苦人头脑发昏、四处乱撞，因这种甲虫夏夜总盲目扑灯。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "cross",
+      "short_gloss": "n. 命里注定背负的磨难（熟词僻义）",
+      "note": "源自耶稣背负十字架受难的宗教典故（bear one's cross），此处反讽皮蒂帕特姑妈故意把挨弟弟骂当作自我感动的苦情戏码。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "syntax",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p071",
+      "exact": "Years before, he had so insulted her that now Miss Pitty never spoke of him except in guarded whispers and with so great reticence that a stranger would have thought the honest old lawyer a murderer, at the least.",
+      "short_gloss": "双层结果状语从句+虚拟语气讽刺",
+      "note": "先由 he had so insulted her that... 引出大结果，内部又套一层 with so great reticence that... 并使用与事实相反的过去虚拟语气 would have thought...，把姑妈小事化大的戏剧化做派推到极致。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p072",
+      "exact": "affectations",
+      "short_gloss": "n. 矫揉造作，故作姿态",
+      "note": "亨利舅舅一眼看破斯嘉丽学来的那套娇滴滴淑女做派只是外壳，里头其实颇有算计与主见。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p072",
+      "exact": "broached",
+      "short_gloss": "v. 开口提及，首次挑起（话题）",
+      "note": "原指给酒桶开塞取酒，引申为试探着挑明一个略显敏感的提议（长期定居亚特兰大）。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p073",
+      "exact": "comes of age",
+      "short_gloss": "成年，年满法定年龄",
+      "note": "法律及财产继承常用短语，指小韦德满二十一岁正式亲手接管庞大地产与商铺。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p074",
+      "exact": "commit herself",
+      "short_gloss": "表态定死，作出承诺",
+      "note": "反身动词搭配，体现斯嘉丽虽年仅十七却已懂得先观望、不轻易把话说死的务实精明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p074",
+      "exact": "For the first time, she realized dimly what Gerald had meant when he said that the love of the land was in her blood.",
+      "short_gloss": "关键回响：初尝爱土之血脉觉醒",
+      "note": "第二章里对杰拉尔德“土地宣言”嗤之以鼻的少女，第一次在远离家乡的都市灯火旁想念塔拉的红土与绿棉，全书终极母题悄然苏醒。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p076",
+      "exact": "blood kin",
+      "short_gloss": "骨肉血亲，直系亲属",
+      "note": "美国南方极重宗族观念，blood kin 与单纯的姻亲（in-laws）区分清晰。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p076",
+      "exact": "obliterated",
+      "short_gloss": "v. 彻底抹去，磨灭殆尽",
+      "note": "考研高频强力动词，形容查尔斯从军官父亲那儿继承的一丁点阳刚血性早被纯女性温室环境消磨干净。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p077",
+      "exact": "doting",
+      "short_gloss": "adj. 极度宠溺的，老来糊涂疼爱的",
+      "note": "特指长辈毫无原则、眼神都要融化掉的宠爱，交代“皮蒂帕特”这个昵称的由来。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p077",
+      "exact": "incongruous",
+      "short_gloss": "adj. 滑稽不协调的，格格不入的",
+      "note": "考研高频词，描写六十岁发福老太太依然顶着“轻盈碎步”外号的幽默错位感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p077",
+      "exact": "stays",
+      "short_gloss": "n. 鲸骨紧身胸衣（19世纪女士内衣）",
+      "note": "历史服饰词（常作复数），由硬鲸须或铁骨撑起的束腰，正因勒得太紧导致皮蒂帕特姑妈动不动喘不上气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p077",
+      "exact": "provocation",
+      "short_gloss": "n. 刺激，惊扰（诱因）",
+      "note": "at any provocation 表示“哪怕遇到半点风吹草动就……”，讽刺她随时随地表演晕厥的娇气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p078",
+      "exact": "pleasures of the table",
+      "short_gloss": "口腹之欢，美食享受",
+      "note": "典雅书面委婉语，把老太太贪吃又爱打听八卦的小嗜好写得饶有风趣。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p078",
+      "exact": "spinster",
+      "short_gloss": "n. 未婚老姑婆，大龄单身女性",
+      "note": "西方社会旧称，在礼教中即便六十岁未嫁仍被当作需要避讳污言秽语的“纯洁老姑娘”。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p079",
+      "exact": "grudgingly",
+      "short_gloss": "adv. 不情不愿地，勉强承认地",
+      "note": "精准拿捏斯嘉丽对情敌梅兰妮的微妙心态——再怎么嫌弃，也不得不憋屈承认对方确有几分实在聪明。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p079",
+      "exact": "redeeming trait",
+      "short_gloss": "可取之处，掩瑕之美德",
+      "note": "指梅兰妮哪怕面对再愚钝的仆人，也能找出一点忠厚善良来加以赞美。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p080",
+      "exact": "flocked about",
+      "short_gloss": "蜂拥聚集在……周围",
+      "note": "群体动作动词 flock 像飞鸟成群归巢，解释外貌平庸的梅兰妮何以人缘极佳。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p080",
+      "exact": "beaux",
+      "short_gloss": "n. 追求者，情郎（beau 复数）",
+      "note": "法语借词复数形式（发音同 bows），南方社交界对护花使者的经典称呼。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p080",
+      "exact": "for who can resist the charm of one who discovers in others admirable qualities undreamed of even by himself?",
+      "short_gloss": "修辞点睛：反问揭开梅兰妮魅力",
+      "note": "用简练的哲理反问一语道破最高级的人际魅力：让人在你的目光里惊喜地发现连自己都没意识到的闪光点。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "哲理反问",
+        "人物光环"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "设问收束",
+            "心理洞察"
+          ],
+          "plain_rewrite": "Nobody can resist a person who sees wonderful qualities in them that they never even knew they had.",
+          "why_it_works": "全段先铺陈梅兰妮对愚仆、丑女、无聊男人的善意发现，最后以“who can resist...”反问升华，把日常琐碎小事提炼成一条放之四海而皆准的人性定律。",
+          "takeaway": "人物小传写到尾声时，用一句简练的反问归纳其性格核心魔力，最容易给读者留下余韵。"
+        }
+      }
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p081",
+      "exact": "unpunctured vanity",
+      "short_gloss": "未被戳破的自负虚荣",
+      "note": "puncture 原指扎破气球或轮胎，喻女性从摇篮到坟墓都小心翼翼呵护男人的自尊泡沫，生怕刺破后自己没好果子吃。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p081",
+      "exact": "consummate",
+      "short_gloss": "adj. 炉火纯青的，登峰造极的",
+      "note": "注意发音重音在第二音节（/kənˈsʌmɪt/），修饰斯嘉丽早已练就成精的调情本领。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p081",
+      "exact": "In fact, men willingly gave the ladies everything in the world except credit for having intelligence.",
+      "short_gloss": "修辞点睛：先扬后抑的性别警句",
+      "note": "一句堪比简·奥斯汀式的冷峻格言：“把全世界都捧给女士们，唯独吝惜承认她们有头脑”，戳穿骑士风度背后的男性傲慢。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "先扬后抑",
+        "社会讽刺"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "格言式反讽",
+            "除外转折"
+          ],
+          "plain_rewrite": "Men treated women generously in every way, except they never believed women were intelligent.",
+          "why_it_works": "前面用“willingly gave... everything in the world”极力推高慷慨姿态，紧接着一个“except”急转直下，把整个南方绅士淑女合谋的荒诞性掀开一角。",
+          "takeaway": "制造幽默锐利的讽刺警句，常用“极度全称肯定（everything）+ except 一个要命的例外”句式。"
+        }
+      }
+    },
+    {
+      "category_key": "clause_box",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p081",
+      "exact": "The difference between the two girls lay in the fact that Melanie spoke kind and flattering words from a desire to make people happy, if only temporarily, and Scarlett never did it except to further her own aims.",
+      "short_gloss": "同位语从句双姝动机对照",
+      "note": "主干 The difference... lay in the fact 后接 that 同位语从句，从句内以并列句将梅兰妮（from a desire to...，外加插入让步 if only temporarily）与斯嘉丽（never... except to further her own aims）精准剖开：同样甜蜜的言辞，一为利他，一为利己。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p082",
+      "exact": "Macassar oil",
+      "short_gloss": "望加锡发油（19世纪男士护发油）",
+      "note": "源自印尼望加锡群岛的芳香植物油，维多利亚时期绅士普遍抹在头发上定型，当年沙发靠背上还要专门盖防油巾（antimacassar）防止弄脏。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p082",
+      "exact": "acrimonious",
+      "short_gloss": "adj. 尖酸刻薄的，火药味十足的",
+      "note": "考研/GRE高阶词，形容斯嘉丽和二妹苏埃伦之间针尖对麦芒的日常斗嘴。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p082",
+      "exact": "autocrat",
+      "short_gloss": "n. 专制独裁者，绝对掌权人",
+      "note": "带诙谐夸大色彩，指厨房里真正一言九鼎的“老专制君主”彼得大叔。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p082",
+      "exact": "freer rein",
+      "short_gloss": "更松的缰绳，更大自由空间",
+      "note": "骑术隐喻习语（give free rein to），写斯嘉丽本想逃离塔拉保姆管束撒欢，谁知落入彼得大叔更严的套索。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p083",
+      "exact": "divert",
+      "short_gloss": "v. 排遣散心，转移悲伤注意力",
+      "note": "梅兰妮与姑妈压下自己的丧亲之痛，费尽心思逗斯嘉丽开心。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p084",
+      "exact": "deflating her conceit",
+      "short_gloss": "戳破她的自负，煞她傲气",
+      "note": "与前文“unpunctured vanity”同属气球比喻——保姆专爱拿针扎破斯嘉丽骄傲的小脾气。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p085",
+      "exact": "dissemble",
+      "short_gloss": "v. 伪装掩饰（真实好恶）",
+      "note": "高阶书面动词，指斯嘉丽勉强压下对两位女眷的厌烦与嫉妒，在屋檐下装出温和顺从。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p085",
+      "exact": "plagued",
+      "short_gloss": "adj. 讨厌的，该死的（口语诅咒）",
+      "note": "熟词僻义：并非“闹瘟疫”，在19世纪英美口语中作温和骂词，相当于 bloody 或 confounded。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "idiom",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p086",
+      "exact": "imbued with",
+      "short_gloss": "满怀，深深浸透于（精神或热情）",
+      "note": "书面被动搭配，指贵妇们理所当然以为斯嘉丽和她们一样怀有狂热的爱国奉献精神。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p086",
+      "exact": "fervor",
+      "short_gloss": "n. 炽烈热情，虔诚狂热",
+      "note": "美式拼写（英式 fervour），点出全城主妇参与战时救护的近乎宗教般的热忱。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p087",
+      "exact": "delirium",
+      "short_gloss": "n. 谵妄，高烧引发的昏乱呓语",
+      "note": "医学与文学高频词，概括重伤员在战地医院高热神昏时的惨烈状态。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p087",
+      "exact": "verminous",
+      "short_gloss": "adj. 爬满虱子寄生虫的",
+      "note": "由 vermin（害虫、虱蚤）派生，毫不留情地撕碎了闺阁小姐幻想中白衣天使照料帅气骑士的幻觉。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p087",
+      "exact": "gangrene",
+      "short_gloss": "n. 坏疽（伤口腐烂发黑）",
+      "note": "南北战争外科医疗最致命的噩梦，缺抗菌手段下伤口溃烂散发的恶臭成为战时记忆底色。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p087",
+      "exact": "The hospitals stank of gangrene, the odor assaulting her nostrils long before the doors were reached, a sickish sweet smell that clung to her hands and hair and haunted her in her dreams.",
+      "short_gloss": "修辞点睛：恶臭缠身的通感梦魇",
+      "note": "以三个强暴动词 assaulting（猛扑）、clung（死死粘附）、haunted（阴魂不散）追踪坏疽腐臭，写出战争肉体代价对少女感官的暴力冲击。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "嗅觉拟人",
+        "去浪漫化"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "递进动词链",
+            "反差通感"
+          ],
+          "plain_rewrite": "The hospitals smelled terribly of rotting flesh even from outside, and the disgusting odor stayed on Scarlett's skin and hair and gave her nightmares.",
+          "why_it_works": "“sickish sweet smell”用“恶心却带甜味”的怪异嗅觉精确还原腐肉气味，再借“迎面扑来—紧黏发肤—入梦索命”三步动词链，彻底击碎此前舞会赞歌营造的战争浪漫滤镜。",
+          "takeaway": "描写令人难以摆脱的创伤或恶劣环境时，可以让气味或声音一路从屋外追进皮肤、再追进梦境。"
+        }
+      }
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p088",
+      "exact": "timorous",
+      "short_gloss": "adj. 胆怯害羞的，容易受惊的",
+      "note": "平时连大声说话都会脸红的梅兰妮，却偏偏能扛住最血腥的截肢手术。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p088",
+      "exact": "tobacco quids",
+      "short_gloss": "嚼烟叶团，含在嘴里的烟渣块",
+      "note": "19世纪士兵习惯咬一块烟草嚼着止痛提神，昏迷时极易滑入喉管窒息，护理者必须伸手掏出。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "nuance",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p088",
+      "exact": "stumps",
+      "short_gloss": "n. 截肢后的残肢（熟词僻义）",
+      "note": "原指树桩，在战争医院语境里指锯断手脚后留下的血肉残端，极具冷硬残酷的视觉冲击。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p088",
+      "exact": "maggots",
+      "short_gloss": "n. 蛆虫",
+      "note": "战伤化脓生蛆的写实白描，与梅兰妮温柔圣洁的“仁慈天使”形象形成令人作呕却又肃然起敬的对照。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p088",
+      "exact": "festering",
+      "short_gloss": "adj. 化脓溃烂的，腐败滋长的",
+      "note": "生动写发炎化脓的创口，把“仁慈天使”光环背后脏臭难当的实操细节摊在读者眼前。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "key_point",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p088",
+      "exact": "as long as she was where the wounded could see her, she was gentle, sympathetic and cheerful, and the men in the hospitals called her an angel of mercy.",
+      "short_gloss": "关键塑形：梅兰妮外柔内刚的慈悲",
+      "note": "刚刚在布草间强忍恶心吐完，转脸面对伤兵却立刻恢复温柔明亮的微笑——这一笔让原本“好得发腻”的梅兰妮瞬间立起了惊人的钢铁意志。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p089",
+      "exact": "matrimony",
+      "short_gloss": "n. 婚姻，已婚状态",
+      "note": "比 marriage 更正式书面，与 widowhood 并列代表将斯嘉丽牢牢捆住的礼教身份。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p089",
+      "exact": "inroads",
+      "short_gloss": "n. 攻势成果，大举俘获（芳心）",
+      "note": "军事词汇“入侵攻城”用于情场（made vast inroads on），羡慕未婚姑娘可以肆无忌惮地收割康复中的俊俏军官。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p090",
+      "exact": "irked",
+      "short_gloss": "v. 使腻烦，令人生厌恼火",
+      "note": "短促有力的动词，概括全是女人的世界给天性爱吸引男性的斯嘉丽带来的窒息感。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "vocab",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p090",
+      "exact": "dowagers",
+      "short_gloss": "n. 有地位声望的贵妇太后",
+      "note": "原指继承亡夫爵产的显贵寡妇，此处戏称梅里韦瑟和艾尔辛太太这对掌控全城社交秩序的权势老妇。",
+      "sentence_zh": ""
+    },
+    {
+      "category_key": "rhetoric",
+      "chapter_index": 7,
+      "paragraph_id": "c08-p090",
+      "exact": "How unfair that everyone should think her heart was in the grave when it wasn't at all! It was in Virginia with Ashley!",
+      "short_gloss": "修辞点睛：坟墓与前线的心理对撞",
+      "note": "两句感叹句将世人贴上的“深情亡妇”标签与她奔赴弗吉尼亚战场的野性痴念猛烈对撞，收束全章怨怼又滚烫的少女心声。",
+      "sentence_zh": "",
+      "tags": [
+        "佳句赏析",
+        "心理独白",
+        "意象对撞"
+      ],
+      "extra_data": {
+        "appreciation": {
+          "craft_tags": [
+            "自由间接引语",
+            "空间反差"
+          ],
+          "plain_rewrite": "She felt it was unfair that everyone assumed she was still mourning her dead husband when she actually loved Ashley in Virginia.",
+          "why_it_works": "保留斯嘉丽式的孩子气感叹（How unfair!），用“in the grave（冰冷死寂的坟墓）”对照“in Virginia with Ashley（遥远炽热的战场活人）”，一死一活两个空间方位，活灵活现勾出她的不甘与叛逆。",
+          "takeaway": "用自由间接引语（人物口吻＋第三人称代词）处理内心呼喊，能在末尾瞬间拉近读者与角色情绪的距离。"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "link_type": "foreshadow",
+      "label": "城与人的狂野共振",
+      "line_style": "solid",
+      "from_chapter": 7,
+      "from_pid": "c08-p009",
+      "from_exact": "the self-willed and vigorous new",
+      "to_chapter": 7,
+      "to_pid": "c08-p067",
+      "to_exact": "the rawness and crudeness underlying the fine veneer",
+      "note": "开篇把亚特兰大比作“任性而生气勃勃的新势力”，后文则揭破斯嘉丽在淑女礼教贴面下藏着同样的原始粗粝——两处遥相呼应，道出她最终选择留在此城的深层动因。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "老宅内院的真正掌舵者",
+      "line_style": "dashed",
+      "from_chapter": 7,
+      "from_pid": "c08-p012",
+      "from_exact": "You is as bad as Miss Pitty an' she lak a chile 'bout gittin' her feets wet. Lemme cahy you.",
+      "to_chapter": 7,
+      "to_pid": "c08-p082",
+      "to_exact": "the black grizzled autocrat in the kitchen had his way.",
+      "note": "彼得大叔刚在泥地里不由分说抱起新少奶奶，后文便点破他在汉密尔顿家“厨房里的花白胡子专制君主”地位，人物威严前后贯通。"
+    },
+    {
+      "link_type": "foreshadow",
+      "label": "红发背影的宿命回眸",
+      "line_style": "solid",
+      "from_chapter": 7,
+      "from_pid": "c08-p042",
+      "from_exact": "\"Her name Belle Watling,\"",
+      "to_chapter": 7,
+      "to_pid": "c08-p047",
+      "to_exact": "She had never seen a bad woman before and she twisted her head and stared after her",
+      "note": "街角初见风尘女子贝尔·沃特林时那股压不住的好奇凝视，已悄然埋下日后斯嘉丽在危难与流言中反复与这个“体面圈外人”产生交集的伏笔。"
+    },
+    {
+      "link_type": "syntax_sv",
+      "label": "血脉里土地情结的具象苏醒",
+      "line_style": "dotted",
+      "from_chapter": 7,
+      "from_pid": "c08-p074",
+      "from_exact": "what Gerald had meant when he said that the love of the land was in her blood.",
+      "to_chapter": 7,
+      "to_pid": "c08-p074",
+      "to_exact": "missed the red fields and the springing green cotton and the sweet twilight silences.",
+      "note": "前一句借“杰拉尔德当年所言”点破抽象觉悟，后半段紧接着用红土田野、抽芽绿棉与暮色寂静三个感官细节，把“血液里对土地的爱”落到实处。"
+    },
+    {
+      "link_type": "coreference",
+      "label": "浮夸狂热与静默真勇的对照",
+      "line_style": "dashed",
+      "from_chapter": 7,
+      "from_pid": "c08-p086",
+      "from_exact": "Every matron, old or young, in Atlanta nursed and did it with an enthusiasm that seemed to Scarlett little short of fanatic.",
+      "to_chapter": 7,
+      "to_pid": "c08-p088",
+      "to_exact": "the men in the hospitals called her an angel of mercy.",
+      "note": "城里太太们对护理带着近乎狂热的仪式感，而平时最害羞胆小的梅兰妮却在躲进布草间暗吐之后仍坚守在伤兵床前，两相映照出谁才是真正有担当的女性。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Peachtree Street",
+      "entity_type": "Location",
+      "summary": "亚特兰大最核心的南北主干道，沿印第安人踩出的桃树山脊古道（Peachtree Trail）修建，贯通全城繁华街区与高尚住宅。",
+      "first_paragraph_id": "c08-p008"
+    },
+    {
+      "name": "Uncle Peter",
+      "entity_type": "Character",
+      "summary": "皮蒂帕特姑妈家忠诚而专断的老黑人车夫，曾随查尔斯之父征战墨西哥并救过主人性命，一手抚养查尔斯与梅兰妮长大，实为汉密尔顿老宅规矩最严的真正掌舵者。",
+      "first_paragraph_id": "c08-p012"
+    },
+    {
+      "name": "Uncle Henry Hamilton",
+      "entity_type": "Character",
+      "summary": "查尔斯与梅兰妮的叔父、皮蒂帕特姑妈的亲弟弟，独居亚特兰大旅馆的老派律师；脾气暴躁务实，极不待见姐姐的装娇作痴，掌管汉密尔顿家族与斯嘉丽母子的信托遗产。",
+      "first_paragraph_id": "c08-p015"
+    },
+    {
+      "name": "Five Points",
+      "entity_type": "Location",
+      "summary": "亚特兰大市中心五条红土大街交汇的交通心脏地带，紧邻火车总站，战时每日源源不断涌出军需物资与前线伤兵。",
+      "first_paragraph_id": "c08-p027"
+    },
+    {
+      "name": "Mrs. Merriwether",
+      "entity_type": "Character",
+      "summary": "亚特兰大社交界“三巨头”之一，身材高大丰腴、大嗓门且极具统帅威仪的贵妇，热衷主持教会与伤兵医院救护委员会。",
+      "first_paragraph_id": "c08-p033"
+    },
+    {
+      "name": "Mrs. Elsing",
+      "entity_type": "Character",
+      "summary": "亚特兰大社交界“三巨头”之一，清瘦娇弱、犹存往日风韵的没落美人，说话总带着优雅的拖长柔腔，同样掌管全城礼教是非。",
+      "first_paragraph_id": "c08-p033"
+    },
+    {
+      "name": "Mrs. Whiting",
+      "entity_type": "Character",
+      "summary": "亚特兰大社交界“三巨头”之三，总以一副苦恼低语的腔调传播闲话、评判城中各家门第与举止得体与否。",
+      "first_paragraph_id": "c08-p035"
+    },
+    {
+      "name": "Belle Watling",
+      "entity_type": "Character",
+      "summary": "身着艳丽衣裙、满头染红秀发在街头招摇的风尘女子；彼得大叔对其讳莫如深，却令初来乍到的斯嘉丽忍不住回头张望。",
+      "first_paragraph_id": "c08-p042"
+    },
+    {
+      "name": "Dr. Meade",
+      "entity_type": "Character",
+      "summary": "亚特兰大备受敬重的资深名医，留着铁灰色尖胡子、身材清癯，主持研究院战时医院，虽好作权威高论却心地仁厚。",
+      "first_paragraph_id": "c08-p049"
+    },
+    {
+      "name": "Mrs. Meade",
+      "entity_type": "Character",
+      "summary": "米德医生之妻，热情急公好义的医院护理委员会负责人，大儿子达西已在前线作战，她一面操持救护一面死死护着小儿子菲尔。",
+      "first_paragraph_id": "c08-p049"
+    },
+    {
+      "name": "Phil Meade",
+      "entity_type": "Character",
+      "summary": "米德夫妇十三岁的小儿子，满怀少年热血渴望明年去前线当鼓手，尚不知战场残酷。",
+      "first_paragraph_id": "c08-p049"
+    },
+    {
+      "name": "Darcy Meade",
+      "entity_type": "Character",
+      "summary": "米德夫妇正在弗吉尼亚前线参战的长子，他的安危让留守后方的父母时刻揪心。",
+      "first_paragraph_id": "c08-p062"
+    },
+    {
+      "name": "Fanny Elsing",
+      "entity_type": "Character",
+      "summary": "艾尔辛太太的女儿，查尔斯生前相熟的亚特兰大闺秀，常在缝纫会与舞会间雀跃穿梭。",
+      "first_paragraph_id": "c08-p090"
+    },
+    {
+      "name": "Maybelle Merriwether",
+      "entity_type": "Character",
+      "summary": "梅里韦瑟太太的女儿，与范妮·艾尔辛一同在绷带缠卷聚会中热络谈论舞会与追求者，衬出斯嘉丽寡居的憋闷。",
+      "first_paragraph_id": "c08-p090"
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "chapter_index": 7,
+      "paragraph_id": "c08-p026",
+      "summary_zh": "战时工业的心跳：从铁轨动脉到熔炉里的铁栅栏",
+      "note": "本段用高密度工业名词与听觉、视觉意象搭建出1862年亚特兰大的战时生产图景。作者没有空谈经济动员，而是落笔在“深夜不熄的炉火”“落满白屋的煤灰”以及“全城庭院铁篱笆与铁雕像悉数化作轧钢厂铁水”，用和平装饰向冷酷军工的转化写尽内战的消耗本质。",
+      "tags": [
+        "战时社会史",
+        "意象密度"
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "paragraph_id": "c08-p035",
+      "summary_zh": "亚特兰大“三巨头”：南方名门太后的喜剧权力图谱",
+      "note": "借古罗马“前三头同盟”比喻梅里韦瑟、艾尔辛与怀廷三位贵妇，精妙刺破南方上流社会“表面和气团结、实则相互提防”的礼教生态。她们以三州族谱为天条，用高嗓门、拖长音与忧戚耳语三管齐下，掌握整座城市隐形的道德审判权。",
+      "tags": [
+        "群像讽刺",
+        "南方门第"
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "paragraph_id": "c08-p081",
+      "summary_zh": "南方女性的“温柔合谋”与双姝本质分流",
+      "note": "这一段是《飘》全书最重要的性别社会学剖白：南方女性从摇篮到坟墓都在苦心经营“让男人自我感觉良好”的集体幻觉，借以换取骑士般的宠爱与特权。梅兰妮与斯嘉丽掌握着同一套柔媚技艺，但前者出于成全他人的善意，后者则纯为自身利益驱动，二人未来的命运分歧已埋根于此。",
+      "tags": [
+        "性别合谋",
+        "双姝对照"
+      ]
+    }
+  ],
+  "book_notes": [
+    {
+      "scope": "chapter",
+      "chapter_index": 7,
+      "title": "第 8 章导读：红土新城战鼓催，慈悲锋芒各现形",
+      "note_type": "summary",
+      "content": "### 本章脉络\n1862 年 5 月，厌倦了萨凡纳与查尔斯顿暮气的斯嘉丽，带着小韦德与懵懂的普里西乘火车北上亚特兰大。这座与她同年“得名”、靠四条铁路起家的红土新城，已在战争爆发一年内膨胀成昼夜轰鸣的军工、物流与伤兵救护中心。\n\n在精明专断的黑人老车夫彼得大叔护送下，斯嘉丽穿过泥泞喧嚣的街头，结识了城中权势显赫的贵妇“三巨头”、仁厚的米德医生一家，并在街角匆匆瞥见艳丽叛逆的贝尔·沃特林。安顿进皮蒂帕特姑妈家后，她不仅从暴躁却务实的亨利舅舅口中得知自己继承了可观城产，也逐渐摸清了查尔斯柔弱性格的温室来源，并被半推半就地拉进了伤兵医院与绷带缝纫会。\n\n### 核心看点\n- **城人同构的活力归属**：比起优雅陈旧的沿海老城，野蛮生长、粗粝生猛的亚特兰大恰好契合斯嘉丽淑女礼教外壳下的真性情；而离家后的思念，也让她第一次隐约印证了父亲“土地流在血液里”的预言。\n- **群像鲜活的新舞台**：专权护主的彼得大叔、天真嗜八卦的皮蒂帕特姑妈、洞若观火的亨利舅舅以及街头一闪而过的贝尔·沃特林，各自带着鲜明性格登场。\n- **外柔内刚的梅兰妮**：战地医院的脓血、虱虫与坏疽彻底击碎了舞会民谣的浪漫幻梦；在人前强撑微笑、躲进布草间暗自呕吐的梅兰妮，用真实勇气令原本轻视她的斯嘉丽暗生挫败与对比。"
+    }
+  ]
+}
