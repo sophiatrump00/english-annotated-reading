@@ -14,6 +14,7 @@ import {
 import { api } from "../api/client";
 import { useReaderStore } from "../store/readerStore";
 import type { Book, GenerationMode } from "../types/api";
+import { CatalogControl } from "./CatalogControl";
 import { AnnImportModal } from "./AnnImportModal";
 import { ExportModal } from "./ExportModal";
 import { GlobalNav } from "./GlobalNav";
@@ -92,6 +93,7 @@ export function LibraryView() {
             </p>
           </div>
           <div className="library-toolbar">
+            <CatalogControl onUpload={() => setImportOpen(true)} />
             <button
               type="button"
               className="pill-btn"
@@ -123,7 +125,7 @@ export function LibraryView() {
           <p className="muted-text">正在加载书架…</p>
         ) : books.length === 0 ? (
           <div className="empty-state-card">
-            <p>书架暂无文稿。可加载内置双体裁样例，或点击右上角「导入文稿」上传文件、抓取网页或粘贴英文正文。</p>
+            <p>书架暂无文稿。可从「书目同步」选择项目中的书，也可以上传文件、粘贴英文正文或加载样例。</p>
             <div className="field-inline">
               <button type="button" className="pill-btn primary" onClick={handleSeedSamples} disabled={busy}>
                 <Sparkles size={14} /> 立即加载小说 &amp; 外刊样例
@@ -169,6 +171,7 @@ export function LibraryView() {
                           type="button"
                           className="icon-btn"
                           onClick={async () => {
+                            if (!window.confirm(`删除《${b.title}》及其本机批注和阅读进度？此操作无法撤销。`)) return;
                             await api.deleteBook(b.id);
                             await loadBooks();
                             await refreshDueCount();

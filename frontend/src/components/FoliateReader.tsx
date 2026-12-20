@@ -55,6 +55,7 @@ interface FoliateViewElement extends HTMLElement {
   };
   book?: {
     toc?: TocItem[];
+    sections?: Array<{ load: () => Promise<string> }>;
   };
   renderer?: {
     setAttribute: (k: string, v: string) => void;
@@ -598,7 +599,8 @@ export const FoliateReader = forwardRef<FoliateReaderHandle, FoliateReaderProps>
 
       const handleRelocate = (ev: Event) => {
         const detail = (ev as CustomEvent).detail;
-        const pct = typeof detail.fraction === "number" ? Math.round(detail.fraction * 100) : 0;
+        if (!Number.isFinite(detail.fraction)) return;
+        const pct = Math.round(detail.fraction * 100);
         const chapLabel = detail.tocItem?.label || "";
         setProgressText(`${chapLabel ? `${chapLabel} · ` : ""}${pct}%`);
         const contents = view.renderer?.getContents?.() || [];
@@ -627,6 +629,14 @@ export const FoliateReader = forwardRef<FoliateReaderHandle, FoliateReaderProps>
           if (disposed) return;
           await view.open(epubFile);
           if (disposed) return;
+
+          // Use same-origin chapter URLs for server-generated books. Some browsers
+          // never fire a load event for Foliate's embedded blob: documents.
+          if (activeBook && ["md", "txt", "pdf", "url"].includes(activeBook.source_type) && navigator.onLine) {
+            view.book?.sections?.forEach((section, index) => {
+              section.load = async () => `/api/books/${bookId}/reader/chapters/${index}`;
+            });
+          }
 
           setTocItems(Array.isArray(view.book?.toc) ? view.book!.toc! : []);
 

@@ -91,6 +91,7 @@ echo -n "等待服务就绪 (${URL}/api/health)"
 for _ in $(seq 1 45); do
   if curl -fsS "http://127.0.0.1:${APP_PORT}/api/health" >/dev/null 2>&1; then
     echo " -> 就绪！"
+    curl --max-time 5 -fsS -X POST "http://127.0.0.1:${APP_PORT}/api/catalog/startup" >/dev/null || echo "书目检查未启动，请在书架中手动同步。"
     break
   fi
   echo -n "."

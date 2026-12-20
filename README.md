@@ -18,6 +18,18 @@
   - 停止服务：`./stop.sh`
 - **Windows**：直接双击项目根目录的 **[start.bat](./start.bat)**，会自动启动 Docker 并在浏览器打开 `http://localhost:8080`。
 
+### 书架与书目同步
+
+服务启动时会在后台检查项目下的 `books/` 和 GitHub 原仓库。打开书架的 **书目同步** 可以查看每本书的来源、章节数和批注数。启动脚本在服务已运行时也会发起检查，30 秒内的重复启动会合并。首次升级已有安装时，运行一次 `docker compose up -d --build` 使新代码生效。
+
+- **检查更新** 只刷新可用书目。勾选需要的书，点击 **导入所选**。已在书架且版本一致的书会打勾，无需重复导入。
+- **立即同步** 会添加新书、合并同一正文的新版批注包，补回缺失的电子书文件。本机编辑的批注和阅读进度会保留。书名相同但正文不同的版本、曾经同步后主动移除的书，需要手动勾选。移除后重新导入只能找回书目来源中的内容。
+- **上传本地文件** 支持 EPUB、PDF、TXT 和 Markdown，还可以同时选择对应的 `.ann.json`。导入 PDF 或 EPUB 请用此入口，自动检查只读取 Markdown 和 TXT 整书，避免重复导入原始 PDF 和章节草稿。
+- 本地整书可放在 `books/` 或其下一级目录，如 `books/story/story.md`。批注放在同目录下的 `story.full.ann.json` 或 `story.ann.json`，优先读取完整包。正文与批注不匹配时会提示并跳过这本书。
+- 默认从公开仓库 `sophiatrump00/english-annotated-reading` 的 `main` 分支读取。相同路径优先使用仓库版本，下载的文件缓存于 `data/catalog/`，不会改写本机 `books/`。GitHub 无法连接时会使用本地文件和缓存。单文件上限 32 MB。
+- 同步只从 GitHub 读取书目，不上传笔记或修改代码。个人批注和阅读进度保存在 PostgreSQL 数据卷中，电子书文件保存在 `data/epubs/`。迁移电脑前请备份数据库和 `data/`，单独复制项目源码无法带走最新个人记录。
+- 可在 `.env` 设置 `CATALOG_ON_START=false` 仅手动检查，设置 `CATALOG_GITHUB=` 仅使用本地文件，或修改 `CATALOG_GITHUB` 和 `CATALOG_BRANCH` 指定其他公开仓库。更改后重新运行启动脚本。
+
 ### 方式 B：Docker Compose / Dockge 标准启动
 
 ```bash

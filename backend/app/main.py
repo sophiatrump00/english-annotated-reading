@@ -12,8 +12,9 @@ from sqlalchemy import text
 from app.config import settings
 from app.database import SessionLocal, engine
 from app.models import Base, seed_default_legend_categories
-from app.routers import books, settings as settings_router, study_pack, tts, vocab
+from app.routers import books, catalog, settings as settings_router, study_pack, tts, vocab
 from app.services.settings_service import load_runtime_settings
+from app.services.catalog import catalog as book_catalog
 
 
 @asynccontextmanager
@@ -25,6 +26,7 @@ async def lifespan(_: FastAPI):
     with SessionLocal() as db:
         seed_default_legend_categories(db)
         load_runtime_settings(db)
+    book_catalog.start("startup")
     yield
 
 
@@ -43,6 +45,7 @@ app.add_middleware(
 )
 
 app.include_router(books.router)
+app.include_router(catalog.router)
 app.include_router(study_pack.router)
 app.include_router(tts.router)
 app.include_router(settings_router.router)

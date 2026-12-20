@@ -375,6 +375,15 @@ class TTSCache(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, nullable=False)
 
 
+class CatalogImport(Base):
+    """Last successful import. Keep the link after removal to avoid restoring deleted books."""
+    __tablename__ = "catalog_imports"
+
+    path: Mapped[str] = mapped_column(String(512), primary_key=True)
+    book_id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), nullable=False)
+    revision: Mapped[str] = mapped_column(String(64), nullable=False)
+
+
 class AppSetting(Base):
     __tablename__ = "app_settings"
 

@@ -27,6 +27,7 @@ self.addEventListener("fetch", (event) => {
     url.pathname.startsWith("/assets/") ||
     url.pathname === "/" ||
     /\/api\/books\/[^/]+\/(epub|study-pack)$/.test(url.pathname) ||
+    /^\/api\/books\/[^/]+\/reader\/chapters\/\d+$/.test(url.pathname) ||
     url.pathname.startsWith("/api/tts/audio/");
 
   if (!isOfflineReadable) return;

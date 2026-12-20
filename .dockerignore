@@ -1,6 +1,7 @@
 .git
 .env
 data/
+books/
 backend/.venv
 backend/__pycache__
 backend/**/__pycache__

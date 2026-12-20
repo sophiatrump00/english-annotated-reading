@@ -19,6 +19,9 @@ def smart_merge_study_pack(
     book_id: UUID,
     payload: dict[str, Any],
     origin_for_new: str = "external",
+    *,
+    commit: bool = True,
+    restore_edits: bool = False,
 ) -> dict[str, Any]:
     """
     Merge generated or imported .ann.json annotations/links/entities into PostgreSQL.
@@ -96,7 +99,7 @@ def smart_merge_study_pack(
                 next_review_at=next_review_dt,
                 starred=bool(item.get("starred", False)),
                 origin=origin_for_new if item.get("origin") != "user" else "user",
-                state="active",
+                state="edited" if restore_edits and item.get("state") == "edited" else "active",
             )
             db.add(new_ann)
             ann_index[key] = new_ann
@@ -165,7 +168,7 @@ def smart_merge_study_pack(
                 to_cfi=item.get("to_cfi"),
                 note=item.get("note", ""),
                 origin=origin_for_new if item.get("origin") != "user" else "user",
-                state="active",
+                state="edited" if restore_edits and item.get("state") == "edited" else "active",
             )
             db.add(new_lnk)
             link_index[key] = new_lnk
@@ -221,7 +224,7 @@ def smart_merge_study_pack(
                 note=pn_item.get("note", ""),
                 tags=list(pn_item.get("tags") or []),
                 origin="user" if pn_item.get("origin") == "user" else origin_for_new,
-                state="active",
+                state="edited" if restore_edits and pn_item.get("state") == "edited" else "active",
             )
             db.add(new_pn)
             existing_pnotes[(ch_idx, pid)] = new_pn
@@ -257,7 +260,10 @@ def smart_merge_study_pack(
         existing_bnotes.add(key)
         inserted_book_notes += 1
 
-    db.commit()
+    if commit:
+        db.commit()
+    else:
+        db.flush()
     return {
         "inserted_annotations": inserted_annotations,
         "updated_annotations": updated_annotations,

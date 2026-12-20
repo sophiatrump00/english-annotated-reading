@@ -26,10 +26,11 @@ COPY backend/pyproject.toml /app/pyproject.toml
 COPY backend/app /app/app
 COPY backend/alembic /app/alembic
 COPY backend/alembic.ini /app/alembic.ini
-COPY backend/docker-entrypoint.sh /app/docker-entrypoint.sh
+RUN pip install --no-cache-dir ${PIP_INDEX_URL:+-i $PIP_INDEX_URL} .
 
-RUN pip install --no-cache-dir ${PIP_INDEX_URL:+-i $PIP_INDEX_URL} . && \
-    chmod +x /app/docker-entrypoint.sh
+# Windows checkouts and ZIP archives may use CRLF, which breaks the Linux shebang.
+COPY backend/docker-entrypoint.sh /app/docker-entrypoint.sh
+RUN sed -i 's/\r$//' /app/docker-entrypoint.sh && chmod +x /app/docker-entrypoint.sh
 
 COPY --from=frontend-builder /frontend/dist /app/static
 COPY samples /app/samples

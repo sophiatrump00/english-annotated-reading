@@ -14,6 +14,11 @@ class Settings(BaseSettings):
     static_dir: Path = Path("/app/static")
     samples_dir: Path = Path("/app/samples")
 
+    books_dir: Path = Path("./books")
+    catalog_on_start: bool = False
+    catalog_github: str = ""
+    catalog_branch: str = "main"
+
     # LLM settings
     llm_provider: str = "mock"  # mock | gemini | openai | anthropic
     gemini_api_key: str = ""

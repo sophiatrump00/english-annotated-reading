@@ -2,6 +2,7 @@ import type {
   AllNotesResponse,
   Annotation,
   AppSettingsData,
+  CatalogStatus,
   Book,
   BookNote,
   DictionaryResult,
@@ -33,6 +34,22 @@ async function request<T>(input: RequestInfo | URL, init?: RequestInit): Promise
 }
 
 export const api = {
+  catalog(): Promise<CatalogStatus> {
+    return request("/api/catalog");
+  },
+
+  checkCatalog(action: "check" | "sync"): Promise<CatalogStatus> {
+    return request(`/api/catalog/${action}`, { method: "POST" });
+  },
+
+  importCatalog(keys: string[]): Promise<CatalogStatus> {
+    return request("/api/catalog/import", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ keys }),
+    });
+  },
+
   listBooks(): Promise<Book[]> {
     return request<Book[]>("/api/books");
   },

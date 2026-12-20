@@ -10,6 +10,7 @@ services:
       - "${APP_PORT:-8080}:8000"
     volumes:
       - ./data:/app/data:Z
+      - ./books:/app/books:ro
     env_file:
       - path: .env
         required: false
@@ -18,6 +19,10 @@ services:
       DATA_DIR: /app/data
       STATIC_DIR: /app/static
       SAMPLES_DIR: /app/samples
+      BOOKS_DIR: /app/books
+      CATALOG_ON_START: ${CATALOG_ON_START:-true}
+      CATALOG_GITHUB: ${CATALOG_GITHUB-sophiatrump00/english-annotated-reading}
+      CATALOG_BRANCH: ${CATALOG_BRANCH:-main}
       LLM_PROVIDER: ${LLM_PROVIDER:-mock}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       GEMINI_MODEL: ${GEMINI_MODEL:-gemini-4-hydrogen}

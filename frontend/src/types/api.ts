@@ -12,6 +12,31 @@ export type LegendStyle =
   | "squiggly"
   | "box";
 
+export type CatalogState = "ready" | "new" | "update" | "removed" | "edition" | "repair" | "error";
+
+export interface CatalogItem {
+  key: string;
+  title: string;
+  author?: string;
+  origin: string;
+  chapters?: number;
+  annotations?: number;
+  state: CatalogState;
+  action?: CatalogState;
+  error?: string;
+}
+
+export interface CatalogStatus {
+  running: boolean;
+  checked_at: string | null;
+  automatic: boolean;
+  repository: string;
+  branch: string;
+  items: CatalogItem[];
+  warnings: string[];
+  changed: number;
+}
+
 export interface BookPreferences {
   theme: ThemeId;
   mode: ReadingMode;
