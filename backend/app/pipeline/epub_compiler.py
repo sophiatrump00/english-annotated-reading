@@ -158,6 +158,70 @@ def compile_canonical_epub3(doc: ParsedDocument, output_path: Path) -> tuple[Pat
     return output_path, fingerprint
 
 
+def build_epub_section_map(epub_path: Path) -> dict[str, object]:
+    """
+    Build deterministic mapping between OPF spine indices (used by foliate-js)
+    and logical chapter indices (used by annotations/links/study-pack).
+    Skips pure nav documents and empty/image-only cover sections.
+    """
+    book = epub.read_epub(str(epub_path))
+    doc_items = {item.get_name(): item for item in book.get_items_of_type(ITEM_DOCUMENT)}
+    ordered_names: list[str] = []
+    for spine_entry in book.spine:
+        item_id = spine_entry[0] if isinstance(spine_entry, tuple) else spine_entry
+        item = book.get_item_with_id(item_id)
+        if item and item.get_name() in doc_items:
+            ordered_names.append(item.get_name())
+    for name in doc_items:
+        if name not in ordered_names:
+            ordered_names.append(name)
+
+    spine_to_chapter: dict[str, int] = {}
+    chapter_to_spine: dict[str, int] = {}
+    logical_idx = 0
+    for spine_idx, name in enumerate(ordered_names):
+        item = doc_items[name]
+        raw = item.get_content().decode("utf-8", errors="replace")
+        soup = BeautifulSoup(raw, "xml")
+        body = soup.body
+        if body is None:
+            soup = BeautifulSoup(raw, "lxml")
+            body = soup.body
+        if body is None:
+            continue
+
+        # Skip pure nav documents
+        if body.find("nav", attrs={"epub:type": "toc"}) and not body.find(attrs={"data-pid": True}):
+            continue
+
+        has_text = False
+        tagged_nodes = body.find_all(attrs={"data-pid": True})
+        if tagged_nodes:
+            for node in tagged_nodes:
+                if re.sub(r"\s+", " ", node.get_text(" ", strip=True)).strip():
+                    has_text = True
+                    break
+        else:
+            for blk in body.find_all(["p", "blockquote", "h3", "li"]):
+                if blk.find(["p", "blockquote", "h3"]):
+                    continue
+                if re.sub(r"\s+", " ", blk.get_text(" ", strip=True)).strip():
+                    has_text = True
+                    break
+
+        if has_text:
+            spine_to_chapter[str(spine_idx)] = logical_idx
+            chapter_to_spine[str(logical_idx)] = spine_idx
+            logical_idx += 1
+
+    return {
+        "spine_count": len(ordered_names),
+        "logical_chapter_count": logical_idx,
+        "spine_to_chapter": spine_to_chapter,
+        "chapter_to_spine": chapter_to_spine,
+    }
+
+
 def extract_chapters_from_epub(epub_path: Path) -> list[ParsedChapter]:
     book = epub.read_epub(str(epub_path))
     doc_items = {item.get_name(): item for item in book.get_items_of_type(ITEM_DOCUMENT)}

@@ -28,6 +28,28 @@ STUDY_PACK_JSON_SCHEMA: dict[str, Any] = {
                     "short_gloss": {"type": "string"},
                     "note": {"type": "string"},
                     "sentence_zh": {"type": "string"},
+                    "extra_data": {
+                        "type": "object",
+                        "properties": {
+                            "phonetic": {"type": "string"},
+                            "pos": {"type": "string"},
+                            "lemma": {"type": "string"},
+                            "en_def": {"type": "string"},
+                            "morphology": {"type": "object"},
+                            "etymology": {"type": "object"},
+                            "word_family": {
+                                "type": "object",
+                                "properties": {
+                                    "derivatives": {"type": "array"},
+                                    "related": {"type": "array"},
+                                    "synonyms": {"type": "array"},
+                                },
+                            },
+                            "collocations": {"type": "array"},
+                            "synonyms": {"type": "array"},
+                            "appreciation": {"type": "object"},
+                        },
+                    },
                 },
                 "required": ["category_key", "paragraph_id", "exact", "short_gloss", "note"],
             },
@@ -99,7 +121,11 @@ def build_chapter_prompt(
         f"Prior entities for naming consistency: {prior_summary}\n\n"
         f"Paragraphs:\n{para_lines}\n\n"
         "Return strict JSON matching keys: annotations, links, entities. "
-        "Allowed category_key values: vocab, idiom, syntax, nuance, rhetoric, key_point, clause_box."
+        "Allowed category_key values: vocab, idiom, syntax, nuance, rhetoric, key_point, clause_box. "
+        "Optional annotation extra_data fields (only include when verifiable, never fabricate): "
+        "phonetic, pos, lemma, en_def, morphology ({parts, explanation, is_coinage, source}), "
+        "etymology ({origin_lang, summary, evolution, source}), "
+        "word_family ({derivatives: [{term, pos, gloss_zh}], related: [{term, pos, gloss_zh}], synonyms: [{term, gloss_zh}]}), collocations ([{phrase, gloss_zh}]), synonyms ([{term, nuance_zh}])."
     )
     return system_prompt, user_prompt
 

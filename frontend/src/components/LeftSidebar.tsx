@@ -1,12 +1,14 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { BookText, ListTree, Plus, Search, Sparkles, Trash2, Users } from "lucide-react";
 
+import { api } from "../api/client";
 import { useReaderStore } from "../store/readerStore";
-import type { BookNote, TocItem } from "../types/api";
+import type { Annotation, BookNote, EntityItem, TocItem } from "../types/api";
 import { MarkdownView } from "./MarkdownView";
 
 interface LeftSidebarProps {
   onJumpToTarget: (target: string | number) => void;
+  onJumpToLocation: (target: { cfi?: string | null; chapterIndex?: number; paragraphId?: string; exact?: string }) => void;
   onJumpToParagraph: (pid: string) => void;
   onSearchBook: (query: string) => Promise<Array<{ label: string; subitems: Array<{ cfi: string; excerpt: string }> }>>;
   onClearSearch: () => void;
@@ -23,6 +25,7 @@ const RETELLING_TEMPLATE = `### 核心脉络（3 句话复述）
 
 export function LeftSidebar({
   onJumpToTarget,
+  onJumpToLocation,
   onJumpToParagraph,
   onSearchBook,
   onClearSearch,
@@ -31,17 +34,28 @@ export function LeftSidebar({
   const leftDrawerTab = useReaderStore((s) => s.leftDrawerTab);
   const setLeftDrawer = useReaderStore((s) => s.setLeftDrawer);
 
+  const activeBook = useReaderStore((s) => s.activeBook);
   const tocItems = useReaderStore((s) => s.tocItems);
   const currentChapterIndex = useReaderStore((s) => s.currentChapterIndex);
   const currentChapterLabel = useReaderStore((s) => s.currentChapterLabel);
   const entities = useReaderStore((s) => s.entities);
   const annotations = useReaderStore((s) => s.annotations);
   const setSelected = useReaderStore((s) => s.setSelected);
+  const setForcedHighlightIds = useReaderStore((s) => s.setForcedHighlightIds);
+  const loadChapterPack = useReaderStore((s) => s.loadChapterPack);
   const bookNotes = useReaderStore((s) => s.bookNotes);
+  const loadBookNotes = useReaderStore((s) => s.loadBookNotes);
   const createBookNote = useReaderStore((s) => s.createBookNote);
   const updateBookNote = useReaderStore((s) => s.updateBookNote);
   const deleteBookNote = useReaderStore((s) => s.deleteBookNote);
   const showToast = useReaderStore((s) => s.showToast);
+
+  const [remoteEntities, setRemoteEntities] = useState<EntityItem[]>([]);
+  const [remoteEntitiesTotal, setRemoteEntitiesTotal] = useState(0);
+  const [remoteApps, setRemoteApps] = useState<Annotation[]>([]);
+  const [remoteAppsTotal, setRemoteAppsTotal] = useState(0);
+  const [loadingSideTab, setLoadingSideTab] = useState(false);
+  const [loadingMore, setLoadingMore] = useState(false);
 
   const [bookQuery, setBookQuery] = useState("");
   const [searching, setSearching] = useState(false);
@@ -54,6 +68,77 @@ export function LeftSidebar({
   const [draftTitle, setDraftTitle] = useState("");
   const [draftContent, setDraftContent] = useState("");
   const [draftType, setDraftType] = useState<BookNote["note_type"]>("summary");
+
+  const PAGE_SIZE = 50;
+
+  // Reset paginated lists and search state when switching books
+  useEffect(() => {
+    setRemoteEntities([]);
+    setRemoteEntitiesTotal(0);
+    setRemoteApps([]);
+    setRemoteAppsTotal(0);
+    setSearchResults([]);
+    setBookQuery("");
+    setEditingNoteId(null);
+  }, [activeBook?.id]);
+
+  // Lazy-load full-book entities, appreciations & whole-book notes independently of the 3-chapter cache window
+  useEffect(() => {
+    if (!leftDrawerOpen || !activeBook) return;
+    if (leftDrawerTab === "xray") {
+      setLoadingSideTab(true);
+      api
+        .listBookEntities(activeBook.id, { offset: 0, limit: PAGE_SIZE })
+        .then((res) => {
+          setRemoteEntities(res.items);
+          setRemoteEntitiesTotal(res.total);
+        })
+        .catch(() => undefined)
+        .finally(() => setLoadingSideTab(false));
+    } else if (leftDrawerTab === "notes" && noteScope === "appreciation") {
+      setLoadingSideTab(true);
+      api
+        .listBookAppreciations(activeBook.id, { offset: 0, limit: PAGE_SIZE })
+        .then((res) => {
+          setRemoteApps(res.items);
+          setRemoteAppsTotal(res.total);
+        })
+        .catch(() => undefined)
+        .finally(() => setLoadingSideTab(false));
+    } else if (leftDrawerTab === "notes" && noteScope === "book") {
+      void loadBookNotes(activeBook.id);
+    }
+  }, [leftDrawerOpen, leftDrawerTab, noteScope, activeBook, loadBookNotes]);
+
+  const handleLoadMoreEntities = async () => {
+    if (!activeBook || loadingMore) return;
+    setLoadingMore(true);
+    try {
+      const res = await api.listBookEntities(activeBook.id, { offset: remoteEntities.length, limit: PAGE_SIZE });
+      setRemoteEntities((prev) => {
+        const seen = new Set(prev.map((x) => x.id));
+        return [...prev, ...res.items.filter((x) => !seen.has(x.id))];
+      });
+      setRemoteEntitiesTotal(res.total);
+    } finally {
+      setLoadingMore(false);
+    }
+  };
+
+  const handleLoadMoreApps = async () => {
+    if (!activeBook || loadingMore) return;
+    setLoadingMore(true);
+    try {
+      const res = await api.listBookAppreciations(activeBook.id, { offset: remoteApps.length, limit: PAGE_SIZE });
+      setRemoteApps((prev) => {
+        const seen = new Set(prev.map((x) => x.id));
+        return [...prev, ...res.items.filter((x) => !seen.has(x.id))];
+      });
+      setRemoteAppsTotal(res.total);
+    } finally {
+      setLoadingMore(false);
+    }
+  };
 
   if (!leftDrawerOpen) return null;
 
@@ -95,7 +180,9 @@ export function LeftSidebar({
       : n.scope === "chapter" && (n.chapter_index ?? 0) === currentChapterIndex
   );
 
-  const appreciationNotes = annotations
+  const displayedEntities = remoteEntities.length > 0 ? remoteEntities : entities;
+  const appreciationSource = remoteApps.length > 0 ? remoteApps : annotations;
+  const appreciationNotes = appreciationSource
     .filter((a) => a.category_key === "rhetoric" || Boolean(a.extra_data?.appreciation))
     .sort((a, b) => {
       const aCur = a.chapter_index === currentChapterIndex ? 0 : 1;
@@ -207,29 +294,46 @@ export function LeftSidebar({
 
           {leftDrawerTab === "xray" && (
             <>
-              {entities.length === 0 ? (
+              {loadingSideTab && displayedEntities.length === 0 ? (
+                <p className="muted-text">正在加载人物与实体列表…</p>
+              ) : displayedEntities.length === 0 ? (
                 <p className="muted-text">本篇暂未提取人物或关键实体。</p>
               ) : (
-                entities.map((ent) => (
-                  <button
-                    key={ent.id}
-                    type="button"
-                    className="checklist-item"
-                    onClick={() => {
-                      if (ent.first_paragraph_id) {
-                        onJumpToParagraph(ent.first_paragraph_id);
-                      }
-                    }}
-                  >
-                    <div className="checklist-item-top">
-                      <span className="checklist-item-term">{ent.name}</span>
-                      <span className="checklist-item-pid">
-                        {ent.entity_type} · {ent.first_paragraph_id}
-                      </span>
-                    </div>
-                    <div className="checklist-item-sub">{ent.summary}</div>
-                  </button>
-                ))
+                <>
+                  {remoteEntitiesTotal > 0 && (
+                    <div className="muted-text">全书共 {remoteEntitiesTotal} 个实体</div>
+                  )}
+                  {displayedEntities.map((ent) => (
+                    <button
+                      key={ent.id}
+                      type="button"
+                      className="checklist-item"
+                      onClick={() => {
+                        if (ent.first_paragraph_id) {
+                          onJumpToParagraph(ent.first_paragraph_id);
+                        }
+                      }}
+                    >
+                      <div className="checklist-item-top">
+                        <span className="checklist-item-term">{ent.name}</span>
+                        <span className="checklist-item-pid">
+                          {ent.entity_type} · {ent.first_paragraph_id}
+                        </span>
+                      </div>
+                      <div className="checklist-item-sub">{ent.summary}</div>
+                    </button>
+                  ))}
+                  {remoteEntities.length < remoteEntitiesTotal && (
+                    <button
+                      type="button"
+                      className="pill-btn sm"
+                      disabled={loadingMore}
+                      onClick={() => void handleLoadMoreEntities()}
+                    >
+                      {loadingMore ? "加载中…" : `加载更多（${remoteEntities.length} / ${remoteEntitiesTotal}）`}
+                    </button>
+                  )}
+                </>
               )}
             </>
           )}
@@ -286,53 +390,75 @@ export function LeftSidebar({
               </div>
 
               {noteScope === "appreciation" ? (
-                appreciationNotes.length === 0 ? (
+                loadingSideTab && appreciationNotes.length === 0 ? (
+                  <p className="muted-text">正在加载佳句赏析…</p>
+                ) : appreciationNotes.length === 0 ? (
                   <div className="panel-card">
                     <p className="muted-text">
                       本书暂无佳句赏析卡片。划选精彩句子点击「佳句赏析」，或导入包含文学笔法赏析的 .ann.json。
                     </p>
                   </div>
                 ) : (
-                  appreciationNotes.map((ann) => {
-                    const cTags = ann.extra_data?.appreciation?.craft_tags || [];
-                    return (
-                      <button
-                        key={ann.id}
-                        type="button"
-                        className="checklist-item appreciation-item"
-                        onClick={() => {
-                          setSelected({ kind: "annotation", id: ann.id });
-                          if (ann.cfi) {
-                            onJumpToTarget(ann.cfi);
-                          } else if (ann.paragraph_id) {
-                            onJumpToParagraph(ann.paragraph_id);
-                          }
-                        }}
-                      >
-                        <div className="checklist-item-top">
-                          <span className="checklist-item-term">
-                            {ann.exact.slice(0, 40)}
-                            {ann.exact.length > 40 ? "…" : ""}
-                          </span>
-                          <span className="checklist-item-pid">
-                            Ch.{ann.chapter_index + 1} · {ann.paragraph_id}
-                          </span>
-                        </div>
-                        {cTags.length > 0 && (
-                          <div className="craft-tags-row">
-                            {cTags.slice(0, 3).map((t) => (
-                              <span key={t} className="craft-tag-chip">
-                                {t}
-                              </span>
-                            ))}
+                  <>
+                    {remoteAppsTotal > 0 && (
+                      <div className="muted-text">全书共 {remoteAppsTotal} 张赏析卡（显示前 {appreciationNotes.length} 张）</div>
+                    )}
+                    {appreciationNotes.map((ann) => {
+                      const cTags = ann.extra_data?.appreciation?.craft_tags || [];
+                      return (
+                        <button
+                          key={ann.id}
+                          type="button"
+                          className="checklist-item appreciation-item"
+                          onClick={async () => {
+                            if (activeBook && ann.chapter_index !== currentChapterIndex) {
+                              await loadChapterPack(activeBook.id, ann.chapter_index);
+                            }
+                            setForcedHighlightIds([ann.id]);
+                            setSelected({ kind: "annotation", id: ann.id });
+                            onJumpToLocation({
+                              cfi: ann.cfi,
+                              chapterIndex: ann.chapter_index,
+                              paragraphId: ann.paragraph_id,
+                              exact: ann.exact,
+                            });
+                          }}
+                        >
+                          <div className="checklist-item-top">
+                            <span className="checklist-item-term">
+                              {ann.exact.slice(0, 40)}
+                              {ann.exact.length > 40 ? "…" : ""}
+                            </span>
+                            <span className="checklist-item-pid">
+                              Ch.{ann.chapter_index + 1} · {ann.paragraph_id}
+                            </span>
                           </div>
-                        )}
-                        <div className="checklist-item-sub">
-                          {ann.short_gloss || ann.extra_data?.appreciation?.takeaway || ann.note}
-                        </div>
+                          {cTags.length > 0 && (
+                            <div className="craft-tags-row">
+                              {cTags.slice(0, 3).map((t) => (
+                                <span key={t} className="craft-tag-chip">
+                                  {t}
+                                </span>
+                              ))}
+                            </div>
+                          )}
+                          <div className="checklist-item-sub">
+                            {ann.short_gloss || ann.extra_data?.appreciation?.takeaway || ann.note}
+                          </div>
+                        </button>
+                      );
+                    })}
+                    {remoteApps.length < remoteAppsTotal && (
+                      <button
+                        type="button"
+                        className="pill-btn sm"
+                        disabled={loadingMore}
+                        onClick={() => void handleLoadMoreApps()}
+                      >
+                        {loadingMore ? "加载中…" : `加载更多（${remoteApps.length} / ${remoteAppsTotal}）`}
                       </button>
-                    );
-                  })
+                    )}
+                  </>
                 )
               ) : visibleBookNotes.length === 0 ? (
                 <div className="panel-card">

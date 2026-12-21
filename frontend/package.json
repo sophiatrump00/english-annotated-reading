@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "npx esbuild src/engine/readingDisplayRules.test.mjs --bundle --platform=node --format=esm --outfile=/tmp/ear-rules-test.mjs && npx esbuild src/utils/contextMatch.test.mjs --bundle --platform=node --format=esm --outfile=/tmp/ear-context-test.mjs && node --test /tmp/ear-rules-test.mjs /tmp/ear-context-test.mjs"
   },
   "dependencies": {
     "foliate-js": "^1.0.1",

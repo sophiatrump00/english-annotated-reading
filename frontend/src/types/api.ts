@@ -1,5 +1,6 @@
 export type ThemeId = "warm-paper" | "forest-mist" | "ocean-calm" | "midnight-ocean";
-export type ReadingMode = "immersive" | "intensive";
+export type ReadingMode = "plain" | "immersive" | "intensive";
+export type ReadingDensity = "minimal" | "moderate" | "rich";
 export type LinkMode = "always-faint" | "focus-only";
 export type GenerationMode = "novel" | "article";
 export type FlowMode = "paginated" | "scrolled";
@@ -40,6 +41,15 @@ export interface CatalogStatus {
 export interface BookPreferences {
   theme: ThemeId;
   mode: ReadingMode;
+  density?: ReadingDensity;
+  hideMastered?: boolean;
+  reduceRepeats?: boolean;
+  preferIdiom?: boolean;
+  preferNuance?: boolean;
+  keepPersonalMarks?: boolean;
+  showCrossBookVocabInLight?: boolean;
+  bilingualEnabled?: boolean;
+  vocabHighlightEnabled?: boolean;
   linkMode: LinkMode;
   wordSpeed: number;
   articleSpeed: number;
@@ -54,6 +64,7 @@ export interface Book {
   source_type: string;
   generation_mode: GenerationMode;
   content_fingerprint: string;
+  pack_version?: number;
   reading_progress: {
     cfi?: string;
     fraction?: number;
@@ -84,12 +95,68 @@ export interface LegendCategory {
   sort_order: number;
 }
 
+export interface MorphologyPart {
+  part: string;
+  role: string;
+  meaning: string;
+}
+
+export interface MorphologyData {
+  status: "ok" | "empty";
+  parts: MorphologyPart[];
+  explanation: string;
+  is_coinage?: boolean;
+  source?: string;
+  source_url?: string;
+}
+
+export interface EtymologyData {
+  status: "ok" | "empty";
+  origin_lang?: string;
+  summary?: string;
+  source?: string;
+  source_url?: string;
+  etymonline_url?: string;
+}
+
+export interface WordFamilyItem {
+  term: string;
+  pos?: string;
+  gloss_zh?: string;
+  relation?: string;
+}
+
+export interface WordFamilyData {
+  status: "ok" | "empty";
+  derivatives: WordFamilyItem[];
+  related: WordFamilyItem[];
+  synonyms: WordFamilyItem[];
+  source?: string;
+  source_url?: string;
+}
+
 export interface AppreciationData {
   craft_tags?: string[];
   plain_rewrite?: string;
   why_it_works?: string;
   takeaway?: string;
 }
+
+export interface AppreciationLabels {
+  section_title: string;
+  plain_rewrite: string;
+  original_sentence: string;
+  why_it_works: string;
+  takeaway: string;
+}
+
+export const DEFAULT_APPRECIATION_LABELS: AppreciationLabels = {
+  section_title: "文笔妙处赏析",
+  plain_rewrite: "平淡写法",
+  original_sentence: "作者原句",
+  why_it_works: "妙处拆解",
+  takeaway: "可借鉴笔法",
+};
 
 export interface AnnotationExtraData {
   phonetic?: string;
@@ -98,10 +165,18 @@ export interface AnnotationExtraData {
   en_def?: string;
   my_examples?: string[];
   appreciation?: AppreciationData;
+  morphology?: MorphologyData;
+  etymology?: EtymologyData;
+  word_family?: WordFamilyData | WordFamilyItem[];
+  collocations?: Array<{ phrase: string; gloss_zh?: string }>;
+  synonyms?: Array<{ term: string; nuance_zh?: string }>;
   [key: string]: unknown;
 }
 
+export type MarkScope = "global" | "book";
+
 export interface Annotation {
+  sync_scope: MarkScope;
   id: string;
   book_id: string;
   category_key: string;
@@ -123,6 +198,8 @@ export interface Annotation {
   interval_days: number;
   review_count: number;
   next_review_at: string | null;
+  in_personal_review?: boolean;
+  has_preset?: boolean;
   starred: boolean;
   origin: "external" | "user";
   state: "active" | "edited" | "deleted";
@@ -188,6 +265,8 @@ export interface BookNote {
   title: string;
   content: string;
   note_type: "summary" | "retelling" | "reflection";
+  origin?: "external" | "user";
+  state?: "active" | "edited" | "deleted";
   updated_at: string;
 }
 
@@ -199,6 +278,71 @@ export interface StudyPack {
   entities: EntityItem[];
   paragraph_notes: ParagraphNote[];
   book_notes: BookNote[];
+}
+
+export interface ReaderMeta {
+  book: Book;
+  legend_categories: LegendCategory[];
+  content_fingerprint: string;
+  pack_version: number;
+  chapter_count: number;
+  chapter_annotation_counts: Record<string, number>;
+  entities_count: number;
+  appreciation_count: number;
+  book_notes_count: number;
+  spine_to_chapter?: Record<string, number>;
+  chapter_to_spine?: Record<string, number>;
+}
+
+export interface ChapterStudyPack {
+  book_id: string;
+  chapter_index: number;
+  content_fingerprint: string;
+  pack_version: number;
+  annotations: Annotation[];
+  links: LinkItem[];
+  paragraph_notes: ParagraphNote[];
+  book_notes: BookNote[];
+}
+
+export interface ReadingMark {
+  id: string;
+  exact: string;
+  category_key: string;
+  style: LegendStyle | null;
+  level: number;
+  personal: boolean;
+  forms: string[];
+}
+
+export interface VocabHighlightsResponse {
+  marks: ReadingMark[];
+  version: string;
+  terms: Record<string, number>;
+  mastered_terms: string[];
+}
+
+export interface PresetVersion {
+  source?: string;
+  short_gloss?: string;
+  note?: string;
+  appreciation?: AppreciationData | null;
+}
+
+export interface PresetInfo {
+  has_preset: boolean;
+  source: string | null;
+  preset: PresetVersion | null;
+  latest_preset: PresetVersion | null;
+  current?: PresetVersion;
+  diff_fields: string[];
+}
+
+export interface SrsMigrationPreview {
+  total_vocab_annotations: number;
+  in_personal_review: number;
+  untracked_external: number;
+  preserved_history_count: number;
 }
 
 export interface SearchHit {
@@ -222,15 +366,74 @@ export interface SrsSummary {
   new_count: number;
 }
 
+export interface ZhGlossItem {
+  pos: string;
+  gloss: string;
+  sense_en?: string;
+  source: string;
+  is_machine_translation?: boolean;
+}
+
+export interface DictionarySentenceMatch {
+  annotation_id: string;
+  exact: string;
+  category_key: string;
+  short_gloss: string;
+  note: string;
+  has_chinese: boolean;
+  source: string;
+  state: string;
+}
+
+export interface DictionaryLookupRequest {
+  term: string;
+  target_lang?: string;
+  modules?: string[];
+  book_id?: string;
+  chapter_index?: number;
+  paragraph_id?: string;
+  annotation_id?: string;
+  context_sentence?: string;
+  prefix?: string;
+  suffix?: string;
+}
+
 export interface DictionaryResult {
   word: string;
+  lemma?: string;
   phonetic: string;
   audio_url: string;
   meanings: Array<{
     partOfSpeech: string;
     definitions: Array<{ definition: string; example?: string }>;
   }>;
+  zh_glosses?: ZhGlossItem[];
+  sentence_match?: DictionarySentenceMatch | null;
+  enclosing_phrase?: {
+    annotation_id: string;
+    exact: string;
+    category_key: string;
+    short_gloss: string;
+    note?: string;
+    has_chinese: boolean;
+  } | null;
+  inflection_note?: string;
+  ai_explanation?: {
+    gloss_zh: string;
+    pos?: string;
+    explanation_zh: string;
+    source: string;
+    is_ai: boolean;
+  } | null;
+  morphology?: MorphologyData | null;
+  etymology?: EtymologyData | null;
+  word_family?: WordFamilyData | null;
   mw_url: string;
+  external_links?: Record<string, string>;
+  provider_status?: Record<string, string>;
+  skipped?: boolean;
+  reason?: string;
+  error_message?: string;
   source: string;
 }
 
@@ -280,6 +483,16 @@ export interface AppSettingsData {
   pdf_engine: "pymupdf4llm" | "docling";
   default_generation_mode: GenerationMode;
   gemini_prompt_template: string;
+  dict_provider?: "auto" | "oxford" | "wiktionary" | "free_only" | "custom";
+  oxford_app_id?: string;
+  has_oxford_app_key?: boolean;
+  oxford_app_key_masked?: string;
+  dict_custom_api_url?: string;
+  has_dict_custom_api_key?: boolean;
+  dict_custom_api_key_masked?: string;
+  match_word_forms?: boolean;
+  dict_ai_fallback_enabled?: boolean;
+  appreciation_labels?: string;
   system: {
     database_masked: string;
     data_dir: string;

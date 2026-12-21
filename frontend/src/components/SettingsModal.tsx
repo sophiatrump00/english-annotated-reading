@@ -12,7 +12,12 @@ import {
 
 import { api } from "../api/client";
 import { useReaderStore } from "../store/readerStore";
-import type { AppSettingsData, GenerationMode } from "../types/api";
+import {
+  DEFAULT_APPRECIATION_LABELS,
+  type AppSettingsData,
+  type AppreciationLabels,
+  type GenerationMode,
+} from "../types/api";
 import { DEFAULT_GEMINI_PROMPT_TEMPLATE } from "../utils/geminiPrompt";
 
 interface SettingsModalProps {
@@ -24,13 +29,28 @@ interface SettingsModalProps {
 export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) {
   const setTtsState = useReaderStore((s) => s.setTtsState);
   const setGeminiPromptTemplate = useReaderStore((s) => s.setGeminiPromptTemplate);
+  const setAppreciationLabels = useReaderStore((s) => s.setAppreciationLabels);
+  const dataSourceMode = useReaderStore((s) => s.dataSourceMode);
+  const setDataSourceMode = useReaderStore((s) => s.setDataSourceMode);
 
-  const [tab, setTab] = useState<"gemini_prompt" | "tts" | "llm" | "system">("gemini_prompt");
+  const [tab, setTab] = useState<"gemini_prompt" | "dict" | "labels" | "tts" | "llm" | "system">("gemini_prompt");
   const [data, setData] = useState<AppSettingsData | null>(null);
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
 
   const [promptTemplate, setPromptTemplate] = useState(DEFAULT_GEMINI_PROMPT_TEMPLATE);
+
+  // Online EN->ZH dictionary settings (no local offline dictionary database)
+  const [dictProvider, setDictProvider] = useState<"auto" | "oxford" | "wiktionary" | "free_only" | "custom">("auto");
+  const [oxfordAppId, setOxfordAppId] = useState("");
+  const [oxfordAppKeyInput, setOxfordAppKeyInput] = useState("");
+  const [customDictUrl, setCustomDictUrl] = useState("");
+  const [customDictKeyInput, setCustomDictKeyInput] = useState("");
+  const [matchForms, setMatchForms] = useState(true);
+  const [dictAiFallback, setDictAiFallback] = useState(false);
+
+  // Global appreciation section labels
+  const [labels, setLabels] = useState<AppreciationLabels>(DEFAULT_APPRECIATION_LABELS);
 
   const [llmProvider, setLlmProvider] = useState<"mock" | "gemini" | "openai" | "anthropic">("mock");
   const [geminiModel, setGeminiModel] = useState("gemini-4-hydrogen");
@@ -78,6 +98,21 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
     setOpenaiTtsKeyInput("");
     setPdfEngine(s.pdf_engine);
     setDefaultMode(s.default_generation_mode);
+    setDictProvider(s.dict_provider || "auto");
+    setOxfordAppId(s.oxford_app_id || "");
+    setOxfordAppKeyInput("");
+    setCustomDictUrl(s.dict_custom_api_url || "");
+    setCustomDictKeyInput("");
+    setMatchForms(s.match_word_forms ?? true);
+    setDictAiFallback(Boolean(s.dict_ai_fallback_enabled));
+    if (s.appreciation_labels) {
+      setAppreciationLabels(s.appreciation_labels);
+      try {
+        setLabels({ ...DEFAULT_APPRECIATION_LABELS, ...JSON.parse(s.appreciation_labels) });
+      } catch {
+        setLabels(DEFAULT_APPRECIATION_LABELS);
+      }
+    }
   };
 
   useEffect(() => {
@@ -115,7 +150,15 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
         openai_tts_voice: openaiTtsVoice,
         pdf_engine: pdfEngine,
         default_generation_mode: defaultMode,
+        dict_provider: dictProvider,
+        oxford_app_id: oxfordAppId,
+        dict_custom_api_url: customDictUrl,
+        match_word_forms: matchForms ? "true" : "false",
+        dict_ai_fallback_enabled: dictAiFallback ? "true" : "false",
+        appreciation_labels: JSON.stringify(labels),
       };
+      if (oxfordAppKeyInput.trim()) payload.oxford_app_key = oxfordAppKeyInput.trim();
+      if (customDictKeyInput.trim()) payload.dict_custom_api_key = customDictKeyInput.trim();
       if (geminiKeyInput.trim()) payload.gemini_api_key = geminiKeyInput.trim();
       if (openaiKeyInput.trim()) payload.openai_api_key = openaiKeyInput.trim();
       if (anthropicKeyInput.trim()) payload.anthropic_api_key = anthropicKeyInput.trim();
@@ -123,6 +166,7 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
 
       const saved = await api.patchSettings(payload);
       hydrate(saved);
+      if (saved.match_word_forms !== data?.match_word_forms) void useReaderStore.getState().refreshSavedVocabMap(true);
       if (
         saved.tts_default_engine === "edge" ||
         saved.tts_default_engine === "gemini" ||
@@ -170,6 +214,7 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
   const handleReset = async () => {
     const resetData = await api.resetSettings();
     hydrate(resetData);
+    void useReaderStore.getState().refreshSavedVocabMap(true);
     onApplied?.(resetData);
     setDiagResult(null);
     setNotice("已恢复为默认配置。");
@@ -195,6 +240,20 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
             onClick={() => { setTab("gemini_prompt"); setDiagResult(null); }}
           >
             <FileCode2 size={12} /> Gemini 精读模板
+          </button>
+          <button
+            type="button"
+            className={`pill-btn sm ${tab === "dict" ? "primary" : ""}`}
+            onClick={() => { setTab("dict"); setDiagResult(null); }}
+          >
+            词典与标记
+          </button>
+          <button
+            type="button"
+            className={`pill-btn sm ${tab === "labels" ? "primary" : ""}`}
+            onClick={() => { setTab("labels"); setDiagResult(null); }}
+          >
+            赏析栏目标题
           </button>
           <button
             type="button"
@@ -246,6 +305,172 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                   onClick={() => setPromptTemplate(DEFAULT_GEMINI_PROMPT_TEMPLATE)}
                 >
                   <RotateCcw size={11} /> 恢复默认模板
+                </button>
+              </div>
+            </>
+          ) : tab === "dict" ? (
+            <>
+              <div className="field-group">
+                <label className="check-item">
+                  <input type="checkbox" checked={matchForms} onChange={(e) => setMatchForms(e.target.checked)} />
+                  关联单词的不同词形
+                </label>
+                <span className="muted-text">开启后，标记 run 也会提示 runs、ran 和 running。词组和句子始终按完整文本匹配。</span>
+              </div>
+              <div className="field-group">
+                <label className="field-label">在线英汉查词来源</label>
+                <select
+                  className="select-ctrl"
+                  value={dictProvider}
+                  onChange={(e) => setDictProvider(e.target.value as typeof dictProvider)}
+                >
+                  <option value="auto">自动优选（免费免 Key：Wiktionary 英/中 + MyMemory 兜底 + Free Dictionary API）</option>
+                  <option value="wiktionary">Wiktionary（英/中）+ MyMemory 兜底 + Free Dictionary API</option>
+                  <option value="oxford">Oxford Dictionaries API（需填写官方授权 App ID &amp; Key）</option>
+                  <option value="custom">自定义兼容英汉 API 接口</option>
+                  <option value="free_only">仅 Free Dictionary API（英文释义与音标，不查中文）</option>
+                </select>
+              </div>
+
+              {(dictProvider === "oxford" || dictProvider === "auto") && (
+                <div className="field-row-2">
+                  <div className="field-group">
+                    <label className="field-label">Oxford App ID（可选）</label>
+                    <input
+                      className="input-ctrl"
+                      value={oxfordAppId}
+                      onChange={(e) => setOxfordAppId(e.target.value)}
+                      placeholder="留空则使用 Wiktionary / 外查"
+                    />
+                  </div>
+                  <div className="field-group">
+                    <label className="field-label">
+                      Oxford App Key{" "}
+                      {data?.has_oxford_app_key ? `（已保存：${data.oxford_app_key_masked}）` : "（未配置）"}
+                    </label>
+                    <input
+                      type="password"
+                      className="input-ctrl"
+                      value={oxfordAppKeyInput}
+                      onChange={(e) => setOxfordAppKeyInput(e.target.value)}
+                      placeholder={data?.has_oxford_app_key ? "输入新 Key 覆盖" : "留空不启用"}
+                    />
+                  </div>
+                </div>
+              )}
+
+              {dictProvider === "custom" && (
+                <div className="field-row-2">
+                  <div className="field-group">
+                    <label className="field-label">自定义查词 API URL</label>
+                    <input
+                      className="input-ctrl"
+                      value={customDictUrl}
+                      onChange={(e) => setCustomDictUrl(e.target.value)}
+                      placeholder="https://your-dict-api.example/lookup"
+                    />
+                  </div>
+                  <div className="field-group">
+                    <label className="field-label">
+                      API Key{" "}
+                      {data?.has_dict_custom_api_key ? `（已保存：${data.dict_custom_api_key_masked}）` : ""}
+                    </label>
+                    <input
+                      type="password"
+                      className="input-ctrl"
+                      value={customDictKeyInput}
+                      onChange={(e) => setCustomDictKeyInput(e.target.value)}
+                    />
+                  </div>
+                </div>
+              )}
+
+              <label className="check-item">
+                <input
+                  type="checkbox"
+                  checked={dictAiFallback}
+                  onChange={(e) => setDictAiFallback(e.target.checked)}
+                />
+                <span>允许读者手动点击「AI 解释」补充多义词/造词（结果会明确标注为 AI 解释，不冒充词典原文）</span>
+              </label>
+
+              <div>
+                <button
+                  type="button"
+                  className="pill-btn sm"
+                  onClick={async () => {
+                    setDiagResult(null);
+                    const res = await api.testDictionary({
+                      word: "impenetrable",
+                      provider: dictProvider,
+                      oxford_app_id: oxfordAppId || undefined,
+                      ...(oxfordAppKeyInput.trim() ? { oxford_app_key: oxfordAppKeyInput.trim() } : {}),
+                      dict_custom_api_url: customDictUrl || undefined,
+                      ...(customDictKeyInput.trim() ? { dict_custom_api_key: customDictKeyInput.trim() } : {}),
+                    });
+                    setDiagResult({ ok: res.ok, msg: res.message });
+                  }}
+                >
+                  测试在线查词（impenetrable）
+                </button>
+              </div>
+            </>
+          ) : tab === "labels" ? (
+            <>
+              <p className="muted-text">
+                统一修改赏析卡片的显示栏目标题（仅改变界面文案，底层数据字段与导出格式不变）。
+              </p>
+              <div className="field-group">
+                <label className="field-label">卡片总标题</label>
+                <input
+                  className="input-ctrl"
+                  value={labels.section_title}
+                  onChange={(e) => setLabels((p) => ({ ...p, section_title: e.target.value }))}
+                />
+              </div>
+              <div className="field-row-2">
+                <div className="field-group">
+                  <label className="field-label">平淡对比标题</label>
+                  <input
+                    className="input-ctrl"
+                    value={labels.plain_rewrite}
+                    onChange={(e) => setLabels((p) => ({ ...p, plain_rewrite: e.target.value }))}
+                  />
+                </div>
+                <div className="field-group">
+                  <label className="field-label">作者原句标题</label>
+                  <input
+                    className="input-ctrl"
+                    value={labels.original_sentence}
+                    onChange={(e) => setLabels((p) => ({ ...p, original_sentence: e.target.value }))}
+                  />
+                </div>
+              </div>
+              <div className="field-row-2">
+                <div className="field-group">
+                  <label className="field-label">妙处拆解标题</label>
+                  <input
+                    className="input-ctrl"
+                    value={labels.why_it_works}
+                    onChange={(e) => setLabels((p) => ({ ...p, why_it_works: e.target.value }))}
+                  />
+                </div>
+                <div className="field-group">
+                  <label className="field-label">可借鉴笔法标题</label>
+                  <input
+                    className="input-ctrl"
+                    value={labels.takeaway}
+                    onChange={(e) => setLabels((p) => ({ ...p, takeaway: e.target.value }))}
+                  />
+                </div>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  className="pill-btn sm"
+                  onClick={() => setLabels(DEFAULT_APPRECIATION_LABELS)}
+                >
+                  <RotateCcw size={11} /> 恢复默认名称
                 </button>
               </div>
             </>
@@ -540,6 +765,18 @@ export function SettingsModal({ open, onClose, onApplied }: SettingsModalProps) 
                     <option value="docling">docling（深度版面）</option>
                   </select>
                 </div>
+              </div>
+
+              <div className="field-group">
+                <label className="field-label">批注数据源（兼容回退开关）</label>
+                <select
+                  className="select-ctrl"
+                  value={dataSourceMode}
+                  onChange={(e) => setDataSourceMode(e.target.value as "chapter" | "full")}
+                >
+                  <option value="chapter">按章加载（推荐，体积减少 90%+）</option>
+                  <option value="full">整书加载（兼容回退，重新开书生效）</option>
+                </select>
               </div>
 
               {data && (

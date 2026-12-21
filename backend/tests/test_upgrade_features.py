@@ -230,24 +230,12 @@ def test_from_text_4layer_notes_merge_vocab_srs_and_exports(client, tmp_path):
     assert patched.status_code == 200
     assert patched.json()["gemini_prompt_template"] == "Analyze {selection} in {book_title}: {context}"
 
-    # 9. Dictionary cache lookup returns Merriam-Webster URL cleanly
+    # 9. Dictionary lookup does NOT read or persist dict_cache.json (no local offline dictionary)
     cache_file = settings.data_dir / "dict_cache.json"
-    cache_file.write_text(
-        json.dumps(
-            {
-                "resilient": {
-                    "phonetic": "/rɪˈzɪl.jənt/",
-                    "audio_url": "",
-                    "meanings": [
-                        {"partOfSpeech": "adjective", "definitions": [{"definition": "Able to recover quickly."}]}
-                    ],
-                }
-            }
-        ),
-        encoding="utf-8",
-    )
+    if cache_file.exists():
+        cache_file.unlink()
     dict_res = client.get("/api/dictionary/resilient")
     assert dict_res.status_code == 200
     djson = dict_res.json()
-    assert djson["phonetic"] == "/rɪˈzɪl.jənt/"
     assert djson["mw_url"] == "https://www.merriam-webster.com/dictionary/resilient"
+    assert not cache_file.exists()

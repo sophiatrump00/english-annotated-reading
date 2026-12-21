@@ -353,6 +353,10 @@ def ingest_epub(content_bytes: bytes, filename: str) -> ParsedDocument:
         if body is None:
             continue
 
+        # Skip pure nav documents (must stay aligned with extract_chapters_from_epub)
+        if body.find("nav", attrs={"epub:type": "toc"}) and not body.find(attrs={"data-pid": True}):
+            continue
+
         blocks = body.find_all(["p", "blockquote", "h1", "h2", "h3", "li"])
         # Filter to leaf-ish blocks with real text
         paragraphs: list[ParsedParagraph] = []
@@ -379,6 +383,7 @@ def ingest_epub(content_bytes: bytes, filename: str) -> ParsedDocument:
         if not paragraphs:
             continue
 
+        body["data-chapter-index"] = str(ch_idx)
         chapters.append(
             ParsedChapter(
                 index=ch_idx,

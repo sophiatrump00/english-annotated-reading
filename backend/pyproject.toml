@@ -22,6 +22,8 @@ dependencies = [
   "pymupdf4llm>=0.0.17,<0.1",
   "edge-tts>=7.0.0",
   "google-genai>=3.8.0",
+  "zhconv>=1.4.3",
+  "lemminflect>=0.2.3,<0.3",
 ]
 
 [project.optional-dependencies]

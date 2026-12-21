@@ -4,7 +4,7 @@ export interface FoliateViewLike {
   getCFI: (index: number, range: Range) => string;
 }
 
-function collectTextNodes(root: Node): Array<{ node: Text; start: number; end: number }> {
+export function collectTextNodes(root: Node): Array<{ node: Text; start: number; end: number }> {
   const doc = root.ownerDocument || (root as Document);
   const walker = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const list: Array<{ node: Text; start: number; end: number }> = [];
@@ -118,14 +118,15 @@ export function compileMissingCfisForSection(
   doc: Document,
   sectionIndex: number,
   annotations: Annotation[],
-  links: LinkItem[]
+  links: LinkItem[],
+  logicalChapterIndex: number = sectionIndex
 ): {
   annUpdates: Array<{ id: string; cfi: string }>;
   linkUpdates: Array<{ id: string; from_cfi?: string; to_cfi?: string }>;
 } {
   const annUpdates: Array<{ id: string; cfi: string }> = [];
   for (const ann of annotations) {
-    if (ann.chapter_index !== sectionIndex || ann.cfi) continue;
+    if (ann.chapter_index !== logicalChapterIndex || ann.cfi) continue;
     const range = resolveAnchorRangeInDoc(doc, ann.paragraph_id, ann.exact, ann.prefix, ann.suffix);
     if (range) {
       try {
@@ -141,7 +142,7 @@ export function compileMissingCfisForSection(
   for (const lnk of links) {
     let from_cfi: string | undefined;
     let to_cfi: string | undefined;
-    if (lnk.from_chapter === sectionIndex && !lnk.from_cfi) {
+    if (lnk.from_chapter === logicalChapterIndex && !lnk.from_cfi) {
       const r = resolveAnchorRangeInDoc(doc, lnk.from_pid, lnk.from_exact, lnk.from_prefix, lnk.from_suffix);
       if (r) {
         try {
@@ -151,7 +152,7 @@ export function compileMissingCfisForSection(
         }
       }
     }
-    if (lnk.to_chapter === sectionIndex && !lnk.to_cfi) {
+    if (lnk.to_chapter === logicalChapterIndex && !lnk.to_cfi) {
       const r = resolveAnchorRangeInDoc(doc, lnk.to_pid, lnk.to_exact, lnk.to_prefix, lnk.to_suffix);
       if (r) {
         try {

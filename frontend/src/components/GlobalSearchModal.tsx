@@ -9,7 +9,9 @@ export function GlobalSearchModal() {
   const open = useReaderStore((s) => s.commandPaletteOpen);
   const setOpen = useReaderStore((s) => s.setCommandPaletteOpen);
   const books = useReaderStore((s) => s.books);
+  const activeBook = useReaderStore((s) => s.activeBook);
   const openBook = useReaderStore((s) => s.openBook);
+  const requestJump = useReaderStore((s) => s.requestJump);
 
   const [query, setQuery] = useState("");
   const [hits, setHits] = useState<SearchHit[]>([]);
@@ -106,11 +108,21 @@ export function GlobalSearchModal() {
                   className="cmd-item"
                   onClick={() => {
                     setOpen(false);
-                    void openBook(hit.book_id, {
-                      annotationId: hit.annotation_id,
-                      paragraphId: hit.paragraph_id,
-                      chapterIndex: hit.chapter_index,
-                    });
+                    if (activeBook && activeBook.id === hit.book_id) {
+                      requestJump({
+                        annotationId: hit.annotation_id,
+                        paragraphId: hit.paragraph_id,
+                        chapterIndex: hit.chapter_index,
+                        exact: hit.exact,
+                      });
+                    } else {
+                      void openBook(hit.book_id, {
+                        annotationId: hit.annotation_id,
+                        paragraphId: hit.paragraph_id,
+                        chapterIndex: hit.chapter_index,
+                        exact: hit.exact,
+                      });
+                    }
                   }}
                 >
                   <div className="cmd-item-main">

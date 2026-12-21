@@ -15,7 +15,7 @@ from sqlalchemy.orm import Session
 
 from app.config import settings
 from app.database import get_db
-from app.models import Annotation, Book, DEFAULT_PREFERENCES, Link
+from app.models import Annotation, Book, DEFAULT_PREFERENCES, Link, default_preferences_for_mode
 from app.pipeline.epub_compiler import BASE_CSS, compile_canonical_epub3, extract_chapters_from_epub
 from app.pipeline.generator import generate_study_pack_for_chapters
 from app.pipeline.ingest import ingest_epub, ingest_pdf, ingest_txt_or_md, ingest_url
@@ -89,6 +89,7 @@ def _book_to_out(db: Session, book: Book) -> BookOut:
                 Annotation.book_id == book.id,
                 Annotation.state != "deleted",
                 Annotation.category_key.in_(vocab_cats),
+                Annotation.in_personal_review.is_(True),
                 or_(Annotation.next_review_at.is_(None), Annotation.next_review_at <= now),
             )
         )
@@ -101,6 +102,7 @@ def _book_to_out(db: Session, book: Book) -> BookOut:
         source_type=book.source_type,
         generation_mode=book.generation_mode,
         content_fingerprint=book.content_fingerprint,
+        pack_version=book.pack_version or 1,
         reading_progress=book.reading_progress or {},
         preferences={**DEFAULT_PREFERENCES, **(book.preferences or {})},
         status=book.status,
@@ -135,8 +137,9 @@ def _persist_parsed_book(
         generation_mode=generation_mode,
         epub_path=str(epub_path),
         content_fingerprint=fingerprint,
+        pack_version=1,
         reading_progress={},
-        preferences=dict(DEFAULT_PREFERENCES),
+        preferences=default_preferences_for_mode(generation_mode),
         status="ready",
     )
     db.add(book)
@@ -151,6 +154,7 @@ def _persist_parsed_book(
             payload=study_pack,
             verify_anchors=True,
             origin_for_new="external",
+            import_mode="auto",
         )
     elif auto_generate:
         chapters = extract_chapters_from_epub(epub_path)

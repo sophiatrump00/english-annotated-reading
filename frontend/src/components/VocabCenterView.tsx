@@ -15,7 +15,7 @@ import {
 import { api } from "../api/client";
 import { ttsPlayer } from "../engine/ttsPlayer";
 import { useReaderStore, type VocabTab } from "../store/readerStore";
-import type { AllNotesResponse, VocabItem } from "../types/api";
+import type { AllNotesResponse, SrsMigrationPreview, VocabItem } from "../types/api";
 import { getMerriamWebsterUrl } from "../utils/dictionary";
 import { normalizeTermKey } from "../utils/textContext";
 import { ExportModal } from "./ExportModal";
@@ -47,6 +47,10 @@ export function VocabCenterView() {
   const [starredOnly, setStarredOnly] = useState(false);
   const [query, setQuery] = useState("");
   const [groupByTerm, setGroupByTerm] = useState(true);
+  const [vocabScope, setVocabScope] = useState<"personal" | "all">("personal");
+  const [migrationPreview, setMigrationPreview] = useState<SrsMigrationPreview | null>(null);
+  const [hideMigrationBanner, setHideMigrationBanner] = useState(false);
+  const [adoptingLegacy, setAdoptingLegacy] = useState(false);
   const [sentenceFilter, setSentenceFilter] = useState<"all" | "appreciation" | "syntax">("all");
 
   const [items, setItems] = useState<VocabItem[]>([]);
@@ -64,6 +68,7 @@ export function VocabCenterView() {
 
   useEffect(() => {
     if (books.length === 0) void loadBooks();
+    api.getSrsMigrationPreview().then(setMigrationPreview).catch(() => undefined);
   }, [books.length, loadBooks]);
 
   const fetchData = useCallback(async () => {
@@ -79,6 +84,7 @@ export function VocabCenterView() {
       } else {
         const res = await api.listVocab({
           tab: tab === "sentences" ? "sentences" : "vocab",
+          scope: tab === "vocab" ? vocabScope : "all",
           book_id: bookFilter || undefined,
           tag: tagFilter.trim() || undefined,
           mastery: masteryFilter !== "" ? Number(masteryFilter) : undefined,
@@ -90,7 +96,7 @@ export function VocabCenterView() {
     } finally {
       setLoading(false);
     }
-  }, [bookFilter, masteryFilter, query, starredOnly, tab, tagFilter]);
+  }, [bookFilter, masteryFilter, query, starredOnly, tab, tagFilter, vocabScope]);
 
   useEffect(() => {
     const t = window.setTimeout(() => void fetchData(), 160);
@@ -244,13 +250,31 @@ export function VocabCenterView() {
                 </button>
 
                 {tab === "vocab" && (
-                  <button
-                    type="button"
-                    className={`pill-btn sm ${groupByTerm ? "primary" : ""}`}
-                    onClick={() => setGroupByTerm((v) => !v)}
-                  >
-                    同词多语境聚合
-                  </button>
+                  <>
+                    <div className="field-inline">
+                      <button
+                        type="button"
+                        className={`pill-btn sm ${vocabScope === "personal" ? "primary" : ""}`}
+                        onClick={() => setVocabScope("personal")}
+                      >
+                        个人复习词库
+                      </button>
+                      <button
+                        type="button"
+                        className={`pill-btn sm ${vocabScope === "all" ? "primary" : ""}`}
+                        onClick={() => setVocabScope("all")}
+                      >
+                        全部书内批注词
+                      </button>
+                    </div>
+                    <button
+                      type="button"
+                      className={`pill-btn sm ${groupByTerm ? "primary" : ""}`}
+                      onClick={() => setGroupByTerm((v) => !v)}
+                    >
+                      同词多语境聚合
+                    </button>
+                  </>
                 )}
 
                 {tab === "sentences" && (
@@ -280,6 +304,42 @@ export function VocabCenterView() {
                 )}
               </>
             )}
+          </div>
+        )}
+
+        {tab === "vocab" && migrationPreview && migrationPreview.untracked_external > 0 && !hideMigrationBanner && (
+          <div className="status-banner">
+            <span>
+              已将书内预制讲解与个人复习分开：个人复习 <strong>{migrationPreview.in_personal_review}</strong> 条，
+              未自动加入复习的预制词汇 <strong>{migrationPreview.untracked_external}</strong> 条（阅读时点「加入复习」或切至「全部书内批注词」即可查阅）。
+            </span>
+            <div className="field-inline">
+              <button
+                type="button"
+                className="pill-btn sm"
+                disabled={adoptingLegacy}
+                onClick={async () => {
+                  setAdoptingLegacy(true);
+                  try {
+                    await api.adoptLegacySrs({ adopt_all_untracked: true });
+                    const updated = await api.getSrsMigrationPreview();
+                    setMigrationPreview(updated);
+                    void fetchData();
+                  } finally {
+                    setAdoptingLegacy(false);
+                  }
+                }}
+              >
+                {adoptingLegacy ? "迁移中…" : "确认将旧词汇纳入复习"}
+              </button>
+              <button
+                type="button"
+                className="pill-btn sm ghost"
+                onClick={() => setHideMigrationBanner(true)}
+              >
+                保持分离
+              </button>
+            </div>
           </div>
         )}
 

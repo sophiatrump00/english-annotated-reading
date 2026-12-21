@@ -5,8 +5,10 @@ from uuid import UUID
 from pydantic import BaseModel, ConfigDict, Field
 
 
+MarkScope = Literal["book", "global"]
 ThemeId = Literal["warm-paper", "forest-mist", "ocean-calm", "midnight-ocean"]
-ReadingMode = Literal["immersive", "intensive"]
+ReadingMode = Literal["plain", "immersive", "intensive"]
+ReadingDensity = Literal["minimal", "moderate", "rich"]
 LinkMode = Literal["always-faint", "focus-only"]
 GenerationMode = Literal["novel", "article"]
 LegendStyle = Literal[
@@ -29,6 +31,7 @@ class BookOut(BaseModel):
     source_type: str
     generation_mode: str
     content_fingerprint: str
+    pack_version: int = 1
     reading_progress: dict[str, Any]
     preferences: dict[str, Any]
     status: str
@@ -122,6 +125,9 @@ class AnnotationOut(BaseModel):
     interval_days: int = 0
     review_count: int = 0
     next_review_at: datetime | None = None
+    sync_scope: MarkScope = "global"
+    in_personal_review: bool = False
+    has_preset: bool = False
     starred: bool
     origin: str
     state: str
@@ -143,6 +149,8 @@ class AnnotationCreate(BaseModel):
     context_sentence: str = ""
     tags: list[str] = Field(default_factory=list)
     extra_data: dict[str, Any] = Field(default_factory=dict)
+    sync_scope: MarkScope = "global"
+    in_personal_review: bool | None = None
     starred: bool = False
 
 
@@ -156,8 +164,18 @@ class AnnotationPatch(BaseModel):
     tags: list[str] | None = None
     extra_data: dict[str, Any] | None = None
     mastery_level: int | None = None
+    sync_scope: MarkScope | None = None
+    in_personal_review: bool | None = None
     starred: bool | None = None
     cfi: str | None = None
+    is_auto_enrichment: bool = False
+    merge_extra_data: bool = True
+    expected_updated_at: datetime | None = None
+
+
+class RestorePresetRequest(BaseModel):
+    fields: list[str] = Field(default_factory=list)
+    use_latest: bool = False
 
 
 class BatchCfiItem(BaseModel):
@@ -278,6 +296,8 @@ class BookNoteOut(BaseModel):
     title: str
     content: str
     note_type: str
+    origin: str = "user"
+    state: str = "active"
     updated_at: datetime
 
 
@@ -306,6 +326,53 @@ class StudyPackOut(BaseModel):
     book_notes: list[BookNoteOut] = Field(default_factory=list)
 
 
+class ReaderMetaOut(BaseModel):
+    book: BookOut
+    legend_categories: list[LegendCategoryOut]
+    content_fingerprint: str
+    pack_version: int
+    chapter_count: int
+    chapter_annotation_counts: dict[str, int] = Field(default_factory=dict)
+    entities_count: int = 0
+    appreciation_count: int = 0
+    book_notes_count: int = 0
+    spine_to_chapter: dict[str, int] = Field(default_factory=dict)
+    chapter_to_spine: dict[str, int] = Field(default_factory=dict)
+
+
+class ChapterStudyPackOut(BaseModel):
+    book_id: UUID
+    chapter_index: int
+    content_fingerprint: str
+    pack_version: int
+    annotations: list[AnnotationOut]
+    links: list[LinkOut]
+    paragraph_notes: list[ParagraphNoteOut] = Field(default_factory=list)
+    book_notes: list[BookNoteOut] = Field(default_factory=list)
+
+
+class ReadingMarkOut(BaseModel):
+    personal: bool
+    id: UUID
+    exact: str
+    level: int
+    category_key: str
+    style: str | None
+    forms: list[str] = Field(default_factory=list)
+
+
+class VocabHighlightsOut(BaseModel):
+    marks: list[ReadingMarkOut] = Field(default_factory=list)
+    version: str
+    terms: dict[str, int] = Field(default_factory=dict)
+    mastered_terms: list[str] = Field(default_factory=list)
+
+
+class AdoptLegacySrsRequest(BaseModel):
+    annotation_ids: list[UUID] = Field(default_factory=list)
+    adopt_all_untracked: bool = False
+
+
 class MergeStatsOut(BaseModel):
     inserted_annotations: int = 0
     updated_annotations: int = 0
@@ -322,6 +389,7 @@ class MergeStatsOut(BaseModel):
 
 class AnnImportPayload(BaseModel):
     format: str = "english-annotated-reading.ann.v2"
+    export_kind: str | None = None
     book_meta: dict[str, Any] = Field(default_factory=dict)
     legend_categories: list[dict[str, Any]] = Field(default_factory=list)
     annotations: list[dict[str, Any]] = Field(default_factory=list)
@@ -329,6 +397,10 @@ class AnnImportPayload(BaseModel):
     entities: list[dict[str, Any]] = Field(default_factory=list)
     paragraph_notes: list[dict[str, Any]] = Field(default_factory=list)
     book_notes: list[dict[str, Any]] = Field(default_factory=list)
+    deleted_annotations: list[dict[str, Any]] = Field(default_factory=list)
+    deleted_links: list[dict[str, Any]] = Field(default_factory=list)
+    deleted_paragraph_notes: list[dict[str, Any]] = Field(default_factory=list)
+    deleted_book_notes: list[dict[str, Any]] = Field(default_factory=list)
 
 
 class VocabItemOut(AnnotationOut):
@@ -347,13 +419,40 @@ class SrsSummaryOut(BaseModel):
     new_count: int
 
 
+class DictionaryLookupRequest(BaseModel):
+    term: str
+    target_lang: str = "zh"
+    modules: list[str] = Field(default_factory=lambda: ["zh", "en"])
+    book_id: UUID | None = None
+    chapter_index: int | None = None
+    paragraph_id: str | None = None
+    annotation_id: UUID | None = None
+    context_sentence: str | None = None
+    prefix: str | None = None
+    suffix: str | None = None
+
+
 class DictionaryOut(BaseModel):
     word: str
+    lemma: str = ""
     phonetic: str = ""
     audio_url: str = ""
     meanings: list[dict[str, Any]] = Field(default_factory=list)
     mw_url: str
     source: str = "dictionaryapi"
+    skipped: bool = False
+    reason: str = ""
+    zh_glosses: list[dict[str, Any]] = Field(default_factory=list)
+    sentence_match: dict[str, Any] | None = None
+    enclosing_phrase: dict[str, Any] | None = None
+    inflection_note: str = ""
+    ai_explanation: dict[str, Any] | None = None
+    morphology: dict[str, Any] | None = None
+    etymology: dict[str, Any] | None = None
+    word_family: dict[str, Any] | None = None
+    external_links: dict[str, str] = Field(default_factory=dict)
+    provider_status: dict[str, str] = Field(default_factory=dict)
+    error_message: str = ""
 
 
 class SearchHitOut(BaseModel):

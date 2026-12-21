@@ -1,4 +1,4 @@
-const CACHE_NAME = "ear-pwa-v1";
+const CACHE_NAME = "ear-pwa-v2";
 const STATIC_ASSETS = ["/", "/manifest.json", "/icon.svg"];
 
 self.addEventListener("install", (event) => {
@@ -22,11 +22,16 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
 
   const url = new URL(request.url);
-  // Cache current reading EPUBs & audio & static assets for offline reading
+
+  // Explicitly NEVER cache online dictionary requests in Service Worker
+  if (url.pathname.startsWith("/api/dictionary")) return;
+
   const isOfflineReadable =
     url.pathname.startsWith("/assets/") ||
     url.pathname === "/" ||
-    /\/api\/books\/[^/]+\/(epub|study-pack)$/.test(url.pathname) ||
+    url.pathname === "/api/books" ||
+    /\/api\/books\/[^/]+\/(epub|reader\/meta|study-pack)$/.test(url.pathname) ||
+    /^\/api\/books\/[^/]+\/study-pack\/chapters\/\d+$/.test(url.pathname) ||
     /^\/api\/books\/[^/]+\/reader\/chapters\/\d+$/.test(url.pathname) ||
     url.pathname.startsWith("/api/tts/audio/");
 
@@ -34,13 +39,24 @@ self.addEventListener("fetch", (event) => {
 
   event.respondWith(
     fetch(request)
-      .then((res) => {
-        if (res.ok) {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+      .then(async (res) => {
+        if (res.status === 200) {
+          try {
+            const cache = await caches.open(CACHE_NAME);
+            await cache.put(request, res.clone());
+          } catch {
+            // ignore cache quota errors
+          }
         }
         return res;
       })
-      .catch(() => caches.match(request))
+      .catch(async () => {
+        const cached = await caches.match(request);
+        if (cached && cached.ok) return cached;
+        return new Response(
+          JSON.stringify({ detail: "当前离线且本章尚未缓存，联网后可加载。" }),
+          { status: 503, headers: { "Content-Type": "application/json" } }
+        );
+      })
   );
 });

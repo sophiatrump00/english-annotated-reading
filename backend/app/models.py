@@ -30,12 +30,28 @@ def utcnow() -> datetime:
 DEFAULT_PREFERENCES: dict[str, Any] = {
     "theme": "warm-paper",
     "mode": "intensive",
+    "density": "moderate",
+    "hideMastered": True,
+    "reduceRepeats": True,
+    "preferIdiom": True,
+    "preferNuance": True,
+    "keepPersonalMarks": True,
+    "showCrossBookVocabInLight": False,
+    "bilingualEnabled": False,
+    "vocabHighlightEnabled": True,
     "linkMode": "always-faint",
     "wordSpeed": 0.9,
     "articleSpeed": 1.0,
     "fontSize": 18,
     "flow": "paginated",
 }
+
+
+def default_preferences_for_mode(generation_mode: str) -> dict[str, Any]:
+    """Return book default preferences aligned with genre: novel -> light (immersive), article -> intensive."""
+    prefs = dict(DEFAULT_PREFERENCES)
+    prefs["mode"] = "immersive" if generation_mode == "novel" else "intensive"
+    return prefs
 
 DEFAULT_LEGEND_CATEGORIES: list[dict[str, Any]] = [
     {
@@ -150,6 +166,7 @@ class Book(Base):
     generation_mode: Mapped[str] = mapped_column(String(32), default="article", nullable=False)  # novel|article
     epub_path: Mapped[str] = mapped_column(String(1024), nullable=False)
     content_fingerprint: Mapped[str] = mapped_column(String(128), default="", nullable=False)
+    pack_version: Mapped[int] = mapped_column(Integer, default=1, nullable=False)
     reading_progress: Mapped[dict[str, Any]] = mapped_column(JSONB_COMPAT, default=dict, nullable=False)
     preferences: Mapped[dict[str, Any]] = mapped_column(
         JSONB_COMPAT,
@@ -233,6 +250,9 @@ class Annotation(Base):
     interval_days: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
     review_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
     next_review_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    sync_scope: Mapped[str] = mapped_column(String(8), default="global", server_default="global", nullable=False)
+    in_personal_review: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    preset_snapshot: Mapped[dict[str, Any] | None] = mapped_column(JSONB_COMPAT, nullable=True)
     starred: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     origin: Mapped[str] = mapped_column(String(16), default="external", nullable=False)  # external|user
     state: Mapped[str] = mapped_column(String(16), default="active", nullable=False)  # active|edited|deleted
@@ -247,6 +267,7 @@ class Annotation(Base):
         Index("ix_annotations_book_state", "book_id", "state"),
         Index("ix_annotations_book_starred", "book_id", "starred"),
         Index("ix_annotations_next_review", "book_id", "next_review_at"),
+        Index("ix_annotations_book_review", "book_id", "in_personal_review"),
     )
 
 
@@ -352,6 +373,8 @@ class BookNote(Base):
     title: Mapped[str] = mapped_column(String(255), default="", nullable=False)
     content: Mapped[str] = mapped_column(Text, default="", nullable=False)
     note_type: Mapped[str] = mapped_column(String(32), default="summary", nullable=False)  # summary|retelling|reflection
+    origin: Mapped[str] = mapped_column(String(16), default="user", nullable=False)
+    state: Mapped[str] = mapped_column(String(16), default="active", nullable=False)
     updated_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False
     )

@@ -16,6 +16,8 @@ SECRET_FIELDS: set[str] = {
     "openai_api_key",
     "anthropic_api_key",
     "openai_tts_api_key",
+    "oxford_app_key",
+    "dict_custom_api_key",
 }
 
 CONFIGURABLE_FIELDS: tuple[str, ...] = (
@@ -38,6 +40,14 @@ CONFIGURABLE_FIELDS: tuple[str, ...] = (
     "pdf_engine",
     "default_generation_mode",
     "gemini_prompt_template",
+    "dict_provider",
+    "oxford_app_id",
+    "oxford_app_key",
+    "dict_custom_api_url",
+    "dict_custom_api_key",
+    "match_word_forms",
+    "dict_ai_fallback_enabled",
+    "appreciation_labels",
 )
 
 # Capture .env / environment startup defaults so reset restores cleanly
@@ -94,6 +104,16 @@ def get_masked_settings(db: Session) -> dict[str, Any]:
         "pdf_engine": settings.pdf_engine,
         "default_generation_mode": settings.default_generation_mode,
         "gemini_prompt_template": settings.gemini_prompt_template,
+        "dict_provider": settings.dict_provider,
+        "oxford_app_id": settings.oxford_app_id,
+        "has_oxford_app_key": bool(settings.oxford_app_key),
+        "oxford_app_key_masked": mask_secret(settings.oxford_app_key),
+        "dict_custom_api_url": settings.dict_custom_api_url,
+        "has_dict_custom_api_key": bool(settings.dict_custom_api_key),
+        "dict_custom_api_key_masked": mask_secret(settings.dict_custom_api_key),
+        "match_word_forms": settings.match_word_forms == "true",
+        "dict_ai_fallback_enabled": settings.dict_ai_fallback_enabled == "true",
+        "appreciation_labels": settings.appreciation_labels,
         "system": {
             "database_masked": mask_database_url(settings.database_url),
             "data_dir": str(settings.data_dir),

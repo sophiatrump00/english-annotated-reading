@@ -13,7 +13,7 @@ from sqlalchemy.orm import Session
 
 from app.config import settings
 from app.database import SessionLocal
-from app.models import Book, CatalogImport
+from app.models import Book, CatalogImport, default_preferences_for_mode
 from app.pipeline.anchor_verifier import verify_annotations_and_links
 from app.pipeline.epub_compiler import compile_canonical_epub3, compute_document_fingerprint
 from app.pipeline.ingest import ingest_txt_or_md
@@ -65,6 +65,8 @@ def inspect_source(db: Session, source: Source, *, automatic=False, selected=Fal
         book_id = uuid.uuid4()
         book = Book(id=book_id, title=doc.title, author=doc.author, source_type=doc.source_type,
                     generation_mode=mode, content_fingerprint=fp,
+                    pack_version=1,
+                    preferences=default_preferences_for_mode(mode),
                     epub_path=str(settings.epubs_dir / f"{book_id}.epub"))
         db.add(book)
     path = Path(book.epub_path)
@@ -85,7 +87,7 @@ def inspect_source(db: Session, source: Source, *, automatic=False, selected=Fal
         if source.pack and not (state == "repair" and row and row.revision == source.revision):
             payload = pack.model_dump()
             payload.update(annotations=verified.annotations, links=verified.links)
-            smart_merge_study_pack(db, book.id, payload, commit=False, restore_edits=True)
+            smart_merge_study_pack(db, book.id, payload, commit=False, restore_edits=True, import_mode="auto")
         if not row:
             row = CatalogImport(path=source.key)
             db.add(row)

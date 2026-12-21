@@ -46,6 +46,24 @@ class Settings(BaseSettings):
     pdf_engine: str = "pymupdf4llm"  # pymupdf4llm | docling
     default_generation_mode: str = "article"  # article | novel
 
+    # Online EN->ZH dictionary settings (no local offline dictionary database)
+    dict_provider: str = "auto"  # auto | oxford | wiktionary | free_only | custom
+    oxford_app_id: str = ""
+    oxford_app_key: str = ""
+    dict_custom_api_url: str = ""
+    dict_custom_api_key: str = ""
+    match_word_forms: str = "true"
+    dict_ai_fallback_enabled: str = "false"  # "true" | "false"
+
+    # Global editable appreciation card section labels (JSON string)
+    appreciation_labels: str = (
+        '{"section_title":"文笔妙处赏析",'
+        '"plain_rewrite":"平淡写法",'
+        '"original_sentence":"作者原句",'
+        '"why_it_works":"妙处拆解",'
+        '"takeaway":"可借鉴笔法"}'
+    )
+
     # Gemini Web intensive-reading prompt template
     gemini_prompt_template: str = (
         "我正在精读《{book_title}》。请帮我深度解析以下选段/词句：\n\n"

@@ -1,18 +1,15 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
-import json
 import re
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
-from typing import Any
-from urllib.parse import quote
+from typing import Any, Literal
 from uuid import UUID
 
-import httpx
-from fastapi import APIRouter, Depends, HTTPException, Query
-from fastapi.responses import PlainTextResponse, Response
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
+from fastapi.responses import PlainTextResponse
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
@@ -20,10 +17,26 @@ from app.config import settings
 from app.database import get_db
 from app.models import Annotation, Book, BookNote, ParagraphNote
 from app.schemas import (
+    AdoptLegacySrsRequest,
+    DictionaryLookupRequest,
     DictionaryOut,
+    ReadingMarkOut,
     SrsReviewRequest,
     SrsSummaryOut,
+    VocabHighlightsOut,
     VocabItemOut,
+)
+from app.services.reading_marks import word_forms
+from app.services.dictionary_service import (
+    _generate_ai_context_explanation,
+    build_external_links,
+    clean_term,
+    find_context_match_in_db,
+    is_long_sentence,
+    lookup_word_online,
+    normalize_etymology,
+    normalize_morphology,
+    normalize_word_family,
 )
 
 router = APIRouter(tags=["vocab_srs_export"])
@@ -31,38 +44,15 @@ router = APIRouter(tags=["vocab_srs_export"])
 VOCAB_CATEGORIES = ("vocab", "idiom", "nuance")
 SENTENCE_CATEGORIES = ("syntax", "rhetoric", "key_point", "clause_box")
 
-_DICT_MEM_CACHE: dict[str, dict[str, Any]] = {}
 
-
-def _dict_cache_path() -> Path:
-    return settings.data_dir / "dict_cache.json"
-
-
-def _load_dict_disk_cache() -> dict[str, dict[str, Any]]:
-    path = _dict_cache_path()
-    if not path.is_file():
-        return {}
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-        if isinstance(data, dict):
-            return data
-    except Exception:
-        pass
-    return {}
-
-
-def _save_dict_disk_cache(cache: dict[str, dict[str, Any]]) -> None:
-    try:
-        path = _dict_cache_path()
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
-    except Exception:
-        pass
+def _normalize_term_key(term: str) -> str:
+    return re.sub(r"^[^a-z0-9]+|[^a-z0-9]+$", "", (term or "").strip().lower())
 
 
 def _ann_to_vocab_out(ann: Annotation, book_title: str) -> VocabItemOut:
     data = VocabItemOut.model_validate(ann)
     data.book_title = book_title
+    data.has_preset = bool(ann.preset_snapshot)
     return data
 
 
@@ -79,6 +69,7 @@ def _query_vocab_rows(
     db: Session,
     *,
     tab: str = "all",
+    scope: str = "all",
     book_id: UUID | None = None,
     tag: str | None = None,
     mastery: int | None = None,
@@ -96,6 +87,9 @@ def _query_vocab_rows(
         stmt = stmt.where(Annotation.category_key.in_(VOCAB_CATEGORIES))
     elif tab == "sentences":
         stmt = stmt.where(Annotation.category_key.in_(SENTENCE_CATEGORIES))
+
+    if scope == "personal":
+        stmt = stmt.where(Annotation.in_personal_review.is_(True))
 
     if book_id is not None:
         stmt = stmt.where(Annotation.book_id == book_id)
@@ -132,6 +126,7 @@ def _query_vocab_rows(
 @router.get("/api/vocab", response_model=list[VocabItemOut])
 def list_vocab(
     tab: str = Query("all"),
+    scope: Literal["personal", "all"] = Query("all"),
     book_id: UUID | None = None,
     tag: str | None = None,
     mastery: int | None = None,
@@ -143,6 +138,7 @@ def list_vocab(
     rows = _query_vocab_rows(
         db,
         tab=tab,
+        scope=scope,
         book_id=book_id,
         tag=tag,
         mastery=mastery,
@@ -150,6 +146,86 @@ def list_vocab(
         due_only=due_only,
         q=q,
     )
+    return [_ann_to_vocab_out(ann, title) for ann, title in rows]
+
+
+def _mark_filters(book_id: UUID | None):
+    scope = Annotation.sync_scope == "global"
+    if book_id is not None:
+        scope = or_(scope, Annotation.book_id == book_id)
+    return (
+        scope,
+        Annotation.state != "deleted",
+        or_(
+            Annotation.origin == "user",
+            Annotation.in_personal_review.is_(True),
+            Annotation.starred.is_(True),
+            Annotation.mastery_level >= 3,
+        ),
+    )
+
+
+@router.get("/api/vocab/highlights", response_model=VocabHighlightsOut)
+def get_vocab_highlights(
+    request: Request,
+    response: Response,
+    book_id: UUID | None = None,
+    db: Session = Depends(get_db),
+):
+    """Reading index only. Fetch the notes of matching IDs on demand."""
+    rows = db.execute(
+        select(
+            Annotation.id, Annotation.book_id, Annotation.exact, Annotation.category_key, Annotation.style,
+            Annotation.mastery_level, Annotation.updated_at, Annotation.origin, Annotation.starred,
+        ).where(*_mark_filters(book_id)).order_by(Annotation.id)
+    ).all()
+    terms: dict[str, int] = {}
+    mastered: set[str] = set()
+    marks = []
+    expand = settings.match_word_forms == "true"
+    digest = hashlib.sha256(f"{book_id}:{expand}".encode())
+    for row in rows:
+        digest.update(f"{row.id}:{row.updated_at}".encode())
+        level = row.mastery_level
+        marks.append(ReadingMarkOut(
+            id=row.id, exact=row.exact, level=level,
+            category_key=row.category_key, style=row.style,
+            # Only review-only presets from other books use the optional light-reading toggle.
+            personal=row.origin == "user" or row.starred or row.book_id == book_id,
+            forms=list(word_forms(row.exact.strip().lower())) if expand else [],
+        ))
+        key = _normalize_term_key(row.exact)
+        if not key or row.category_key not in VOCAB_CATEGORIES:
+            continue
+        if level >= 3:
+            mastered.add(key)
+        else:
+            terms[key] = max(terms.get(key, 0), level)
+
+    # A mastered sense must not suppress a second sense still being learned.
+    mastered.difference_update(terms)
+    version = digest.hexdigest()[:16]
+    etag = f'"{version}"'
+    if request.headers.get("if-none-match") == etag:
+        return Response(status_code=304, headers={"ETag": etag})
+    response.headers["ETag"] = etag
+    response.headers["Cache-Control"] = "private, no-cache"
+    return VocabHighlightsOut(
+        version=version, terms=terms, mastered_terms=sorted(mastered), marks=marks
+    )
+
+
+@router.get("/api/books/{book_id}/reading-marks", response_model=list[VocabItemOut])
+def get_reading_marks(
+    book_id: UUID,
+    ids: list[UUID] = Query(..., min_length=1, max_length=100),
+    db: Session = Depends(get_db),
+):
+    rows = db.execute(
+        select(Annotation, Book.title).join(Book, Book.id == Annotation.book_id)
+        .where(*_mark_filters(book_id), Annotation.id.in_(ids))
+        .order_by(Annotation.updated_at.desc())
+    ).all()
     return [_ann_to_vocab_out(ann, title) for ann, title in rows]
 
 
@@ -187,6 +263,7 @@ def list_all_notes(
     bn_stmt = (
         select(BookNote, Book.title)
         .join(Book, BookNote.book_id == Book.id)
+        .where(BookNote.state != "deleted")
         .order_by(BookNote.updated_at.desc())
     )
     pn_stmt = (
@@ -235,11 +312,17 @@ def list_all_notes(
 
 
 @router.get("/api/srs/summary", response_model=SrsSummaryOut)
-def get_srs_summary(book_id: UUID | None = None, db: Session = Depends(get_db)):
+def get_srs_summary(
+    book_id: UUID | None = None,
+    include_untracked: bool = False,
+    db: Session = Depends(get_db),
+):
     stmt = select(Annotation).where(
         Annotation.state != "deleted",
         Annotation.category_key.in_(VOCAB_CATEGORIES),
     )
+    if not include_untracked:
+        stmt = stmt.where(Annotation.in_personal_review.is_(True))
     if book_id is not None:
         stmt = stmt.where(Annotation.book_id == book_id)
     items = list(db.scalars(stmt).all())
@@ -269,11 +352,62 @@ def get_srs_summary(book_id: UUID | None = None, db: Session = Depends(get_db)):
     )
 
 
+@router.get("/api/srs/migration-preview")
+def get_srs_migration_preview(db: Session = Depends(get_db)):
+    rows = list(
+        db.scalars(
+            select(Annotation).where(
+                Annotation.state != "deleted",
+                Annotation.category_key.in_(VOCAB_CATEGORIES),
+            )
+        ).all()
+    )
+    personal_count = sum(1 for a in rows if a.in_personal_review)
+    untracked_external = sum(1 for a in rows if not a.in_personal_review and a.origin == "external")
+    preserved_history = sum(
+        1 for a in rows if a.review_count > 0 or a.mastery_level > 0 or a.origin == "user" or a.starred
+    )
+    return {
+        "total_vocab_annotations": len(rows),
+        "in_personal_review": personal_count,
+        "untracked_external": untracked_external,
+        "preserved_history_count": preserved_history,
+    }
+
+
+@router.post("/api/srs/adopt-legacy")
+def adopt_legacy_srs(req: AdoptLegacySrsRequest, db: Session = Depends(get_db)):
+    updated = 0
+    if req.adopt_all_untracked:
+        rows = list(
+            db.scalars(
+                select(Annotation).where(
+                    Annotation.state != "deleted",
+                    Annotation.category_key.in_(VOCAB_CATEGORIES),
+                    Annotation.in_personal_review.is_(False),
+                )
+            ).all()
+        )
+        for a in rows:
+            a.in_personal_review = True
+            updated += 1
+    else:
+        for aid in req.annotation_ids:
+            ann = db.get(Annotation, aid)
+            if ann and ann.state != "deleted" and not ann.in_personal_review:
+                ann.in_personal_review = True
+                updated += 1
+    if updated:
+        db.commit()
+    return {"adopted": updated}
+
+
 @router.get("/api/srs/queue", response_model=list[VocabItemOut])
 def get_srs_queue(
     book_id: UUID | None = None,
     limit: int = Query(30, ge=1, le=200),
     include_all: bool = False,
+    include_untracked: bool = False,
     db: Session = Depends(get_db),
 ):
     now = datetime.now(timezone.utc)
@@ -285,6 +419,8 @@ def get_srs_queue(
             Annotation.category_key.in_(VOCAB_CATEGORIES),
         )
     )
+    if not include_untracked:
+        stmt = stmt.where(Annotation.in_personal_review.is_(True))
     if book_id is not None:
         stmt = stmt.where(Annotation.book_id == book_id)
     if not include_all:
@@ -345,6 +481,7 @@ def submit_srs_review(ann_id: UUID, req: SrsReviewRequest, db: Session = Depends
         ann.ease_factor = min(3.0, ef + 0.15)
         ann.next_review_at = now + timedelta(days=next_iv)
 
+    ann.in_personal_review = True
     ann.review_count = reviews + 1
     db.commit()
     db.refresh(ann)
@@ -493,7 +630,7 @@ def export_book_study_guide_md(
         bnotes = list(
             db.scalars(
                 select(BookNote)
-                .where(BookNote.book_id == book.id)
+                .where(BookNote.book_id == book.id, BookNote.state != "deleted")
                 .order_by(BookNote.scope, BookNote.chapter_index)
             ).all()
         )
@@ -559,84 +696,102 @@ def export_book_study_guide_md(
     return PlainTextResponse("\n".join(lines), media_type="text/markdown; charset=utf-8")
 
 
-@router.get("/api/dictionary/{word}", response_model=DictionaryOut)
-async def lookup_dictionary(word: str):
-    clean = re.sub(r"^[^A-Za-z]+|[^A-Za-z'-]+$", "", word.strip()).lower()
-    if not clean or " " in clean:
-        raw = word.strip()
+@router.post("/api/dictionary/lookup", response_model=DictionaryOut)
+async def lookup_dictionary_v2(req: DictionaryLookupRequest, db: Session = Depends(get_db)):
+    raw = (req.term or "").strip()
+    if not raw or is_long_sentence(raw):
         return DictionaryOut(
             word=raw,
-            mw_url=f"https://www.merriam-webster.com/dictionary/{quote(raw)}",
-            source="merriam-webster-link",
+            mw_url="",
+            external_links={},
+            source="skipped",
+            skipped=True,
+            reason="sentence_too_long",
+            error_message="选段较长，不发起整句词典查询。",
         )
 
-    mw_url = f"https://www.merriam-webster.com/dictionary/{quote(clean)}"
+    sentence_match, enclosing_phrase = find_context_match_in_db(
+        db,
+        term=raw,
+        book_id=req.book_id,
+        chapter_index=req.chapter_index,
+        paragraph_id=req.paragraph_id,
+        annotation_id=req.annotation_id,
+        prefix=req.prefix,
+        suffix=req.suffix,
+        context_sentence=req.context_sentence,
+    )
 
-    if not _DICT_MEM_CACHE:
-        _DICT_MEM_CACHE.update(_load_dict_disk_cache())
+    online_modules = [m for m in (req.modules or ["zh", "en"]) if m != "ai_context"]
+    online = await lookup_word_online(raw, modules=online_modules)
 
-    if clean in _DICT_MEM_CACHE:
-        cached = _DICT_MEM_CACHE[clean]
-        return DictionaryOut(
-            word=clean,
-            phonetic=cached.get("phonetic", ""),
-            audio_url=cached.get("audio_url", ""),
-            meanings=cached.get("meanings", []),
-            mw_url=mw_url,
-            source="cache",
-        )
+    # Check if annotation already carries curated morphology/etymology/word_family
+    extra = (sentence_match or {}).get("extra_data") or {}
+    morph = normalize_morphology(extra.get("morphology")) or normalize_morphology(online.get("morphology"))
+    etym = normalize_etymology(extra.get("etymology")) or normalize_etymology(online.get("etymology"))
+    wf = normalize_word_family(extra.get("word_family")) or normalize_word_family(online.get("word_family"))
 
-    try:
-        async with httpx.AsyncClient(timeout=4.5) as client:
-            resp = await client.get(f"https://api.dictionaryapi.dev/api/v2/entries/en/{quote(clean)}")
-        if resp.status_code == 200:
-            payload = resp.json()
-            if isinstance(payload, list) and payload:
-                entry = payload[0]
-                phonetic = entry.get("phonetic") or ""
-                audio_url = ""
-                for ph in entry.get("phonetics", []):
-                    if not phonetic and ph.get("text"):
-                        phonetic = ph["text"]
-                    if not audio_url and ph.get("audio"):
-                        audio_url = ph["audio"]
-                meanings: list[dict[str, Any]] = []
-                for m in entry.get("meanings", [])[:3]:
-                    defs = [
-                        {
-                            "definition": d.get("definition", ""),
-                            "example": d.get("example", ""),
-                        }
-                        for d in m.get("definitions", [])[:2]
-                        if d.get("definition")
-                    ]
-                    if defs:
-                        meanings.append(
-                            {
-                                "partOfSpeech": m.get("partOfSpeech", ""),
-                                "definitions": defs,
-                            }
-                        )
-                record = {
-                    "phonetic": phonetic,
-                    "audio_url": audio_url,
-                    "meanings": meanings,
-                }
-                _DICT_MEM_CACHE[clean] = record
-                _save_dict_disk_cache(_DICT_MEM_CACHE)
-                return DictionaryOut(
-                    word=clean,
-                    phonetic=phonetic,
-                    audio_url=audio_url,
-                    meanings=meanings,
-                    mw_url=mw_url,
-                    source="dictionaryapi",
-                )
-    except Exception:
-        pass
+    # Optional explicit AI context explanation (only when requested in modules)
+    ai_expl = None
+    pstatus = dict(online.get("provider_status") or {})
+    if "ai_context" in (req.modules or []):
+        ai_expl, ai_st = _generate_ai_context_explanation(raw, req.context_sentence or "")
+        pstatus["ai_context"] = ai_st
+
+    # Strip raw extra_data from sentence_match response so response stays compact
+    clean_sm = None
+    if sentence_match:
+        clean_sm = {k: v for k, v in sentence_match.items() if k != "extra_data"}
 
     return DictionaryOut(
-        word=clean,
-        mw_url=mw_url,
-        source="fallback",
+        word=online.get("word") or clean_term(raw) or raw,
+        lemma=online.get("lemma") or clean_term(raw).lower(),
+        phonetic=online.get("phonetic") or str(extra.get("phonetic") or ""),
+        audio_url=online.get("audio_url") or "",
+        meanings=online.get("meanings") or [],
+        zh_glosses=online.get("zh_glosses") or [],
+        mw_url=online.get("mw_url") or "",
+        external_links=online.get("external_links") or build_external_links(raw),
+        source=online.get("source") or "fallback",
+        skipped=bool(online.get("skipped")),
+        reason=online.get("reason") or "",
+        sentence_match=clean_sm,
+        enclosing_phrase=enclosing_phrase,
+        inflection_note=online.get("inflection_note") or "",
+        ai_explanation=ai_expl,
+        morphology=morph,
+        etymology=etym,
+        word_family=wf,
+        provider_status=pstatus,
+        error_message=online.get("error_message") or "",
+    )
+
+
+@router.get("/api/dictionary/{word}", response_model=DictionaryOut)
+async def lookup_dictionary(word: str):
+    raw = (word or "").strip()
+    if not raw or is_long_sentence(raw):
+        return DictionaryOut(
+            word=raw,
+            mw_url="",
+            external_links={},
+            source="skipped",
+            skipped=True,
+            reason="sentence_too_long",
+            error_message="选段较长，不发起整句词典查询。",
+        )
+    online = await lookup_word_online(raw, modules=["zh", "en"])
+    return DictionaryOut(
+        word=online.get("word") or raw,
+        lemma=online.get("lemma") or "",
+        phonetic=online.get("phonetic") or "",
+        audio_url=online.get("audio_url") or "",
+        meanings=online.get("meanings") or [],
+        zh_glosses=online.get("zh_glosses") or [],
+        mw_url=online.get("mw_url") or "",
+        external_links=online.get("external_links") or build_external_links(raw),
+        source=online.get("source") or "fallback",
+        inflection_note=online.get("inflection_note") or "",
+        provider_status=online.get("provider_status") or {},
+        error_message=online.get("error_message") or "",
     )

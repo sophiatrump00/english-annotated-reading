@@ -46,6 +46,26 @@ class SettingsPatchRequest(BaseModel):
     default_generation_mode: Literal["article", "novel"] | None = None
     gemini_prompt_template: str | None = None
 
+    dict_provider: Literal["auto", "oxford", "wiktionary", "free_only", "custom"] | None = None
+    oxford_app_id: str | None = None
+    oxford_app_key: str | None = None
+    clear_oxford_app_key: bool | None = None
+    dict_custom_api_url: str | None = None
+    dict_custom_api_key: str | None = None
+    clear_dict_custom_api_key: bool | None = None
+    match_word_forms: Literal["true", "false"] | None = None
+    dict_ai_fallback_enabled: str | None = None
+    appreciation_labels: str | None = None
+
+
+class TestDictionaryRequest(BaseModel):
+    word: str = "impenetrable"
+    provider: str | None = None
+    oxford_app_id: str | None = None
+    oxford_app_key: str | None = None
+    dict_custom_api_url: str | None = None
+    dict_custom_api_key: str | None = None
+
 
 class TestLLMRequest(BaseModel):
     llm_provider: str | None = None
@@ -82,6 +102,41 @@ def reset_settings(db: Session = Depends(get_db)) -> dict[str, Any]:
 @router.post("/test-llm")
 def test_llm(req: TestLLMRequest | None = None) -> dict[str, Any]:
     return test_llm_connection(req.model_dump(exclude_none=True) if req else None)
+
+
+@router.post("/test-dictionary")
+async def test_dictionary(req: TestDictionaryRequest | None = None) -> dict[str, Any]:
+    from app.services.dictionary_service import lookup_word_online
+
+    payload = req or TestDictionaryRequest()
+    res = await lookup_word_online(
+        payload.word.strip() or "impenetrable",
+        modules=["zh", "en", "morphology", "etymology"],
+        provider_override=payload.provider,
+        oxford_app_id_override=payload.oxford_app_id,
+        oxford_app_key_override=payload.oxford_app_key,
+        custom_url_override=payload.dict_custom_api_url,
+        custom_key_override=payload.dict_custom_api_key,
+    )
+    ok = bool(res.get("zh_glosses") or res.get("meanings"))
+    status = res.get("provider_status", {})
+    return {
+        "ok": ok,
+        "word": res.get("word"),
+        "lemma": res.get("lemma"),
+        "source": res.get("source"),
+        "provider_status": status,
+        "zh_count": len(res.get("zh_glosses") or []),
+        "en_count": len(res.get("meanings") or []),
+        "sample_zh": (res.get("zh_glosses") or [None])[0],
+        "has_morphology": (res.get("morphology") or {}).get("status") == "ok",
+        "has_etymology": (res.get("etymology") or {}).get("status") == "ok",
+        "message": (
+            f"查词成功（来源：{res.get('source') or 'none'}，中文义项 {len(res.get('zh_glosses') or [])} 条，英文释义 {len(res.get('meanings') or [])} 条）"
+            if ok
+            else f"未获取到释义：{res.get('error_message') or status}"
+        ),
+    }
 
 
 @router.post("/test-tts")

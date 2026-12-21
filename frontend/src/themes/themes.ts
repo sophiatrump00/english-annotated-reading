@@ -173,19 +173,6 @@ export function buildReaderIframeCSS(
       color: ${t.ink};
       border-radius: 3px;
     }
-    ::highlight(ear-vocab-0) {
-      background-color: ${t.palette.nuance}24;
-      text-decoration: underline dotted ${t.palette.nuance};
-    }
-    ::highlight(ear-vocab-1) {
-      background-color: ${t.palette.syntax}1e;
-    }
-    ::highlight(ear-vocab-2) {
-      background-color: ${t.palette.vocab}14;
-    }
-    ::highlight(ear-vocab-3) {
-      background-color: transparent;
-    }
     ${
       bilingual
         ? `

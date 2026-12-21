@@ -1,7 +1,9 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
+  BookOpen,
   ChevronDown,
+  CloudOff,
   PanelLeft,
   PanelRight,
   Pause,
@@ -11,8 +13,15 @@ import {
 } from "lucide-react";
 
 import { useReaderStore } from "../store/readerStore";
+import type { ReadingMode } from "../types/api";
 
 const SPEED_PRESETS = [0.75, 0.85, 1.0, 1.15, 1.25, 1.5];
+
+const MODE_LABELS: Record<ReadingMode, string> = {
+  plain: "原文",
+  immersive: "轻读",
+  intensive: "精读",
+};
 
 interface TopBarProps {
   faded: boolean;
@@ -37,14 +46,37 @@ export function TopBar({
   const leftDrawerOpen = useReaderStore((s) => s.leftDrawerOpen);
   const rightDrawerOpen = useReaderStore((s) => s.rightDrawerOpen);
   const shadowingBarOpen = useReaderStore((s) => s.shadowingBarOpen);
+  const syncStatus = useReaderStore((s) => s.syncStatus);
+  const pendingOfflineCount = useReaderStore((s) => s.pendingOfflineCount);
 
   const updatePreferences = useReaderStore((s) => s.updatePreferences);
   const setLeftDrawer = useReaderStore((s) => s.setLeftDrawer);
   const setRightDrawerOpen = useReaderStore((s) => s.setRightDrawerOpen);
   const setTtsState = useReaderStore((s) => s.setTtsState);
+  const flushOfflineQueue = useReaderStore((s) => s.flushOfflineQueue);
 
   const [showSlider, setShowSlider] = useState(false);
+  const [showModePicker, setShowModePicker] = useState(false);
   const pressTimerRef = useRef<number | null>(null);
+  const modeMenuRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!showModePicker) return;
+    const onDown = (e: MouseEvent) => {
+      if (modeMenuRef.current && !modeMenuRef.current.contains(e.target as Node)) {
+        setShowModePicker(false);
+      }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setShowModePicker(false);
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [showModePicker]);
 
   const activeSpeed = ttsScope === "word" ? wordSpeed : articleSpeed;
 
@@ -89,17 +121,59 @@ export function TopBar({
       </div>
 
       <nav className="topbar-controls" aria-label="阅读控制栏">
-        <button
-          type="button"
-          className={`micro-pill ${mode === "intensive" ? "active" : ""}`}
-          onClick={() =>
-            updatePreferences({ mode: mode === "immersive" ? "intensive" : "immersive" })
-          }
-          title="切换沉浸与精读模式 (I)"
-        >
-          <Sparkles size={13} />
-          <span>{mode === "immersive" ? "沉浸" : "精读"}</span>
-        </button>
+        {(syncStatus === "local" || syncStatus === "pending") && (
+          <button
+            type="button"
+            className="micro-pill sync-pill"
+            onClick={() => void flushOfflineQueue()}
+            title="当前有离线未同步记录，点击重试同步"
+          >
+            <CloudOff size={12} />
+            <span>{pendingOfflineCount > 0 ? `待同步 ${pendingOfflineCount}` : "本地已保存"}</span>
+          </button>
+        )}
+
+        <div className="mode-menu-anchor" ref={modeMenuRef}>
+          <button
+            type="button"
+            className={`micro-pill ${mode === "intensive" ? "active" : ""}`}
+            onClick={() => setShowModePicker((v) => !v)}
+            title="切换原文 / 轻读 / 精读模式（I 快捷键在轻读与精读间切换）"
+            aria-haspopup="menu"
+            aria-expanded={showModePicker}
+          >
+            {mode === "plain" ? <BookOpen size={13} /> : <Sparkles size={13} />}
+            <span>{MODE_LABELS[mode]}</span>
+            <ChevronDown size={11} />
+          </button>
+
+          {showModePicker && (
+            <div className="mode-dropdown" role="menu" aria-label="选择阅读模式">
+              {(["plain", "immersive", "intensive"] as ReadingMode[]).map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  role="menuitemradio"
+                  aria-checked={mode === m}
+                  className={`mode-dropdown-item ${mode === m ? "active" : ""}`}
+                  onClick={() => {
+                    setShowModePicker(false);
+                    void updatePreferences({ mode: m });
+                  }}
+                >
+                  <strong>{MODE_LABELS[m]}</strong>
+                  <span className="muted-text">
+                    {m === "plain"
+                      ? "纯净正文，无自动标记"
+                      : m === "immersive"
+                      ? "克制提示，点一下看简释"
+                      : "完整分析、连线与工作台"}
+                  </span>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
 
         <div className="tts-capsule">
           <button
@@ -150,7 +224,7 @@ export function TopBar({
           type="button"
           className="micro-pill"
           onClick={onToggleMenu}
-          title="外观、双语、生词淡显、图例与导出"
+          title="外观、阅读密度、离线下载与图例"
         >
           <SlidersHorizontal size={13} />
           <span>外观</span>

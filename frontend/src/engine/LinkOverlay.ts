@@ -48,13 +48,14 @@ function getEndpointPoint(
   contents: FoliateContentEntry[],
   stageRect: DOMRect,
   chapterIndex: number,
+  spineIndex: number,
   pid: string,
   exact: string,
   prefix: string,
   suffix: string,
   cfi: string | null
 ): StagePoint | null {
-  let targetEntry = contents.find((c) => c.index === chapterIndex);
+  let targetEntry = contents.find((c) => c.index === spineIndex) ?? contents.find((c) => c.index === chapterIndex);
   let range: Range | null = null;
 
   if (cfi && view.resolveNavigation) {
@@ -114,10 +115,15 @@ export function renderLinkOverlay(params: {
   theme: ThemeId;
   selectedLinkId: string | null;
   onSelectLink: (linkId: string) => void;
+  chapterToSpine?: Record<string, number>;
 }): CrossPageCapsule[] {
-  const { svgEl, stageEl, view, links, mode, linkMode, theme, selectedLinkId, onSelectLink } = params;
+  const { svgEl, stageEl, view, links, mode, linkMode, theme, selectedLinkId, onSelectLink, chapterToSpine } = params;
+  const toSpine = (ch: number) =>
+    chapterToSpine && Object.prototype.hasOwnProperty.call(chapterToSpine, String(ch))
+      ? chapterToSpine[String(ch)]
+      : ch;
   svgEl.innerHTML = "";
-  if (mode === "immersive" || !view.renderer?.getContents) {
+  if (mode !== "intensive" || !view.renderer?.getContents) {
     return [];
   }
 
@@ -143,6 +149,7 @@ export function renderLinkOverlay(params: {
       contents,
       stageRect,
       lnk.from_chapter,
+      toSpine(lnk.from_chapter),
       lnk.from_pid,
       lnk.from_exact,
       lnk.from_prefix,
@@ -154,6 +161,7 @@ export function renderLinkOverlay(params: {
       contents,
       stageRect,
       lnk.to_chapter,
+      toSpine(lnk.to_chapter),
       lnk.to_pid,
       lnk.to_exact,
       lnk.to_prefix,

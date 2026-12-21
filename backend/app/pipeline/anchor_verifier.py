@@ -77,7 +77,14 @@ def _find_all_occurrences(haystack: str, needle: str) -> list[tuple[int, int, st
     return matches
 
 
-def _score_context(haystack: str, start: int, end: int, prefix: str, suffix: str) -> int:
+def _score_context(
+    haystack: str,
+    start: int,
+    end: int,
+    prefix: str,
+    suffix: str,
+    context_sentence: str = "",
+) -> int:
     score = 0
     if prefix:
         actual_pre = haystack[max(0, start - len(prefix) - 8) : start]
@@ -98,6 +105,17 @@ def _score_context(haystack: str, start: int, end: int, prefix: str, suffix: str
                 if actual_suf.startswith(suffix[:k]):
                     score += k
                     break
+    if context_sentence:
+        norm_ctx, _ = _normalize_with_map(context_sentence)
+        norm_ctx = norm_ctx.lower()
+        sent = _extract_containing_sentence(haystack, start, end)
+        norm_sent, _ = _normalize_with_map(sent)
+        norm_sent = norm_sent.lower()
+        if norm_ctx and norm_sent:
+            if norm_ctx == norm_sent:
+                score += 60
+            elif norm_ctx in norm_sent or norm_sent in norm_ctx:
+                score += 30
     return score
 
 
@@ -143,6 +161,7 @@ def _resolve_anchor_detailed(
     exact: str,
     prefix: str = "",
     suffix: str = "",
+    context_sentence: str = "",
     _index: tuple[dict[str, tuple[int, str]], dict[int, list[str]], list[str]] | None = None,
 ) -> tuple[int, str, str, str, str, bool, str, int, int] | None:
     """
@@ -163,7 +182,7 @@ def _resolve_anchor_detailed(
             return None
         best_local: tuple[int, int, str, int, int, str, int] | None = None
         for st, ed, matched_slice in hits:
-            ctx_score = _score_context(ptext, st, ed, prefix, suffix)
+            ctx_score = _score_context(ptext, st, ed, prefix, suffix, context_sentence)
             cand = (is_exact_pid, ctx_score, pid, ch_idx, st, matched_slice, ed)
             if best_local is None or (cand[0], cand[1]) > (best_local[0], best_local[1]):
                 best_local = cand
@@ -278,6 +297,7 @@ def verify_annotations_and_links(
             exact=ann.get("exact", ""),
             prefix=ann.get("prefix", ""),
             suffix=ann.get("suffix", ""),
+            context_sentence=ann.get("context_sentence", ""),
             _index=chapter_index_cache,
         )
         if resolved is None:

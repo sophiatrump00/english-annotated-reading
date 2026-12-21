@@ -7,6 +7,7 @@ import { InspectorPanel } from "./components/InspectorPanel";
 import { LeftSidebar } from "./components/LeftSidebar";
 import { LegendThemePanel } from "./components/LegendThemePanel";
 import { LibraryView } from "./components/LibraryView";
+import { QuickGlossPopover } from "./components/QuickGlossPopover";
 import { SelectionMenu } from "./components/SelectionMenu";
 import { SettingsModal } from "./components/SettingsModal";
 import { ShadowingBar } from "./components/ShadowingBar";
@@ -18,6 +19,8 @@ import { useReaderStore } from "./store/readerStore";
 export function App() {
   const activeView = useReaderStore((s) => s.activeView);
   const activeBook = useReaderStore((s) => s.activeBook);
+  const activeChapterCount = useReaderStore((s) => s.activeChapterCount);
+  const currentChapterIndex = useReaderStore((s) => s.currentChapterIndex);
   const books = useReaderStore((s) => s.books);
   const annotations = useReaderStore((s) => s.annotations);
   const selected = useReaderStore((s) => s.selected);
@@ -32,6 +35,8 @@ export function App() {
   const shadowingPauseSec = useReaderStore((s) => s.shadowingPauseSec);
   const singleSentenceLoop = useReaderStore((s) => s.singleSentenceLoop);
   const toastMessage = useReaderStore((s) => s.toastMessage);
+  const offlineConflicts = useReaderStore((s) => s.offlineConflicts);
+  const resolveOfflineConflict = useReaderStore((s) => s.resolveOfflineConflict);
 
   const closeBook = useReaderStore((s) => s.closeBook);
   const setTtsState = useReaderStore((s) => s.setTtsState);
@@ -42,6 +47,8 @@ export function App() {
   const setRightDrawerOpen = useReaderStore((s) => s.setRightDrawerOpen);
   const updatePreferences = useReaderStore((s) => s.updatePreferences);
   const updateAnnotation = useReaderStore((s) => s.updateAnnotation);
+  const loadChapterPack = useReaderStore((s) => s.loadChapterPack);
+  const setQuickCardTarget = useReaderStore((s) => s.setQuickCardTarget);
 
   const readerRef = useRef<FoliateReaderHandle | null>(null);
   const playIdxRef = useRef<number>(0);
@@ -193,6 +200,7 @@ export function App() {
         setMenuOpen(false);
         setSettingsOpen(false);
         setExportOpen(false);
+        setQuickCardTarget(null);
         return;
       }
       if (e.key === "ArrowRight") {
@@ -207,37 +215,53 @@ export function App() {
       } else if (e.key === "]") {
         setRightDrawerOpen(!rightDrawerOpen);
       } else if (e.key.toLowerCase() === "i") {
-        void updatePreferences({ mode: mode === "immersive" ? "intensive" : "immersive" });
+        // I toggles immersive <-> intensive; from plain enters intensive directly
+        const nextMode = mode === "immersive" ? "intensive" : mode === "plain" ? "intensive" : "immersive";
+        void updatePreferences({ mode: nextMode });
       } else if (e.key.toLowerCase() === "s" && selected?.kind === "annotation") {
         const ann = annotations.find((a) => a.id === selected.id);
         if (ann) void updateAnnotation(ann.id, { starred: !ann.starred });
-      } else if ((e.key.toLowerCase() === "j" || e.key.toLowerCase() === "k") && annotations.length > 0) {
-        const curIdx =
-          selected?.kind === "annotation"
-            ? annotations.findIndex((a) => a.id === selected.id)
-            : -1;
-        const nextIdx =
-          e.key.toLowerCase() === "j"
-            ? (curIdx + 1) % annotations.length
-            : (curIdx - 1 + annotations.length) % annotations.length;
-        const target = annotations[nextIdx];
-        setSelected({ kind: "annotation", id: target.id });
-        if (target.cfi) void readerRef.current?.goTo(target.cfi);
+      } else if (e.key.toLowerCase() === "j" || e.key.toLowerCase() === "k") {
+        const isNext = e.key.toLowerCase() === "j";
+        if (annotations.length > 0) {
+          const curIdx =
+            selected?.kind === "annotation"
+              ? annotations.findIndex((a) => a.id === selected.id)
+              : -1;
+          const nextIdx = isNext ? curIdx + 1 : curIdx - 1;
+          if (nextIdx >= 0 && nextIdx < annotations.length) {
+            const target = annotations[nextIdx];
+            setSelected({ kind: "annotation", id: target.id });
+            if (target.cfi) void readerRef.current?.goTo(target.cfi);
+          } else {
+            // Continue smoothly across chapter boundaries
+            const targetCh = isNext ? currentChapterIndex + 1 : currentChapterIndex - 1;
+            if (targetCh >= 0 && targetCh < activeChapterCount) {
+              void loadChapterPack(activeBook.id, targetCh).then(() => {
+                void readerRef.current?.goTo(targetCh);
+              });
+            }
+          }
+        }
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [
     activeBook,
+    activeChapterCount,
     activeView,
     annotations,
+    currentChapterIndex,
     handleTogglePlayArticle,
     leftDrawerOpen,
+    loadChapterPack,
     mode,
     rightDrawerOpen,
     selected,
     setCommandPaletteOpen,
     setLeftDrawer,
+    setQuickCardTarget,
     setRightDrawerOpen,
     setSelected,
     updateAnnotation,
@@ -258,6 +282,7 @@ export function App() {
             onToggleMenu={() => setMenuOpen((o) => !o)}
             onBackToLibrary={() => {
               stopPlayback();
+              readerRef.current?.flushPendingProgress();
               setMenuOpen(false);
               closeBook();
             }}
@@ -280,17 +305,21 @@ export function App() {
           />
 
           <SelectionMenu onSpeakSelection={(text) => handleSpeakWord(text, false)} />
+          <QuickGlossPopover onSpeakWord={(text) => handleSpeakWord(text, false)} />
 
           <div className="reader-body">
             <LeftSidebar
               onJumpToTarget={(target) => void readerRef.current?.goTo(target)}
+              onJumpToLocation={(target) => void readerRef.current?.jumpToLocation(target)}
               onJumpToParagraph={async (pid) => {
                 const ok = readerRef.current?.scrollToParagraph(pid);
                 if (!ok) {
                   const m = pid.match(/^c(\d+)-/i);
                   if (m) {
-                    await readerRef.current?.goTo(Math.max(0, Number(m[1]) - 1));
-                    setTimeout(() => readerRef.current?.scrollToParagraph(pid), 180);
+                    await readerRef.current?.jumpToLocation({
+                      chapterIndex: Math.max(0, Number(m[1]) - 1),
+                      paragraphId: pid,
+                    });
                   }
                 }
               }}
@@ -316,12 +345,39 @@ export function App() {
             <InspectorPanel
               onSpeakWord={handleSpeakWord}
               onJumpToCfi={(cfi) => void readerRef.current?.goTo(cfi)}
+              onJumpToLocation={(target) => void readerRef.current?.jumpToLocation(target)}
             />
           </div>
         </div>
       )}
 
       <GlobalSearchModal />
+
+      {offlineConflicts.length > 0 && (
+        <div className="conflict-banner" role="alert">
+          <span>
+            离线冲突：<strong>{offlineConflicts[0].serverAnnotation.exact.slice(0, 24)}</strong> 在其他设备也有修改
+          </span>
+          <div className="field-inline">
+            <button
+              type="button"
+              className="pill-btn sm primary"
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => void resolveOfflineConflict(offlineConflicts[0].mutation.id, "mine")}
+            >
+              保留本机版本
+            </button>
+            <button
+              type="button"
+              className="pill-btn sm"
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => void resolveOfflineConflict(offlineConflicts[0].mutation.id, "server")}
+            >
+              采用服务端版本
+            </button>
+          </div>
+        </div>
+      )}
 
       {toastMessage && (
         <div className="toast-banner" role="status">
